@@ -9,7 +9,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "send build notification to <a href=\"http://ipmsg.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">IPMessenger</a> .",
+  "excerpt": "send build notification to <a href=\"http://ipmsg.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">IPMessenger</a> .",
   "gav": "org.jenkins-ci.plugins:ipmessenger-plugin:1.2",
   "health": 56,
   "issueTrackers": [

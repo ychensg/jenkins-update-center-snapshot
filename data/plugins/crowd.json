@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin enables use of <a href=\"http://www.atlassian.com/crowd\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Atlassian Crowd</a> as an authentication source.",
+  "excerpt": "This plugin enables use of <a href=\"http://www.atlassian.com/crowd\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Atlassian Crowd</a> as an authentication source.",
   "gav": "com.ds.tools.hudson:crowd:1.2",
   "health": 31,
   "issueTrackers": [

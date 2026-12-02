@@ -18,7 +18,7 @@
       "name": "shane wilton"
     }
   ],
-  "excerpt": "This plugin allows you to run web security tests from the cloud or on-prem using <a href=\"https://www.tinfoilsecurity.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tinfoil Security</a>.",
+  "excerpt": "This plugin allows you to run web security tests from the cloud or on-prem using <a href=\"https://www.tinfoilsecurity.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tinfoil Security</a>.",
   "gav": "com.tinfoilsecurity.plugins:tinfoil-scan:3.0",
   "health": 40,
   "issueTrackers": [

@@ -24,7 +24,7 @@
       "name": "Clarck Robinson"
     }
   ],
-  "excerpt": "Authentication plugin using <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a> OAuth.",
+  "excerpt": "Authentication plugin using <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tuleap</a> OAuth.",
   "gav": "io.jenkins.plugins:tuleap-oauth:1.1.21",
   "health": 82,
   "issueTrackers": [

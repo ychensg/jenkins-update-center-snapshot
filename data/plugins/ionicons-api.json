@@ -38,7 +38,7 @@
       "name": "Jan Faracik"
     }
   ],
-  "excerpt": "Provides <a href=\"https://ionic.io/ionicons\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ionicons</a> for Jenkins Plugins, internally known as &#34;symbols&#34;. <br /> Check out the <a href=\"https://weekly.ci.jenkins.io/design-library/Symbols/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">design-library</a> how to use ionicons in your plugin.",
+  "excerpt": "Provides <a href=\"https://ionic.io/ionicons\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ionicons</a> for Jenkins Plugins, internally known as &#34;symbols&#34;. <br /> Check out the <a href=\"https://weekly.ci.jenkins.io/design-library/Symbols/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">design-library</a> how to use ionicons in your plugin.",
   "gav": "io.jenkins.plugins:ionicons-api:94.vcc3065403257",
   "health": 90,
   "issueTrackers": [

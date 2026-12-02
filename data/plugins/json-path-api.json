@@ -14,7 +14,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/json-path/JsonPath\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSON Path</a> APIs (v3.0.0) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/json-path/JsonPath\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JSON Path</a> APIs (v3.0.0) for other plugins.",
   "gav": "io.jenkins.plugins:json-path-api:3.0.0-236.v4298487c9d01",
   "health": 100,
   "issueTrackers": [

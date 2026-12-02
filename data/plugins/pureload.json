@@ -13,7 +13,7 @@
       "developerId": "JanAndersson"
     }
   ],
-  "excerpt": "Publish load test results produced by <a href=\"http://www.pureload.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">PureLoad</a>.",
+  "excerpt": "Publish load test results produced by <a href=\"http://www.pureload.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">PureLoad</a>.",
   "gav": "org.jenkins-ci.plugins:pureload:1.9",
   "health": 79,
   "issueTrackers": [

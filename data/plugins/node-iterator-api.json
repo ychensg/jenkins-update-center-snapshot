@@ -24,7 +24,7 @@
       "name": "James Nord"
     }
   ],
-  "excerpt": "This plugin provides support for iterating through all the <a href=\"https://javadoc.jenkins.io/jenkins/model/Nodes.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Node</a> instances that are in use by <code>Jenkins</code>, even those <code>Node</code> instances that are not traditionally attached to Jenkins. The API exposed by this plugin can be used by cloud provider plugins to identify unused provisioned resource.",
+  "excerpt": "This plugin provides support for iterating through all the <a href=\"https://javadoc.jenkins.io/jenkins/model/Nodes.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Node</a> instances that are in use by <code>Jenkins</code>, even those <code>Node</code> instances that are not traditionally attached to Jenkins. The API exposed by this plugin can be used by cloud provider plugins to identify unused provisioned resource.",
   "gav": "org.jenkins-ci.plugins:node-iterator-api:72.vc90e81737df1",
   "health": 90,
   "issueTrackers": [

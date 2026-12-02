@@ -8,7 +8,7 @@
       "name": "Randy Coulman"
     }
   ],
-  "excerpt": "Provides SCM support for<a href=\"http://www.cincomsmalltalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Visualworks Smalltalk Store</a>.",
+  "excerpt": "Provides SCM support for<a href=\"http://www.cincomsmalltalk.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Visualworks Smalltalk Store</a>.",
   "gav": "org.jenkins-ci.plugins:visualworks-store:1.1.4",
   "health": 70,
   "issueTrackers": [

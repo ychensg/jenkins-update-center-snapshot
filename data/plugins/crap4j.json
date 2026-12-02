@@ -8,7 +8,7 @@
       "name": "dlindner"
     }
   ],
-  "excerpt": "This plugin collects the <a href=\"http://www.crap4j.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Crap4J</a> analysis results of the project modules and offers historical insights to their crap.",
+  "excerpt": "This plugin collects the <a href=\"http://www.crap4j.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Crap4J</a> analysis results of the project modules and offers historical insights to their crap.",
   "gav": "org.jenkins-ci.plugins:crap4j:0.9",
   "health": 45,
   "issueTrackers": [

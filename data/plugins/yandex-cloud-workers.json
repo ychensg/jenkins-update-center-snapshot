@@ -56,7 +56,7 @@
       "name": "Alexander"
     }
   ],
-  "excerpt": "Dynamic cloud workers on <a href=\"https://github.com/yandex-cloud\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Yandex Cloud</a> for debian based systems.",
+  "excerpt": "Dynamic cloud workers on <a href=\"https://github.com/yandex-cloud\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Yandex Cloud</a> for debian based systems.",
   "gav": "io.jenkins.plugins:yandex-cloud-workers:78.v72635c3503a_c",
   "health": 88,
   "issueTrackers": [

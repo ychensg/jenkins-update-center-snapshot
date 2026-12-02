@@ -47,7 +47,7 @@
       "name": "gt_dbechtold"
     }
   ],
-  "excerpt": "A plugin that integrates with the <a href=\"https://links.codesonar.com/product-home/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeSonar</a> static analyzer.",
+  "excerpt": "A plugin that integrates with the <a href=\"https://links.codesonar.com/product-home/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CodeSonar</a> static analyzer.",
   "gav": "org.jenkins-ci.plugins:codesonar:3.6.0",
   "health": 69,
   "issueTrackers": [

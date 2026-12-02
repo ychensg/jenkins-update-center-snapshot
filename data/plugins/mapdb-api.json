@@ -80,7 +80,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides a shared dependency on the <a href=\"http://www.mapdb.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MapDB</a> library so that other plugins can co-operate when using this library.",
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"http://www.mapdb.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MapDB</a> library so that other plugins can co-operate when using this library.",
   "gav": "org.jenkins-ci.plugins:mapdb-api:1.0.9-44.va_1e1310c9118",
   "health": 90,
   "issueTrackers": [

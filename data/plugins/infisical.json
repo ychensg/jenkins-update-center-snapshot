@@ -39,7 +39,7 @@
       "name": "Daniel"
     }
   ],
-  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in Infisical <a href=\"https://infisical.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Infisical</a>",
+  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in Infisical <a href=\"https://infisical.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Infisical</a>",
   "gav": "io.jenkins.plugins:infisical:33.vd313b_55a_6568",
   "health": 96,
   "issueTrackers": [

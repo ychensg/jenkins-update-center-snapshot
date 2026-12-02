@@ -53,7 +53,7 @@
       "name": "Jesse Glick"
     }
   ],
-  "excerpt": "Multibranch projects and namespace folders from <a href=\"https://cursor.com/origin?utm_source&#61;jenkins-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cursor Origin</a>. Origin is currently in <b>early beta</b>, so plugin features may break after service changes.",
+  "excerpt": "Multibranch projects and namespace folders from <a href=\"https://cursor.com/origin?utm_source&#61;jenkins-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Cursor Origin</a>. Origin is currently in <b>early beta</b>, so plugin features may break after service changes.",
   "gav": "io.jenkins.plugins:cursor-origin-branch-source:0.224.v1564880a_c619",
   "health": 100,
   "issueTrackers": [

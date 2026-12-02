@@ -36,7 +36,7 @@
       "name": "García"
     }
   ],
-  "excerpt": "This plugin adds the ability to upload Android, iOS, and Windows apps. <a href=\"https://www.arxan.com/apperian/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apperian platform info</a>",
+  "excerpt": "This plugin adds the ability to upload Android, iOS, and Windows apps. <a href=\"https://www.arxan.com/apperian/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apperian platform info</a>",
   "gav": "org.jenkins-ci.plugins:ease-plugin:2.7",
   "health": 79,
   "issueTrackers": [

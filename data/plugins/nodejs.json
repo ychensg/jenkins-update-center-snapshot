@@ -29,7 +29,7 @@
       "name": "Nikolas Falco"
     }
   ],
-  "excerpt": "NodeJS Plugin executes <a href=\"http://nodejs.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">NodeJS</a> script as a build step.",
+  "excerpt": "NodeJS Plugin executes <a href=\"http://nodejs.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">NodeJS</a> script as a build step.",
   "gav": "org.jenkins-ci.plugins:nodejs:1.6.6",
   "health": 97,
   "issueTrackers": [

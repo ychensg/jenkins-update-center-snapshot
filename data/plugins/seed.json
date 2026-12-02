@@ -39,7 +39,7 @@
       "name": "Damien Coraboeuf"
     }
   ],
-  "excerpt": "This plug-in interacts with a Jenkins instance in order to pilot [Seed](https://github.com/nemerosa/seed) jobs when some events are received. See the <a href=\"https://github.com/nemerosa/seed-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">documentation</a>.",
+  "excerpt": "This plug-in interacts with a Jenkins instance in order to pilot [Seed](https://github.com/nemerosa/seed) jobs when some events are received. See the <a href=\"https://github.com/nemerosa/seed-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">documentation</a>.",
   "gav": "org.jenkins-ci.plugins:seed:2.1.4",
   "health": 61,
   "issueTrackers": [

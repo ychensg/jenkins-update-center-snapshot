@@ -39,7 +39,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "Adds support for <a href=\"https://flywaydb.org/documentation\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flyway</a> (the open-source database migration tool) as an available build step.",
+  "excerpt": "Adds support for <a href=\"https://flywaydb.org/documentation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Flyway</a> (the open-source database migration tool) as an available build step.",
   "gav": "sp.sd:flyway-runner:282.v7e837c0b_ff13",
   "health": 97,
   "issueTrackers": [

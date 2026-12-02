@@ -55,7 +55,7 @@
       "name": "Ishwarya"
     }
   ],
-  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XebiaLabs XL Deploy</a>.",
+  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">XebiaLabs XL Deploy</a>.",
   "gav": "com.xebialabs.deployit.ci:deployit-plugin:26.3.0",
   "health": 96,
   "issueTrackers": [

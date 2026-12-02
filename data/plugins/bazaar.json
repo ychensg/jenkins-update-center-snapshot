@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin integrates the <a href=\"http://bazaar-vcs.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bazaar</a> Version Control System with Jenkins.",
+  "excerpt": "This plugin integrates the <a href=\"http://bazaar-vcs.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bazaar</a> Version Control System with Jenkins.",
   "gav": "org.jenkins-ci.plugins:bazaar:1.22",
   "health": 36,
   "issueTrackers": [

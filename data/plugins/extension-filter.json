@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "Allow to define a list of <a href=\"https://jenkins.io/doc/developer/extensions/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">extensions</a> to be disabled on this instance.",
+  "excerpt": "Allow to define a list of <a href=\"https://jenkins.io/doc/developer/extensions/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">extensions</a> to be disabled on this instance.",
   "gav": "org.jenkins-ci.plugins:extension-filter:268.v953673b_16e81",
   "health": 95,
   "issueTrackers": [

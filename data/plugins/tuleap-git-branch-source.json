@@ -52,7 +52,7 @@
       "name": "Martin Goyot"
     }
   ],
-  "excerpt": "Integration with <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a> git repositories and Jenkins for auto discovery of repositories, branches and tags.",
+  "excerpt": "Integration with <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tuleap</a> git repositories and Jenkins for auto discovery of repositories, branches and tags.",
   "gav": "org.jenkins-ci.plugins:tuleap-git-branch-source:3.2.8",
   "health": 82,
   "issueTrackers": [

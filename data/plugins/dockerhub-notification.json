@@ -101,7 +101,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "Integrates Jenkins with <a href=\"http://hub.docker.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">DockerHub</a> and Docker Registry",
+  "excerpt": "Integrates Jenkins with <a href=\"http://hub.docker.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DockerHub</a> and Docker Registry",
   "gav": "org.jenkins-ci.plugins:dockerhub-notification:227.v33331cef36a_c",
   "health": 97,
   "issueTrackers": [

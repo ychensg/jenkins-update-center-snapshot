@@ -23,7 +23,7 @@
       "name": "Johan Cornelissen"
     }
   ],
-  "excerpt": "Provides Jenkins integration with <a href=\"https://www.trendmicro.com/smartcheck\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Deep Security Smart Check</a>",
+  "excerpt": "Provides Jenkins integration with <a href=\"https://www.trendmicro.com/smartcheck\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deep Security Smart Check</a>",
   "gav": "io.jenkins.plugins:deepsecurity-smartcheck:1.1.3",
   "health": 77,
   "issueTrackers": [

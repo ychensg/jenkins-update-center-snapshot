@@ -12,7 +12,7 @@
       "name": "Jan Thielscher"
     }
   ],
-  "excerpt": "This plugin allows you to publish project dependencies information to <a href=\"https://ecs-app.eacg.de/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ECS</a>. <br /> <a href=\"https://ecs.eacg.de/install\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Install plugins</a> Supported plugins: NameVersion<a href=\"https://github.com/eacg-gmbh/ecs-composer\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">eacg-gmbh/ecs-composer</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-bundler\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecs_bundler</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-node-client\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecs-node-client</a>0.2.0 &#43;",
+  "excerpt": "This plugin allows you to publish project dependencies information to <a href=\"https://ecs-app.eacg.de/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ECS</a>. <br /> <a href=\"https://ecs.eacg.de/install\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Install plugins</a> Supported plugins: NameVersion<a href=\"https://github.com/eacg-gmbh/ecs-composer\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">eacg-gmbh/ecs-composer</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-bundler\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ecs_bundler</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-node-client\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ecs-node-client</a>0.2.0 &#43;",
   "gav": "de.eacg:ecs-publisher:1.0.1",
   "health": 70,
   "issueTrackers": [

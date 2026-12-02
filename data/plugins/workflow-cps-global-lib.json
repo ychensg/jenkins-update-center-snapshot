@@ -56,7 +56,7 @@
       "name": "Jose Blas Camacho Taboada"
     }
   ],
-  "excerpt": "Hosting of Pipeline Groovy libraries inside a Jenkins Git server. <strong>Deprecated</strong>. Use <a href=\"https://plugins.jenkins.io/pipeline-groovy-lib/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"><b>Pipeline: Groovy Libraries</b></a> instead. If you see this plugin installed just because you upgraded, you can probably uninstall it now. This plugin should only be used if you have historically <em>pushed</em> libraries to a Git server inside Jenkins.",
+  "excerpt": "Hosting of Pipeline Groovy libraries inside a Jenkins Git server. <strong>Deprecated</strong>. Use <a href=\"https://plugins.jenkins.io/pipeline-groovy-lib/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><b>Pipeline: Groovy Libraries</b></a> instead. If you see this plugin installed just because you upgraded, you can probably uninstall it now. This plugin should only be used if you have historically <em>pushed</em> libraries to a Git server inside Jenkins.",
   "gav": "org.jenkins-ci.plugins.workflow:workflow-cps-global-lib:636.v3d2c06d018a_6",
   "health": 75,
   "issueTrackers": [

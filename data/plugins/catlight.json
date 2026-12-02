@@ -18,7 +18,7 @@
       "name": "Catlight"
     }
   ],
-  "excerpt": "Get build notifications and monitor your pipelines with <a href=\"https://catlight.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CatLight</a>. Better alternative to email and chat job notifications. See an overall build status in the tray, and use build investigations to <a href=\"https://catlight.io/a/jenkins-build-job-notifications#investigations\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> collaborate with your team to fix failed builds </a>. This plugin will enable accelerated push notifications from Jenkins to CatLight.",
+  "excerpt": "Get build notifications and monitor your pipelines with <a href=\"https://catlight.io\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CatLight</a>. Better alternative to email and chat job notifications. See an overall build status in the tray, and use build investigations to <a href=\"https://catlight.io/a/jenkins-build-job-notifications#investigations\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> collaborate with your team to fix failed builds </a>. This plugin will enable accelerated push notifications from Jenkins to CatLight.",
   "gav": "io.jenkins.plugins:catlight:1.7.v75b_f2d126819",
   "health": 93,
   "issueTrackers": [

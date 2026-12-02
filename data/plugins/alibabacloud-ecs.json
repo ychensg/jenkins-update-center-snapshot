@@ -62,7 +62,7 @@
       "name": "xie rufeng"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.aliyun.com/product/ecs\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Alibaba Cloud ECS</a> or anything implementing the ECS API&#39;s such as an CentOS.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.aliyun.com/product/ecs\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Alibaba Cloud ECS</a> or anything implementing the ECS API&#39;s such as an CentOS.",
   "gav": "com.alibabacloud.jenkins:alibabacloud-ecs:1.26",
   "health": 84,
   "issueTrackers": [

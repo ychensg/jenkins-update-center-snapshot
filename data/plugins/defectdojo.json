@@ -24,7 +24,7 @@
       "name": "Eugeniu"
     }
   ],
-  "excerpt": "This plug-in publishes scan report of supported tools to DefectDojo. <a href=\"https://defectdojo.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">DefectDojo</a> is platform that helps to automate the tools currently in use, combine findings, and apply templates for SLAs and mitigation—all tracked to the product or product groups defined.",
+  "excerpt": "This plug-in publishes scan report of supported tools to DefectDojo. <a href=\"https://defectdojo.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DefectDojo</a> is platform that helps to automate the tools currently in use, combine findings, and apply templates for SLAs and mitigation—all tracked to the product or product groups defined.",
   "gav": "io.jenkins.plugins:defectdojo:1.077.v4649733f5e1b_",
   "health": 96,
   "issueTrackers": [

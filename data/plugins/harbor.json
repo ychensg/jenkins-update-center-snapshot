@@ -49,7 +49,7 @@
       "name": "Jian Sun"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://goharbor.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Harbor</a>",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://goharbor.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Harbor</a>",
   "gav": "io.jenkins.plugins:harbor:50.v6d91243ee335",
   "health": 89,
   "issueTrackers": [

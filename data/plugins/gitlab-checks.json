@@ -19,7 +19,7 @@
       "name": "Maciej Nowak"
     }
   ],
-  "excerpt": "This plugin implements <a href=\"https://plugins.jenkins.io/checks-api\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Checks API</a> for jobs that use <a href=\"https://plugins.jenkins.io/gitlab-branch-source/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitLab Branch source</a> plugin.",
+  "excerpt": "This plugin implements <a href=\"https://plugins.jenkins.io/checks-api\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Checks API</a> for jobs that use <a href=\"https://plugins.jenkins.io/gitlab-branch-source/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitLab Branch source</a> plugin.",
   "gav": "io.jenkins.plugins:gitlab-checks:2.v66f9d8d3b_258",
   "health": 97,
   "issueTrackers": [

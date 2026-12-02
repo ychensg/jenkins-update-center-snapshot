@@ -8,7 +8,7 @@
       "name": "Peter Rader"
     }
   ],
-  "excerpt": "Create a XMPP-Server for <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Standard&#43;Security&#43;Setup\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkin&#39;s standard user database </a>.",
+  "excerpt": "Create a XMPP-Server for <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Standard&#43;Security&#43;Setup\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkin&#39;s standard user database </a>.",
   "gav": "de.e-nexus:jabber-server-plugin:1.9",
   "health": 39,
   "issueTrackers": [

@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This PlugIn integrates <a href=\"http://www.eclipse.org/buckminster/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Eclipse Buckminster</a> as a builder.",
+  "excerpt": "This PlugIn integrates <a href=\"http://www.eclipse.org/buckminster/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Eclipse Buckminster</a> as a builder.",
   "gav": "org.jenkins-ci.plugins:buckminster:1.1.1",
   "health": 11,
   "issueTrackers": [

@@ -44,7 +44,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://cobertura.sf.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cobertura coverage reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://cobertura.sf.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Cobertura coverage reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:cobertura:1.17",
   "health": 50,
   "issueTrackers": [

@@ -29,7 +29,7 @@
       "name": "Azure ServiceFabric"
     }
   ],
-  "excerpt": "Plugin for deploying <a href=\"https://azure.microsoft.com/en-us/services/service-fabric/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> Azure Service Fabric </a> applications.",
+  "excerpt": "Plugin for deploying <a href=\"https://azure.microsoft.com/en-us/services/service-fabric/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> Azure Service Fabric </a> applications.",
   "gav": "org.jenkins-ci.plugins:service-fabric:1.6",
   "health": 15,
   "issueTrackers": [

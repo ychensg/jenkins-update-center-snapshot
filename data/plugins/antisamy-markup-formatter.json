@@ -25,7 +25,7 @@
       "name": "rsandell"
     }
   ],
-  "excerpt": "Uses the <a href=\"https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OWASP Java HTML Sanitizer</a> to allow safe-seeming HTML markup to be entered in project descriptions and the like.",
+  "excerpt": "Uses the <a href=\"https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OWASP Java HTML Sanitizer</a> to allow safe-seeming HTML markup to be entered in project descriptions and the like.",
   "gav": "org.jenkins-ci.plugins:antisamy-markup-formatter:173.v680e3a_b_69ff3",
   "health": 93,
   "issueTrackers": [

@@ -29,7 +29,7 @@
       "name": "Jerome Loisel"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://octoperf.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OctoPerf</a> - a Load Testing Tool to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://octoperf.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OctoPerf</a> - a Load Testing Tool to Jenkins.",
   "gav": "org.jenkinsci.plugins:octoperf:5.0.0",
   "health": 85,
   "issueTrackers": [

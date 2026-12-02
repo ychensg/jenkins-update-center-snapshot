@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://asm.ow2.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ASM</a> APIs (v9.11.1) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://asm.ow2.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ASM</a> APIs (v9.11.1) for other plugins.",
   "gav": "io.jenkins.plugins:asm-api:9.11.1-226.vff833a_e4c58e",
   "health": 100,
   "issueTrackers": [

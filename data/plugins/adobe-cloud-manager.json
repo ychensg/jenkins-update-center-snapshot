@@ -49,7 +49,7 @@
       "name": "Bryan Stopp"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/README.md\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Adobe Cloud Manager</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Adobe Cloud Manager</a> with Jenkins.",
   "gav": "io.jenkins.plugins:adobe-cloud-manager:43.v4560e7fa191c",
   "health": 83,
   "issueTrackers": [

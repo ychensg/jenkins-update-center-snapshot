@@ -18,7 +18,7 @@
       "name": "Filipe Roque"
     }
   ],
-  "excerpt": "This plugin allows Jenkins to invoke <a href=\"https://en.wikipedia.org/wiki/PowerShell\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">PowerShell</a> as build scripts. It uses PowerShell.exe on Windows and pwsh on Linux.",
+  "excerpt": "This plugin allows Jenkins to invoke <a href=\"https://en.wikipedia.org/wiki/PowerShell\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">PowerShell</a> as build scripts. It uses PowerShell.exe on Windows and pwsh on Linux.",
   "gav": "org.jenkins-ci.plugins:powershell:185.v7a_026da_c54ee",
   "health": 97,
   "issueTrackers": [

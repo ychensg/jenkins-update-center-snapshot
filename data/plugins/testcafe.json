@@ -14,7 +14,7 @@
       "name": "Pavel R"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://devexpress.github.io/testcafe/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestCafe</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://devexpress.github.io/testcafe/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestCafe</a> with Jenkins.",
   "gav": "io.jenkins.plugins:testcafe:1.0",
   "health": 77,
   "issueTrackers": [

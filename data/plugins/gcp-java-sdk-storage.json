@@ -87,7 +87,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "This plugin provides all <a href=\"https://github.com/googleapis/java-storage\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Google Cloud Storage SDK for Java</a> modules not packaged as standalone plugins.",
+  "excerpt": "This plugin provides all <a href=\"https://github.com/googleapis/java-storage\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Google Cloud Storage SDK for Java</a> modules not packaged as standalone plugins.",
   "gav": "io.jenkins.plugins:gcp-java-sdk-storage:26.23.0-31.va_efec42c4f8c",
   "health": 95,
   "issueTrackers": [

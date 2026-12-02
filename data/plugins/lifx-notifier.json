@@ -12,7 +12,7 @@
       "name": "Veaceslav Gaidarji"
     }
   ],
-  "excerpt": "This plugin will use <a href=\"http://lifx.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">LIFX</a> smart lightbulbs as a build indicator. It automatically discovers any lightbulbs on the network - and changes them to blue/green based on build status. When building - it will show a pale white light. Colors can be changed in job configuration.",
+  "excerpt": "This plugin will use <a href=\"http://lifx.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LIFX</a> smart lightbulbs as a build indicator. It automatically discovers any lightbulbs on the network - and changes them to blue/green based on build status. When building - it will show a pale white light. Colors can be changed in job configuration.",
   "gav": "org.jenkins-ci.plugins:lifx-notifier:0.3",
   "health": 62,
   "issueTrackers": [

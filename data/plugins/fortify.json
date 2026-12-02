@@ -48,7 +48,7 @@
       "name": "Hiroshi Abe"
     }
   ],
-  "excerpt": "Adds the ability to perform security analysis with Fortify Static Code Analyzer, upload results to Software Security Center, show analysis results summary, and set build failure criteria based on analysis results. See <a href=\"https://www.microfocus.com/documentation/fortify-jenkins-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Using the Fortify Jenkins Plugin</a> guide.",
+  "excerpt": "Adds the ability to perform security analysis with Fortify Static Code Analyzer, upload results to Software Security Center, show analysis results summary, and set build failure criteria based on analysis results. See <a href=\"https://www.microfocus.com/documentation/fortify-jenkins-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Using the Fortify Jenkins Plugin</a> guide.",
   "gav": "org.jenkins-ci.plugins:fortify:23.1.40",
   "health": 85,
   "issueTrackers": [

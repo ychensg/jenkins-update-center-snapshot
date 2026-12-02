@@ -8,7 +8,7 @@
       "name": "Vincent Barrier"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.icescrum.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">iceScrum Pro &amp; Pro Cloud</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.icescrum.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iceScrum Pro &amp; Pro Cloud</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:icescrum:1.1.6",
   "health": 45,
   "issueTrackers": [

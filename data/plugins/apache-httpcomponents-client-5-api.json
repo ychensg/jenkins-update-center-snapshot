@@ -8,7 +8,7 @@
       "name": "Daniel Krämer"
     }
   ],
-  "excerpt": "Bundles <a href=\"https://hc.apache.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache HttpComponents Client 5.6.5</a> and allows it to be used by Jenkins plugins.",
+  "excerpt": "Bundles <a href=\"https://hc.apache.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache HttpComponents Client 5.6.5</a> and allows it to be used by Jenkins plugins.",
   "gav": "io.jenkins.plugins:apache-httpcomponents-client-5-api:5.6.5-210.vb_95c2c3fa_6c7",
   "health": 100,
   "issueTrackers": [

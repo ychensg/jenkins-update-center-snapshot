@@ -38,7 +38,7 @@
       "name": "Clarck Robinson"
     }
   ],
-  "excerpt": "API Client for <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a>.",
+  "excerpt": "API Client for <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tuleap</a>.",
   "gav": "io.jenkins.plugins:tuleap-api:2.5.2",
   "health": 82,
   "issueTrackers": [

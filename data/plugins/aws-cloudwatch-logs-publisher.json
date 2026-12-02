@@ -19,7 +19,7 @@
       "name": "Elifarley"
     }
   ],
-  "excerpt": "Publishes build logs to <a href=\"https://aws.amazon.com/about-aws/whats-new/2014/07/10/introducing-amazon-cloudwatch-logs/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Amazon CloudWatch Logs</a>.",
+  "excerpt": "Publishes build logs to <a href=\"https://aws.amazon.com/about-aws/whats-new/2014/07/10/introducing-amazon-cloudwatch-logs/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Amazon CloudWatch Logs</a>.",
   "gav": "org.jenkins-ci.plugins:aws-cloudwatch-logs-publisher:1.2.0",
   "health": 51,
   "issueTrackers": [

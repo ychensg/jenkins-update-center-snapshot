@@ -52,7 +52,7 @@
       "name": "Michael Nazzareno"
     }
   ],
-  "excerpt": "This plugin allows to query for Runs working on <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> patchsets. It supports Jobs using the gerrit-trigger plugin or the gerrit-code-review plugin.",
+  "excerpt": "This plugin allows to query for Runs working on <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> patchsets. It supports Jobs using the gerrit-trigger plugin or the gerrit-code-review plugin.",
   "gav": "io.jenkins.plugins:gerrit-checks-api:95.v1435e65dcfc9",
   "health": 100,
   "issueTrackers": [

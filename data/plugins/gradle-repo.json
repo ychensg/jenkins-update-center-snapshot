@@ -8,7 +8,7 @@
       "name": "EastWood Yang"
     }
   ],
-  "excerpt": "This plugin allows use of <a href=\"https://github.com/EastWoodYang/Gradle-Repo\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gradle Repo</a> as an SCM tool. A repo binary is required.",
+  "excerpt": "This plugin allows use of <a href=\"https://github.com/EastWoodYang/Gradle-Repo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gradle Repo</a> as an SCM tool. A repo binary is required.",
   "gav": "io.jenkins.plugins:gradle-repo:1.0.1",
   "health": 81,
   "issueTrackers": [

@@ -39,7 +39,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Import&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Import Plugin</a> lets you import jobs from another Jenkins instance.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Import&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Job Import Plugin</a> lets you import jobs from another Jenkins instance.",
   "gav": "org.jenkins-ci.plugins:job-import-plugin:143.145.v48f9a_a_6ff384",
   "health": 100,
   "issueTrackers": [

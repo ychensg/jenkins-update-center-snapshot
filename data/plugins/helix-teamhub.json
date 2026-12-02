@@ -29,7 +29,7 @@
       "name": "Paul Allen"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://helixteamhub.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Helix TeamHub</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://helixteamhub.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Helix TeamHub</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:helix-teamhub:1.1.5",
   "health": 79,
   "issueTrackers": [

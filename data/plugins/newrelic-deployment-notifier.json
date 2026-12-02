@@ -21,7 +21,7 @@
       "developerId": "JustinLewisNR"
     }
   ],
-  "excerpt": "<a href=\"https://docs.newrelic.com/docs/apm/applications-menu/events/deployments-dashboard\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">New Relic</a> Deployment Notifier Plugin.",
+  "excerpt": "<a href=\"https://docs.newrelic.com/docs/apm/applications-menu/events/deployments-dashboard\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">New Relic</a> Deployment Notifier Plugin.",
   "gav": "org.jenkins-ci.plugins:newrelic-deployment-notifier:1.13",
   "health": 95,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "Kieron Briggs"
     }
   ],
-  "excerpt": "Adds a new build choosing strategy to the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Git&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins GIT plugin</a>. Treats the configured branches as a list of possible branch names to try; build the first branch to match.",
+  "excerpt": "Adds a new build choosing strategy to the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Git&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins GIT plugin</a>. Treats the configured branches as a list of possible branch names to try; build the first branch to match.",
   "gav": "org.jenkins-ci.plugins:git-chooser-alternative:1.1",
   "health": 62,
   "issueTrackers": [

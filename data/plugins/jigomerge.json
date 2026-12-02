@@ -8,7 +8,7 @@
       "name": "Smruti Mohapatra"
     }
   ],
-  "excerpt": "This plug-in integrates <a href=\"http://code.google.com/p/jigomerge/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jigomerge</a> to handle merge between SVN(Subversion) branches.",
+  "excerpt": "This plug-in integrates <a href=\"http://code.google.com/p/jigomerge/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jigomerge</a> to handle merge between SVN(Subversion) branches.",
   "gav": "org.jenkins-ci.plugins:jigomerge:0.9",
   "health": 37,
   "issueTrackers": [

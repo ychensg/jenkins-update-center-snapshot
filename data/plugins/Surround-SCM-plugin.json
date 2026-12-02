@@ -39,7 +39,7 @@
       "name": "Paul vincent"
     }
   ],
-  "excerpt": "This plugin integrates the source control tool <a href=\"https://www.perforce.com/products/surround-scm\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Surround SCM</a> to Jenkins.",
+  "excerpt": "This plugin integrates the source control tool <a href=\"https://www.perforce.com/products/surround-scm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Surround SCM</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:Surround-SCM-plugin:1.12",
   "health": 70,
   "issueTrackers": [

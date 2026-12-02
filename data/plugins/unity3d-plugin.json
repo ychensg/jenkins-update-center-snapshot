@@ -8,7 +8,7 @@
       "name": "Bob"
     }
   ],
-  "excerpt": "This plugin can run <a href=\"http://unity3d.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Unity 3d</a> Editor builds.",
+  "excerpt": "This plugin can run <a href=\"http://unity3d.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Unity 3d</a> Editor builds.",
   "gav": "org.jenkins-ci.plugins:unity3d-plugin:1.3",
   "health": 61,
   "issueTrackers": [

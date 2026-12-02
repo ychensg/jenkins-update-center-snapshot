@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.assembla.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Assembla</a>.",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.assembla.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Assembla</a>.",
   "gav": "org.jenkins-ci.plugins:assembla:1.4",
   "health": 31,
   "issueTrackers": [

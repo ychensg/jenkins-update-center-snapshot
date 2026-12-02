@@ -24,7 +24,7 @@
       "name": "Veli-Matti Luoto"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://deveo.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Deveo</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://deveo.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deveo</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:deveo:1.1.2",
   "health": 70,
   "issueTrackers": [

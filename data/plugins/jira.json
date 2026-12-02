@@ -88,7 +88,7 @@
       "name": "Olivier Lamy"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.atlassian.com/software/jira/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Atlassian Jira</a>.",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.atlassian.com/software/jira/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Atlassian Jira</a>.",
   "gav": "org.jenkins-ci.plugins:jira:3.23-e6d2843d355d",
   "health": 97,
   "issueTrackers": [

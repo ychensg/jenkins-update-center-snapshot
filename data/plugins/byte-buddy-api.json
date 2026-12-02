@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://bytebuddy.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Byte Buddy</a> APIs (v1.18.17) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://bytebuddy.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Byte Buddy</a> APIs (v1.18.17) for other plugins.",
   "gav": "io.jenkins.plugins:byte-buddy-api:1.18.17-268.v26c7391a_12b_2",
   "health": 100,
   "issueTrackers": [

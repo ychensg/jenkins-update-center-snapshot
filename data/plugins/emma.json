@@ -44,7 +44,7 @@
       "name": "James Nord"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://emma.sf.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EMMA code coverage reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://emma.sf.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EMMA code coverage reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:emma:1.31",
   "health": 54,
   "issueTrackers": [

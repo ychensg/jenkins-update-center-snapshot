@@ -86,7 +86,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "Provides the SFTP module of <a href=\"https://mina.apache.org/sshd-project/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache Mina SSHD</a> to plugins.",
+  "excerpt": "Provides the SFTP module of <a href=\"https://mina.apache.org/sshd-project/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache Mina SSHD</a> to plugins.",
   "gav": "io.jenkins.plugins.mina-sshd-api:mina-sshd-api-sftp:2.20.1-199.v8ce76b_c93542",
   "health": 100,
   "issueTrackers": [

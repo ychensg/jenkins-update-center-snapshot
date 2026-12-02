@@ -2,6 +2,8 @@
 
 Daily snapshots of the Jenkins Update Center metadata (`core`, `plugins`, `warnings`, `deprecations`), split into per-plugin JSON files so git diffs stay readable.
 
+A commit is created only when the upstream content actually changes; an unchanged fetch writes nothing.
+
 Rebuild the upstream single-line JSONP:
 
 ```bash

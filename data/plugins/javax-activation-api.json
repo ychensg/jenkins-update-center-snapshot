@@ -12,7 +12,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/javaee/activation\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaBeans Activation Framework (JAF)</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/javaee/activation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JavaBeans Activation Framework (JAF)</a> API for other plugins.",
   "gav": "io.jenkins.plugins:javax-activation-api:1.2.0-8",
   "health": 93,
   "issueTrackers": [

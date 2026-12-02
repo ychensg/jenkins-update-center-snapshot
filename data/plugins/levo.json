@@ -33,7 +33,7 @@
       "name": "Aman"
     }
   ],
-  "excerpt": "This is a Levo Jenkins Plugin. You can add your Levo tests to your pipelines easily. For more information about this plugin please refer to the <a href=\"https://docs.levo.ai/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Levo Jenkins Plugin Documentation</a>.",
+  "excerpt": "This is a Levo Jenkins Plugin. You can add your Levo tests to your pipelines easily. For more information about this plugin please refer to the <a href=\"https://docs.levo.ai/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Levo Jenkins Plugin Documentation</a>.",
   "gav": "io.jenkins.plugins:levo:38.v55c90f0edf6d",
   "health": 100,
   "issueTrackers": [

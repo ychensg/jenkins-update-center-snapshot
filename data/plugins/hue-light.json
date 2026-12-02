@@ -8,7 +8,7 @@
       "name": "Mathias"
     }
   ],
-  "excerpt": "Control the <a href=\"http://meethue.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Philips hue lights</a> depending on the build state. If you are using an older version, you must re-save the global and jobs configuration.",
+  "excerpt": "Control the <a href=\"http://meethue.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Philips hue lights</a> depending on the build state. If you are using an older version, you must re-save the global and jobs configuration.",
   "gav": "org.jenkins-ci.plugins:hue-light:1.2.0",
   "health": 65,
   "issueTrackers": [

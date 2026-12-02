@@ -24,7 +24,7 @@
       "name": "Rapid7 User"
     }
   ],
-  "excerpt": "The Rapid7 InsightVM Container Assessment plugin. Visit <a href=\"https://rapid7.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">rapid7.com</a> for more information.",
+  "excerpt": "The Rapid7 InsightVM Container Assessment plugin. Visit <a href=\"https://rapid7.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">rapid7.com</a> for more information.",
   "gav": "org.jenkins-ci.plugins:rapid7-insightvm-container-assessment:1.0.21",
   "health": 47,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "dvaske"
     }
   ],
-  "excerpt": "Manage the <a href=\"http://www.gitgear.com/xfd\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">gitgear.com</a> Extreme Feedback Lamps.",
+  "excerpt": "Manage the <a href=\"http://www.gitgear.com/xfd\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">gitgear.com</a> Extreme Feedback Lamps.",
   "gav": "org.jenkins-ci.plugins:extreme-feedback:1.7",
   "health": 6,
   "issueTrackers": [

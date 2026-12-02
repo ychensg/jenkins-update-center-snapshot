@@ -14,7 +14,7 @@
       "name": "Yana Gusti"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"https://geteasyqa.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EasyQA</a>",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"https://geteasyqa.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EasyQA</a>",
   "gav": "com.geteasyqa:easyqa:1.0",
   "health": 45,
   "issueTrackers": [

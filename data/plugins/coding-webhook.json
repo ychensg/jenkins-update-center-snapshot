@@ -38,7 +38,7 @@
       "name": "Sisu Wu"
     }
   ],
-  "excerpt": "This plugin integrates <a target=\"_blank\" href=\"https://coding.net/\" rel=\"noreferrer nofollow noopener\">Coding</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a target=\"_blank\" href=\"https://coding.net/\" rel=\"nofollow noopener noreferrer\">Coding</a> with Jenkins.",
   "gav": "org.jenkins-ci.plugins:coding-webhook:1.4.3",
   "health": 46,
   "issueTrackers": [

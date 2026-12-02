@@ -15,7 +15,7 @@
       "name": "Tyler Fitch"
     }
   ],
-  "excerpt": "This plugin manages user credentials for a <a href=\"http://getchef.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Chef</a> server.",
+  "excerpt": "This plugin manages user credentials for a <a href=\"http://getchef.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Chef</a> server.",
   "gav": "org.jenkins-ci.plugins:chef-identity:2.0.3",
   "health": 48,
   "issueTrackers": [

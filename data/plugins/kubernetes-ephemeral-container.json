@@ -24,7 +24,7 @@
       "name": "Kyle Cronin"
     }
   ],
-  "excerpt": "This plugin is an extension of <a href=\"https://plugins.jenkins.io/kubernetes/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Kubernetes Plugin</a> that add support for running pipeline steps in the context of an <a href=\"https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ephemeral container</a>.",
+  "excerpt": "This plugin is an extension of <a href=\"https://plugins.jenkins.io/kubernetes/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Kubernetes Plugin</a> that add support for running pipeline steps in the context of an <a href=\"https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ephemeral container</a>.",
   "gav": "io.jenkins.plugins:kubernetes-ephemeral-container:87.v55c5051ec21c",
   "health": 100,
   "issueTrackers": [

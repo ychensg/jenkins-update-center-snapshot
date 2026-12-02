@@ -45,7 +45,7 @@
       "name": "Dev TIOBE"
     }
   ],
-  "excerpt": "This plugin from <a href=\"http://www.tiobe.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TIOBE</a> adds a TICS analysis build step for running TICSQServer and a post-build step that extracts TICS Quality Indicators and Quality Gate results from the TICS Viewer, and publishes them in Jenkins.",
+  "excerpt": "This plugin from <a href=\"http://www.tiobe.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TIOBE</a> adds a TICS analysis build step for running TICSQServer and a post-build step that extracts TICS Quality Indicators and Quality Gate results from the TICS Viewer, and publishes them in Jenkins.",
   "gav": "io.jenkins.plugins:tics:2026.1.0",
   "health": 94,
   "issueTrackers": [

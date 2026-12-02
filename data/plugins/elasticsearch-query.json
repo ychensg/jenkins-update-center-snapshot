@@ -8,7 +8,7 @@
       "name": "mike epstein"
     }
   ],
-  "excerpt": "This plugin is used to query <a href=\"https://www.elastic.co/products/elasticsearch\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">elasticsearch</a>",
+  "excerpt": "This plugin is used to query <a href=\"https://www.elastic.co/products/elasticsearch\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">elasticsearch</a>",
   "gav": "org.jenkins-ci.plugins:elasticsearch-query:1.2",
   "health": 45,
   "issueTrackers": [

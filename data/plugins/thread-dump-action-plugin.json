@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Thread&#43;Dump&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Thread Dump Action Plugin</a> provides an easy mechanism to obtain a thread dump.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Thread&#43;Dump&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Thread Dump Action Plugin</a> provides an easy mechanism to obtain a thread dump.",
   "gav": "org.jenkins-ci.plugins:thread-dump-action-plugin:1.0",
   "health": 61,
   "issueTrackers": [

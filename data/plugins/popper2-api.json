@@ -19,7 +19,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://popper.js.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Popper.js</a> for Jenkins Plugins. Popper can easily position tooltips, popovers or anything else with just a line of code.",
+  "excerpt": "Provides <a href=\"https://popper.js.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Popper.js</a> for Jenkins Plugins. Popper can easily position tooltips, popovers or anything else with just a line of code.",
   "gav": "io.jenkins.plugins:popper2-api:2.11.6-5",
   "health": 69,
   "issueTrackers": [

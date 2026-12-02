@@ -44,7 +44,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://echarts.apache.org/en/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ECharts</a> for Jenkins Plugins, a JavaScript visualization tool to create intuitive, interactive, and highly-customizable charts.",
+  "excerpt": "Provides <a href=\"https://echarts.apache.org/en/index.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ECharts</a> for Jenkins Plugins, a JavaScript visualization tool to create intuitive, interactive, and highly-customizable charts.",
   "gav": "io.jenkins.plugins:echarts-api:6.1.0-1321.v86c4c5114494",
   "health": 96,
   "issueTrackers": [

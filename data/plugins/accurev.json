@@ -18,7 +18,7 @@
       "name": "Alden"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.accurev.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AccuRev SCM</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.accurev.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AccuRev SCM</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:accurev:0.7.24",
   "health": 74,
   "issueTrackers": [

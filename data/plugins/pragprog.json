@@ -13,7 +13,7 @@
       "name": "Torsten Ehrhorn"
     }
   ],
-  "excerpt": "This plugin displays random tips extracted from <a href=\"http://pragprog.com/the-pragmatic-programmer/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> The Pragmatic Programmer </a> by Andrew Hunt and David Thomas.",
+  "excerpt": "This plugin displays random tips extracted from <a href=\"http://pragprog.com/the-pragmatic-programmer/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> The Pragmatic Programmer </a> by Andrew Hunt and David Thomas.",
   "gav": "org.jenkins-ci.plugins:pragprog:2.0.0",
   "health": 25,
   "labels": [

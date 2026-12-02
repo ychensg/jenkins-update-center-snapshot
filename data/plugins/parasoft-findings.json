@@ -102,7 +102,7 @@
       "name": "Yuqian Shi"
     }
   ],
-  "excerpt": "This plug-in collects and displays static analysis, code coverage, and test results gathered from the <a href=\"http://www.parasoft.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Parasoft</a> report XML files.",
+  "excerpt": "This plug-in collects and displays static analysis, code coverage, and test results gathered from the <a href=\"http://www.parasoft.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Parasoft</a> report XML files.",
   "gav": "com.parasoft:parasoft-findings:10.7.8",
   "health": 86,
   "issueTrackers": [

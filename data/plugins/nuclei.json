@@ -14,7 +14,7 @@
       "name": "forgedhallpass"
     }
   ],
-  "excerpt": "Nuclei Open-Source Vulnerability Scanner integration<br /> For more info visit: <a href=\"https://nuclei.projectdiscovery.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://nuclei.projectdiscovery.io</a><a href=\"https://github.com/projectdiscovery/nuclei\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://github.com/projectdiscovery/nuclei</a>",
+  "excerpt": "Nuclei Open-Source Vulnerability Scanner integration<br /> For more info visit: <a href=\"https://nuclei.projectdiscovery.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://nuclei.projectdiscovery.io</a><a href=\"https://github.com/projectdiscovery/nuclei\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/projectdiscovery/nuclei</a>",
   "gav": "io.jenkins.plugins:nuclei:1.0.0",
   "health": 74,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Michael Nazzareno"
     }
   ],
-  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/cloudbees/openid4java-shaded\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">openid4java</a> library so that other plugins can co-operate when using this library.",
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/cloudbees/openid4java-shaded\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">openid4java</a> library so that other plugins can co-operate when using this library.",
   "gav": "org.jenkins-ci.plugins:openid4java:8.v97c390826b_59",
   "health": 76,
   "issueTrackers": [

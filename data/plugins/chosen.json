@@ -9,7 +9,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "Library plugin that adds <a href=\"http://harvesthq.github.com/chosen/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">&#34;Chosen&#34;</a> JavaScript library.",
+  "excerpt": "Library plugin that adds <a href=\"http://harvesthq.github.com/chosen/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">&#34;Chosen&#34;</a> JavaScript library.",
   "gav": "org.jenkins-ci.plugins:chosen:1.0",
   "health": 31,
   "issueTrackers": [

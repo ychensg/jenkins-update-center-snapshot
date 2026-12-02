@@ -103,7 +103,7 @@
       "name": "Sorin Sbarnea"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit Code Review</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit Code Review</a> with Jenkins.",
   "gav": "org.jenkins-ci.plugins:gerrit-code-review:0.7.0",
   "health": 91,
   "issueTrackers": [

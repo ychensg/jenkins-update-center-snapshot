@@ -29,7 +29,7 @@
       "name": "Tyler"
     }
   ],
-  "excerpt": "Allows Jenkins to push source and build artifacts to <a href=\"https://codedx.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Code Dx</a> and display the aggregated results of its <a href=\"http://codedx.com/supported-tools/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">full suite</a> of Static Analysis tools.",
+  "excerpt": "Allows Jenkins to push source and build artifacts to <a href=\"https://codedx.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Code Dx</a> and display the aggregated results of its <a href=\"http://codedx.com/supported-tools/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">full suite</a> of Static Analysis tools.",
   "gav": "org.jenkins-ci.plugins:codedx:4.1.0",
   "health": 90,
   "labels": [

@@ -14,7 +14,7 @@
       "name": "Goran Sarenkapa"
     }
   ],
-  "excerpt": "The <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/zap&#43;plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Official OWASP ZAP Jenkins Plugin</a> extends the functionality of the <a href=\"https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ZAP</a> security tool into a CI Environment.",
+  "excerpt": "The <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/zap&#43;plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Official OWASP ZAP Jenkins Plugin</a> extends the functionality of the <a href=\"https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ZAP</a> security tool into a CI Environment.",
   "gav": "org.jenkins-ci.plugins:zap:1.1.0",
   "health": 46,
   "issueTrackers": [

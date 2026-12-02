@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/stleary/JSON-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSON</a> APIs (v20260814) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/stleary/JSON-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JSON</a> APIs (v20260814) for other plugins.",
   "gav": "io.jenkins.plugins:json-api:20260814-226.v20f9685d642c",
   "health": 100,
   "issueTrackers": [

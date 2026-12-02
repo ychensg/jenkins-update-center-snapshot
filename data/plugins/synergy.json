@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://www.telelogic.com/products/synergy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Telelogic Synergy SCM</a> to Hudson.",
+  "excerpt": "This plugin integrates <a href=\"http://www.telelogic.com/products/synergy/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Telelogic Synergy SCM</a> to Hudson.",
   "gav": "org.jenkins-ci.plugins:synergy:1.7",
   "health": 36,
   "issueTrackers": [

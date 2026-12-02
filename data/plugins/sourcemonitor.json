@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plug-in collects the <a href=\"http://www.campwoodsw.com/sourcemonitor.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SourceMonitor</a> analysis results of the project and visualizes the checkpoints.",
+  "excerpt": "This plug-in collects the <a href=\"http://www.campwoodsw.com/sourcemonitor.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SourceMonitor</a> analysis results of the project and visualizes the checkpoints.",
   "gav": "com.thalesgroup.hudson.plugins:sourcemonitor:0.2",
   "health": 31,
   "issueTrackers": [

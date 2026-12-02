@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"https://plugins.jenkins.io/hsts-filter-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HSTS Filter Plugin</a> provides a very simple filter which adds a response header indicating that <a href=\"https://datatracker.ietf.org/doc/html/draft-hodges-strict-transport-sec-02\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HTTP Strict Transport Security</a> (HSTS) response headers should be utilized.",
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/hsts-filter-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">HSTS Filter Plugin</a> provides a very simple filter which adds a response header indicating that <a href=\"https://datatracker.ietf.org/doc/html/draft-hodges-strict-transport-sec-02\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">HTTP Strict Transport Security</a> (HSTS) response headers should be utilized.",
   "gav": "org.jenkins-ci.plugins:hsts-filter-plugin:10.v6e229055329a",
   "health": 76,
   "issueTrackers": [

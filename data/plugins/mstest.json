@@ -22,7 +22,7 @@
       "name": "Ivan Pavlovic"
     }
   ],
-  "excerpt": "This plugin converts <a href=\"http://msdn.microsoft.com/en-us/library/ms182486.aspx\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MSTest</a> TRX test reports into JUnit XML reports so it can be integrated with Hudson&#39;s JUnit features.",
+  "excerpt": "This plugin converts <a href=\"http://msdn.microsoft.com/en-us/library/ms182486.aspx\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MSTest</a> TRX test reports into JUnit XML reports so it can be integrated with Hudson&#39;s JUnit features.",
   "gav": "org.jvnet.hudson.plugins:mstest:1.0.5",
   "health": 76,
   "issueTrackers": [

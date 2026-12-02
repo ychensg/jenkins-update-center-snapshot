@@ -14,7 +14,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin adds Markdown support for formatted text using <a href=\"https://commonmark.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CommonMark</a>.",
+  "excerpt": "This plugin adds Markdown support for formatted text using <a href=\"https://commonmark.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CommonMark</a>.",
   "gav": "io.jenkins.plugins:markdown-formatter:358.v10fde711e8a_0",
   "health": 100,
   "issueTrackers": [

@@ -29,7 +29,7 @@
       "name": "James Nord"
     }
   ],
-  "excerpt": "A plug-in that enables you to perform releases using the <a href=\"http://maven.apache.org/plugins/maven-release-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">maven-release-plugin</a> from Jenkins.",
+  "excerpt": "A plug-in that enables you to perform releases using the <a href=\"http://maven.apache.org/plugins/maven-release-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">maven-release-plugin</a> from Jenkins.",
   "gav": "org.jenkins-ci.plugins.m2release:m2release:547.v78681a_45411a_",
   "health": 71,
   "issueTrackers": [

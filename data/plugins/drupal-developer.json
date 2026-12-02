@@ -14,7 +14,7 @@
       "name": "Feng Tan"
     }
   ],
-  "excerpt": "Review code and run tests on <a href=\"https://www.drupal.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Drupal</a>.",
+  "excerpt": "Review code and run tests on <a href=\"https://www.drupal.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Drupal</a>.",
   "gav": "org.jenkins-ci.plugins:drupal-developer:0.8",
   "health": 56,
   "issueTrackers": [

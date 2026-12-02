@@ -9,7 +9,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://www.polarion.com/products/svn/svn_webclient.php\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Polarion WebClient for SVN</a> with Hudson. Entries in change logs will be hyperlinked to the specified WebClient site.",
+  "excerpt": "This plugin integrates <a href=\"http://www.polarion.com/products/svn/svn_webclient.php\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Polarion WebClient for SVN</a> with Hudson. Entries in change logs will be hyperlinked to the specified WebClient site.",
   "gav": "org.jvnet.hudson.plugins:polarion:1.3",
   "health": 56,
   "issueTrackers": [

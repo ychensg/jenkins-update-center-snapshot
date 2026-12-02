@@ -43,7 +43,7 @@
       "name": "Olivier Lamy"
     }
   ],
-  "excerpt": "The <a href=\"https://modelcontextprotocol.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MCP (Model Context Protocol)</a> Server Plugin for Jenkins implements the server-side component of the Model Context Protocol. This plugin enables Jenkins to act as an MCP server, providing context, tools, and capabilities to MCP clients, such as LLM-powered applications or IDEs.",
+  "excerpt": "The <a href=\"https://modelcontextprotocol.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MCP (Model Context Protocol)</a> Server Plugin for Jenkins implements the server-side component of the Model Context Protocol. This plugin enables Jenkins to act as an MCP server, providing context, tools, and capabilities to MCP clients, such as LLM-powered applications or IDEs.",
   "gav": "io.jenkins.plugins:mcp-server:0.231.v79b_26fb_c8182",
   "health": 100,
   "issueTrackers": [

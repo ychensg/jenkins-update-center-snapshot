@@ -34,7 +34,7 @@
       "name": "Stephane Jeandeaux"
     }
   ],
-  "excerpt": "For each repository in <b>AWS Code commit</b>, we create a multi-branch job jenkins. <a href=\"http://docs.aws.amazon.com/codecommit/latest/APIReference/Welcome.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">documentation</a>Information : 2017-11-14T19:20:21Z",
+  "excerpt": "For each repository in <b>AWS Code commit</b>, we create a multi-branch job jenkins. <a href=\"http://docs.aws.amazon.com/codecommit/latest/APIReference/Welcome.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">documentation</a>Information : 2017-11-14T19:20:21Z",
   "gav": "org.jenkins-ci.plugins:aws-codecommit-jobs:0.3.0",
   "health": 71,
   "issueTrackers": [

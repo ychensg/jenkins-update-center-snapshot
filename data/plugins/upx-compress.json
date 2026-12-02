@@ -8,7 +8,7 @@
       "name": "LGCastellucci"
     }
   ],
-  "excerpt": "Compresses the executable produced by the build (Delphi 7, Delphi/RAD Studio, .NET, etc.) using <a href=\"https://upx.github.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">UPX</a>. UPX is downloaded on demand from the official releases and verified by SHA-256, matching the OS/architecture of the node the build runs on.",
+  "excerpt": "Compresses the executable produced by the build (Delphi 7, Delphi/RAD Studio, .NET, etc.) using <a href=\"https://upx.github.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UPX</a>. UPX is downloaded on demand from the official releases and verified by SHA-256, matching the OS/architecture of the node the build runs on.",
   "gav": "io.jenkins.plugins:upx-compress:34.v8ccf83d3c786",
   "health": 100,
   "issueTrackers": [

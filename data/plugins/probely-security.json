@@ -29,7 +29,7 @@
       "name": "Joao Poupino"
     }
   ],
-  "excerpt": "Scan your web application for security vulnerabilities with <a href=\"https://probely.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Probely</a>.",
+  "excerpt": "Scan your web application for security vulnerabilities with <a href=\"https://probely.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Probely</a>.",
   "gav": "io.jenkins.plugins:probely-security:1.3.0",
   "health": 96,
   "issueTrackers": [

@@ -40,7 +40,7 @@
       "name": "Pablo"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://www.plasticscm.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Plastic SCM</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://www.plasticscm.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Plastic SCM</a> with Jenkins.",
   "gav": "org.jenkins-ci.plugins:plasticscm-plugin:4.4",
   "health": 82,
   "issueTrackers": [

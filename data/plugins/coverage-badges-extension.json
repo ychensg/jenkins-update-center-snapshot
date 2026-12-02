@@ -19,7 +19,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin is an extension of the <a href=\"https://plugins.jenkins.io/embeddable-build-status/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">embeddable-build-status</a>. It adds the ability to display coverage metrics badges for jobs and pipeline recording coverage using <a href=\"https://plugins.jenkins.io/coverage/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">coverage plugin</a>",
+  "excerpt": "This plugin is an extension of the <a href=\"https://plugins.jenkins.io/embeddable-build-status/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">embeddable-build-status</a>. It adds the ability to display coverage metrics badges for jobs and pipeline recording coverage using <a href=\"https://plugins.jenkins.io/coverage/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">coverage plugin</a>",
   "gav": "io.jenkins.plugins:coverage-badges-extension:234.v43c3ef3878b_c",
   "health": 97,
   "issueTrackers": [

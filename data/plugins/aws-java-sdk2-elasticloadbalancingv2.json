@@ -82,7 +82,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "Elastic Load Balancing V2 module for the <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AWS SDK for Java</a>.",
+  "excerpt": "Elastic Load Balancing V2 module for the <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AWS SDK for Java</a>.",
   "gav": "io.jenkins.plugins.aws-java-sdk2:aws-java-sdk2-elasticloadbalancingv2:2.56.0-80.v7a_7cdf2f4dc8",
   "health": 100,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "Maria Bernasconi"
     }
   ],
-  "excerpt": "This plugin uploads iOS (.ipa) and Android (.apk) builds directly to <a href=\"https://getupdraft.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Updraft</a>.",
+  "excerpt": "This plugin uploads iOS (.ipa) and Android (.apk) builds directly to <a href=\"https://getupdraft.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Updraft</a>.",
   "gav": "com.appswithlove.updraft:updraft-publisher:1.0.2",
   "health": 85,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Jane King"
     }
   ],
-  "excerpt": "Jenkins plugin for <a href=\"http://www.radview.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">RadView</a> WebLOAD load testing tool.",
+  "excerpt": "Jenkins plugin for <a href=\"http://www.radview.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">RadView</a> WebLOAD load testing tool.",
   "gav": "hudson.plugins:webload:1.9",
   "health": 75,
   "issueTrackers": [

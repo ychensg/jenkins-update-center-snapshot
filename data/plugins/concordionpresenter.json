@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin records <a href=\"http://www.concordion.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Concordion</a> test result pages.",
+  "excerpt": "This plugin records <a href=\"http://www.concordion.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Concordion</a> test result pages.",
   "gav": "org.jenkins-ci.plugins:concordionpresenter:0.7",
   "health": 61,
   "issueTrackers": [

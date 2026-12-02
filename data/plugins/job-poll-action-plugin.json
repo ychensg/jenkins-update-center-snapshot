@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Poll&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Poll Action Plugin</a> provides an easy mechanism to force a job to poll for SCM changes.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Poll&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Job Poll Action Plugin</a> provides an easy mechanism to force a job to poll for SCM changes.",
   "gav": "org.jenkins-ci.plugins:job-poll-action-plugin:1.0",
   "health": 61,
   "issueTrackers": [

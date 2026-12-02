@@ -8,7 +8,7 @@
       "name": "Fabio Douek"
     }
   ],
-  "excerpt": "The Continuous Platform Delivery for Oracle Stack (SOA Suite, OSB, BPM, Webcenter, Weblogic, OEM, IDM, OPA, etc)<br /> More information at: <a href=\"http://www.rubiconred.com/myst\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">http://www.rubiconred.com/myst</a>",
+  "excerpt": "The Continuous Platform Delivery for Oracle Stack (SOA Suite, OSB, BPM, Webcenter, Weblogic, OEM, IDM, OPA, etc)<br /> More information at: <a href=\"http://www.rubiconred.com/myst\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">http://www.rubiconred.com/myst</a>",
   "gav": "com.rubiconred.jenkins:myst-plugin:2.5.0.0",
   "health": 75,
   "issueTrackers": [

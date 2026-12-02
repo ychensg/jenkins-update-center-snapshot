@@ -16,7 +16,7 @@
       "name": "Victor Balakine"
     }
   ],
-  "excerpt": "This plugin allows use of <a href=\"https://gerrit.googlesource.com/git-repo\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Repo</a> as an SCM tool. A repo binary is required.",
+  "excerpt": "This plugin allows use of <a href=\"https://gerrit.googlesource.com/git-repo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Repo</a> as an SCM tool. A repo binary is required.",
   "gav": "org.jenkins-ci.plugins:repo:255.v4efa_31f18c81",
   "health": 100,
   "issueTrackers": [

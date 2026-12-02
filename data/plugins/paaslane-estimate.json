@@ -12,7 +12,7 @@
       "name": "Uri Shatil"
     }
   ],
-  "excerpt": "This plugin makes it possible to request an estimate from <a href=\"http://www.paaslane.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">PaaSLane</a> into your Jenkins build.<br />",
+  "excerpt": "This plugin makes it possible to request an estimate from <a href=\"http://www.paaslane.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">PaaSLane</a> into your Jenkins build.<br />",
   "gav": "com.cloudtp.jenkins:paaslane-estimate:1.0.4",
   "health": 45,
   "labels": [

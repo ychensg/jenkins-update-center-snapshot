@@ -24,7 +24,7 @@
       "name": "Austin"
     }
   ],
-  "excerpt": "Plugin to run a test on <a href=\"https://autify.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Autify</a>.",
+  "excerpt": "Plugin to run a test on <a href=\"https://autify.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Autify</a>.",
   "gav": "io.jenkins.plugins:autify:118.v557349939c0f",
   "health": 96,
   "issueTrackers": [

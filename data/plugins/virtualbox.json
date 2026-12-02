@@ -8,7 +8,7 @@
       "name": "Brandon Jones"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"http://www.virtualbox.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VirtualBox</a> virtual machine.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"http://www.virtualbox.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">VirtualBox</a> virtual machine.",
   "gav": "org.jenkins-ci.plugins:virtualbox:0.7",
   "health": 55,
   "issueTrackers": [

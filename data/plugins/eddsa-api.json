@@ -76,7 +76,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "<a href=\"https://github.com/str4d/ed25519-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EDDSA</a> api plugin for use by other Jenkins plugins. <br /> <em>Note:</em>Modern (&gt; 15) JDK variants natively support EdDSA signatures via JCE but some libraries still target JDK 11 and have a need of this library.",
+  "excerpt": "<a href=\"https://github.com/str4d/ed25519-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EDDSA</a> api plugin for use by other Jenkins plugins. <br /> <em>Note:</em>Modern (&gt; 15) JDK variants natively support EdDSA signatures via JCE but some libraries still target JDK 11 and have a need of this library.",
   "gav": "io.jenkins.plugins:eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_",
   "health": 97,
   "issueTrackers": [

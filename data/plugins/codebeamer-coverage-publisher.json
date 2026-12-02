@@ -18,7 +18,7 @@
       "name": "Support Intland"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://intland.com/codebeamer-alm-software/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">codeBeamer</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://intland.com/codebeamer-alm-software/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">codeBeamer</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:codebeamer-coverage-publisher:1.4",
   "health": 45,
   "issueTrackers": [

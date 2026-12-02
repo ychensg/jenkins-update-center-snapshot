@@ -28,7 +28,7 @@
       "name": "Dmitrii Motpan"
     }
   ],
-  "excerpt": "Addon for <a href=\"https://plugins.jenkins.io/ghprb/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub Pull Request Builder</a> gives you the possibility of publishing code coverage status (Cobertura and Jenkins) to Pull Request Commits. You will see coverage of your PR and comparison with the main branch.",
+  "excerpt": "Addon for <a href=\"https://plugins.jenkins.io/ghprb/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Pull Request Builder</a> gives you the possibility of publishing code coverage status (Cobertura and Jenkins) to Pull Request Commits. You will see coverage of your PR and comparison with the main branch.",
   "gav": "org.jenkins-ci.plugins:github-pr-coverage-status:2.2.0",
   "health": 52,
   "issueTrackers": [

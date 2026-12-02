@@ -19,7 +19,7 @@
       "name": "Checkmarx Administrator"
     }
   ],
-  "excerpt": "This plugin allows scanning the source code in Checkmarx static code analysis engine. See <a href=\"https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin</a>.",
+  "excerpt": "This plugin allows scanning the source code in Checkmarx static code analysis engine. See <a href=\"https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin</a>.",
   "gav": "com.checkmarx.jenkins:checkmarx:2025.4.1",
   "health": 74,
   "issueTrackers": [

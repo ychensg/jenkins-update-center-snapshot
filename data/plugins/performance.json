@@ -22,7 +22,7 @@
       "name": "Alexander Straube"
     }
   ],
-  "excerpt": "This plugin allows tracking performance KPIs, based on results read from popular testing tools ( <a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache JMeter</a>, <a href=\"https://junit.org/junit5/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JUnit</a>, <a href=\"http://gettaurus.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Taurus</a>).",
+  "excerpt": "This plugin allows tracking performance KPIs, based on results read from popular testing tools ( <a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache JMeter</a>, <a href=\"https://junit.org/junit5/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JUnit</a>, <a href=\"http://gettaurus.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Taurus</a>).",
   "gav": "org.jenkins-ci.plugins:performance:1025.ve64297f8ccb_c",
   "health": 96,
   "issueTrackers": [

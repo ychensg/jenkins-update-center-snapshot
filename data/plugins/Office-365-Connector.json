@@ -58,7 +58,7 @@
       "name": "Damian Szczepanik"
     }
   ],
-  "excerpt": "Sends message from Jenkins job to Microsoft Teams using Power Automate workflows (previously <strike>Office 365 connectors</strike>). This version introduces possibility to user Power Automate. <b>Office 365 connectors <a href=\"https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> are retiring soon. </a> </b> Use this new version carefully migrate and test before deploying on production. New plugin version may not support with old configuration.",
+  "excerpt": "Sends message from Jenkins job to Microsoft Teams using Power Automate workflows (previously <strike>Office 365 connectors</strike>). This version introduces possibility to user Power Automate. <b>Office 365 connectors <a href=\"https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> are retiring soon. </a> </b> Use this new version carefully migrate and test before deploying on production. New plugin version may not support with old configuration.",
   "gav": "org.jenkins-ci.plugins:Office-365-Connector:5.4.0",
   "health": 96,
   "issueTrackers": [

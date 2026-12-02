@@ -40,7 +40,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://prismjs.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Prism</a> for Jenkins Plugins. Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in millions of websites, including some of those you visit daily.",
+  "excerpt": "Provides <a href=\"https://prismjs.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Prism</a> for Jenkins Plugins. Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in millions of websites, including some of those you visit daily.",
   "gav": "io.jenkins.plugins:prism-api:1.30.0-830.v51e96b_cd8df4",
   "health": 96,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "William Montgomery"
     }
   ],
-  "excerpt": "This plugin allows you to test for website performance defects using <a href=\"http://rigor.com/features\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Rigor Optimization</a>.",
+  "excerpt": "This plugin allows you to test for website performance defects using <a href=\"http://rigor.com/features\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Rigor Optimization</a>.",
   "gav": "org.jenkins-ci.plugins:rigor-optimization:1.04",
   "health": 70,
   "issueTrackers": [

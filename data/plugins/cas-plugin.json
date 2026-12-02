@@ -34,7 +34,7 @@
       "name": "Fabien Crespel"
     }
   ],
-  "excerpt": "This plugin enables use of <a href=\"https://apereo.github.io/cas/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CAS</a> as an authentication source, for Single Sign-On (SSO) and Single Logout (SLO) support.",
+  "excerpt": "This plugin enables use of <a href=\"https://apereo.github.io/cas/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CAS</a> as an authentication source, for Single Sign-On (SSO) and Single Logout (SLO) support.",
   "gav": "org.jenkins-ci.plugins:cas-plugin:1.9.0",
   "health": 100,
   "issueTrackers": [

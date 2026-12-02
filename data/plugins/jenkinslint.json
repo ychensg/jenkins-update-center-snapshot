@@ -8,7 +8,7 @@
       "name": "Victor Martinez"
     }
   ],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/JenkinsLint&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JenkinsLint Plugin</a> detects whether your Jenkins configuration follows some best practices.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/JenkinsLint&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JenkinsLint Plugin</a> detects whether your Jenkins configuration follows some best practices.",
   "gav": "org.jenkins-ci.plugins:jenkinslint:0.14.0",
   "health": 66,
   "issueTrackers": [

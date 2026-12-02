@@ -8,7 +8,7 @@
       "name": "Simone Pezzano"
     }
   ],
-  "excerpt": "This plugin allows you to integrate <a href=\"http://apifortress.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">API Fortress</a> API testing in your Jenkins CI projects.",
+  "excerpt": "This plugin allows you to integrate <a href=\"http://apifortress.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">API Fortress</a> API testing in your Jenkins CI projects.",
   "gav": "com.apifortress.jenkins:apifortress:1.0",
   "health": 67,
   "issueTrackers": [

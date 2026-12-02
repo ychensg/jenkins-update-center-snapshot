@@ -26,7 +26,7 @@
       "name": "Oleksiy"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://www.kiuwan.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Kiuwan</a> in Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://www.kiuwan.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Kiuwan</a> in Jenkins.",
   "gav": "org.jenkins-ci.plugins:kiuwanJenkinsPlugin:1.6.1",
   "health": 70,
   "issueTrackers": [

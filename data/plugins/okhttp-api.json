@@ -84,7 +84,7 @@
       "name": "Oleg Nenashev"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://square.github.io/okhttp/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OkHttp</a> for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://square.github.io/okhttp/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OkHttp</a> for other plugins.",
   "gav": "io.jenkins.plugins:okhttp-api:5.5.0-242.v1482d48d3ea_3",
   "health": 100,
   "issueTrackers": [

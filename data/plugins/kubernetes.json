@@ -184,7 +184,7 @@
       "name": "Kenneth Rogers"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://github.com/GoogleCloudPlatform/kubernetes/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Kubernetes</a>",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://github.com/GoogleCloudPlatform/kubernetes/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Kubernetes</a>",
   "gav": "org.csanchez.jenkins.plugins:kubernetes:4560.vc25b_83890c34",
   "health": 97,
   "issueTrackers": [

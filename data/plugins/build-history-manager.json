@@ -14,7 +14,7 @@
       "name": "Damian Szczepanik"
     }
   ],
-  "excerpt": "Build flexible, powerful rules to determine which builds should be kept or deleted from history. Rules can evaluate factors such as build number, age, completion status, and more. You can manage these rules individually at the job level or enforce them globally across the entire organization. Visit <a href=\"https://github.com/jenkinsci/build-history-manager-plugin/wiki\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">wiki</a> to check all available features.",
+  "excerpt": "Build flexible, powerful rules to determine which builds should be kept or deleted from history. Rules can evaluate factors such as build number, age, completion status, and more. You can manage these rules individually at the job level or enforce them globally across the entire organization. Visit <a href=\"https://github.com/jenkinsci/build-history-manager-plugin/wiki\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">wiki</a> to check all available features.",
   "gav": "pl.damianszczepanik:build-history-manager:2.0.0",
   "health": 100,
   "issueTrackers": [

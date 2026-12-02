@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin parses <a href=\"http://cccc.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CCCC</a> output files to produce project and build reports.",
+  "excerpt": "This plugin parses <a href=\"http://cccc.sourceforge.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CCCC</a> output files to produce project and build reports.",
   "gav": "com.thalesgroup.jenkins-ci.plugins:cccc:0.6",
   "health": 31,
   "issueTrackers": [

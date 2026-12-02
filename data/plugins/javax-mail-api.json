@@ -18,7 +18,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/javaee/javamail\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaMail</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/javaee/javamail\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JavaMail</a> API for other plugins.",
   "gav": "io.jenkins.plugins:javax-mail-api:1.6.2-11",
   "health": 93,
   "issueTrackers": [

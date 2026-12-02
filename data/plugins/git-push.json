@@ -19,7 +19,7 @@
       "name": "Réda Housni Alaoui"
     }
   ],
-  "excerpt": "This plugin allows to perform a git push as a post build step via <a href=\"https://plugins.jenkins.io/git/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Git Plugin</a>",
+  "excerpt": "This plugin allows to perform a git push as a post build step via <a href=\"https://plugins.jenkins.io/git/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Git Plugin</a>",
   "gav": "io.jenkins.plugins:git-push:34.vd474e0fe7b_ec",
   "health": 84,
   "issueTrackers": [

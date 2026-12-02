@@ -23,7 +23,7 @@
       "name": "Kohsuke Kawaguchi"
     }
   ],
-  "excerpt": "Jenkins&#39; monitoring with <a href=\"https://github.com/javamelody/javamelody/wiki\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaMelody</a>. Open <a href=\"../monitoring\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">report</a> after installation.",
+  "excerpt": "Jenkins&#39; monitoring with <a href=\"https://github.com/javamelody/javamelody/wiki\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JavaMelody</a>. Open <a href=\"../monitoring\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">report</a> after installation.",
   "gav": "org.jvnet.hudson.plugins:monitoring:2.9.1",
   "health": 95,
   "issueTrackers": [

@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin provides <a href=\"http://www.scons.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SCons</a> support in Jenkins.",
+  "excerpt": "This plugin provides <a href=\"http://www.scons.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SCons</a> support in Jenkins.",
   "gav": "com.thalesgroup.jenkins-ci.plugins:scons:0.4",
   "health": 61,
   "issueTrackers": [

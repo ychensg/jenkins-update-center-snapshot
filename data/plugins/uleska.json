@@ -32,7 +32,7 @@
       "name": "Tom Shore"
     }
   ],
-  "excerpt": "Easily integrate the <a href=\"http://www.uleska.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Uleska Platform</a> into your DevSecOps pipeline.",
+  "excerpt": "Easily integrate the <a href=\"http://www.uleska.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Uleska Platform</a> into your DevSecOps pipeline.",
   "gav": "io.jenkins.plugins:uleska:38.v2f6e7a27eb0a",
   "health": 85,
   "issueTrackers": [

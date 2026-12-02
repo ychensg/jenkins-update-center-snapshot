@@ -44,7 +44,7 @@
       "name": "Andrey"
     }
   ],
-  "excerpt": "Provides integration with <a href=\"https://www.jetbrains.com/space/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JetBrains SpaceCode</a>",
+  "excerpt": "Provides integration with <a href=\"https://www.jetbrains.com/space/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JetBrains SpaceCode</a>",
   "gav": "io.jenkins.plugins:jetbrains-space:1.53.vcd2e91eb_a_620",
   "health": 91,
   "issueTrackers": [

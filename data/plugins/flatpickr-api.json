@@ -8,7 +8,7 @@
       "name": "Markus Winter"
     }
   ],
-  "excerpt": "Provides <a href=\"https://flatpickr.js.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">flatpickr.js</a> for Jenkins plugins. flatpickr.js is a lightweight javascript library for selecting dates and times.",
+  "excerpt": "Provides <a href=\"https://flatpickr.js.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">flatpickr.js</a> for Jenkins plugins. flatpickr.js is a lightweight javascript library for selecting dates and times.",
   "gav": "io.jenkins.plugins:flatpickr-api:4.6.13-32.v60a_51029c136",
   "health": 100,
   "issueTrackers": [

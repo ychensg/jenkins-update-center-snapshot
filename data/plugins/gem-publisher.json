@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin publishes rubygems to <a href=\"http://rubygems.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">rubygems.org</a> using their API.",
+  "excerpt": "This plugin publishes rubygems to <a href=\"http://rubygems.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">rubygems.org</a> using their API.",
   "gav": "net.arangamani.jenkins:gem-publisher:1.0",
   "health": 36,
   "issueTrackers": [

@@ -30,7 +30,7 @@
       "name": "Matthew DeTullio"
     }
   ],
-  "excerpt": "This plugin is deprecated. Please move to the <a href=\"https://plugins.jenkins.io/workflow-multibranch\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Multibranch Pipeline</a> job type. <br /><br /> Important: Read the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Multi-Branch&#43;Project&#43;Plugin#Multi-BranchProjectPlugin-UpgradeNotes\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">upgrade notes</a> before proceeding with any upgrade! Migration from versions prior to 0.5.x are not supported.",
+  "excerpt": "This plugin is deprecated. Please move to the <a href=\"https://plugins.jenkins.io/workflow-multibranch\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Multibranch Pipeline</a> job type. <br /><br /> Important: Read the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Multi-Branch&#43;Project&#43;Plugin#Multi-BranchProjectPlugin-UpgradeNotes\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">upgrade notes</a> before proceeding with any upgrade! Migration from versions prior to 0.5.x are not supported.",
   "gav": "com.github.mjdetullio.jenkins.plugins:multi-branch-project-plugin:0.7",
   "health": 45,
   "issueTrackers": [

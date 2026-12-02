@@ -12,7 +12,7 @@
       "name": "Avie"
     }
   ],
-  "excerpt": "Appdome Validate-2secure integrates Jenkins with <a href=\"https://www.appdome.com/devsecops-release-management/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Appdome</a>",
+  "excerpt": "Appdome Validate-2secure integrates Jenkins with <a href=\"https://www.appdome.com/devsecops-release-management/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Appdome</a>",
   "gav": "io.jenkins.plugins:appdome-validate-2secure:1.0.0",
   "health": 96,
   "issueTrackers": [

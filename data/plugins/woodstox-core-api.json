@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://github.com/FasterXML/woodstox\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Woodstox</a> (v7.3.0) to other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/FasterXML/woodstox\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Woodstox</a> (v7.3.0) to other plugins.",
   "gav": "io.jenkins.plugins:woodstox-core-api:7.3.0-16.v017f30ed004c",
   "health": 100,
   "issueTrackers": [

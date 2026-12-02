@@ -34,7 +34,7 @@
       "name": "Réda Housni Alaoui"
     }
   ],
-  "excerpt": "This plugin allows to submit issues from <a href=\"http://www.sonarqube.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SonarQube</a> to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> as comments directly.",
+  "excerpt": "This plugin allows to submit issues from <a href=\"http://www.sonarqube.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SonarQube</a> to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> as comments directly.",
   "gav": "org.jenkins-ci.plugins:sonar-gerrit:474.v8b_9ea_76d7b_a_a_",
   "health": 96,
   "issueTrackers": [

@@ -64,7 +64,7 @@
       "name": "Bruno Verachten"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.selenic.com/mercurial/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Mercurial SCM</a> with Jenkins. It includes repository browsing support for <code>hg serve</code>/<code>hgweb</code>, as well as hosted services like Google Code. Features include guaranteed clean builds, named branch support, module lists, Mercurial tool installation, and automatic caching.",
+  "excerpt": "This plugin integrates <a href=\"http://www.selenic.com/mercurial/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Mercurial SCM</a> with Jenkins. It includes repository browsing support for <code>hg serve</code>/<code>hgweb</code>, as well as hosted services like Google Code. Features include guaranteed clean builds, named branch support, module lists, Mercurial tool installation, and automatic caching.",
   "gav": "org.jenkins-ci.plugins:mercurial:1337.vea_68390dca_5b_",
   "health": 80,
   "issueTrackers": [

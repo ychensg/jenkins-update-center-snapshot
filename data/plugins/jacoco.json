@@ -27,7 +27,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.eclemma.org/jacoco/trunk/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JaCoCo code coverage reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.eclemma.org/jacoco/trunk/index.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JaCoCo code coverage reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:jacoco:3.3.7",
   "health": 73,
   "issueTrackers": [

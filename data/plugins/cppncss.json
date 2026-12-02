@@ -14,7 +14,7 @@
       "name": "Oleg Nenashev"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://cppncss.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cpp NCSS reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://cppncss.sourceforge.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Cpp NCSS reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:cppncss:1.2",
   "health": 65,
   "issueTrackers": [

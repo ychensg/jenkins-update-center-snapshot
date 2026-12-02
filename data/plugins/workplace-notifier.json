@@ -8,7 +8,7 @@
       "name": "sameer shah"
     }
   ],
-  "excerpt": "This plugin from <a href=\"http://www.tikalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tikal Knowledge</a> allows sending running Jobs status notifications.",
+  "excerpt": "This plugin from <a href=\"http://www.tikalk.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tikal Knowledge</a> allows sending running Jobs status notifications.",
   "gav": "jenkins.plugins.elanceodesk:workplace-notifier:1.16",
   "health": 70,
   "labels": [

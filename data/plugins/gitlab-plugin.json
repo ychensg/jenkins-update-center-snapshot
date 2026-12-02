@@ -121,7 +121,7 @@
       "name": "Harsh Pratap"
     }
   ],
-  "excerpt": "This plugin allows <a href=\"http://gitlab.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitLab</a> to trigger Jenkins builds and display their results in the GitLab UI.",
+  "excerpt": "This plugin allows <a href=\"http://gitlab.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitLab</a> to trigger Jenkins builds and display their results in the GitLab UI.",
   "gav": "org.jenkins-ci.plugins:gitlab-plugin:1.2175.vf5310a_6ec862",
   "health": 100,
   "issueTrackers": [

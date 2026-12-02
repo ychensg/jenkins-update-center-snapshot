@@ -29,7 +29,7 @@
       "name": "sogabe"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://github.com/takezoe/gitbucket\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitBucket</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://github.com/takezoe/gitbucket\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitBucket</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:gitbucket:0.8",
   "health": 45,
   "issueTrackers": [

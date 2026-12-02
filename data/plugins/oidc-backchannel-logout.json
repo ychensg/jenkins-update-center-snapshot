@@ -14,7 +14,7 @@
       "name": "O."
     }
   ],
-  "excerpt": "This plugin extends the oic-auth plugin to support OIDC Backchannel Logout. <br /> Developed by O. Midiyanto. <br /> <strong>Note:</strong> This plugin requires <a href=\"https://plugins.jenkins.io/oic-auth/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">oic-auth</a> as the core dependency.",
+  "excerpt": "This plugin extends the oic-auth plugin to support OIDC Backchannel Logout. <br /> Developed by O. Midiyanto. <br /> <strong>Note:</strong> This plugin requires <a href=\"https://plugins.jenkins.io/oic-auth/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">oic-auth</a> as the core dependency.",
   "gav": "io.jenkins.plugins:oidc-backchannel-logout:18.v76d47a_c30f80",
   "health": 100,
   "issueTrackers": [

@@ -154,7 +154,7 @@
       "name": "Francisco Robles Martin"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"http://aws.amazon.com/ec2/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Amazon EC2</a> or anything else implementing the EC2 APIs.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"http://aws.amazon.com/ec2/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Amazon EC2</a> or anything else implementing the EC2 APIs.",
   "gav": "org.jenkins-ci.plugins:ec2:2068.vd80935072db_b_",
   "health": 96,
   "issueTrackers": [

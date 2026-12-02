@@ -54,7 +54,7 @@
       "name": "Martin"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://getunblocked.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Unblocked</a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://getunblocked.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Unblocked</a> with Jenkins.",
   "gav": "io.jenkins.plugins:unblocked:1.99.v247fec9f2362",
   "health": 100,
   "issueTrackers": [

@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/XFrame&#43;Filter&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XFrame Filter Plugin</a> provides a very simple filter which optionally adds an X-Frame-Options response header. The <a href=\"https://developer.mozilla.org/en/The_X-FRAME-OPTIONS_response_header\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">X-Frame-Options HTTP response header</a> can be used to indicate whether or not a browser should be allowed to render a page in a frame or iframe. Sites can use this to avoid clickjacking attacks, by ensuring that their content is not embedded into other sites. Jenkins core by default sets this to <code>SAMEORIGIN</code> but using this plugin you can select other options.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/XFrame&#43;Filter&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">XFrame Filter Plugin</a> provides a very simple filter which optionally adds an X-Frame-Options response header. The <a href=\"https://developer.mozilla.org/en/The_X-FRAME-OPTIONS_response_header\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">X-Frame-Options HTTP response header</a> can be used to indicate whether or not a browser should be allowed to render a page in a frame or iframe. Sites can use this to avoid clickjacking attacks, by ensuring that their content is not embedded into other sites. Jenkins core by default sets this to <code>SAMEORIGIN</code> but using this plugin you can select other options.",
   "gav": "org.jenkins-ci.plugins:xframe-filter-plugin:1.2",
   "health": 61,
   "issueTrackers": [

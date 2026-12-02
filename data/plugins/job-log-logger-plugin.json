@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Log&#43;Logger&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Log Logger Plugin</a> writes the job log to the underlying logging system.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Log&#43;Logger&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Job Log Logger Plugin</a> writes the job log to the underlying logging system.",
   "gav": "org.jenkins-ci.plugins:job-log-logger-plugin:1.0",
   "health": 56,
   "issueTrackers": [

@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.hudson-ci.org/display/HUDSON/Persistent&#43;Build&#43;Queue&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Persistent Build Queue Plugin</a> preserves the build queue across Jenkins restart.",
+  "excerpt": "The <a href=\"http://wiki.hudson-ci.org/display/HUDSON/Persistent&#43;Build&#43;Queue&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Persistent Build Queue Plugin</a> preserves the build queue across Jenkins restart.",
   "gav": "org.jenkins-ci.plugins:persistent-build-queue-plugin:0.1.1",
   "health": 36,
   "issueTrackers": [

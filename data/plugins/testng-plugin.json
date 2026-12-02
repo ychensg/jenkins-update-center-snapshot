@@ -27,7 +27,7 @@
       "name": "Darin Pope"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://testng.org/doc/documentation-main.html#logging-xml-reports\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestNG test reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://testng.org/doc/documentation-main.html#logging-xml-reports\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestNG test reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:testng-plugin:981.v1dc64d227855",
   "health": 80,
   "issueTrackers": [

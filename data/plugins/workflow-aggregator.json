@@ -96,7 +96,7 @@
       "name": "Jose Blas Camacho Taboada"
     }
   ],
-  "excerpt": "A suite of plugins that lets you orchestrate automation, simple or complex. See <a href=\"https://www.jenkins.io/solutions/pipeline/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Pipeline as Code with Jenkins</a> for more details.",
+  "excerpt": "A suite of plugins that lets you orchestrate automation, simple or complex. See <a href=\"https://www.jenkins.io/solutions/pipeline/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Pipeline as Code with Jenkins</a> for more details.",
   "gav": "org.jenkins-ci.plugins.workflow:workflow-aggregator:608.v67378e9d3db_1",
   "health": 94,
   "issueTrackers": [

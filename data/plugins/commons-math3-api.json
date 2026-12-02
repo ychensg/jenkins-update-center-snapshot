@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/apache/commons-math\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Commons Math3</a> APIs (v3.6.1) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/apache/commons-math\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Commons Math3</a> APIs (v3.6.1) for other plugins.",
   "gav": "io.jenkins.plugins:commons-math3-api:3.6.1-104.vc3227d955289",
   "health": 97,
   "issueTrackers": [

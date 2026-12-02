@@ -18,7 +18,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://commons.apache.org/proper/commons-compress/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Commons Compress</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://commons.apache.org/proper/commons-compress/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Commons Compress</a> API for other plugins.",
   "gav": "io.jenkins.plugins:commons-compress-api:1.28.0-100.v784338f94806",
   "health": 100,
   "issueTrackers": [

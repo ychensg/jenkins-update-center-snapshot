@@ -53,7 +53,7 @@
       "name": "Anand Padiya"
     }
   ],
-  "excerpt": "Redpen Jenkins plugin is an open-sourced plugin that is used to integrate Jenkins with <a href=\"https://www.atlassian.com/software/jira\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jira Software</a>. This plugin is free to use and provides an easy, secure, and reliable way to send build and deployment information from your Jenkins server to your Jira Software.",
+  "excerpt": "Redpen Jenkins plugin is an open-sourced plugin that is used to integrate Jenkins with <a href=\"https://www.atlassian.com/software/jira\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jira Software</a>. This plugin is free to use and provides an easy, secure, and reliable way to send build and deployment information from your Jenkins server to your Jira Software.",
   "gav": "org.jenkinsci.plugins:pipeline-reporter-by-redpen:1.054.v7b_9517b_6b_202",
   "health": 58,
   "issueTrackers": [

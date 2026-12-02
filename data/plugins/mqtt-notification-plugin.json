@@ -29,7 +29,7 @@
       "name": "Gareth Western"
     }
   ],
-  "excerpt": "This plugin provides build status notification via <a href=\"http://mqtt.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">the MQTT protocol</a>.",
+  "excerpt": "This plugin provides build status notification via <a href=\"http://mqtt.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">the MQTT protocol</a>.",
   "gav": "jenkins.plugins:mqtt-notification-plugin:122.vf67b_9da_d6f70",
   "health": 91,
   "issueTrackers": [

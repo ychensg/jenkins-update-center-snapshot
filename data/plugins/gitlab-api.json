@@ -44,7 +44,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://github.com/gitlab4j/gitlab4j-api\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitLab4J API</a> for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/gitlab4j/gitlab4j-api\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitLab4J API</a> for other plugins.",
   "gav": "io.jenkins.plugins:gitlab-api:6.3.0-133.v302f2e9feb_85",
   "health": 100,
   "issueTrackers": [

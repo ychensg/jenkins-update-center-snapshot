@@ -14,7 +14,7 @@
       "name": "Thomas Neidhart"
     }
   ],
-  "excerpt": "Plugin to generate provenance attestations for build artifacts in <a href=\"https://slsa.dev/provenance\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SLSA</a> format.",
+  "excerpt": "Plugin to generate provenance attestations for build artifacts in <a href=\"https://slsa.dev/provenance\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SLSA</a> format.",
   "gav": "io.jenkins.plugins:slsa:40.v733b_0005fa_fd",
   "health": 86,
   "issueTrackers": [

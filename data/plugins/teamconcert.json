@@ -56,7 +56,7 @@
       "name": "Sunita"
     }
   ],
-  "excerpt": "Integrates <a href=\"https://jazz.net/products/rational-team-concert/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> Rational Team Concert </a>",
+  "excerpt": "Integrates <a href=\"https://jazz.net/products/rational-team-concert/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> Rational Team Concert </a>",
   "gav": "org.jenkins-ci.plugins:teamconcert:2.4.6",
   "health": 82,
   "issueTrackers": [

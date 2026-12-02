@@ -48,7 +48,7 @@
       "name": "Nikolas Falco"
     }
   ],
-  "excerpt": "This plug-in can independently execute a <a href=\"https://www.owasp.org/index.php/OWASP_Dependency_Check\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dependency-Check</a> analysis and visualize results. Dependency-Check is a utility that identifies project dependencies and checks if there are any known, publicly disclosed, vulnerabilities.",
+  "excerpt": "This plug-in can independently execute a <a href=\"https://www.owasp.org/index.php/OWASP_Dependency_Check\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dependency-Check</a> analysis and visualize results. Dependency-Check is a utility that identifies project dependencies and checks if there are any known, publicly disclosed, vulnerabilities.",
   "gav": "org.jenkins-ci.plugins:dependency-check-jenkins-plugin:5.6.5",
   "health": 100,
   "issueTrackers": [

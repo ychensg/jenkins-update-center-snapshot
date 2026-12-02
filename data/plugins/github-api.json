@@ -125,7 +125,7 @@
       "name": "surya gaddipati"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"http://github-api.kohsuke.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub API</a> for other plugins.",
+  "excerpt": "This plugin provides <a href=\"http://github-api.kohsuke.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub API</a> for other plugins.",
   "gav": "org.jenkins-ci.plugins:github-api:1.330-492.v3941a_032db_2a_",
   "health": 97,
   "issueTrackers": [

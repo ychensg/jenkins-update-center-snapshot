@@ -8,7 +8,7 @@
       "name": "Mariano Focaraccio"
     }
   ],
-  "excerpt": "This plugin updates live branch build status in <a href=\"https://www.gitcolony.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gitcolony</a>.",
+  "excerpt": "This plugin updates live branch build status in <a href=\"https://www.gitcolony.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gitcolony</a>.",
   "gav": "com.gitcolony.jenkins:gitcolony-plugin:1.1",
   "health": 75,
   "issueTrackers": [

@@ -38,7 +38,7 @@
       "name": "Thomas Max"
     }
   ],
-  "excerpt": "<a href=\"http://www.qfs.de/en/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">QF-Test</a> is a cross-platform software tool for the GUI test automation specialized on Java and Web applications.",
+  "excerpt": "<a href=\"http://www.qfs.de/en/index.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">QF-Test</a> is a cross-platform software tool for the GUI test automation specialized on Java and Web applications.",
   "gav": "org.jenkins-ci.plugins:qftest:2.1.1",
   "health": 77,
   "labels": [

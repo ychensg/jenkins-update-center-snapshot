@@ -12,7 +12,7 @@
       "name": "Raihaan Shouhell"
     }
   ],
-  "excerpt": "Adds a new parameter type called Validating String Parameter which supports <a href=\"http://download.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">regular expression</a> validation of a user entered parameter.",
+  "excerpt": "Adds a new parameter type called Validating String Parameter which supports <a href=\"http://download.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">regular expression</a> validation of a user entered parameter.",
   "gav": "org.jenkins-ci.plugins:validating-string-parameter:345.v0f4330488a_f6",
   "health": 97,
   "issueTrackers": [

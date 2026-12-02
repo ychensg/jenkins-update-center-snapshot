@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"https://plugins.jenkins.io/progress-bar-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Progress Bar Column Plugin</a> provides a progress bar available for views.",
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/progress-bar-column-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Progress Bar Column Plugin</a> provides a progress bar available for views.",
   "gav": "org.jenkins-ci.plugins:progress-bar-column-plugin:11.vdef198c2d6c1",
   "health": 70,
   "issueTrackers": [

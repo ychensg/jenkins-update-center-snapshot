@@ -84,7 +84,7 @@
       "name": "Rafael Pestano"
     }
   ],
-  "excerpt": "This plugin uses Cucumber tests <a href=\"http://www.relishapp.com/cucumber/cucumber/docs/formatters/json-output-formatter\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">json output</a> to enable true BDD living documentation into your Jenkins build. For more information <a href=\"http://github.com/rmpestano/cukedoctor\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">see here.</a><br />",
+  "excerpt": "This plugin uses Cucumber tests <a href=\"http://www.relishapp.com/cucumber/cucumber/docs/formatters/json-output-formatter\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">json output</a> to enable true BDD living documentation into your Jenkins build. For more information <a href=\"http://github.com/rmpestano/cukedoctor\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">see here.</a><br />",
   "gav": "org.jenkins-ci.plugins:cucumber-living-documentation:3.2",
   "health": 85,
   "issueTrackers": [

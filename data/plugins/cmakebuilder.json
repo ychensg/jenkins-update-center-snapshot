@@ -34,7 +34,7 @@
       "name": "Caleb"
     }
   ],
-  "excerpt": "Integrates the <a href=\"https://cmake.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CMake tool suite</a> to Jenkins. Supports to build cmake based projects.",
+  "excerpt": "Integrates the <a href=\"https://cmake.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CMake tool suite</a> to Jenkins. Supports to build cmake based projects.",
   "gav": "org.jenkins-ci.plugins:cmakebuilder:394.v3c7c474cb_44c",
   "health": 100,
   "issueTrackers": [

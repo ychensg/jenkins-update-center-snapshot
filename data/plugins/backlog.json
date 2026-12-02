@@ -49,7 +49,7 @@
       "name": "Tomonari Nakamura"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.backlog.jp/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Backlog</a>.",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.backlog.jp/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Backlog</a>.",
   "gav": "org.jenkins-ci.plugins:backlog:2.7",
   "health": 86,
   "issueTrackers": [

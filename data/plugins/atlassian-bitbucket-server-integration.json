@@ -124,7 +124,7 @@
       "name": "Atlassian Bitbucket Server"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://www.atlassian.com/software/bitbucket/enterprise/data-center\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bitbucket <strong>Server</strong></a> with Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"https://www.atlassian.com/software/bitbucket/enterprise/data-center\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bitbucket <strong>Server</strong></a> with Jenkins.",
   "gav": "io.jenkins.plugins:atlassian-bitbucket-server-integration:6.0.2",
   "health": 91,
   "issueTrackers": [

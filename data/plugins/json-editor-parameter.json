@@ -8,7 +8,7 @@
       "name": "Charles"
     }
   ],
-  "excerpt": "Add parameters to an input step using a <a href=\"https://github.com/json-editor/json-editor\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">json-editor</a> web form. The json editor generates an HTML form from a JSON Schema. <br /> There are two principal configuration parameters: <b>schema</b>, which contains the json schema of the input form; and <b>startval</b>, which contains the starting values of the form. An additional parameter &#96;options&#96; contains the lesser used parameters which configure the form. See <a href=\"https://github.com/json-editor/json-editor#options\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">options</a> for additional information.",
+  "excerpt": "Add parameters to an input step using a <a href=\"https://github.com/json-editor/json-editor\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">json-editor</a> web form. The json editor generates an HTML form from a JSON Schema. <br /> There are two principal configuration parameters: <b>schema</b>, which contains the json schema of the input form; and <b>startval</b>, which contains the starting values of the form. An additional parameter &#96;options&#96; contains the lesser used parameters which configure the form. See <a href=\"https://github.com/json-editor/json-editor#options\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">options</a> for additional information.",
   "gav": "io.jenkins.plugins:json-editor-parameter:64.vf25e955e4f84",
   "health": 97,
   "issueTrackers": [

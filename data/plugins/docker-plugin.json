@@ -88,7 +88,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Docker</a> containers. Runs builds in isolated, disposable environments.",
+  "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docker</a> containers. Runs builds in isolated, disposable environments.",
   "gav": "io.jenkins.docker:docker-plugin:1337.v3ca_fd1b_b_25ef",
   "health": 100,
   "issueTrackers": [

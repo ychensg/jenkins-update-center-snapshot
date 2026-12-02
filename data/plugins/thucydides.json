@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "Plugin for running <a href=\"http://thucydides.wakaleo.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Thucydides</a> web tests.",
+  "excerpt": "Plugin for running <a href=\"http://thucydides.wakaleo.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Thucydides</a> web tests.",
   "gav": "net.thucydides.jenkins:thucydides:0.1",
   "health": 61,
   "issueTrackers": [

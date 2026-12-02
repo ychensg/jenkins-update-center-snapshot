@@ -28,7 +28,7 @@
       "name": "Peter"
     }
   ],
-  "excerpt": "This plugin integrates the <a href=\"https://www.microfocus.com/products/dimensions-cm/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dimensions CM</a> SCM with Jenkins.",
+  "excerpt": "This plugin integrates the <a href=\"https://www.microfocus.com/products/dimensions-cm/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dimensions CM</a> SCM with Jenkins.",
   "gav": "org.jenkins-ci.plugins:dimensionsscm:0.9.3.1",
   "health": 84,
   "issueTrackers": [

@@ -18,7 +18,7 @@
       "name": "Michael Kriese"
     }
   ],
-  "excerpt": "This plugin shows <a href=\"http://www.gravatar.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gravatar</a> avatar images for Jenkins users.",
+  "excerpt": "This plugin shows <a href=\"http://www.gravatar.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gravatar</a> avatar images for Jenkins users.",
   "gav": "org.jenkins-ci.plugins:gravatar:215.278.v02fa_4f3c314a_",
   "health": 100,
   "issueTrackers": [

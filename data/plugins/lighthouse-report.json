@@ -14,7 +14,7 @@
       "name": "Zbynek Konecny"
     }
   ],
-  "excerpt": "Displays a report for Google&#39;s <a href=\"https://developers.google.com/web/tools/lighthouse/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Lighthouse tool</a>",
+  "excerpt": "Displays a report for Google&#39;s <a href=\"https://developers.google.com/web/tools/lighthouse/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Lighthouse tool</a>",
   "gav": "io.jenkins.plugins:lighthouse-report:161.va_c1efa_a_25c7f",
   "health": 74,
   "issueTrackers": [

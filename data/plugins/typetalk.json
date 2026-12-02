@@ -44,7 +44,7 @@
       "name": "Yasuyuki Baba"
     }
   ],
-  "excerpt": "This plugin notifies to Nulab&#39;s chat service &#39;<a href=\"https://typetalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Typetalk</a>&#39;.",
+  "excerpt": "This plugin notifies to Nulab&#39;s chat service &#39;<a href=\"https://typetalk.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Typetalk</a>&#39;.",
   "gav": "org.jenkins-ci.plugins:typetalk:194.v3586feb_6e248",
   "health": 58,
   "issueTrackers": [

@@ -80,7 +80,7 @@
       "name": "han wang"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"https://open.pingcode.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">pingcode</a>",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"https://open.pingcode.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">pingcode</a>",
   "gav": "io.jenkins.plugins:worktile:1.1.17",
   "health": 78,
   "issueTrackers": [

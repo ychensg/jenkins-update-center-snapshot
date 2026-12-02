@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "Plugin for running Fit tests with <a href=\"http://refit.googlecode.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">reFit</a>.",
+  "excerpt": "Plugin for running Fit tests with <a href=\"http://refit.googlecode.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">reFit</a>.",
   "gav": "com.googlecode.refit.jenkins:refit:0.3.1",
   "health": 61,
   "issueTrackers": [

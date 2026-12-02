@@ -23,7 +23,7 @@
       "name": "Hang"
     }
   ],
-  "excerpt": "Allows customizing policies to sanitize HTML content used in job description. Visit <a href=\"https://github.com/jenkinsci/custom-markup-formatter/blob/master/README.md\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Github</a> for more info",
+  "excerpt": "Allows customizing policies to sanitize HTML content used in job description. Visit <a href=\"https://github.com/jenkinsci/custom-markup-formatter/blob/master/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Github</a> for more info",
   "gav": "io.jenkins.plugins:custom-markup-formatter:39.v291c115db_c4d",
   "health": 97,
   "issueTrackers": [

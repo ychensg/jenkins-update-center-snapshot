@@ -44,7 +44,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin allows Jenkins to automatically configure project dependencies using the <a href=\"http://ant.apache.org/ivy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ivy</a> dependency management system.",
+  "excerpt": "This plugin allows Jenkins to automatically configure project dependencies using the <a href=\"http://ant.apache.org/ivy/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ivy</a> dependency management system.",
   "gav": "org.jenkins-ci.plugins:ivy:609.v66779e68503d",
   "health": 80,
   "issueTrackers": [

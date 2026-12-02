@@ -64,7 +64,7 @@
       "name": "BrowserStack Integrations"
     }
   ],
-  "excerpt": "This plugin allows you to integrate with <a href=\"https://www.browserstack.com/automate\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BrowserStack</a>.",
+  "excerpt": "This plugin allows you to integrate with <a href=\"https://www.browserstack.com/automate\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">BrowserStack</a>.",
   "gav": "org.jenkins-ci.plugins:browserstack-integration:1.2.26",
   "health": 82,
   "issueTrackers": [

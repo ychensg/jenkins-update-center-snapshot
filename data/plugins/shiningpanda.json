@@ -14,7 +14,7 @@
       "name": "Olivier Mansion"
     }
   ],
-  "excerpt": "This plugin adds Python support to Jenkins with some useful builders (standard Python builder, <a href=\"http://pypi.python.org/pypi/virtualenv\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">virtualenv</a> builder, ...) and the ability to use a Python axis in multi-configuration projects (for testing on multiple versions of Python).",
+  "excerpt": "This plugin adds Python support to Jenkins with some useful builders (standard Python builder, <a href=\"http://pypi.python.org/pypi/virtualenv\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">virtualenv</a> builder, ...) and the ability to use a Python axis in multi-configuration projects (for testing on multiple versions of Python).",
   "gav": "org.jenkins-ci.plugins:shiningpanda:0.24",
   "health": 79,
   "issueTrackers": [

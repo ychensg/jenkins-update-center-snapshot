@@ -29,7 +29,7 @@
       "name": "Erik Zielke"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins to <a href=\"http://jetbrains.com/youtrack\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">YouTrack</a>",
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://jetbrains.com/youtrack\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">YouTrack</a>",
   "gav": "org.jenkins-ci.plugins:youtrack-plugin:0.7.3",
   "health": 70,
   "issueTrackers": [

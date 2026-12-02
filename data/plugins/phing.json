@@ -8,7 +8,7 @@
       "name": "sogabe"
     }
   ],
-  "excerpt": "This plugin allows you to use <a href=\"http://phing.info/trac/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Phing</a> to build PHP Project.",
+  "excerpt": "This plugin allows you to use <a href=\"http://phing.info/trac/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Phing</a> to build PHP Project.",
   "gav": "org.jenkins-ci.plugins:phing:0.13.3",
   "health": 75,
   "issueTrackers": [

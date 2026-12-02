@@ -19,7 +19,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://github.com/micrometer-metrics/micrometer\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Micrometer Core </a> (v1.18.0) for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/micrometer-metrics/micrometer\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Micrometer Core </a> (v1.18.0) for other plugins.",
   "gav": "io.jenkins.plugins:micrometer-core-api:1.18.0-28.v5a_8c70e0fb_03",
   "health": 100,
   "issueTrackers": [

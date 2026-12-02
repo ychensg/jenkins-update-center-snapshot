@@ -33,7 +33,7 @@
       "developerId": "Susenthiran"
     }
   ],
-  "excerpt": "Vigilnz Security Plugin integrates security scanning capabilities into Jenkins CI/CD pipelines. Features: Run CVE, SAST, SBOM, and other security scansSupport for both Freestyle and Pipeline jobsSecure credential managementDetailed scan results in build sidebarMulti-scan type support with flexible configuration For more information, visit <a href=\"https://github.com/$%7bproject.url%7d\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a>",
+  "excerpt": "Vigilnz Security Plugin integrates security scanning capabilities into Jenkins CI/CD pipelines. Features: Run CVE, SAST, SBOM, and other security scansSupport for both Freestyle and Pipeline jobsSecure credential managementDetailed scan results in build sidebarMulti-scan type support with flexible configuration For more information, visit <a href=\"https://github.com/$%7bproject.url%7d\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a>",
   "gav": "io.jenkins.plugins:vigilnz-security:2.0.1",
   "health": 100,
   "issueTrackers": [

@@ -16,7 +16,7 @@
       "name": "yan pelov"
     }
   ],
-  "excerpt": "This plugin will upload .ipa or .apk file(s) to <a href=\"http://testfairy.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestFairy</a>.",
+  "excerpt": "This plugin will upload .ipa or .apk file(s) to <a href=\"http://testfairy.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestFairy</a>.",
   "gav": "org.jenkins-ci.plugins:TestFairy:6-325.vf39d32b268fe",
   "health": 72,
   "issueTrackers": [

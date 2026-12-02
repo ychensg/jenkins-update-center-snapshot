@@ -38,7 +38,7 @@
       "name": "James Nord"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://atlassian.com/clover/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Clover code coverage reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://atlassian.com/clover/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Clover code coverage reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:cloverphp:0.6",
   "health": 54,
   "issueTrackers": [

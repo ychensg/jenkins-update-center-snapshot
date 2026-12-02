@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin will connect Hudson to your TuxDroid. <br /> Visit the Official TuxDroid Page <a href=\"http://www.kysoh.com/tux-droid\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> kysoh.com </a>",
+  "excerpt": "This plugin will connect Hudson to your TuxDroid. <br /> Visit the Official TuxDroid Page <a href=\"http://www.kysoh.com/tux-droid\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> kysoh.com </a>",
   "gav": "org.jvnet.hudson.plugins:tuxdroid:1.7",
   "health": 56,
   "issueTrackers": [

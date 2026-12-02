@@ -29,7 +29,7 @@
       "name": "Ivan Spasov"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.macstadium.com/orka\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Orka by MacStadium</a>, a virtualization layer for Mac build infrastructure built on genuine Apple hardware. The plugin allows you to provision both permanent and ephemeral agents in an Orka environment.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.macstadium.com/orka\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Orka by MacStadium</a>, a virtualization layer for Mac build infrastructure built on genuine Apple hardware. The plugin allows you to provision both permanent and ephemeral agents in an Orka environment.",
   "gav": "io.jenkins.plugins:macstadium-orka:2.11",
   "health": 91,
   "issueTrackers": [

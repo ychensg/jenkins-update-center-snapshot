@@ -39,7 +39,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/oras-project/oras-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ORAS Java</a> SDK (v0.9.5) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/oras-project/oras-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ORAS Java</a> SDK (v0.9.5) for other plugins.",
   "gav": "io.jenkins.plugins:oras-java-api:0.9.5-239.v02f52d6d60fa_",
   "health": 100,
   "issueTrackers": [

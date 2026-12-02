@@ -19,7 +19,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/flyway/flyway\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flyway</a> APIs (v13.13.0) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/flyway/flyway\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Flyway</a> APIs (v13.13.0) for other plugins.",
   "gav": "io.jenkins.plugins:flyway-api:13.13.0-505.v1a_6d142821a_8",
   "health": 100,
   "issueTrackers": [

@@ -9,7 +9,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://www.kclee.de/clemens/java/javancss/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaNCSS reports</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.kclee.de/clemens/java/javancss/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JavaNCSS reports</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:javancss:1.1",
   "health": 56,
   "issueTrackers": [

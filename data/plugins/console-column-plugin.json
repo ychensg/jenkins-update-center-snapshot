@@ -8,7 +8,7 @@
       "name": "Alexander Brandes"
     }
   ],
-  "excerpt": "The <a href=\"https://plugins.jenkins.io/console-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Console Column Plugin</a> provides a fast-path console link available for views.",
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/console-column-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Console Column Plugin</a> provides a fast-path console link available for views.",
   "gav": "org.jenkins-ci.plugins:console-column-plugin:270.vda_2472462073",
   "health": 94,
   "issueTrackers": [

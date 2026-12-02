@@ -24,7 +24,7 @@
       "name": "CA BlazeMeter"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.blazemeter.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BlazeMeter</a> - the cloud load testing service to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.blazemeter.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">BlazeMeter</a> - the cloud load testing service to Jenkins.",
   "gav": "com.blazemeter.plugins:BlazeMeterJenkinsPlugin:4.27",
   "health": 76,
   "issueTrackers": [

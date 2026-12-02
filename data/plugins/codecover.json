@@ -14,7 +14,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://codecover.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeCover code coverage reports</a> to Hudson.",
+  "excerpt": "This plugin integrates <a href=\"http://codecover.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CodeCover code coverage reports</a> to Hudson.",
   "gav": "org.jenkins-ci.plugins:codecover:1.1",
   "health": 56,
   "issueTrackers": [

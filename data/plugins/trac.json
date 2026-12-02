@@ -14,7 +14,7 @@
     }
   ],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://trac.edgewall.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Edgewall Trac</a> to Hudson.",
+  "excerpt": "This plugin integrates <a href=\"http://trac.edgewall.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Edgewall Trac</a> to Hudson.",
   "gav": "org.jenkins-ci.plugins:trac:1.13",
   "health": 31,
   "issueTrackers": [

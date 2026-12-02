@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin displays various <a href=\"https://japex.dev.java.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Japex reports</a>.",
+  "excerpt": "This plugin displays various <a href=\"https://japex.dev.java.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Japex reports</a>.",
   "gav": "org.jvnet.hudson.plugins:japex:1.7",
   "health": 31,
   "issueTrackers": [

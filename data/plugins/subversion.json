@@ -72,7 +72,7 @@
       "name": "Maciej Jaros"
     }
   ],
-  "excerpt": "This plugin adds <a href=\"https://subversion.apache.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache Subversion</a> support (via SVNKit) to Jenkins.",
+  "excerpt": "This plugin adds <a href=\"https://subversion.apache.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache Subversion</a> support (via SVNKit) to Jenkins.",
   "gav": "org.jenkins-ci.plugins:subversion:1351.v86fb_1d6b_e10e",
   "health": 100,
   "issueTrackers": [

@@ -44,7 +44,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://datatables.net\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jQuery DataTables</a> for Jenkins Plugins. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds several advanced features to any HTML table.",
+  "excerpt": "Provides <a href=\"https://datatables.net\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">jQuery DataTables</a> for Jenkins Plugins. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds several advanced features to any HTML table.",
   "gav": "io.jenkins.plugins:data-tables-api:2.3.8-1647.vb_492e141cc87",
   "health": 96,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "laptop code"
     }
   ],
-  "excerpt": "This plugin reflects the latest build state using <a href=\"https://www.piborg.org/ledborg\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">LedBorg</a> ,an ultra bright RGB LED add on board for the Raspberry Pi.",
+  "excerpt": "This plugin reflects the latest build state using <a href=\"https://www.piborg.org/ledborg\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LedBorg</a> ,an ultra bright RGB LED add on board for the Raspberry Pi.",
   "gav": "net.sleepymouse.jenkins.plugins:rpi-build-status:0.7",
   "health": 70,
   "labels": [],

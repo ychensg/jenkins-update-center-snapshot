@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plug-in adds authentication via <a href=\"http://code.google.com/p/pwauth/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">pwauth</a> and supports both *nix system users and groups through PAM.",
+  "excerpt": "This plug-in adds authentication via <a href=\"http://code.google.com/p/pwauth/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">pwauth</a> and supports both *nix system users and groups through PAM.",
   "gav": "org.jvnet.hudson.plugins:pwauth:0.4",
   "health": 36,
   "issueTrackers": [

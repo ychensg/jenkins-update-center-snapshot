@@ -34,7 +34,7 @@
       "name": "Yoann Dubreuil"
     }
   ],
-  "excerpt": "Uses <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Docker</a> containers to run Jenkins build agents.",
+  "excerpt": "Uses <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docker</a> containers to run Jenkins build agents.",
   "gav": "io.jenkins.plugins:docker-slaves:259.v43582a_63e8b_9",
   "health": 91,
   "issueTrackers": [

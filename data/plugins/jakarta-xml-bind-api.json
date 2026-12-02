@@ -90,7 +90,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://eclipse-ee4j.github.io/jaxb-ri/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta XML Binding</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://eclipse-ee4j.github.io/jaxb-ri/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jakarta XML Binding</a> API for other plugins.",
   "gav": "io.jenkins.plugins:jakarta-xml-bind-api:4.0.9-19.v2b_a_5b_44d9a_1c",
   "health": 100,
   "issueTrackers": [

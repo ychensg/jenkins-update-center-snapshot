@@ -8,7 +8,7 @@
       "name": "chen daren"
     }
   ],
-  "excerpt": "pushplus Jenkins Plugin <a href=\"http://www.pushplus.plus/doc/extend/jenkins.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Documentation</a>",
+  "excerpt": "pushplus Jenkins Plugin <a href=\"http://www.pushplus.plus/doc/extend/jenkins.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Documentation</a>",
   "gav": "io.jenkins.plugins:pushplus:39.v97b_6df7fd069",
   "health": 100,
   "issueTrackers": [

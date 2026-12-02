@@ -14,7 +14,7 @@
       "name": "Michael Rumpf"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.viewvc.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ViewVC browser interface for CVS and Subversion</a> to Hudson. Entries in change logs will by hyperlinked to the specified files/diffs in ViewVC.",
+  "excerpt": "This plugin integrates <a href=\"http://www.viewvc.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ViewVC browser interface for CVS and Subversion</a> to Hudson. Entries in change logs will by hyperlinked to the specified files/diffs in ViewVC.",
   "gav": "org.jenkins-ci.plugins:viewVC:1.7",
   "health": 70,
   "issueTrackers": [

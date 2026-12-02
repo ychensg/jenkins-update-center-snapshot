@@ -14,7 +14,7 @@
       "name": "Weiyin He"
     }
   ],
-  "excerpt": "Stream iOS &amp; Android builds directly within Jenkins via <a href=\"https://appetize.io/demo\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Appetize.io&#39;s</a> cloud-based iOS Simulators &amp; Android Emulators.",
+  "excerpt": "Stream iOS &amp; Android builds directly within Jenkins via <a href=\"https://appetize.io/demo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Appetize.io&#39;s</a> cloud-based iOS Simulators &amp; Android Emulators.",
   "gav": "org.jenkins-ci.plugins:appetize:1.1.0",
   "health": 31,
   "labels": [

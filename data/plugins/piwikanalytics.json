@@ -8,7 +8,7 @@
       "name": "cfurmaniak"
     }
   ],
-  "excerpt": "This plugin decorates all pages with piwik tracking code. See the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Piwik&#43;Analytics&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">plugin page</a> or the <a href=\"http://piwik.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Piwik homepage</a>.",
+  "excerpt": "This plugin decorates all pages with piwik tracking code. See the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Piwik&#43;Analytics&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">plugin page</a> or the <a href=\"http://piwik.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Piwik homepage</a>.",
   "gav": "org.jenkins-ci.plugins:piwikanalytics:1.2.0",
   "health": 75,
   "issueTrackers": [

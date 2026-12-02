@@ -86,7 +86,7 @@
       "name": "Pedro Bueno"
     }
   ],
-  "excerpt": "CloudFront module for the <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AWS SDK for Java</a>.",
+  "excerpt": "CloudFront module for the <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AWS SDK for Java</a>.",
   "gav": "org.jenkins-ci.plugins.aws-java-sdk:aws-java-sdk-cloudfront:1.12.780-480.v4a_0819121a_9e",
   "health": 99,
   "issueTrackers": [

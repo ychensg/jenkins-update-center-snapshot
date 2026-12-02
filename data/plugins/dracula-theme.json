@@ -14,7 +14,7 @@
       "name": "Evghenii"
     }
   ],
-  "excerpt": "Dark and light themes for Jenkins based on the <a href=\"https://draculatheme.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dracula</a> color palette.",
+  "excerpt": "Dark and light themes for Jenkins based on the <a href=\"https://draculatheme.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dracula</a> color palette.",
   "gav": "io.jenkins.plugins:dracula-theme:34.v8b_a_636c7e134",
   "health": 100,
   "issueTrackers": [

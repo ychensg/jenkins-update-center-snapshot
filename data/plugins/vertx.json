@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "<a href=\"http://vertx.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Vert.x</a> integration plugin",
+  "excerpt": "<a href=\"http://vertx.io\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Vert.x</a> integration plugin",
   "gav": "org.bravo5.jenkins.plugins:vertx:1.0.1",
   "health": 31,
   "issueTrackers": [

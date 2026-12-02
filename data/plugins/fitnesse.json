@@ -34,7 +34,7 @@
       "name": "JUAN ANTONIO RUZAFA SALA"
     }
   ],
-  "excerpt": "This plugin can launch <a href=\"http://fitnesse.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">fitnesse</a> tests as a build step and display reports as a post-build step.",
+  "excerpt": "This plugin can launch <a href=\"http://fitnesse.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">fitnesse</a> tests as a build step and display reports as a post-build step.",
   "gav": "org.jenkins-ci.plugins:fitnesse:1.36",
   "health": 53,
   "issueTrackers": [

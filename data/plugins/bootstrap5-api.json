@@ -24,7 +24,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://getbootstrap.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bootstrap 5</a> for Jenkins Plugins. Bootstrap is (according to their self-perception) the world’s most popular front-end component library to build responsive, mobile-first projects on the web.",
+  "excerpt": "Provides <a href=\"https://getbootstrap.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bootstrap 5</a> for Jenkins Plugins. Bootstrap is (according to their self-perception) the world’s most popular front-end component library to build responsive, mobile-first projects on the web.",
   "gav": "io.jenkins.plugins:bootstrap5-api:5.3.9-1156.va_4c7fef67c56",
   "health": 96,
   "issueTrackers": [

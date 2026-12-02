@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin integrates <a href=\"http://www.bugzilla.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bugzilla</a> into Hudson.",
+  "excerpt": "This plugin integrates <a href=\"http://www.bugzilla.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Bugzilla</a> into Hudson.",
   "gav": "org.jvnet.hudson.plugins:bugzilla:1.5",
   "health": 31,
   "issueTrackers": [

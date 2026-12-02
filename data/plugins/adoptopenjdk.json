@@ -8,7 +8,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "Provides an installer for the JDK tool that downloads the Eclipse Temurin™ build based upon OpenJDK from the <a href=\"https://adoptium.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Adoptium Working Group</a>.",
+  "excerpt": "Provides an installer for the JDK tool that downloads the Eclipse Temurin™ build based upon OpenJDK from the <a href=\"https://adoptium.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Adoptium Working Group</a>.",
   "gav": "io.jenkins.plugins:adoptopenjdk:167.vf71ff2140e23",
   "health": 100,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Olivier Dagenais"
     }
   ],
-  "excerpt": "The <a href=\"http://rake.rubyforge.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Rake</a> plugin allows to execute rake task from Jenkins.",
+  "excerpt": "The <a href=\"http://rake.rubyforge.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Rake</a> plugin allows to execute rake task from Jenkins.",
   "gav": "org.jenkins-ci.plugins:rake:1.8.0",
   "health": 70,
   "issueTrackers": [

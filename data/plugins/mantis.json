@@ -44,7 +44,7 @@
       "name": "sogabe"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.mantisbt.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Mantis Bug Tracker</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.mantisbt.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Mantis Bug Tracker</a> to Jenkins.",
   "gav": "org.jenkins-ci.plugins:mantis:0.26",
   "health": 45,
   "issueTrackers": [

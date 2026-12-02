@@ -43,7 +43,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://github.com/docker-java/docker-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">docker-java</a> API for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/docker-java/docker-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">docker-java</a> API for other plugins.",
   "gav": "org.jenkins-ci.plugins:docker-java-api:3.7.1-136.v5d70f77a_c3d6",
   "health": 97,
   "issueTrackers": [

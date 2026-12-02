@@ -8,7 +8,7 @@
       "name": "Bogdan Livadariu"
     }
   ],
-  "excerpt": "This plugin generates HTML reports using handlebars templates with bootstrap components. <a href=\"https://gitter.im/BogdanLivadariu/bootstraped-multi-test-results-report\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Join chat</a> if you have questions/suggestions",
+  "excerpt": "This plugin generates HTML reports using handlebars templates with bootstrap components. <a href=\"https://gitter.im/BogdanLivadariu/bootstraped-multi-test-results-report\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Join chat</a> if you have questions/suggestions",
   "gav": "com.github.bogdanlivadariu:bootstraped-multi-test-results-report:2.2.1",
   "health": 65,
   "issueTrackers": [

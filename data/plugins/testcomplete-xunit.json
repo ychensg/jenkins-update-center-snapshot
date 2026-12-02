@@ -14,7 +14,7 @@
       "name": "Fernando Miguelez"
     }
   ],
-  "excerpt": "This plugin is a <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/xUnit&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">xUnit Plugin</a> extension that allows transforming <a href=\"http://en.wikipedia.org/wiki/TestComplete\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestComplete</a> MHT test reports into xUnit format so they can be integrated with Jenkins&#39; JUnit features.",
+  "excerpt": "This plugin is a <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/xUnit&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">xUnit Plugin</a> extension that allows transforming <a href=\"http://en.wikipedia.org/wiki/TestComplete\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestComplete</a> MHT test reports into xUnit format so they can be integrated with Jenkins&#39; JUnit features.",
   "gav": "org.jenkins-ci.plugins:testcomplete-xunit:1.1",
   "health": 56,
   "labels": [],

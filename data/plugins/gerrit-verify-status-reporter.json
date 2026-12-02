@@ -14,7 +14,7 @@
       "name": "Khai Do"
     }
   ],
-  "excerpt": "This plugin allows posting test results to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> when using the <a href=\"https://gerrit.googlesource.com/plugins/verify-status\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit Verify Status plugin</a>.",
+  "excerpt": "This plugin allows posting test results to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> when using the <a href=\"https://gerrit.googlesource.com/plugins/verify-status\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit Verify Status plugin</a>.",
   "gav": "org.jenkins-ci.plugins:gerrit-verify-status-reporter:0.0.3",
   "health": 45,
   "issueTrackers": [

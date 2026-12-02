@@ -8,7 +8,7 @@
       "name": "David Pires"
     }
   ],
-  "excerpt": "This plugin provides a build wrapper for <a href=\"http://terraform.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Terraform</a> to launch and destroy infrastructure.",
+  "excerpt": "This plugin provides a build wrapper for <a href=\"http://terraform.io\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Terraform</a> to launch and destroy infrastructure.",
   "gav": "org.jenkins-ci.plugins:terraform:1.0.10",
   "health": 70,
   "issueTrackers": [

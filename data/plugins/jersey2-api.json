@@ -29,7 +29,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://jcp.org/en/jsr/detail?id&#61;370\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JAX-RS 2.1</a> and <a href=\"https://eclipse-ee4j.github.io/jersey/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jersey 2</a> APIs for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://jcp.org/en/jsr/detail?id&#61;370\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JAX-RS 2.1</a> and <a href=\"https://eclipse-ee4j.github.io/jersey/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jersey 2</a> APIs for other plugins.",
   "gav": "io.jenkins.plugins:jersey2-api:2.48-180.ve47b_264f849b_",
   "health": 97,
   "issueTrackers": [

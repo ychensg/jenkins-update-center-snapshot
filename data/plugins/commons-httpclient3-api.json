@@ -8,7 +8,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides a <a href=\"https://github.com/jenkinsci/lib-commons-httpclient\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">patched version</a> of the deprecated <a href=\"https://hc.apache.org/httpclient-legacy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Commons HttpClient 3.x</a> library for use by other plugins.",
+  "excerpt": "This plugin provides a <a href=\"https://github.com/jenkinsci/lib-commons-httpclient\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">patched version</a> of the deprecated <a href=\"https://hc.apache.org/httpclient-legacy/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Commons HttpClient 3.x</a> library for use by other plugins.",
   "gav": "io.jenkins.plugins:commons-httpclient3-api:3.1-3",
   "health": 80,
   "issueTrackers": [

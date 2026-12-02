@@ -24,7 +24,7 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "Provides <a href=\"https://fontawesome.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Font Awesome 6</a> for Jenkins Plugins. Font Awesome has vector icons and social logos. It is the web&#39;s most popular icon set and toolkit with more than 1700 free icons.",
+  "excerpt": "Provides <a href=\"https://fontawesome.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Font Awesome 6</a> for Jenkins Plugins. Font Awesome has vector icons and social logos. It is the web&#39;s most popular icon set and toolkit with more than 1700 free icons.",
   "gav": "io.jenkins.plugins:font-awesome-api:7.3.1-1013.v0835a_879ec6d",
   "health": 96,
   "issueTrackers": [

@@ -98,7 +98,7 @@
       "name": "Steve Boardwell"
     }
   ],
-  "excerpt": "This plugin integrates with <a href=\"http://code.google.com/p/gerrit/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> code review.",
+  "excerpt": "This plugin integrates with <a href=\"http://code.google.com/p/gerrit/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> code review.",
   "gav": "com.sonyericsson.hudson.plugins.gerrit:gerrit-trigger:3.2004.v6dfb_e55425a_8",
   "health": 94,
   "issueTrackers": [

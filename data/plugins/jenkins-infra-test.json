@@ -20,7 +20,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "Used for testing that the Jenkins Project Infrastructure is working correctly. No users should ever need to install this plugin. <a href=\"https://github.com/jenkinsci/jenkins-infra-test-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://github.com/jenkinsci/jenkins-infra-test-plugin</a>",
+  "excerpt": "Used for testing that the Jenkins Project Infrastructure is working correctly. No users should ever need to install this plugin. <a href=\"https://github.com/jenkinsci/jenkins-infra-test-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/jenkinsci/jenkins-infra-test-plugin</a>",
   "gav": "io.jenkins.plugins:jenkins-infra-test:273.v86195d2a_b_660",
   "health": 100,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "Isaac Cohen"
     }
   ],
-  "excerpt": "This plugin installs <a href=\"https://codeql.github.com/docs/codeql-cli/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeQL CLI</a> and allows users to invoke CodeQL CLI commands in a pipeline.",
+  "excerpt": "This plugin installs <a href=\"https://codeql.github.com/docs/codeql-cli/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CodeQL CLI</a> and allows users to invoke CodeQL CLI commands in a pipeline.",
   "gav": "io.jenkins.plugins:codeql:1.0",
   "health": 79,
   "issueTrackers": [

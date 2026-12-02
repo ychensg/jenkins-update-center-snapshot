@@ -74,7 +74,7 @@
       "name": "Manuel Recena Soto"
     }
   ],
-  "excerpt": "The functionality that was provided by this plugin has been moved to the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/GitHub&#43;Branch&#43;Source&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub Branch Source plugin</a>. You can safely delete this plugin once there are no plugins that depend on this plugin installed.",
+  "excerpt": "The functionality that was provided by this plugin has been moved to the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/GitHub&#43;Branch&#43;Source&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Branch Source plugin</a>. You can safely delete this plugin once there are no plugins that depend on this plugin installed.",
   "gav": "org.jenkins-ci.plugins:github-organization-folder:1.6",
   "health": 48,
   "issueTrackers": [

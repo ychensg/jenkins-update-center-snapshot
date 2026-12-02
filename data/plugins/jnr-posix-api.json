@@ -14,7 +14,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://github.com/jnr/jnr-posix\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jnr-posix</a> API (v3.2.9) for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/jnr/jnr-posix\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">jnr-posix</a> API (v3.2.9) for other plugins.",
   "gav": "io.jenkins.plugins:jnr-posix-api:3.2.9-234.vb_cc6781d9b_04",
   "health": 100,
   "issueTrackers": [

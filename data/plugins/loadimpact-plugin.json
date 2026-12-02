@@ -14,7 +14,7 @@
       "name": "Ragnar Lonn"
     }
   ],
-  "excerpt": "This plugin allows you to run a <a href=\"https://loadimpact.com/features\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">LoadImpact</a> load test as a build-step (or post-build). The source code can be found on <a href=\"https://github.com/loadimpact/loadimpact-jenkins-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a>.",
+  "excerpt": "This plugin allows you to run a <a href=\"https://loadimpact.com/features\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LoadImpact</a> load test as a build-step (or post-build). The source code can be found on <a href=\"https://github.com/loadimpact/loadimpact-jenkins-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a>.",
   "gav": "com.loadimpact:loadimpact-plugin:1.62",
   "health": 45,
   "issueTrackers": [

@@ -51,7 +51,7 @@
       "name": "Corey"
     }
   ],
-  "excerpt": "Publishes test results to Helix ALM Test Case Management. <a href=\"https://www.perforce.com/products/helix-alm\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Learn more</a> about Helix ALM. Maintained by <a href=\"https://www.perforce.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Perforce</a> for the community. See the <a href=\"https://help.perforce.com/alm/help.php?product&#61;helixalm&amp;type&#61;web&amp;topic&#61;JenkinsPlugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Helix ALM help</a> for more information about using the plug-in.",
+  "excerpt": "Publishes test results to Helix ALM Test Case Management. <a href=\"https://www.perforce.com/products/helix-alm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Learn more</a> about Helix ALM. Maintained by <a href=\"https://www.perforce.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Perforce</a> for the community. See the <a href=\"https://help.perforce.com/alm/help.php?product&#61;helixalm&amp;type&#61;web&amp;topic&#61;JenkinsPlugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Helix ALM help</a> for more information about using the plug-in.",
   "gav": "com.perforce.halm.jenkins:helix-alm-test-management:1.0.15",
   "health": 93,
   "issueTrackers": [

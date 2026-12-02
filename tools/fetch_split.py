@@ -140,7 +140,9 @@ def build_meta(payload, url, fetch_info):
     core = payload["core"] or {}
     return {
         "source": url,
-        "fetched_at": utc_now(),
+        # Timestamp of the last run that actually changed the snapshot, not
+        # the last time the feed was polled.
+        "content_changed_at": utc_now(),
         "etag": fetch_info.get("etag", ""),
         "last_modified": fetch_info.get("last_modified", ""),
         "connection_check_url": payload.get("connectionCheckUrl", ""),
@@ -188,6 +190,24 @@ def fetch(url, etag, last_modified, timeout, attempts=3):
     raise last_error
 
 
+def snapshot_intact(repo):
+    """Cheap check that data/ still holds a complete, consistent snapshot."""
+    data_dir = os.path.join(repo, "data")
+    for name in ("meta.json", "core.json", "deprecations.json", "warnings.json",
+                 "root.json", "index.json"):
+        if not os.path.exists(os.path.join(data_dir, name)):
+            return False
+    try:
+        index = read_json(os.path.join(data_dir, "index.json"))
+    except (IOError, ValueError):
+        return False
+    plugins_dir = os.path.join(data_dir, "plugins")
+    if not os.path.isdir(plugins_dir):
+        return False
+    on_disk = set(n for n in os.listdir(plugins_dir) if n.endswith(".json"))
+    return on_disk == set(index.values())
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--repo", default=".", help="repository root (default: .)")
@@ -223,6 +243,13 @@ def main(argv=None):
             return 0
 
     payload = load_payload(text)
+    new_hash = sha256_hex(canonical_bytes(payload))
+
+    # No-op unless the source content actually changed (or data/ is broken).
+    if previous.get("content_sha256") == new_hash and snapshot_intact(repo):
+        print("content unchanged (sha256 %s), no files written" % new_hash[:16])
+        return 0
+
     os.makedirs(data_dir, exist_ok=True)
     split_payload(payload, data_dir)
     meta = build_meta(payload, args.url, info)

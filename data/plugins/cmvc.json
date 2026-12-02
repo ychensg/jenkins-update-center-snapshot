@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin provides <a href=\"http://www.redbooks.ibm.com/abstracts/gg244178.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CMVC</a> integration to Hudson.",
+  "excerpt": "This plugin provides <a href=\"http://www.redbooks.ibm.com/abstracts/gg244178.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CMVC</a> integration to Hudson.",
   "gav": "org.jenkins-ci.plugins:cmvc:0.4",
   "health": 31,
   "issueTrackers": [

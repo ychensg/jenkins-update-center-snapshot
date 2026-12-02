@@ -28,7 +28,7 @@
       "name": "Liam Newman"
     }
   ],
-  "excerpt": "<a href=\"https://github.com/ben-manes/caffeine/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Caffeine</a> api plugin for use by other Jenkins plugins.",
+  "excerpt": "<a href=\"https://github.com/ben-manes/caffeine/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Caffeine</a> api plugin for use by other Jenkins plugins.",
   "gav": "io.jenkins.plugins:caffeine-api:3.3.1-214.v18eb_56b_34920",
   "health": 100,
   "issueTrackers": [

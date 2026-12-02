@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin auto-installs <a href=\"http://code.google.com/p/selenium/wiki/ChromeDriver\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">chromedriver</a> to all the slaves.",
+  "excerpt": "This plugin auto-installs <a href=\"http://code.google.com/p/selenium/wiki/ChromeDriver\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">chromedriver</a> to all the slaves.",
   "gav": "org.jenkins-ci.plugins:chromedriver:1.2",
   "health": 61,
   "issueTrackers": [

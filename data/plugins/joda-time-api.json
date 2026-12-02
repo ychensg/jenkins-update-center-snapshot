@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/JodaOrg/joda-time\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Joda Time</a> APIs (v2.15.1) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/JodaOrg/joda-time\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Joda Time</a> APIs (v2.15.1) for other plugins.",
   "gav": "io.jenkins.plugins:joda-time-api:2.15.1-211.ve499f52b_da_33",
   "health": 100,
   "issueTrackers": [

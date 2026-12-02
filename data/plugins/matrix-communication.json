@@ -19,7 +19,7 @@
       "name": "Réda Housni Alaoui"
     }
   ],
-  "excerpt": "This plugin allows Jenkins to communicate with a <a href=\"https://matrix.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Matrix</a> server.",
+  "excerpt": "This plugin allows Jenkins to communicate with a <a href=\"https://matrix.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Matrix</a> server.",
   "gav": "io.jenkins.plugins:matrix-communication:13.vdcfb_b_44ce852",
   "health": 86,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "Rick"
     }
   ],
-  "excerpt": "Jenkins Core 及其插件的简体中文语言包&#xff0c;由 <a href=\"https://jenkins-zh.cn/about\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins 中文社区</a>维护。",
+  "excerpt": "Jenkins Core 及其插件的简体中文语言包&#xff0c;由 <a href=\"https://jenkins-zh.cn/about\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins 中文社区</a>维护。",
   "gav": "org.jenkins-ci.plugins:localization-zh-cn:371.v23851f835d6b_",
   "health": 82,
   "issueTrackers": [

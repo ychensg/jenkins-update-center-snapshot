@@ -24,7 +24,7 @@
       "name": "Guy"
     }
   ],
-  "excerpt": "Use DAGsHub repositories as sources for <a href=\"https://www.jenkins.io/doc/book/pipeline/multibranch/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins Multibranch Workflow projects</a>.",
+  "excerpt": "Use DAGsHub repositories as sources for <a href=\"https://www.jenkins.io/doc/book/pipeline/multibranch/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins Multibranch Workflow projects</a>.",
   "gav": "io.jenkins.plugins:dagshub-branch-source:19.v23b9b9c2c08f",
   "health": 84,
   "issueTrackers": [

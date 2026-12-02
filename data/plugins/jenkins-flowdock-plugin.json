@@ -12,7 +12,7 @@
       "name": "Arcadiy Ivanov"
     }
   ],
-  "excerpt": "This plugin posts build notifications to your flow at <a href=\"https://www.flowdock.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flowdock</a>.",
+  "excerpt": "This plugin posts build notifications to your flow at <a href=\"https://www.flowdock.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Flowdock</a>.",
   "gav": "com.flowdock.jenkins:jenkins-flowdock-plugin:1.1.8",
   "health": 75,
   "issueTrackers": [

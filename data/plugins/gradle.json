@@ -113,7 +113,7 @@
       "name": "Inaki"
     }
   ],
-  "excerpt": "This plugin allows Jenkins to invoke <a href=\"http://www.gradle.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gradle</a> build scripts directly.",
+  "excerpt": "This plugin allows Jenkins to invoke <a href=\"http://www.gradle.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gradle</a> build scripts directly.",
   "gav": "org.jenkins-ci.plugins:gradle:2.22.1283.v53b_41fe4cb_d9",
   "health": 96,
   "issueTrackers": [

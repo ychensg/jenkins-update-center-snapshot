@@ -39,7 +39,7 @@
       "name": "TraceTronic GmbH"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.tracetronic.com/products/ecu-test/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecu.test</a> and generates reports on automated test execution.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.tracetronic.com/products/ecu-test/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ecu.test</a> and generates reports on automated test execution.",
   "gav": "de.tracetronic.jenkins.plugins:ecu-test-execution:3.14",
   "health": 94,
   "issueTrackers": [

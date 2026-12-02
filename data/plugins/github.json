@@ -72,7 +72,7 @@
       "name": "Oleg Nenashev"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://github.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a> to Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://github.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a> to Jenkins.",
   "gav": "com.coravy.hudson.plugins.github:github:1.47.0",
   "health": 97,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://jsoup.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jsoup</a> APIs (v1.24.1) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://jsoup.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">jsoup</a> APIs (v1.24.1) for other plugins.",
   "gav": "org.jenkins-ci.plugins:jsoup:1.24.1-112.va_e71e68b_60f9",
   "health": 100,
   "issueTrackers": [

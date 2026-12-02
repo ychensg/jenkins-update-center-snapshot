@@ -14,7 +14,7 @@
       "name": "Alexander Brandes"
     }
   ],
-  "excerpt": "The <a href=\"https://plugins.jenkins.io/purge-build-queue-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Purge Build Queue Plugin</a> provides an easy mechanism to purge the build queue.",
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/purge-build-queue-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Purge Build Queue Plugin</a> provides an easy mechanism to purge the build queue.",
   "gav": "org.jenkins-ci.plugins:purge-build-queue-plugin:125.v09ee2147746f",
   "health": 97,
   "issueTrackers": [

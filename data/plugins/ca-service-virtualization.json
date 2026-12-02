@@ -29,7 +29,7 @@
       "name": "Petr Vlasek"
     }
   ],
-  "excerpt": "This plugin provides out of the box integration of <a href=\"https://www.ca.com/us/products/ca-service-virtualization.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CA Service Virtualization</a> capabilities into continuous integration pipelines.",
+  "excerpt": "This plugin provides out of the box integration of <a href=\"https://www.ca.com/us/products/ca-service-virtualization.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CA Service Virtualization</a> capabilities into continuous integration pipelines.",
   "gav": "io.jenkins.plugins:ca-service-virtualization:1.0.7",
   "health": 85,
   "issueTrackers": [

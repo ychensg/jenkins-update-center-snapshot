@@ -82,7 +82,7 @@
       "name": "Andy"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://gitee.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gitee</a> to Jenkins by faking a Gitee CI Server. This plugin allows Gitee to trigger builds in Jenkins when code is committed or pull requests are opened/updated. It can also send build status back to Gitee.",
+  "excerpt": "This plugin integrates <a href=\"http://gitee.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gitee</a> to Jenkins by faking a Gitee CI Server. This plugin allows Gitee to trigger builds in Jenkins when code is committed or pull requests are opened/updated. It can also send build status back to Gitee.",
   "gav": "org.jenkins-ci.plugins:gitee:1304.v2702f1d71cde",
   "health": 100,
   "issueTrackers": [

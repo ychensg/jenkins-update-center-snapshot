@@ -69,7 +69,7 @@
       "name": "Nithesh"
     }
   ],
-  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XebiaLabs XL Release</a>.",
+  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">XebiaLabs XL Release</a>.",
   "gav": "com.xebialabs.ci:xlrelease-plugin:22.0.1",
   "health": 77,
   "issueTrackers": [

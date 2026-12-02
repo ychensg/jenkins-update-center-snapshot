@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "Allows embedding various statistics available from Jenkins in your via javascript-snippets ala ohloh.net. See <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/JSWidgets&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSWidgets&#43;Plugin</a>.",
+  "excerpt": "Allows embedding various statistics available from Jenkins in your via javascript-snippets ala ohloh.net. See <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/JSWidgets&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JSWidgets&#43;Plugin</a>.",
   "gav": "org.jenkins-ci.plugins:jswidgets:1.10",
   "health": 56,
   "issueTrackers": [

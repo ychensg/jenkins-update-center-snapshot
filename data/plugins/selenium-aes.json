@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin is for continuous regression test by <a href=\"http://www.enjoyxstudy.com/selenium/autoexec/index.en.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Selenium Auto Exec Server (AES)</a>.",
+  "excerpt": "This plugin is for continuous regression test by <a href=\"http://www.enjoyxstudy.com/selenium/autoexec/index.en.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Selenium Auto Exec Server (AES)</a>.",
   "gav": "org.jvnet.hudson.plugins:selenium-aes:0.5",
   "health": 56,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Jeffrey Damick"
     }
   ],
-  "excerpt": "Packer Plugin executes <a href=\"http://packer.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Packer</a> as a Publish step.",
+  "excerpt": "Packer Plugin executes <a href=\"http://packer.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Packer</a> as a Publish step.",
   "gav": "biz.neustar.jenkins.plugins:packer:1.5",
   "health": 79,
   "issueTrackers": [

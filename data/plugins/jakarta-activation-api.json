@@ -12,7 +12,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/jaf\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta Activation</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/jaf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jakarta Activation</a> API for other plugins.",
   "gav": "io.jenkins.plugins:jakarta-activation-api:2.1.4-1",
   "health": 95,
   "issueTrackers": [

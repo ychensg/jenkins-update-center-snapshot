@@ -20,7 +20,7 @@
       "name": "Dietmar Menges"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://www.hello2morrow.com/products/sonargraph\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Sonargraph</a> functionality into Jenkins, for Sonargraph versions 9 and 10",
+  "excerpt": "This plugin integrates <a href=\"https://www.hello2morrow.com/products/sonargraph\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Sonargraph</a> functionality into Jenkins, for Sonargraph versions 9 and 10",
   "gav": "org.jenkins-ci.plugins:sonargraph-integration:5.0.3-rc316.005b_0ed72e5b_",
   "health": 97,
   "issueTrackers": [

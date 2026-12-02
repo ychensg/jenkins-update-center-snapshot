@@ -22,7 +22,7 @@
       "name": "msolnit"
     }
   ],
-  "excerpt": "Integrates <a href=\"http://www.soasta.com/products/cloudtest/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SOASTA CloudTest</a> and <a href=\"http://www.soasta.com/products/touchtest/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SOASTA TouchTest</a> features into Jenkins.",
+  "excerpt": "Integrates <a href=\"http://www.soasta.com/products/cloudtest/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SOASTA CloudTest</a> and <a href=\"http://www.soasta.com/products/touchtest/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">SOASTA TouchTest</a> features into Jenkins.",
   "gav": "com.soasta.jenkins:cloudtest:2.25",
   "health": 37,
   "issueTrackers": [

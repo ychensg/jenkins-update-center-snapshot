@@ -8,7 +8,7 @@
       "name": "stolp"
     }
   ],
-  "excerpt": "This plugin publishes collected test results to <a href=\"http://www.klaros-testmanagement.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Klaros-Testmanagement</a>.",
+  "excerpt": "This plugin publishes collected test results to <a href=\"http://www.klaros-testmanagement.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Klaros-Testmanagement</a>.",
   "gav": "hudson.plugins.klaros:klaros-testmanagement:2.1.0",
   "health": 76,
   "issueTrackers": [

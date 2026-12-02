@@ -47,7 +47,7 @@
       "name": "Luis"
     }
   ],
-  "excerpt": "Invoke <a href=\"http://www.ansible.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ansible</a> Ad-Hoc commands and playbooks.",
+  "excerpt": "Invoke <a href=\"http://www.ansible.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ansible</a> Ad-Hoc commands and playbooks.",
   "gav": "org.jenkins-ci.plugins:ansible:635.v34b_48e979c86",
   "health": 97,
   "issueTrackers": [

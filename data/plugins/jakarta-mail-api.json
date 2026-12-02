@@ -18,7 +18,7 @@
       "name": "Mark Waite"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/mail\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta Mail</a> API for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/mail\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jakarta Mail</a> API for other plugins.",
   "gav": "io.jenkins.plugins:jakarta-mail-api:2.1.5-1",
   "health": 93,
   "issueTrackers": [

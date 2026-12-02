@@ -12,7 +12,7 @@
       "name": "Alexander Brandes"
     }
   ],
-  "excerpt": "Stores shared logic for Environment Injection management in Jenkins. It is being used in plugins like <a href=\"https://plugins.jenkins.io/envinject\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EnvInject Plugin</a>.",
+  "excerpt": "Stores shared logic for Environment Injection management in Jenkins. It is being used in plugins like <a href=\"https://plugins.jenkins.io/envinject\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EnvInject Plugin</a>.",
   "gav": "org.jenkins-ci.plugins:envinject-api:1.241.vdd714803b_403",
   "health": 96,
   "issueTrackers": [

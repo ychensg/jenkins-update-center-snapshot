@@ -83,7 +83,7 @@
       "name": "Jochen"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"https://testingbot.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestingBot</a> into Jenkins: it can set up and tear down a TestingBot Tunnel around a build, inject TestingBot credentials as environment variables, and embed TestingBot session reports (screenshots and video) into your JUnit test results. It supports both freestyle jobs and Pipeline (the <code>testingbot</code>, <code>testingbotTunnel</code> and <code>testingbotPublisher</code> steps).",
+  "excerpt": "This plugin integrates <a href=\"https://testingbot.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestingBot</a> into Jenkins: it can set up and tear down a TestingBot Tunnel around a build, inject TestingBot credentials as environment variables, and embed TestingBot session reports (screenshots and video) into your JUnit test results. It supports both freestyle jobs and Pipeline (the <code>testingbot</code>, <code>testingbotTunnel</code> and <code>testingbotPublisher</code> steps).",
   "gav": "testingbot:testingbot:2.170.v2441608eb_03e",
   "health": 96,
   "issueTrackers": [

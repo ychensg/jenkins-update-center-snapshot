@@ -29,7 +29,7 @@
       "name": "Justin Harringa"
     }
   ],
-  "excerpt": "Send build and system metrics to an <a href=\"https://github.com/salesforce/Argus\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Argus</a> server.",
+  "excerpt": "Send build and system metrics to an <a href=\"https://github.com/salesforce/Argus\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Argus</a> server.",
   "gav": "org.jenkins-ci.plugins:argus-notifier:1.1",
   "health": 74,
   "issueTrackers": [

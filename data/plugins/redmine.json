@@ -15,7 +15,7 @@
       "name": "Łukasz Jąder"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.redmine.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Redmine</a> project management into Jenkins.",
+  "excerpt": "This plugin integrates <a href=\"http://www.redmine.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Redmine</a> project management into Jenkins.",
   "gav": "org.jenkins-ci.plugins:redmine:0.21",
   "health": 71,
   "issueTrackers": [

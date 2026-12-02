@@ -8,7 +8,7 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://bitbucket.org/connect2id/nimbus-jose-jwt/src/master/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Nimbus JOSE JWT </a> APIs (v10.11) for other plugins.",
+  "excerpt": "This plugin provides the <a href=\"https://bitbucket.org/connect2id/nimbus-jose-jwt/src/master/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Nimbus JOSE JWT </a> APIs (v10.11) for other plugins.",
   "gav": "io.jenkins.plugins:nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d",
   "health": 100,
   "issueTrackers": [

@@ -14,7 +14,7 @@
       "name": "Cees Bos"
     }
   ],
-  "excerpt": "This plugin enables you to push a stacktrace to the Eclipse <a href=\"http://cbos.github.io/OpenFromExternalEvent/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OpenFromExternalEvent plugin</a>.",
+  "excerpt": "This plugin enables you to push a stacktrace to the Eclipse <a href=\"http://cbos.github.io/OpenFromExternalEvent/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OpenFromExternalEvent plugin</a>.",
   "gav": "org.jenkins-ci.plugins:send-stacktrace-to-eclipse-plugin:1.8",
   "health": 71,
   "labels": [

@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin integrates the <a href=\"http://darcs.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Darcs</a> SCM into hudson.",
+  "excerpt": "This plugin integrates the <a href=\"http://darcs.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Darcs</a> SCM into hudson.",
   "gav": "org.jenkins-ci.plugins:darcs:0.3.11",
   "health": 56,
   "issueTrackers": [

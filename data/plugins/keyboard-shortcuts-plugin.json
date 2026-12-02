@@ -8,7 +8,7 @@
       "name": "Rick"
     }
   ],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Keyboard&#43;Shortcuts&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> Keyboard Shortcuts Plugin </a> provides keyboard shortcuts to quickly navigate and manage <a href=\"http://jenkins-ci.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins</a>.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Keyboard&#43;Shortcuts&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> Keyboard Shortcuts Plugin </a> provides keyboard shortcuts to quickly navigate and manage <a href=\"http://jenkins-ci.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins</a>.",
   "gav": "org.jenkins-ci.plugins:keyboard-shortcuts-plugin:1.4",
   "health": 71,
   "issueTrackers": [

@@ -12,7 +12,7 @@
       "name": "Kris Stern"
     }
   ],
-  "excerpt": "Resources AI Chatbot plugin for Jenkins. See <a href=\"https://github.com/jenkinsci/resources-ai-chatbot-plugin#readme\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> documentation </a>.",
+  "excerpt": "Resources AI Chatbot plugin for Jenkins. See <a href=\"https://github.com/jenkinsci/resources-ai-chatbot-plugin#readme\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> documentation </a>.",
   "gav": "io.jenkins.plugins:resources-ai-chatbot:1055.vb_b_f3112875da_",
   "health": 100,
   "issueTrackers": [

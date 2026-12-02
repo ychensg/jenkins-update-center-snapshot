@@ -23,7 +23,7 @@
       "developerId": "NoraTheNarwhal"
     }
   ],
-  "excerpt": "NowSecure provides purpose-built, fully automated mobile application security testing (static and dynamic) for your development pipeline. By testing your mobile application binary post-build from Jenkins, NowSecure ensures comprehensive coverage of newly developed code, third party components, and system dependencies. NowSecure quickly identifies and details real issues, provides remediation recommendations, and integrates with ticketing systems such as Azure DevOps and Jira. This integration requires a NowSecure platform license. See <a href=\"https://www.nowsecure.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://www.nowsecure.com</a> for more information.",
+  "excerpt": "NowSecure provides purpose-built, fully automated mobile application security testing (static and dynamic) for your development pipeline. By testing your mobile application binary post-build from Jenkins, NowSecure ensures comprehensive coverage of newly developed code, third party components, and system dependencies. NowSecure quickly identifies and details real issues, provides remediation recommendations, and integrates with ticketing systems such as Azure DevOps and Jira. This integration requires a NowSecure platform license. See <a href=\"https://www.nowsecure.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://www.nowsecure.com</a> for more information.",
   "gav": "io.jenkins.plugins:nowsecure-ci-assessments:0.1.1.60.v9f6422669ddb_",
   "health": 100,
   "issueTrackers": [

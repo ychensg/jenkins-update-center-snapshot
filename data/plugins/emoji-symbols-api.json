@@ -8,7 +8,7 @@
       "name": "Daniel Krämer"
     }
   ],
-  "excerpt": "This plugin provides <a href=\"https://unicode.org/emoji/charts/full-emoji-list.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Unicode Emojis</a> v17.0 as symbols to be used by other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://unicode.org/emoji/charts/full-emoji-list.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Unicode Emojis</a> v17.0 as symbols to be used by other plugins.",
   "gav": "io.jenkins.plugins:emoji-symbols-api:17.0-57.v8d44b_9a_b_d5ea_",
   "health": 94,
   "issueTrackers": [

@@ -34,7 +34,7 @@
       "name": "Jonas Bamberger"
     }
   ],
-  "excerpt": "This plugin allows you to use Project-Env within Jenkins pipelines. See <a href=\"https://project-env.github.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Project-Env</a> for more details.",
+  "excerpt": "This plugin allows you to use Project-Env within Jenkins pipelines. See <a href=\"https://project-env.github.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Project-Env</a> for more details.",
   "gav": "io.jenkins.plugins:pipeline-project-env:147.v1b_7c8a_f5eea_2",
   "health": 97,
   "issueTrackers": [

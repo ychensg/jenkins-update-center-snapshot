@@ -18,7 +18,7 @@
       "name": "Mélanie"
     }
   ],
-  "excerpt": "Publish your mobile applications (Android, iOS, ...) to the <a href=\"http://www.appaloosa-store.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">appaloosa-store</a> platform.",
+  "excerpt": "Publish your mobile applications (Android, iOS, ...) to the <a href=\"http://www.appaloosa-store.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">appaloosa-store</a> platform.",
   "gav": "org.jenkins-ci.plugins:appaloosa-plugin:1.4.12",
   "health": 72,
   "issueTrackers": [

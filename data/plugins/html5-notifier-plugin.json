@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/HTML5&#43;Notifier&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HTML5 Notifier Plugin</a> provides <a href=\"http://dev.w3.org/2006/webapi/WebNotifications/publish/Notifications.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">W3C Web Notifications</a> support for builds.",
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/HTML5&#43;Notifier&#43;Plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">HTML5 Notifier Plugin</a> provides <a href=\"http://dev.w3.org/2006/webapi/WebNotifications/publish/Notifications.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">W3C Web Notifications</a> support for builds.",
   "gav": "org.jenkins-ci.plugins:html5-notifier-plugin:1.5",
   "health": 45,
   "issueTrackers": [

@@ -8,7 +8,7 @@
       "name": "Bruno P. Kinoshita"
     }
   ],
-  "excerpt": "This plug-in reads a job workspace and collects images to produce an image gallery using <a href=\"http://www.jacklmoore.com/colorbox\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> colorbox</a> lightbox Javascript library.",
+  "excerpt": "This plug-in reads a job workspace and collects images to produce an image gallery using <a href=\"http://www.jacklmoore.com/colorbox\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> colorbox</a> lightbox Javascript library.",
   "gav": "com.tupilabs.image_gallery:image-gallery:2.0.2",
   "health": 76,
   "issueTrackers": [

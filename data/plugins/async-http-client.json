@@ -20,7 +20,7 @@
       "name": "rsandell"
     }
   ],
-  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/AsyncHttpClient/async-http-client\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">async-http-client</a> library so that other plugins can co-operate when using this library.",
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/AsyncHttpClient/async-http-client\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">async-http-client</a> library so that other plugins can co-operate when using this library.",
   "gav": "org.jenkins-ci.plugins:async-http-client:1.9.40.0",
   "health": 43,
   "issueTrackers": [

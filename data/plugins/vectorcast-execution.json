@@ -92,7 +92,7 @@
       "name": "Nicholas Elliot"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.vectorcast.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VectorCAST</a> with Jenkins to allow Jenkins to build a VectorCAST Project.",
+  "excerpt": "This plugin integrates <a href=\"http://www.vectorcast.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">VectorCAST</a> with Jenkins to allow Jenkins to build a VectorCAST Project.",
   "gav": "org.jenkins-ci.plugins:vectorcast-execution:0.79",
   "health": 94,
   "issueTrackers": [

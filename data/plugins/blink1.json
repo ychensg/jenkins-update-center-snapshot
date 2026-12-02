@@ -3,7 +3,7 @@
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin notifies build results with <a href=\"http://thingm.com/products/blink-1.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">blink(1)</a>",
+  "excerpt": "This plugin notifies build results with <a href=\"http://thingm.com/products/blink-1.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">blink(1)</a>",
   "gav": "org.jenkins-ci.plugins:blink1:1.1",
   "health": 61,
   "issueTrackers": [

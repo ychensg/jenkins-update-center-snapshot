@@ -8,7 +8,7 @@
       "name": "Miel Donkers"
     }
   ],
-  "excerpt": "This plugin makes it possible to integrate data from <a href=\"http://www.appdynamics.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AppDynamics</a> into your Jenkins build.<br /> A performance test should be run during build time (e.g. by using <a href=\"http://jakarta.apache.org/jmeter/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JMeter</a>), and having AppDynamics connected to your application. After the build, the performance statistics will be fetched from the REST uri and shown in the Jenkins interface.",
+  "excerpt": "This plugin makes it possible to integrate data from <a href=\"http://www.appdynamics.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AppDynamics</a> into your Jenkins build.<br /> A performance test should be run during build time (e.g. by using <a href=\"http://jakarta.apache.org/jmeter/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JMeter</a>), and having AppDynamics connected to your application. After the build, the performance statistics will be fetched from the REST uri and shown in the Jenkins interface.",
   "gav": "org.jenkins-ci.plugins:appdynamics-dashboard:1.0.15",
   "health": 72,
   "issueTrackers": [

@@ -28,7 +28,7 @@
       "name": "Marco Steffan"
     }
   ],
-  "excerpt": "This plug-in collects the <a href=\"http://cppcheck.wiki.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cppcheck</a> analysis results of the project and visualizes the found errors.",
+  "excerpt": "This plug-in collects the <a href=\"http://cppcheck.wiki.sourceforge.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Cppcheck</a> analysis results of the project and visualizes the found errors.",
   "gav": "org.jenkins-ci.plugins:cppcheck:1.26",
   "health": 34,
   "issueTrackers": [

@@ -25,7 +25,7 @@
       "name": "Ronny Perinke"
     }
   ],
-  "excerpt": "This plug-in publishes Software Bill-of-Materials (SBOM) to Dependency-Track for continuous analysis. <a href=\"https://dependencytrack.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dependency-Track</a> is an intelligent Software Supply Chain Component Analysis platform that allows organizations to identify and reduce risk from the use of third-party and open source components.",
+  "excerpt": "This plug-in publishes Software Bill-of-Materials (SBOM) to Dependency-Track for continuous analysis. <a href=\"https://dependencytrack.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dependency-Track</a> is an intelligent Software Supply Chain Component Analysis platform that allows organizations to identify and reduce risk from the use of third-party and open source components.",
   "gav": "org.jenkins-ci.plugins:dependency-track:7.2.0",
   "health": 98,
   "issueTrackers": [

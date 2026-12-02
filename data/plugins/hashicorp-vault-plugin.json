@@ -73,7 +73,7 @@
       "name": "Dinesh B"
     }
   ],
-  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in HashiCorp&#39;s <a href=\"http://vaultproject.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Vault</a>",
+  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in HashiCorp&#39;s <a href=\"http://vaultproject.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Vault</a>",
   "gav": "com.datapipe.jenkins.plugins:hashicorp-vault-plugin:384.vda_86ec66c537",
   "health": 94,
   "issueTrackers": [

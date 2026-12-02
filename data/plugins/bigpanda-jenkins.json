@@ -57,7 +57,7 @@
       "name": "Luke"
     }
   ],
-  "excerpt": "Notifies <a href=\"http://bigpanda.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BigPanda</a> of Jenkins builds",
+  "excerpt": "Notifies <a href=\"http://bigpanda.io\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">BigPanda</a> of Jenkins builds",
   "gav": "org.jenkins-ci.plugins:bigpanda-jenkins:1.58.va_f372a_c29b_d5",
   "health": 67,
   "labels": [

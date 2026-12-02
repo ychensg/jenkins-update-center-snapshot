@@ -2,7 +2,7 @@
   "buildDate": "Jun 25, 2018",
   "dependencies": [],
   "developers": [],
-  "excerpt": "This plugin provides <a href=\"https://github.com/jenkinsci/jna-posix\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jna-posix</a> API for other plugins.",
+  "excerpt": "This plugin provides <a href=\"https://github.com/jenkinsci/jna-posix\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">jna-posix</a> API for other plugins.",
   "gav": "io.jenkins.plugins:jna-posix-api:1.0.3-jenkins-1",
   "health": 25,
   "issueTrackers": [

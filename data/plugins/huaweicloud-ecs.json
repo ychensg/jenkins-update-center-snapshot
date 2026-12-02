@@ -38,7 +38,7 @@
       "name": "chen"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://huaweicloud.com/intl/zh-cn/product/ecs.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Huawei ECS</a> or anything implementing the ECS API&#39;s such as an Ubuntu.",
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://huaweicloud.com/intl/zh-cn/product/ecs.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Huawei ECS</a> or anything implementing the ECS API&#39;s such as an Ubuntu.",
   "gav": "io.jenkins.plugins:huaweicloud-ecs:1.1.1-19.vf1c6e1263c69",
   "health": 84,
   "issueTrackers": [

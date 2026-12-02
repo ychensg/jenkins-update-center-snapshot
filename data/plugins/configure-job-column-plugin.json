@@ -14,7 +14,7 @@
       "name": "Alexander Brandes"
     }
   ],
-  "excerpt": "The <a href=\"https://plugins.jenkins.io/configure-job-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Configure Job Column Plugin</a> provides a fast-path configure job link available for views.",
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/configure-job-column-plugin/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Configure Job Column Plugin</a> provides a fast-path configure job link available for views.",
   "gav": "org.jenkins-ci.plugins:configure-job-column-plugin:84.v792c9269f95a",
   "health": 87,
   "issueTrackers": [

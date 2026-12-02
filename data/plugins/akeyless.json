@@ -64,7 +64,7 @@
       "name": "Alexey"
     }
   ],
-  "excerpt": "Fetch secrets and certificates from <a href=\"https://www.akeyless.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Akeyless</a>. Supports classic job binding (<code>withAkeyless</code> / Build Wrapper) and optional Credentials Provider sync for native <code>credentials(&#39;id&#39;)</code> usage.",
+  "excerpt": "Fetch secrets and certificates from <a href=\"https://www.akeyless.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Akeyless</a>. Supports classic job binding (<code>withAkeyless</code> / Build Wrapper) and optional Credentials Provider sync for native <code>credentials(&#39;id&#39;)</code> usage.",
   "gav": "io.jenkins.plugins:akeyless:78.v75f529a_30b_de",
   "health": 100,
   "issueTrackers": [

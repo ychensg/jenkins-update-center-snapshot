@@ -64,7 +64,7 @@
       "name": "Richard Kosegi"
     }
   ],
-  "excerpt": "This plugin provides integration with <a href=\"https://www.hetzner.com/cloud\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Hetzner Cloud</a>",
+  "excerpt": "This plugin provides integration with <a href=\"https://www.hetzner.com/cloud\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Hetzner Cloud</a>",
   "gav": "io.jenkins.plugins:hetzner-cloud:115.v8f91a_ec621b_f",
   "health": 96,
   "issueTrackers": [

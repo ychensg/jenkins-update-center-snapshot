@@ -47,7 +47,7 @@
       "name": "Nicholas Elliot"
     }
   ],
-  "excerpt": "This plugin integrates <a href=\"http://www.vectorcast.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VectorCAST</a> with Jenkins to display coverage",
+  "excerpt": "This plugin integrates <a href=\"http://www.vectorcast.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">VectorCAST</a> with Jenkins to display coverage",
   "gav": "org.jenkins-ci.plugins:vectorcast-coverage:0.22",
   "health": 71,
   "issueTrackers": [

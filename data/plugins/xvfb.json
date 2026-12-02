@@ -14,7 +14,7 @@
       "name": "zregvart"
     }
   ],
-  "excerpt": "This plugin starts before build, and stops after the build the <a href=\"http://www.x.org/archive/current/doc/man/man1/Xvfb.1.xhtml\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Xvfb</a> virtual framebuffer X11 server.",
+  "excerpt": "This plugin starts before build, and stops after the build the <a href=\"http://www.x.org/archive/current/doc/man/man1/Xvfb.1.xhtml\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Xvfb</a> virtual framebuffer X11 server.",
   "gav": "org.jenkins-ci.plugins:xvfb:1.2",
   "health": 71,
   "issueTrackers": [
