@@ -60,6 +60,28 @@ def load_payload(text):
     return payload
 
 
+# Upstream rewrites excerpt links between builds and the token order inside
+# rel="..." is not stable (HashSet iteration). Sort it so a pure reorder does
+# not look like a content change.
+REL_RE = re.compile(r'rel="([^"]*)"')
+
+
+def canonicalize_rel(html):
+    def repl(match):
+        tokens = sorted(set(match.group(1).split()))
+        return 'rel="%s"' % " ".join(tokens)
+    return REL_RE.sub(repl, html)
+
+
+def normalize_payload(payload):
+    for plugin in payload["plugins"].values():
+        if not isinstance(plugin, dict):
+            continue
+        excerpt = plugin.get("excerpt")
+        if isinstance(excerpt, str) and "rel=" in excerpt:
+            plugin["excerpt"] = canonicalize_rel(excerpt)
+
+
 def canonical_bytes(obj):
     """Deterministic serialization used for the integrity hash."""
     return json.dumps(
@@ -69,6 +91,16 @@ def canonical_bytes(obj):
 
 def sha256_hex(data):
     return hashlib.sha256(data).hexdigest()
+
+
+# The four keys that carry actual content. signature / generationTimestamp are
+# regenerated on every upstream rebuild and must not count as a change.
+CONTENT_KEYS = ("core", "deprecations", "plugins", "warnings")
+
+
+def content_hash(payload):
+    subset = dict((key, payload[key]) for key in CONTENT_KEYS)
+    return sha256_hex(canonical_bytes(subset))
 
 
 def write_text(path, text):
@@ -151,7 +183,7 @@ def build_meta(payload, url, fetch_info):
         "plugin_count": len(payload["plugins"]),
         "deprecation_count": len(payload["deprecations"]),
         "warning_count": len(payload["warnings"]),
-        "content_sha256": sha256_hex(canonical_bytes(payload)),
+        "content_sha256": content_hash(payload),
     }
 
 
@@ -243,7 +275,8 @@ def main(argv=None):
             return 0
 
     payload = load_payload(text)
-    new_hash = sha256_hex(canonical_bytes(payload))
+    normalize_payload(payload)
+    new_hash = content_hash(payload)
 
     # No-op unless the source content actually changed (or data/ is broken).
     if previous.get("content_sha256") == new_hash and snapshot_intact(repo):

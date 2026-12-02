@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 15, 2026",
+  "buildDate": "Dec 02, 2026",
   "compatibleSinceVersion": "1.45",
   "defaultBranch": "master",
   "dependencies": [
@@ -41,7 +41,7 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1514.vb_01eb_014e7d4"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "ssh-slaves",
@@ -96,7 +96,7 @@
     }
   ],
   "excerpt": "Use EC2 SpotFleet to launch builders",
-  "gav": "com.amazon.jenkins.fleet:ec2-fleet:4.5.2.571.v0932f9cd1039",
+  "gav": "com.amazon.jenkins.fleet:ec2-fleet:4.5.3.575.v57419974751b_",
   "health": 100,
   "issueTrackers": [
     {
@@ -108,16 +108,16 @@
   "labels": [],
   "name": "ec2-fleet",
   "popularity": 2171,
-  "previousTimestamp": "2026-10-27T06:21:22.00Z",
-  "previousVersion": "4.5.1.566.va_072ee9fa_c97",
-  "releaseTimestamp": "2026-11-15T18:42:25.00Z",
+  "previousTimestamp": "2026-11-15T18:42:25.00Z",
+  "previousVersion": "4.5.2.571.v0932f9cd1039",
+  "releaseTimestamp": "2026-12-02T03:16:23.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/ec2-fleet-plugin",
-  "sha1": "7lnXuylHcLvEAU9EKO8oT/+Ue40=",
-  "sha256": "cSPH6bRTPQ/9fFlEfw8v34EeipKtIiNKu1E8Mti9qvc=",
-  "size": 162963,
+  "sha1": "XRNK7TXdh8bl94tWgb7hw3CPbgI=",
+  "sha256": "C6ohCtJ92PQpPLQkTpoiOnmSt0Bh9pjxmjO9R+rvCkY=",
+  "size": 163195,
   "title": "EC2 Fleet",
-  "url": "https://updates.jenkins.io/download/plugins/ec2-fleet/4.5.2.571.v0932f9cd1039/ec2-fleet.hpi",
-  "version": "4.5.2.571.v0932f9cd1039",
+  "url": "https://updates.jenkins.io/download/plugins/ec2-fleet/4.5.3.575.v57419974751b_/ec2-fleet.hpi",
+  "version": "4.5.3.575.v57419974751b_",
   "wiki": "https://plugins.jenkins.io/ec2-fleet"
 }

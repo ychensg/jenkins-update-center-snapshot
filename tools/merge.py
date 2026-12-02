@@ -37,6 +37,14 @@ def sha256_hex(data):
     return hashlib.sha256(data).hexdigest()
 
 
+CONTENT_KEYS = ("core", "deprecations", "plugins", "warnings")
+
+
+def content_hash(payload):
+    subset = dict((key, payload[key]) for key in CONTENT_KEYS)
+    return sha256_hex(canonical_bytes(subset))
+
+
 def load_snapshot(repo):
     data_dir = os.path.join(repo, "data")
     meta = read_json(os.path.join(data_dir, "meta.json"))
@@ -87,7 +95,7 @@ def main(argv=None):
 
     if not args.no_verify:
         expected = meta.get("content_sha256")
-        actual = sha256_hex(canonical_bytes(payload))
+        actual = content_hash(payload)
         if expected and expected != actual:
             sys.stderr.write(
                 "integrity mismatch\n  meta:   %s\n  actual: %s\n"
