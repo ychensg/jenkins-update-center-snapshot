@@ -2,6 +2,3 @@ build/
 temp/
 __pycache__/
 *.tmp
-
-# Workflow files are uploaded manually; keep them out of the repository.
-.github/workflows/
