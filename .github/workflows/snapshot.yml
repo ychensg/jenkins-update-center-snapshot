@@ -1,0 +1,47 @@
+name: snapshot update-center
+
+on:
+  schedule:
+    # 01:00 UTC = 09:00 CST, every day
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot-update-center
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: fetch and split
+        run: python tools/fetch_split.py --repo . --url https://updates.jenkins.io/update-center.json
+
+      - name: commit
+        run: |
+          set -e
+          git config user.name "jenkins-uc-snapshot"
+          git config user.email "jenkins-uc-snapshot@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "no change since last snapshot"
+            exit 0
+          fi
+          core=$(python -c "import json;print(json.load(open('data/meta.json'))['core_version'])")
+          plugins=$(python -c "import json;print(json.load(open('data/meta.json'))['plugin_count'])")
+          git commit -m "chore(snapshot): update-center ${core}, ${plugins} plugins, $(date -u +%Y-%m-%d)"
+          git push
