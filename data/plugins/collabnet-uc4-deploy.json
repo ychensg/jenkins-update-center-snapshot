@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jun 18, 2013",
+  "dependencies": [
+    {
+      "name": "collabnet",
+      "optional": false,
+      "version": "1.1.6"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.363"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Plugin to do continuous deployment with UC4 triggered by Collabnet Teamforge commits",
+  "gav": "org.jenkins-ci.plugins:collabnet-uc4-deploy:1.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17660/collabnet-uc4-deploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17660"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "collabnet-uc4-deploy",
+  "popularity": 9,
+  "releaseTimestamp": "2013-06-18T09:12:48.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/collabnet-uc4-deploy-plugin",
+  "sha1": "WAkO9Kw2WKonQjCxBKdm01dtL9Y=",
+  "sha256": "fL6RrHMHTcbUKjsx1KZ/WJnGhIamElpr53gmEXnEIXk=",
+  "size": 5560689,
+  "title": "Collabnet UC4 Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/collabnet-uc4-deploy/1.0/collabnet-uc4-deploy.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/collabnet-uc4-deploy"
+}

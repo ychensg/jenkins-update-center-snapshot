@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 14, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qtronic",
+      "name": "Adrian Tirea"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with TestWeaver.",
+  "gav": "org.jenkins-ci.plugins:testweaver:1.0.8",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23939/testweaver",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23939"
+    }
+  ],
+  "labels": [],
+  "name": "testweaver",
+  "popularity": 7,
+  "previousTimestamp": "2020-04-29T09:18:07.00Z",
+  "previousVersion": "1.0.6",
+  "releaseTimestamp": "2021-05-14T08:17:11.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/testweaver-plugin",
+  "sha1": "Ks27ZEhcGbrFH4O4NyOZJPFFnNQ=",
+  "sha256": "TWQVFC/xaXpIxtVpKKkeAk4YTxtdZXmyixbA+AcwwEI=",
+  "size": 14233,
+  "title": "TestWeaver",
+  "url": "https://updates.jenkins.io/download/plugins/testweaver/1.0.8/testweaver.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/testweaver"
+}

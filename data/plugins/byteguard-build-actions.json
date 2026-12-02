@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 08, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "khushboo",
+      "name": "Khushboo Baheti"
+    },
+    {
+      "developerId": "victor9000",
+      "name": "Victor Medina"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:byteguard-build-actions:1.0",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24320/byteguard-build-actions",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24320"
+    }
+  ],
+  "labels": [],
+  "name": "byteguard-build-actions",
+  "popularity": 0,
+  "releaseTimestamp": "2018-09-08T22:49:29.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/byteguard-build-actions-plugin",
+  "sha1": "VzB8dKy5KfBH6mR4MGz/cKUpDIg=",
+  "sha256": "Y1BMqI+0/MJn6ARSBXxSDtADY0hEdiCxbLxX7qy7bl8=",
+  "size": 10086,
+  "title": "ByteGuard Build Actions",
+  "url": "https://updates.jenkins.io/download/plugins/byteguard-build-actions/1.0/byteguard-build-actions.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/byteguard-build-actions"
+}

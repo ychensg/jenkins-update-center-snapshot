@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 01, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "orrc",
+      "name": "Christopher Orr"
+    },
+    {
+      "developerId": "vtunka",
+      "name": "Vaclav Tunka"
+    }
+  ],
+  "excerpt": "Plugin for Jenkins-Koji integration.",
+  "gav": "org.jenkins-ci.plugins:koji:0.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18821/koji",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18821"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "koji",
+  "popularity": 7,
+  "previousTimestamp": "2014-05-13T23:48:09.00Z",
+  "previousVersion": "0.1.2",
+  "releaseTimestamp": "2015-06-01T13:12:19.00Z",
+  "requiredCore": "1.554.1",
+  "scm": "https://github.com/jenkinsci/koji-plugin",
+  "sha1": "TedI80t2j/wckL6Hu3c7E8/CtkQ=",
+  "sha256": "43oMnbj49BhYRPy8XVK46CwtwInGvzsjyK1nwKXF9DY=",
+  "size": 1014899,
+  "title": "Koji",
+  "url": "https://updates.jenkins.io/download/plugins/koji/0.3/koji.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/koji"
+}

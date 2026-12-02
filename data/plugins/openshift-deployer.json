@@ -1,0 +1,47 @@
+{
+  "buildDate": "Feb 26, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "siamaksade",
+      "name": "Siamak Sadeghianfar"
+    }
+  ],
+  "excerpt": "This plugin enable Jenkins jobs to create containers(gears) on OpenShift and deploy applications to it",
+  "gav": "org.jenkins-ci.plugins:openshift-deployer:1.2.0",
+  "health": 11,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19921/openshift-deployer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19921"
+    }
+  ],
+  "labels": [
+    "external",
+    "openshift",
+    "post-build",
+    "upload"
+  ],
+  "name": "openshift-deployer",
+  "popularity": 109,
+  "previousTimestamp": "2015-01-09T08:28:11.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2015-02-26T18:35:30.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/openshift-deployer-plugin",
+  "sha1": "PCk4gOF0jVbN32fhiftNM4dZjB8=",
+  "sha256": "+Aw4W//LeYBECfwjyxK15Rhk4JKK12IsoDSbthbfSrg=",
+  "size": 4250308,
+  "title": "OpenShift Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/openshift-deployer/1.2.0/openshift-deployer.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/openshift-deployer"
+}

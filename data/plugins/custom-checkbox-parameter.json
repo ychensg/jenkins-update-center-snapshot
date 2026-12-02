@@ -1,0 +1,62 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.1-443.vc91f592333c4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bluersw",
+      "name": "Sun WeiSheng"
+    }
+  ],
+  "excerpt": "Custom Checkbox Parameter Plug-In",
+  "gav": "io.jenkins.plugins:custom-checkbox-parameter:1.76.v08d845691023",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27524/custom-checkbox-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27524"
+    }
+  ],
+  "labels": [],
+  "name": "custom-checkbox-parameter",
+  "popularity": 841,
+  "previousTimestamp": "2026-08-22T23:40:12.00Z",
+  "previousVersion": "1.74.v4c410b_486db_4",
+  "releaseTimestamp": "2026-08-24T12:06:28.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/custom-checkbox-parameter-plugin",
+  "sha1": "ho8Ry6ZsNKg/ykyC1TTELr+VuQg=",
+  "sha256": "0Rhbk0h4WkJLw7b0Wq6kUD/gmdMa9g2Ary5WQ6EK3gw=",
+  "size": 41857,
+  "title": "Custom Checkbox Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/custom-checkbox-parameter/1.76.v08d845691023/custom-checkbox-parameter.hpi",
+  "version": "1.76.v08d845691023",
+  "wiki": "https://plugins.jenkins.io/custom-checkbox-parameter"
+}

@@ -1,0 +1,140 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-jwt",
+      "optional": false,
+      "version": "1.27.26"
+    },
+    {
+      "name": "blueocean-rest",
+      "optional": false,
+      "version": "1.27.26"
+    },
+    {
+      "name": "blueocean-web",
+      "optional": false,
+      "version": "1.27.26"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.0-166.v72a_6d74b_870f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4106.v7a_8a_8176d450"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1012.v79a_86a_1ea_c1f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.209.v582ed814ff2f"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "favorite",
+      "optional": false,
+      "version": "2.225.v68765b_b_a_1fa_3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "This plugin is a part of Blue Ocean UI",
+  "gav": "io.jenkins.blueocean:blueocean-rest-impl:1.27.26",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "external",
+    "ui"
+  ],
+  "name": "blueocean-rest-impl",
+  "popularity": 54461,
+  "previousTimestamp": "2025-11-26T05:37:25.00Z",
+  "previousVersion": "1.27.25",
+  "releaseTimestamp": "2026-08-08T08:17:59.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/blueocean-plugin",
+  "sha1": "cqDg+EP1qCDQZuQs8y6izbxLnos=",
+  "sha256": "nS5p6lpeYHQN/s/tMFVMpZY4lIkJEpTAyIPh3G2IfPM=",
+  "size": 198273,
+  "title": "REST Implementation for Blue Ocean",
+  "url": "https://updates.jenkins.io/download/plugins/blueocean-rest-impl/1.27.26/blueocean-rest-impl.hpi",
+  "version": "1.27.26",
+  "wiki": "https://plugins.jenkins.io/blueocean-rest-impl"
+}

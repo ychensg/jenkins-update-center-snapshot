@@ -1,0 +1,47 @@
+{
+  "buildDate": "Dec 07, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "asgeirn",
+      "name": "asgeirn"
+    },
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "Because green is better than blue! For color blind support configure user property.",
+  "gav": "org.jenkins-ci.plugins:greenballs:1.15.1",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15603/greenballs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15603"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/greenballs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/greenballs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "greenballs",
+  "popularity": 8426,
+  "previousTimestamp": "2015-11-02T14:36:01.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2020-12-07T10:17:27.00Z",
+  "requiredCore": "2.190.3",
+  "scm": "https://github.com/jenkinsci/greenballs-plugin",
+  "sha1": "cDKCnNhP+xMXrLUkBzyalWdQJmY=",
+  "sha256": "+Nz4kVYOeOB3XTvvP//vJnbD8Weh4f6Jledf5A641W4=",
+  "size": 112886,
+  "title": "Green Balls",
+  "url": "https://updates.jenkins.io/download/plugins/greenballs/1.15.1/greenballs.hpi",
+  "version": "1.15.1",
+  "wiki": "https://plugins.jenkins.io/greenballs"
+}

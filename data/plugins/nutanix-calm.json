@@ -1,0 +1,52 @@
+{
+  "buildDate": "Feb 29, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-credentials",
+      "optional": false,
+      "version": "3.3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.9"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nutanix_calm",
+      "name": "Nutanix Calm"
+    }
+  ],
+  "excerpt": "This plugin allows integration with Nutanix Calm for freestyle projects and pipeline.",
+  "gav": "org.jenkins-ci.plugins:nutanix-calm:1.2.2",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24534/nutanix-calm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24534"
+    }
+  ],
+  "labels": [],
+  "name": "nutanix-calm",
+  "popularity": 7,
+  "previousTimestamp": "2022-06-23T08:44:09.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2024-02-29T06:56:41.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/nutanix-calm-plugin",
+  "sha1": "6rK0ggKbjszIhtHvQ9M8vxP94eI=",
+  "sha256": "NbuoM0uEztnzBaOSYaHdvC23THh3ZyxNwuXMZ3E6MOk=",
+  "size": 139376,
+  "title": "Nutanix Calm",
+  "url": "https://updates.jenkins.io/download/plugins/nutanix-calm/1.2.2/nutanix-calm.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/nutanix-calm"
+}

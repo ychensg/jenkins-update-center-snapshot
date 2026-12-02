@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nickg",
+      "name": "Nick Grealy"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "A Jenkins plugin, to poll an email inbox, and trigger jobs based on new emails.",
+  "gav": "org.jenkins-ci.plugins:poll-mailbox-trigger-plugin:223.v0ea_2a_7a_5ca_ef",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/poll-mailbox-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/poll-mailbox-trigger-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18760/poll-mailbox-trigger-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18760"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "email",
+    "trigger"
+  ],
+  "name": "poll-mailbox-trigger-plugin",
+  "popularity": 860,
+  "previousTimestamp": "2017-10-23T22:49:59.00Z",
+  "previousVersion": "1.026",
+  "releaseTimestamp": "2026-08-15T07:27:03.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/poll-mailbox-trigger-plugin",
+  "sha1": "saoxYf3PA1MEBauQGYGNpRQIhJY=",
+  "sha256": "mabEH5fwa5Bgv8drqKZdqW7lpyUMMtqGgM9K8f/i7RY=",
+  "size": 780080,
+  "title": "Poll Mailbox Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/poll-mailbox-trigger-plugin/223.v0ea_2a_7a_5ca_ef/poll-mailbox-trigger-plugin.hpi",
+  "version": "223.v0ea_2a_7a_5ca_ef",
+  "wiki": "https://plugins.jenkins.io/poll-mailbox-trigger-plugin"
+}

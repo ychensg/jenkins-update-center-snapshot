@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 26, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ekateam",
+      "name": "Sunil Kumar"
+    }
+  ],
+  "excerpt": "This plugin enables users to trigger execution runs on Test Odyssey from Continuous Integration or Continuous Delivery setup on Jenkins.",
+  "gav": "com.ekatechserv:testodyssey-execution:2.1.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21665/testodyssey-execution",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21665"
+    }
+  ],
+  "labels": [],
+  "name": "testodyssey-execution",
+  "popularity": 0,
+  "previousTimestamp": "2017-01-03T12:19:23.00Z",
+  "previousVersion": "2.0.1",
+  "releaseTimestamp": "2017-09-26T06:16:36.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/testodyssey-execution-plugin",
+  "sha1": "oRC3ffPzQKDg1ZZK/8bDqYE1qIM=",
+  "sha256": "tOrhMdAyww4fK0s7rPsWyTlcjdTPrvfz3HZbNuQzPt0=",
+  "size": 3136732,
+  "title": "Test Odyssey",
+  "url": "https://updates.jenkins.io/download/plugins/testodyssey-execution/2.1.5/testodyssey-execution.hpi",
+  "version": "2.1.5",
+  "wiki": "https://plugins.jenkins.io/testodyssey-execution"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 06, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "truedub",
+      "name": "Jim Gallagher"
+    },
+    {
+      "developerId": "brianjriddle",
+      "name": "brianjriddle"
+    }
+  ],
+  "excerpt": "This plugin collects and displays information on the performance of Cucumber tests, particularly duration of each test step.",
+  "gav": "com.castlemon.hudson:cucumber-perf:2.0.9",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17720/cucumber-perf",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17720"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "cucumber-perf",
+  "popularity": 697,
+  "previousTimestamp": "2014-07-14T18:33:41.00Z",
+  "previousVersion": "2.0.6",
+  "releaseTimestamp": "2016-12-06T14:26:44.00Z",
+  "requiredCore": "1.579",
+  "scm": "https://github.com/jenkinsci/cucumber-performance-plugin",
+  "sha1": "xAGP6NYqsAtgp0K61kAwXVUJTVE=",
+  "sha256": "Ak+CFdbclQncpXDea5Fc7OthEZpvO27luOmemZIcOoc=",
+  "size": 1813337,
+  "title": "cucumber-perf",
+  "url": "https://updates.jenkins.io/download/plugins/cucumber-perf/2.0.9/cucumber-perf.hpi",
+  "version": "2.0.9",
+  "wiki": "https://plugins.jenkins.io/cucumber-perf"
+}

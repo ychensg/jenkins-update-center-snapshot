@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plug-in allows you to view the full status all the downstream builds so that we can graphically see that everything for this build has been completed successfully.",
+  "gav": "org.jvnet.hudson.plugins:downstream-buildview:69.v16da_b_2c36f6c",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15699/downstream-buildview",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15699"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc",
+    "report",
+    "ui"
+  ],
+  "name": "downstream-buildview",
+  "popularity": 1788,
+  "previousTimestamp": "2022-12-21T18:04:29.00Z",
+  "previousVersion": "68.v0949b_29950b_1",
+  "releaseTimestamp": "2022-12-21T18:13:25.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/downstream-buildview-plugin",
+  "sha1": "jEGDr1V+C4NSKGvmsj0WnkaVay4=",
+  "sha256": "IfANl92gZkv0Djgur2+uhzqrvJa6n7rJmRz+5zt867c=",
+  "size": 17238,
+  "title": "Downstream build view",
+  "url": "https://updates.jenkins.io/download/plugins/downstream-buildview/69.v16da_b_2c36f6c/downstream-buildview.hpi",
+  "version": "69.v16da_b_2c36f6c",
+  "wiki": "https://plugins.jenkins.io/downstream-buildview"
+}

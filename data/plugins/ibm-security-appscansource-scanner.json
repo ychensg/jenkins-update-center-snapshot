@@ -1,0 +1,41 @@
+{
+  "buildDate": "Aug 12, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kevinfealey",
+      "name": "Kevin Fealey"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "com.aspectsecurity.automationservices.plugins.jenkins:ibm-security-appscansource-scanner:1.0.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ibm-security-appscansource-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ibm-security-appscansource-scanner-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21460/ibm-security-appscansource-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21460"
+    }
+  ],
+  "labels": [],
+  "name": "ibm-security-appscansource-scanner",
+  "popularity": 94,
+  "previousTimestamp": "2016-06-29T19:45:09.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2016-08-12T01:43:13.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/ibm-security-appscansource-scanner-plugin",
+  "sha1": "JmPjjMApFJPmYM7ZkIcyujUiLBo=",
+  "sha256": "2RgGi/DEPRnn8cYrMoqo5CqfQSFiFaIA7CAdCF+eu1o=",
+  "size": 2834016,
+  "title": "IBM Security AppScan Source Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/ibm-security-appscansource-scanner/1.0.5/ibm-security-appscansource-scanner.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/ibm-security-appscansource-scanner"
+}

@@ -1,0 +1,107 @@
+{
+  "buildDate": "Dec 19, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gitlab-branch-source",
+      "optional": true,
+      "version": "680.vc179a_1a_37915"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": true,
+      "version": "848.v42c6a_317eda_e"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.848.ve3b_fd7839a_81"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1741.va_3028eb_9fd21"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "325.vcb_307d2a_2782"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sig_tithi",
+      "name": "tithi"
+    },
+    {
+      "developerId": "kishorikumar",
+      "name": "Kishori"
+    },
+    {
+      "developerId": "dmamidisynopsys",
+      "name": "Dheeraj"
+    },
+    {
+      "developerId": "zaman_akib",
+      "name": "Akib"
+    },
+    {
+      "developerId": "jahid1209",
+      "name": "Jahid"
+    },
+    {
+      "developerId": "blackduck_serv_builder",
+      "name": "BlackDuck"
+    },
+    {
+      "developerId": "devmehta",
+      "name": "Dev Mehta"
+    },
+    {
+      "developerId": "spurohit",
+      "name": "Sachin"
+    }
+  ],
+  "excerpt": "DEPRECATED: Synopsys Security Scan Plugin",
+  "gav": "io.jenkins.plugins:synopsys-security-scan:1.8.1",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/synopsys-security-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/synopsys-security-scan-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "synopsys-security-scan",
+  "popularity": 42,
+  "previousTimestamp": "2024-09-19T06:26:57.00Z",
+  "previousVersion": "1.8.0",
+  "releaseTimestamp": "2024-12-19T12:04:03.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/synopsys-security-scan-plugin",
+  "sha1": "gv/6MdWheIWbpSQ5SpXzyBCTl5M=",
+  "sha256": "w35G4+HKC34kV74JXO46kO/OnTsjyq+dn8ulq1sJUU8=",
+  "size": 4107454,
+  "title": "DEPRECATED: Synopsys Security Scan",
+  "url": "https://updates.jenkins.io/download/plugins/synopsys-security-scan/1.8.1/synopsys-security-scan.hpi",
+  "version": "1.8.1",
+  "wiki": "https://plugins.jenkins.io/synopsys-security-scan"
+}

@@ -1,0 +1,35 @@
+{
+  "buildDate": "Feb 10, 2023",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "forticontainer",
+      "name": "FortiContainer"
+    }
+  ],
+  "excerpt": "This plug-in lets you integrate FortiCNP&#39;s image vulnerability scanning into the CICD workflow.",
+  "gav": "io.jenkins.plugins:forticwp-cicd:0.9.8.51.va_308b_11da_d62",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28428/forticwp-cicd",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28428"
+    }
+  ],
+  "labels": [],
+  "name": "forticwp-cicd",
+  "popularity": 13,
+  "previousTimestamp": "2022-10-25T23:02:50.00Z",
+  "previousVersion": "0.9.8.50.v457e93db_c5d5",
+  "releaseTimestamp": "2023-02-10T20:08:11.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/forticwp-cicd-plugin",
+  "sha1": "f5FqEuZvWCZuGOk7e20jIzEzJ64=",
+  "sha256": "F1w4JCS/rAsS9xKlIZSh9i1jl80jNfNbb7Y14rG5aEY=",
+  "size": 4259946,
+  "title": "FortiCNP CICD",
+  "url": "https://updates.jenkins.io/download/plugins/forticwp-cicd/0.9.8.51.va_308b_11da_d62/forticwp-cicd.hpi",
+  "version": "0.9.8.51.va_308b_11da_d62",
+  "wiki": "https://plugins.jenkins.io/forticwp-cicd"
+}

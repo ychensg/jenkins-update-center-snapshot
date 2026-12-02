@@ -1,0 +1,88 @@
+{
+  "buildDate": "Oct 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6.4-207.vd5b_a_c15e4de5"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "durable-task",
+      "optional": true,
+      "version": "686.v80ff80875b_82"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "tsek",
+      "name": "Tomasz Sęk"
+    },
+    {
+      "developerId": "pierrebtz",
+      "name": "Pierre Beitz"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Keep a log of who performed particular Jenkins operations, such as configuring jobs.",
+  "gav": "org.jenkins-ci.plugins:audit-trail:472.vb_51e5934ec50",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15599/audit-trail",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15599"
+    }
+  ],
+  "labels": [
+    "administrative-monitor",
+    "logging",
+    "user"
+  ],
+  "name": "audit-trail",
+  "popularity": 9780,
+  "previousTimestamp": "2026-10-09T13:10:58.00Z",
+  "previousVersion": "464.v78b_845ffc5d8",
+  "releaseTimestamp": "2026-10-26T14:58:16.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/audit-trail-plugin",
+  "sha1": "6Wv9cc5cBAzM2hWMCjS7Cpmoo68=",
+  "sha256": "m0WTNrDAhJsm/gLEfSaF7EXIx4sYIxeZNQwx+44aqRU=",
+  "size": 117463,
+  "title": "Audit Trail",
+  "url": "https://updates.jenkins.io/download/plugins/audit-trail/472.vb_51e5934ec50/audit-trail.hpi",
+  "version": "472.vb_51e5934ec50",
+  "wiki": "https://plugins.jenkins.io/audit-trail"
+}

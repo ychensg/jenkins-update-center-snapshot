@@ -1,0 +1,38 @@
+{
+  "buildDate": "May 10, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sogabe",
+      "name": "sogabe"
+    }
+  ],
+  "excerpt": "This plugin allows you to check the artifacts with ClamAV.",
+  "gav": "org.jenkins-ci.plugins:clamav:0.3",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15950/clamav",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15950"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "clamav",
+  "popularity": 123,
+  "previousTimestamp": "2012-09-06T11:43:50.00Z",
+  "previousVersion": "0.2.1",
+  "releaseTimestamp": "2015-05-10T02:28:36.00Z",
+  "requiredCore": "1.596.2",
+  "scm": "https://github.com/jenkinsci/clamav-plugin",
+  "sha1": "rQKqZv2DXGgtLRFrjYhnkNft3CE=",
+  "sha256": "PWF6RUucq57Rp7Yg1LJUWY6pAtQ8znB6RJK0ecBeXSw=",
+  "size": 153255,
+  "title": "ClamAV",
+  "url": "https://updates.jenkins.io/download/plugins/clamav/0.3/clamav.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/clamav"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jun 09, 2016",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.10.45"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "roehrijn2",
+      "name": "Jan Roehrich"
+    }
+  ],
+  "excerpt": "Use Amazon EC2 Container Service to provide elastic slaves.",
+  "gav": "com.cloudbees.jenkins.plugins:scalable-amazon-ecs:1.0",
+  "health": 25,
+  "labels": [
+    "cluster",
+    "slaves"
+  ],
+  "name": "scalable-amazon-ecs",
+  "popularity": 749,
+  "releaseTimestamp": "2016-06-09T09:24:34.00Z",
+  "requiredCore": "1.609",
+  "sha1": "ZUggObp2MwRS7uwaeGidQ2VdbME=",
+  "sha256": "C5ZMJJc3dzvF0139wP7ssocyQPagpxGAQMvm9uuIi1s=",
+  "size": 647099,
+  "title": "Amazon EC2 Container Service plugin with autoscaling capabilities",
+  "url": "https://updates.jenkins.io/download/plugins/scalable-amazon-ecs/1.0/scalable-amazon-ecs.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/scalable-amazon-ecs"
+}

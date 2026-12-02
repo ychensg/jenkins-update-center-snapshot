@@ -1,0 +1,90 @@
+{
+  "buildDate": "Sep 09, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.3-125.v4d77857a_b_402"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1520.v56d65e3b_4566"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "806.vb_b_688f609ee9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1815.v9152b_2ff7a_1b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vladyslav_kovalov",
+      "name": "Vladyslav Kovalov"
+    },
+    {
+      "developerId": "berezhinskiy",
+      "name": "Yaroslav Berezhinskiy"
+    },
+    {
+      "developerId": "dimagr",
+      "name": "dima grinberg"
+    }
+  ],
+  "excerpt": "Define globally accessible variables in YAML format to handle environment-related data.",
+  "gav": "io.jenkins.plugins:global-yaml-properties:1.26.v4a_6b_6f3b_ee51",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29132/global-yaml-properties",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29132"
+    }
+  ],
+  "labels": [
+    "configuration-as-code",
+    "devops",
+    "misc",
+    "pipeline"
+  ],
+  "name": "global-yaml-properties",
+  "popularity": 97,
+  "previousTimestamp": "2025-06-19T13:53:00.00Z",
+  "previousVersion": "1.25.v8593c53ce6ea_",
+  "releaseTimestamp": "2025-09-09T12:46:43.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/global-yaml-properties-plugin",
+  "sha1": "UtP+Ku+Bt4b6AHhb3VR75IhW3KM=",
+  "sha256": "c+E/aqUbMuvn/TEnWx+/uUmgOKDbVZLFU3Eop643n+4=",
+  "size": 61471,
+  "title": "Global YAML Properties",
+  "url": "https://updates.jenkins.io/download/plugins/global-yaml-properties/1.26.v4a_6b_6f3b_ee51/global-yaml-properties.hpi",
+  "version": "1.26.v4a_6b_6f3b_ee51",
+  "wiki": "https://plugins.jenkins.io/global-yaml-properties"
+}

@@ -1,0 +1,106 @@
+{
+  "buildDate": "Feb 08, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.11"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "3.2.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "favorite",
+      "optional": false,
+      "version": "2.3.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "jamesdumay",
+      "name": "James Dumay"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Automatically favorites multibranch pipeline jobs when user is the author",
+  "gav": "org.jenkins-ci.plugins:blueocean-autofavorite:1.2.5",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21924/blueocean-autofavorite",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21924"
+    }
+  ],
+  "labels": [],
+  "name": "blueocean-autofavorite",
+  "popularity": 26649,
+  "previousTimestamp": "2019-04-01T17:34:42.00Z",
+  "previousVersion": "1.2.4",
+  "releaseTimestamp": "2022-02-08T11:05:35.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/blueocean-autofavorite-plugin",
+  "sha1": "0bsMYFQl/6K+zCTRGDPhY7PtLfQ=",
+  "sha256": "J0Z56ZsjsD3EID33azSWbMMX+7bLRhSe7siHcMaZkUY=",
+  "size": 13371,
+  "title": "Autofavorite for Blue Ocean",
+  "url": "https://updates.jenkins.io/download/plugins/blueocean-autofavorite/1.2.5/blueocean-autofavorite.hpi",
+  "version": "1.2.5",
+  "wiki": "https://plugins.jenkins.io/blueocean-autofavorite"
+}

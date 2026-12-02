@@ -1,0 +1,70 @@
+{
+  "buildDate": "Sep 02, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fcrespel",
+      "name": "Fabien Crespel"
+    }
+  ],
+  "excerpt": "This plugin enables use of <a href=\"https://apereo.github.io/cas/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CAS</a> as an authentication source, for Single Sign-On (SSO) and Single Logout (SLO) support.",
+  "gav": "org.jenkins-ci.plugins:cas-plugin:1.9.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17476/cas-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17476"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/cas-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cas-plugin/issues"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "cas-plugin",
+  "popularity": 744,
+  "previousTimestamp": "2026-08-22T17:05:19.00Z",
+  "previousVersion": "1.8.0",
+  "releaseTimestamp": "2026-09-02T18:21:12.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/cas-plugin",
+  "sha1": "pB7r2KIChp9wTZZx9Egqt3J18nM=",
+  "sha256": "zyyqunxF9PiuttLLOLwTMfzJHajatlroSziJpGejBSs=",
+  "size": 951480,
+  "title": "CAS",
+  "url": "https://updates.jenkins.io/download/plugins/cas-plugin/1.9.0/cas-plugin.hpi",
+  "version": "1.9.0",
+  "wiki": "https://plugins.jenkins.io/cas-plugin"
+}

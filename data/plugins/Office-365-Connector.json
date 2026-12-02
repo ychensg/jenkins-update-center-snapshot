@@ -1,0 +1,93 @@
+{
+  "buildDate": "Oct 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-150.veb_76e719855b_"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.209.v582ed814ff2f"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "outconn",
+      "name": "Out conn"
+    },
+    {
+      "developerId": "dszczepanik",
+      "name": "Damian Szczepanik"
+    }
+  ],
+  "excerpt": "Sends message from Jenkins job to Microsoft Teams using Power Automate workflows (previously <strike>Office 365 connectors</strike>). This version introduces possibility to user Power Automate. <b>Office 365 connectors <a href=\"https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> are retiring soon. </a> </b> Use this new version carefully migrate and test before deploying on production. New plugin version may not support with old configuration.",
+  "gav": "org.jenkins-ci.plugins:Office-365-Connector:5.4.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/office-365-connector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/office-365-connector-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21483/Office-365-Connector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21483"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "Office-365-Connector",
+  "popularity": 16308,
+  "previousTimestamp": "2026-08-16T06:39:48.00Z",
+  "previousVersion": "5.3.1",
+  "releaseTimestamp": "2026-10-24T15:07:42.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/office-365-connector-plugin",
+  "sha1": "QRCc5ieRaM9GeEa8GM3UVv2dit4=",
+  "sha256": "jQ6YQPV1v1CMpfOBHEwUidYdQFI72RfqiPnJWSK70YQ=",
+  "size": 421708,
+  "title": "Office 365 Connector / Power Automate workflows",
+  "url": "https://updates.jenkins.io/download/plugins/Office-365-Connector/5.4.0/Office-365-Connector.hpi",
+  "version": "5.4.0",
+  "wiki": "https://plugins.jenkins.io/Office-365-Connector"
+}

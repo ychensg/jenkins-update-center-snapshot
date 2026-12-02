@@ -1,0 +1,46 @@
+{
+  "buildDate": "Sep 19, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oranmoshai",
+      "name": "Oran Moshai"
+    },
+    {
+      "developerId": "aqua_maintainers",
+      "name": "Aqua Maintainers"
+    }
+  ],
+  "excerpt": "Enables scanning of docker build for OS package vulnerabilities.",
+  "gav": "org.jenkins-ci.plugins:aqua-microscanner:1.0.8",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aqua-microscanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aqua-microscanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "aqua-microscanner",
+  "popularity": 116,
+  "previousTimestamp": "2019-05-26T08:22:18.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2019-09-19T09:47:57.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/aqua-microscanner-plugin",
+  "sha1": "lgcTRUc/Sxvn6v4EupBLf6MwGbY=",
+  "sha256": "JE5yibcXzmT6pYQocZMsP+vWPOc+NlteJFLcsUi7Sy0=",
+  "size": 30347,
+  "title": "Aqua MicroScanner",
+  "url": "https://updates.jenkins.io/download/plugins/aqua-microscanner/1.0.8/aqua-microscanner.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/aqua-microscanner"
+}

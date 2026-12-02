@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dszczepanik",
+      "name": "Damian Szczepanik"
+    }
+  ],
+  "excerpt": "Build flexible, powerful rules to determine which builds should be kept or deleted from history. Rules can evaluate factors such as build number, age, completion status, and more. You can manage these rules individually at the job level or enforce them globally across the entire organization. Visit <a href=\"https://github.com/jenkinsci/build-history-manager-plugin/wiki\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">wiki</a> to check all available features.",
+  "gav": "pl.damianszczepanik:build-history-manager:2.0.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26124/build-history-manager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26124"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-history-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-history-manager-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "build-history-manager",
+  "popularity": 1086,
+  "previousTimestamp": "2026-07-09T18:48:04.00Z",
+  "previousVersion": "1.16.0",
+  "releaseTimestamp": "2026-09-25T21:50:37.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/build-history-manager-plugin",
+  "sha1": "lLfoo08n5vOY669JpSpYjv/+Zho=",
+  "sha256": "ac8zgEtHBfjMLmpNdtzKbT4nDDwU4yFk2WOScghOdCY=",
+  "size": 54174,
+  "title": "Build History Manager",
+  "url": "https://updates.jenkins.io/download/plugins/build-history-manager/2.0.0/build-history-manager.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/build-history-manager"
+}

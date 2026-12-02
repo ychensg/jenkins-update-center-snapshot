@@ -1,0 +1,68 @@
+{
+  "buildDate": "Dec 14, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "1.27"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "magneto_marc",
+      "name": "Marc Tranzer"
+    },
+    {
+      "developerId": "nabla_c0d3",
+      "name": "Alban Diquet"
+    },
+    {
+      "developerId": "alexis_pierru",
+      "name": "Alexis Pierru"
+    },
+    {
+      "developerId": "tsileo",
+      "name": "Thomas"
+    }
+  ],
+  "excerpt": "Jenkins plugin to automatically upload builds to Data Theorem Mobile Security",
+  "gav": "com.datatheorem.mobileappsecurity.jenkins.plugin:datatheorem-mobile-app-security:2.4.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25132/datatheorem-mobile-app-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25132"
+    }
+  ],
+  "labels": [
+    "android",
+    "ios",
+    "security"
+  ],
+  "name": "datatheorem-mobile-app-security",
+  "popularity": 83,
+  "previousTimestamp": "2021-10-19T11:11:14.00Z",
+  "previousVersion": "2.4.1",
+  "releaseTimestamp": "2021-12-14T13:33:27.00Z",
+  "requiredCore": "2.289",
+  "scm": "https://github.com/jenkinsci/datatheorem-mobile-app-security-plugin",
+  "sha1": "sh90Bb2hOaSz4lmvnUHO7MEGVXE=",
+  "sha256": "a1sJoNCj9M6+1LStRwjeL1t9FqAsHE7X1y5ycOMNGPQ=",
+  "size": 1847785,
+  "title": "Data Theorem Mobile Security: CI/CD",
+  "url": "https://updates.jenkins.io/download/plugins/datatheorem-mobile-app-security/2.4.2/datatheorem-mobile-app-security.hpi",
+  "version": "2.4.2",
+  "wiki": "https://plugins.jenkins.io/datatheorem-mobile-app-security"
+}

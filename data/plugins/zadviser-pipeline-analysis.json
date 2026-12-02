@@ -1,0 +1,55 @@
+{
+  "buildDate": "Dec 18, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250517-173.v596efb_962a_31"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1549.vc8d7f497b_22f"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1355.v45e2ea_65863c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tdp17",
+      "name": "Ojas"
+    }
+  ],
+  "excerpt": "BMC AMI DevX zAdviser Pipeline Analysis Plugin",
+  "gav": "io.jenkins.plugins:zadviser-pipeline-analysis:1.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zadviser-pipeline-analysis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zadviser-pipeline-analysis-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "zadviser-pipeline-analysis",
+  "popularity": 3,
+  "releaseTimestamp": "2025-12-18T07:52:31.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/zadviser-pipeline-analysis-plugin",
+  "sha1": "o9L++L0Tjb+WnSTco+kCt2whRdQ=",
+  "sha256": "xpZQM5dyLutyeTLld5+PTTHd80ahPy1jHkuaElVX2wU=",
+  "size": 20040,
+  "title": "zAdviser Pipeline Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/zadviser-pipeline-analysis/1.0/zadviser-pipeline-analysis.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/zadviser-pipeline-analysis"
+}

@@ -1,0 +1,46 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin enables various Extended Read permissions in Jenkins for jobs, system configuration, etc.",
+  "gav": "org.jvnet.hudson.plugins:extended-read-permission:92.v1b_f0c20b_75db_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/extended-read-permission-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extended-read-permission-plugin/issues"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "extended-read-permission",
+  "popularity": 16398,
+  "previousTimestamp": "2025-11-18T08:48:19.00Z",
+  "previousVersion": "68.vd270568a_7520",
+  "releaseTimestamp": "2026-08-15T07:41:16.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/extended-read-permission-plugin",
+  "sha1": "aLGgV11V8q7+miZ2p9n9FPEkd88=",
+  "sha256": "CIDbHYWb4/bPA4dAIBYC7mPzwt/uel0dhmyhIZAUhaY=",
+  "size": 7272,
+  "title": "Extended Read Permission",
+  "url": "https://updates.jenkins.io/download/plugins/extended-read-permission/92.v1b_f0c20b_75db_/extended-read-permission.hpi",
+  "version": "92.v1b_f0c20b_75db_",
+  "wiki": "https://plugins.jenkins.io/extended-read-permission"
+}

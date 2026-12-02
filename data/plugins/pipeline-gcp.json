@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 21, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-41.v94e11e6de726"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "enigo",
+      "name": "Ruslan S."
+    }
+  ],
+  "excerpt": "This plugin adds Jenkins pipeline steps to interact with the GCP API.",
+  "gav": "io.jenkins.plugins:pipeline-gcp:22.vcc10eff7c13f",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-gcp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-gcp-plugin/issues"
+    }
+  ],
+  "labels": [
+    "google-cloud"
+  ],
+  "name": "pipeline-gcp",
+  "popularity": 136,
+  "previousTimestamp": "2024-08-04T11:18:50.00Z",
+  "previousVersion": "19.vb_74847445e99",
+  "releaseTimestamp": "2024-10-21T09:58:23.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/pipeline-gcp-plugin",
+  "sha1": "hIQX7DC2LmUEzlwlWvgEf6jngeA=",
+  "sha256": "8z9XqVqIC0OrTDv5hwVmvfXvacyrA+p36TUyyObZk40=",
+  "size": 28321,
+  "title": "Pipeline: GCP Steps",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-gcp/22.vcc10eff7c13f/pipeline-gcp.hpi",
+  "version": "22.vcc10eff7c13f",
+  "wiki": "https://plugins.jenkins.io/pipeline-gcp"
+}

@@ -1,0 +1,77 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.26.1-2"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.11.0-85.v1f4e87273c33"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-101.v7a_8666713110"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-172.vda_da_1feeb_c6e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1380.va_435002fa_924"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pedrolopecx",
+      "name": "Pedro Lopes"
+    }
+  ],
+  "excerpt": "This plugin allows scanning the source code in new Checkmarx AST engine.",
+  "gav": "com.checkmarx.jenkins:checkmarx-ast-scanner:2.0.13-875.v5a_98a_ec1d5cc",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/checkmarx-ast-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/checkmarx-ast-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "checkmarx-ast-scanner",
+  "popularity": 758,
+  "previousTimestamp": "2026-10-05T11:26:59.00Z",
+  "previousVersion": "2.0.13-871.v96f7e1613d5f",
+  "releaseTimestamp": "2026-11-03T09:35:13.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/checkmarx-ast-scanner-plugin",
+  "sha1": "y2NSHMVB229dctG3aRoPfRBizx8=",
+  "sha256": "TphgxoikOfHkIJVENC9SGxp3TOpojfALaC2lSqFHM7Y=",
+  "size": 146196604,
+  "title": "Checkmarx AST Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/checkmarx-ast-scanner/2.0.13-875.v5a_98a_ec1d5cc/checkmarx-ast-scanner.hpi",
+  "version": "2.0.13-875.v5a_98a_ec1d5cc",
+  "wiki": "https://plugins.jenkins.io/checkmarx-ast-scanner"
+}

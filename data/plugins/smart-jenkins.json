@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 01, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin reduces the electricity consumption by shutting down idle slaves and re-schedules jobs to avoid the rush hours of electricity.",
+  "gav": "org.jenkins-ci.plugins:smart-jenkins:1.0",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16000/smart-jenkins",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16000"
+    }
+  ],
+  "labels": [
+    "slaves",
+    "adopt-this-plugin"
+  ],
+  "name": "smart-jenkins",
+  "popularity": 0,
+  "releaseTimestamp": "2011-08-01T02:48:40.00Z",
+  "requiredCore": "1.417",
+  "scm": "https://github.com/jenkinsci/smart-jenkins-plugin",
+  "sha1": "spKQWs6C87Z7X5CTeXmgsntLCbc=",
+  "sha256": "6CAs2C6XrA3D0ORnq8dekBYGAbK4Q//PhYq51R5uB/A=",
+  "size": 598806,
+  "title": "Smart Jenkins",
+  "url": "https://updates.jenkins.io/download/plugins/smart-jenkins/1.0/smart-jenkins.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/smart-jenkins"
+}

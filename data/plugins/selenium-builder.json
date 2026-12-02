@@ -1,0 +1,49 @@
+{
+  "buildDate": "Apr 29, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.467"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rossrowe",
+      "name": "Ross Rowe"
+    }
+  ],
+  "excerpt": "Jenkins plugin which invokes scripts using the Selenium Builder interpreter",
+  "gav": "org.jenkins-ci.plugins:selenium-builder:1.14",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17433/selenium-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17433"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "selenium-builder",
+  "popularity": 299,
+  "previousTimestamp": "2015-04-22T12:04:29.00Z",
+  "previousVersion": "1.13",
+  "releaseTimestamp": "2015-04-29T10:28:02.00Z",
+  "requiredCore": "1.439",
+  "scm": "https://github.com/jenkinsci/selenium-builder-plugin",
+  "sha1": "zyamWCVyGMHDXjzjrk6EaadG/NU=",
+  "sha256": "dfE+l4lT/NJUdX+q5UY7Xr3n7szlwHwpfLEgD2ax8bM=",
+  "size": 31348133,
+  "title": "Selenium Builder",
+  "url": "https://updates.jenkins.io/download/plugins/selenium-builder/1.14/selenium-builder.hpi",
+  "version": "1.14",
+  "wiki": "https://plugins.jenkins.io/selenium-builder"
+}

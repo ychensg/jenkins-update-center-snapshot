@@ -1,0 +1,48 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lvotypkova",
+      "name": "Lucie Votypkova"
+    },
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "View type to allow grouping job views into multiple levels instead of one big list of tabs.",
+  "gav": "org.jenkins-ci.plugins:nested-view:263.v4ce2f3c58778",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15701/nested-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15701"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "nested-view",
+  "popularity": 6837,
+  "previousTimestamp": "2026-11-18T12:52:12.00Z",
+  "previousVersion": "262.v4e24ddfe477e",
+  "releaseTimestamp": "2026-11-18T14:08:07.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/nested-view-plugin",
+  "sha1": "kY9YbOkEBzfLSNvaV3upz0V1sto=",
+  "sha256": "zSYUM4qqlvlLKr1tUU/giDFfcnja8+hbefLbeIf2qSQ=",
+  "size": 71271,
+  "title": "Nested View",
+  "url": "https://updates.jenkins.io/download/plugins/nested-view/263.v4ce2f3c58778/nested-view.hpi",
+  "version": "263.v4ce2f3c58778",
+  "wiki": "https://plugins.jenkins.io/nested-view"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 25, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.5.1"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "0.10"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Build Cause condition for the run condition plugin",
+  "gav": "org.jenkins-ci.plugins:build-cause-run-condition:0.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17490/build-cause-run-condition",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17490"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc",
+    "runcondition"
+  ],
+  "name": "build-cause-run-condition",
+  "popularity": 913,
+  "releaseTimestamp": "2012-07-25T16:43:38.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/build-cause-run-condition-plugin",
+  "sha1": "my5PF28k9N0wVDymOp7LwHbeDQM=",
+  "sha256": "G3UygbMP4m9Ne0KNbI3ZWONK3NSazV/2HrP84zhZQSE=",
+  "size": 30245,
+  "title": "Build Cause Run Condition",
+  "url": "https://updates.jenkins.io/download/plugins/build-cause-run-condition/0.1/build-cause-run-condition.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/build-cause-run-condition"
+}

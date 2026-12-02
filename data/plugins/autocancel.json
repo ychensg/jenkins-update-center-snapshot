@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jul 06, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.35"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "recuencojones",
+      "name": "David Recuenco"
+    }
+  ],
+  "excerpt": "Autocancel builds with ease",
+  "gav": "io.jenkins.plugins:autocancel:1.0.5",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27520/autocancel",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27520"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "autocancel",
+  "popularity": 94,
+  "previousTimestamp": "2020-07-03T15:54:46.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2020-07-06T07:13:59.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/autocancel-plugin",
+  "sha1": "21qHLyHUR9d40YQoOdEQz5KuldY=",
+  "sha256": "Xh7shWEWjjwpixgxftUopyY+HPzEtxcDoDkPi8WNzSg=",
+  "size": 15238,
+  "title": "Autocancel",
+  "url": "https://updates.jenkins.io/download/plugins/autocancel/1.0.5/autocancel.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/autocancel"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Dec 22, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates management of keychain and provisioning files for iOS and OSX projects.",
+  "gav": "sic.software:kpp-management-plugin:105.v767485951b_d2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18036/kpp-management-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18036"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "kpp-management-plugin",
+  "popularity": 1807,
+  "previousTimestamp": "2013-08-15T14:34:53.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2022-12-22T14:34:05.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/kpp-management-plugin",
+  "sha1": "V2uGJPu+q4hdcTrysGVWxXHx5kY=",
+  "sha256": "gMQCdsj4b7zZm0KI9ziEpsHY1GhMGA3ECt9lRwPyhfg=",
+  "size": 82793,
+  "title": "Keychains and Provisioning Profiles Management",
+  "url": "https://updates.jenkins.io/download/plugins/kpp-management-plugin/105.v767485951b_d2/kpp-management-plugin.hpi",
+  "version": "105.v767485951b_d2",
+  "wiki": "https://plugins.jenkins.io/kpp-management-plugin"
+}

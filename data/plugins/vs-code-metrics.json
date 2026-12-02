@@ -1,0 +1,40 @@
+{
+  "buildDate": "Mar 14, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "yasu_s",
+      "name": "Yasuyuki Saito"
+    }
+  ],
+  "excerpt": "Visual Studio Code Metrics PowerTool support plugin.",
+  "gav": "org.jenkins-ci.plugins:vs-code-metrics:1.7",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17432/vs-code-metrics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17432"
+    }
+  ],
+  "labels": [
+    "builder",
+    "dotnet",
+    "report"
+  ],
+  "name": "vs-code-metrics",
+  "popularity": 293,
+  "previousTimestamp": "2013-06-26T11:44:46.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2014-03-14T12:54:54.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/vs-code-metrics-plugin",
+  "sha1": "R7ZcBRz4fX7DQSYGON7if3XmZaM=",
+  "sha256": "ObdRbWoAI1VzvfGHdSnkIq+BxNrdnm94+oPnUucKqNQ=",
+  "size": 75110,
+  "title": "Visual Studio Code Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/vs-code-metrics/1.7/vs-code-metrics.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/vs-code-metrics"
+}

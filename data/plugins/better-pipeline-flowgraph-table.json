@@ -1,0 +1,52 @@
+{
+  "buildDate": "Aug 13, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "This plugin improves the formatting of the Pipeline Steps view for better readability.",
+  "gav": "io.jenkins.plugins:better-pipeline-flowgraph-table:1.8.v7718fd869731",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/better-pipeline-flowgraph-table-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/better-pipeline-flowgraph-table-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "better-pipeline-flowgraph-table",
+  "popularity": 41,
+  "previousTimestamp": "2024-07-21T11:36:14.00Z",
+  "previousVersion": "1.5.vd6dfd1f235cb_",
+  "releaseTimestamp": "2025-08-13T21:26:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/better-pipeline-flowgraph-table-plugin",
+  "sha1": "cQkhV1fP/r4b5SeYZIvK7wh9hPA=",
+  "sha256": "/Av8DZn8kEKz+ihkY12ncSAvQvmenTCg1wMb4eZMFdM=",
+  "size": 7700,
+  "title": "Better Pipeline Flow Graph Table",
+  "url": "https://updates.jenkins.io/download/plugins/better-pipeline-flowgraph-table/1.8.v7718fd869731/better-pipeline-flowgraph-table.hpi",
+  "version": "1.8.v7718fd869731",
+  "wiki": "https://plugins.jenkins.io/better-pipeline-flowgraph-table"
+}

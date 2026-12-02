@@ -1,0 +1,61 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "457.v0f62a_94f11a_3"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mauroatlevo",
+      "name": "Mauro Giamberardino"
+    },
+    {
+      "developerId": "amangupta_20",
+      "name": "Aman"
+    }
+  ],
+  "excerpt": "This is a Levo Jenkins Plugin. You can add your Levo tests to your pipelines easily. For more information about this plugin please refer to the <a href=\"https://docs.levo.ai/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Levo Jenkins Plugin Documentation</a>.",
+  "gav": "io.jenkins.plugins:levo:38.v55c90f0edf6d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/levo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/levo-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "levo",
+  "popularity": 2,
+  "previousTimestamp": "2026-12-01T19:58:22.00Z",
+  "previousVersion": "37.v8576db_ceeee6",
+  "releaseTimestamp": "2026-12-01T20:13:28.00Z",
+  "requiredCore": "2.528.2",
+  "scm": "https://github.com/jenkinsci/levo-plugin",
+  "sha1": "M6Bp+YmU+X4ClMKjY1TzC0HH/Io=",
+  "sha256": "0FMpVZXiQmJ+Uim2AZQ5GiBoALhM0z7UFJGtbD6/ivw=",
+  "size": 90119,
+  "title": "Levo",
+  "url": "https://updates.jenkins.io/download/plugins/levo/38.v55c90f0edf6d/levo.hpi",
+  "version": "38.v55c90f0edf6d",
+  "wiki": "https://plugins.jenkins.io/levo"
+}

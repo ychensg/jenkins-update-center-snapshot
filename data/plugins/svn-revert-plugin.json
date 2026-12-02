@@ -1,0 +1,61 @@
+{
+  "buildDate": "Dec 30, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javax-mail-api",
+      "optional": false,
+      "version": "1.6.2-8"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1166.va_436e268e972"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "438.v02c7f0a_12fa_4"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.16.0"
+    },
+    {
+      "name": "claim",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin automatically performs Subversion reverting when the build status changes to unstable or failed.",
+  "gav": "org.jenkins-ci.plugins:svn-revert-plugin:279.va_77c7e060d51",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16921/svn-revert-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16921"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build",
+    "scm-related"
+  ],
+  "name": "svn-revert-plugin",
+  "popularity": 611,
+  "previousTimestamp": "2012-09-10T09:48:25.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2022-12-30T11:00:28.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/svn-revert-plugin",
+  "sha1": "9Jrp0c3hdd+aSavZNs4lXiX3g5c=",
+  "sha256": "3btaNHf/RuKz5RUZ++Lo+mXGO4fuM1BUMkBqZu4nsss=",
+  "size": 32158,
+  "title": "Subversion Revert",
+  "url": "https://updates.jenkins.io/download/plugins/svn-revert-plugin/279.va_77c7e060d51/svn-revert-plugin.hpi",
+  "version": "279.va_77c7e060d51",
+  "wiki": "https://plugins.jenkins.io/svn-revert-plugin"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jun 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "donhui",
+      "name": "donhui"
+    }
+  ],
+  "excerpt": "Smart Retry provides a conservative, explainable Pipeline-first retry step for transient Jenkins infrastructure failures.",
+  "gav": "io.jenkins.plugins:smart-retry:34.v304558b_7f896",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/smart-retry-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/smart-retry-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "smart-retry",
+  "popularity": 0,
+  "previousTimestamp": "2026-06-24T02:52:11.00Z",
+  "previousVersion": "32.v732776e3a_e24",
+  "releaseTimestamp": "2026-06-24T15:48:16.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/smart-retry-plugin",
+  "sha1": "0PZJdcMwAqnV+xV5AxdDwoyoe9w=",
+  "sha256": "q2+8rIZ/jtvWlE59EdffdK1wHDJhuzBpnVfLvYzj9LI=",
+  "size": 99864,
+  "title": "Smart Retry",
+  "url": "https://updates.jenkins.io/download/plugins/smart-retry/34.v304558b_7f896/smart-retry.hpi",
+  "version": "34.v304558b_7f896",
+  "wiki": "https://plugins.jenkins.io/smart-retry"
+}

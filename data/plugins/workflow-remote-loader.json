@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jul 10, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3659.v582dc37621d8"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1244.ve463715a_f89c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    }
+  ],
+  "excerpt": "Allows loading Pipeline script from remote locations (enhanced version of the built-in load command)",
+  "gav": "org.jenkins-ci.plugins:workflow-remote-loader:1.6",
+  "health": 49,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21727/workflow-remote-loader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21727"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "deprecated"
+  ],
+  "name": "workflow-remote-loader",
+  "popularity": 1691,
+  "previousTimestamp": "2019-05-27T20:53:46.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2023-07-10T12:24:52.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/workflow-remote-loader-plugin",
+  "sha1": "VG/2SEI6I2IlkeG9BcK8I053Nxo=",
+  "sha256": "7N5FF6yutJ+zaLoxk58YQJG1MvVJOIqXpyzER5tczKM=",
+  "size": 13944,
+  "title": "Pipeline Remote Loader",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-remote-loader/1.6/workflow-remote-loader.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/workflow-remote-loader"
+}

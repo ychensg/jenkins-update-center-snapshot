@@ -1,0 +1,59 @@
+{
+  "buildDate": "Mar 31, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.19.6"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.27"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "erikzielke",
+      "name": "Erik Zielke"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://jetbrains.com/youtrack\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">YouTrack</a>",
+  "gav": "org.jenkins-ci.plugins:youtrack-plugin:0.7.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17618/youtrack-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17618"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "youtrack-plugin",
+  "popularity": 51,
+  "previousTimestamp": "2019-03-04T19:31:11.00Z",
+  "previousVersion": "0.7.2",
+  "releaseTimestamp": "2019-03-31T14:02:17.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/youtrack-plugin",
+  "sha1": "GGURo2bJQd6KzUG9yLyKBfNmWHo=",
+  "sha256": "KsmokJRahFkdjUGIWXQ0T9z/TzHiGVMdxlLwLNn3O9E=",
+  "size": 554980,
+  "title": "youtrack-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/youtrack-plugin/0.7.3/youtrack-plugin.hpi",
+  "version": "0.7.3",
+  "wiki": "https://plugins.jenkins.io/youtrack-plugin"
+}

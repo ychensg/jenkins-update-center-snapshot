@@ -1,0 +1,65 @@
+{
+  "buildDate": "Mar 04, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.4.1"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.3.4"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.123"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.0.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    }
+  ],
+  "excerpt": "Plugin that provides a GitHub status notification step",
+  "gav": "org.jenkins-ci.plugins:pipeline-githubnotify-step:49.vf37bf92d2bc8",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21944/pipeline-githubnotify-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21944"
+    }
+  ],
+  "labels": [
+    "github",
+    "notifier",
+    "pipeline"
+  ],
+  "name": "pipeline-githubnotify-step",
+  "popularity": 4258,
+  "previousTimestamp": "2022-03-04T09:52:23.00Z",
+  "previousVersion": "47.v747fd245edd1",
+  "releaseTimestamp": "2022-03-04T10:38:39.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/pipeline-githubnotify-step-plugin",
+  "sha1": "SiT02lPT3eRABt9D5FJRGj+ahUw=",
+  "sha256": "77kniuUBCZs20AIsXdUYyWiEEE/1PL+P8NmZJR5WOYU=",
+  "size": 19460,
+  "title": "Pipeline GitHub Notify Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-githubnotify-step/49.vf37bf92d2bc8/pipeline-githubnotify-step.hpi",
+  "version": "49.vf37bf92d2bc8",
+  "wiki": "https://plugins.jenkins.io/pipeline-githubnotify-step"
+}

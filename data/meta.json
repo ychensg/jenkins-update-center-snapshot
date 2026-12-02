@@ -1,0 +1,13 @@
+{
+  "connection_check_url": "https://www.google.com/",
+  "content_sha256": "b724881d1115fe3815338fcde03b624ed80f32f4d65362d33f42ab250271fb22",
+  "core_build_date": "Dec 01, 2026",
+  "core_version": "2.593",
+  "deprecation_count": 268,
+  "etag": "\"4e69e36ef168cc62eca0c9e2edfb8993\"",
+  "fetched_at": "2026-12-02T02:27:49Z",
+  "last_modified": "Wed, 02 Dec 2026 02:26:54 GMT",
+  "plugin_count": 2137,
+  "source": "https://updates.jenkins.io/update-center.json",
+  "warning_count": 1579
+}

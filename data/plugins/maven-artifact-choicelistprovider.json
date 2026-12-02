@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "compatibleSinceVersion": "1.5.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "jersey2-api",
+      "optional": false,
+      "version": "2.47-165.ve7809a_3e87e0"
+    },
+    {
+      "name": "extensible-choice-parameter",
+      "optional": false,
+      "version": "255.vfa_41f46828ef"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "phreakadelle",
+      "name": "Stephan Watermeyer"
+    }
+  ],
+  "excerpt": "This Plugin adds a new ChoiceListProvider for the &#34;Extensible Choice Plugin&#34; which is able to read Artifact information from a Nexus repository.",
+  "gav": "org.jenkins-ci.plugins:maven-artifact-choicelistprovider:448.vce4526313644",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21932/maven-artifact-choicelistprovider",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21932"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/maven-artifact-choicelistprovider-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-artifact-choicelistprovider-plugin/issues"
+    }
+  ],
+  "labels": [
+    "maven",
+    "parameter"
+  ],
+  "name": "maven-artifact-choicelistprovider",
+  "popularity": 2611,
+  "previousTimestamp": "2026-11-17T07:23:42.00Z",
+  "previousVersion": "445.v4c01366cc0e7",
+  "releaseTimestamp": "2026-11-18T13:11:35.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/maven-artifact-choicelistprovider-plugin",
+  "sha1": "8gW8NDUd9YMtgPrWDTWpuqUpbU0=",
+  "sha256": "QnCfH7PNw7Zwz+hmQ+2EzEgmOovOYRqL+KRb7W6lwLY=",
+  "size": 10161851,
+  "title": "Maven Artifact ChoiceListProvider (Nexus)",
+  "url": "https://updates.jenkins.io/download/plugins/maven-artifact-choicelistprovider/448.vce4526313644/maven-artifact-choicelistprovider.hpi",
+  "version": "448.vce4526313644",
+  "wiki": "https://plugins.jenkins.io/maven-artifact-choicelistprovider"
+}

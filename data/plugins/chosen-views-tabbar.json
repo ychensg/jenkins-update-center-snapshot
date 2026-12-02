@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 13, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "taksan",
+      "name": "taksan"
+    }
+  ],
+  "excerpt": "This plugin adds a view tab bar that presents the view list using the &#34;chosen&#34; (https://github.com/julesjanssen/chosen/) drop down list. This view tab bar is useful when you have too many views that can&#39;t fit horizontally in most browsers.",
+  "gav": "org.jenkins-ci.plugins:chosen-views-tabbar:1.2",
+  "health": 11,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/chosen-views-tabbar/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chosen-views-tabbar/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "chosen-views-tabbar",
+  "popularity": 64,
+  "previousTimestamp": "2014-04-09T13:25:37.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-04-13T21:17:53.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/chosen-views-tabbar",
+  "sha1": "UmqszSa0USnjbzvMMxEQi42hM3g=",
+  "sha256": "elMhM8pU+AHvTwlydSkdVdjXxlNCtPzBgpXk6KjmlpM=",
+  "size": 39149,
+  "title": "chosen-views-tabbar",
+  "url": "https://updates.jenkins.io/download/plugins/chosen-views-tabbar/1.2/chosen-views-tabbar.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/chosen-views-tabbar"
+}

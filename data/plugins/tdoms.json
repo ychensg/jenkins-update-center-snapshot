@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ibmi-steps",
+      "optional": false,
+      "version": "136.vf3eb_2466c306"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.6.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wimjongman",
+      "name": "wim jongman"
+    }
+  ],
+  "excerpt": "TD/OMS Integration Plugin for Jenkins on IBM i.",
+  "gav": "io.jenkins.plugins:tdoms:12.v8c23e0d96089",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tdoms-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tdoms-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "tdoms",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-27T13:14:36.00Z",
+  "previousVersion": "10.v3b_df0371fd51",
+  "releaseTimestamp": "2026-09-27T20:55:50.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/tdoms-plugin",
+  "sha1": "76SpLOS8MYfSegkwYQaDxfLiRsM=",
+  "sha256": "UILjgvrfqlVSHav5RYWJ/xDujLUbwN+x2LHrqorUELk=",
+  "size": 39706,
+  "title": "TD/OMS Integration",
+  "url": "https://updates.jenkins.io/download/plugins/tdoms/12.v8c23e0d96089/tdoms.hpi",
+  "version": "12.v8c23e0d96089",
+  "wiki": "https://plugins.jenkins.io/tdoms"
+}

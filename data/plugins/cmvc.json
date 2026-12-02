@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 27, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides <a href=\"http://www.redbooks.ibm.com/abstracts/gg244178.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CMVC</a> integration to Hudson.",
+  "gav": "org.jenkins-ci.plugins:cmvc:0.4",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cmvc-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cmvc-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "cmvc",
+  "popularity": 11,
+  "releaseTimestamp": "2011-08-27T16:08:36.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/cmvc-plugin",
+  "sha1": "IwFWF5TxVmre5/uPpUsJ4wR9xks=",
+  "sha256": "gzneQLUxcjELWB9Ft6bKQWsJmY99Q/wPuTG4by5Nu0o=",
+  "size": 533545,
+  "title": "CMVC",
+  "url": "https://updates.jenkins.io/download/plugins/cmvc/0.4/cmvc.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/cmvc"
+}

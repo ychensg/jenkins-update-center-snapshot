@@ -1,0 +1,93 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "525.v2458b_d8a_1a_71"
+    },
+    {
+      "name": "scm-api",
+      "optional": true,
+      "version": "724.v7d839074eb_5c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ivan_propelo",
+      "name": "Ivan Leon"
+    },
+    {
+      "developerId": "viraj_propelo",
+      "name": "Viraj Ajgaonkar"
+    },
+    {
+      "developerId": "maxime_propelo",
+      "name": "Maxime Bellier"
+    },
+    {
+      "developerId": "sid_propelo",
+      "name": "Siddharth Bidasaria"
+    },
+    {
+      "developerId": "ashish_harness",
+      "name": "Ashish"
+    },
+    {
+      "developerId": "nishith_patel",
+      "name": "Nishith"
+    },
+    {
+      "developerId": "harshit_trivedi01",
+      "name": "Harshit"
+    },
+    {
+      "developerId": "risana_1200",
+      "name": "Risana"
+    },
+    {
+      "developerId": "gaurav_baranwal",
+      "name": "gaurav"
+    },
+    {
+      "developerId": "ayuahmantri",
+      "name": "Ayush"
+    }
+  ],
+  "excerpt": "SEI&#39;s Job Reporter Plugin",
+  "gav": "io.jenkins.plugins:propelo-job-reporter:1.0.47",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29121/propelo-job-reporter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29121"
+    }
+  ],
+  "labels": [],
+  "name": "propelo-job-reporter",
+  "popularity": 30,
+  "previousTimestamp": "2026-09-23T12:16:49.00Z",
+  "previousVersion": "1.0.45",
+  "releaseTimestamp": "2026-10-05T08:06:38.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/propelo-job-reporter-plugin",
+  "sha1": "kCWBowtcXMCCeP2+tVqTMKI56Ko=",
+  "sha256": "3bI1dzK5dVuiWRBZesWPrU2UQ7R7HCB38fFHFUYuSbk=",
+  "size": 10872418,
+  "title": "Propelo's Job Reporter",
+  "url": "https://updates.jenkins.io/download/plugins/propelo-job-reporter/1.0.47/propelo-job-reporter.hpi",
+  "version": "1.0.47",
+  "wiki": "https://plugins.jenkins.io/propelo-job-reporter"
+}

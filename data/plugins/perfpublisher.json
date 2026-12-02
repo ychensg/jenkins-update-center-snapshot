@@ -1,0 +1,64 @@
+{
+  "buildDate": "Mar 25, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.7.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "eschava",
+      "name": "Eugene Schava"
+    },
+    {
+      "developerId": "langers2k",
+      "name": "Rob Langley"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "ayyYoSam"
+    }
+  ],
+  "excerpt": "This plugin will parse log files from multiple type of tests.",
+  "gav": "org.jenkins-ci.plugins:perfpublisher:8.09",
+  "health": 49,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15662/perfpublisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15662"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/perfpublisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/perfpublisher-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "perfpublisher",
+  "popularity": 898,
+  "previousTimestamp": "2019-02-05T12:12:49.00Z",
+  "previousVersion": "8.08",
+  "releaseTimestamp": "2019-03-25T08:01:15.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/perfpublisher-plugin",
+  "sha1": "aXrBx5S8fcnlfjSOyfs0qMHn+7Q=",
+  "sha256": "oOkT/EpEFnV7f/JiqHhsDD76CE8k3AVL7t3eGVPagjs=",
+  "size": 840380,
+  "title": "Performance Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/perfpublisher/8.09/perfpublisher.hpi",
+  "version": "8.09",
+  "wiki": "https://plugins.jenkins.io/perfpublisher"
+}

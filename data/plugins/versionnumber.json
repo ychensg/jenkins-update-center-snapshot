@@ -1,0 +1,57 @@
+{
+  "buildDate": "Feb 16, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bahadir",
+      "name": "Deniz Bahadir"
+    },
+    {
+      "developerId": "rosberglinhares",
+      "name": "Rosberg Linhares"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "This plugin allows much richer version numbers to be created and used.",
+  "gav": "org.jvnet.hudson.tools:versionnumber:234.v315d3b_3cb_fb_5",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/versionnumber-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/versionnumber-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "versionnumber",
+  "popularity": 4334,
+  "previousTimestamp": "2023-05-22T15:51:05.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2025-02-16T00:50:44.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/versionnumber-plugin",
+  "sha1": "67pabaCQ2S2HJWwhMm3XUv4sQ4s=",
+  "sha256": "C77BUW8q5SAanA7bYZ1BZDVeQgjDLBbl7LJpoi6lXsQ=",
+  "size": 36475,
+  "title": "Version Number",
+  "url": "https://updates.jenkins.io/download/plugins/versionnumber/234.v315d3b_3cb_fb_5/versionnumber.hpi",
+  "version": "234.v315d3b_3cb_fb_5",
+  "wiki": "https://plugins.jenkins.io/versionnumber"
+}

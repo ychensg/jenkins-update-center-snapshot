@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 18, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kanatoko",
+      "name": "Tadashi Satoh"
+    }
+  ],
+  "excerpt": "This plugin is used to call VAddy API from Jenkins.",
+  "gav": "org.jenkins-ci.plugins:vaddy-plugin:1.2.8",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19720/vaddy-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19720"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier"
+  ],
+  "name": "vaddy-plugin",
+  "popularity": 5,
+  "previousTimestamp": "2016-04-17T12:45:42.00Z",
+  "previousVersion": "1.2.7",
+  "releaseTimestamp": "2016-04-18T12:48:24.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/vaddy-plugin",
+  "sha1": "ZRZLKii/QksG/g18LQgBoHHiApg=",
+  "sha256": "kjR49j6oj2+hGnWb+PLyr4panpuqa6ai52FFfMQRY8o=",
+  "size": 7062158,
+  "title": "VAddy",
+  "url": "https://updates.jenkins.io/download/plugins/vaddy-plugin/1.2.8/vaddy-plugin.hpi",
+  "version": "1.2.8",
+  "wiki": "https://plugins.jenkins.io/vaddy-plugin"
+}

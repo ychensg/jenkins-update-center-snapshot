@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cqsejenkins",
+      "name": "Jeremias Wiedmann"
+    }
+  ],
+  "excerpt": "For uploading coverage data to teamscale.",
+  "gav": "io.jenkins.plugins:teamscale-upload:1.4.9",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26622/teamscale-upload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26622"
+    }
+  ],
+  "labels": [],
+  "name": "teamscale-upload",
+  "popularity": 10,
+  "previousTimestamp": "2026-01-22T18:03:56.00Z",
+  "previousVersion": "1.4.8",
+  "releaseTimestamp": "2026-11-23T15:25:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/teamscale-upload-plugin",
+  "sha1": "dsTMttg/mxOnxmd64/KHVFVmZG8=",
+  "sha256": "lNsWx5SgjVfXvnvp+KqgfBcObUiAQaV3kDlB9fRb/ko=",
+  "size": 5864664,
+  "title": "teamscale-upload",
+  "url": "https://updates.jenkins.io/download/plugins/teamscale-upload/1.4.9/teamscale-upload.hpi",
+  "version": "1.4.9",
+  "wiki": "https://plugins.jenkins.io/teamscale-upload"
+}

@@ -1,0 +1,58 @@
+{
+  "buildDate": "Feb 20, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "2.12"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "dockerhub-notification",
+      "optional": true,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "jonhermansen",
+      "name": "Jon Hermansen"
+    }
+  ],
+  "excerpt": "Run builds inside a docker container, defined by a Docker image or Dockerfile stored in project SCM.",
+  "gav": "com.cloudbees.jenkins.plugins:docker-custom-build-environment:1.7.3",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20634/docker-custom-build-environment",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20634"
+    }
+  ],
+  "labels": [
+    "docker"
+  ],
+  "name": "docker-custom-build-environment",
+  "popularity": 1857,
+  "previousTimestamp": "2016-02-18T10:34:40.00Z",
+  "previousVersion": "1.6.5",
+  "releaseTimestamp": "2018-02-20T03:14:29.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/docker-custom-build-environment-plugin",
+  "sha1": "7X2vooVfAsCoHEpfGiiKX9bucRU=",
+  "sha256": "WD3cTKPpMtQxN4n1rDv7L+8/AKmn8qKG/NQH8Mmc/lg=",
+  "size": 56359,
+  "title": "CloudBees Docker Custom Build Environment",
+  "url": "https://updates.jenkins.io/download/plugins/docker-custom-build-environment/1.7.3/docker-custom-build-environment.hpi",
+  "version": "1.7.3",
+  "wiki": "https://plugins.jenkins.io/docker-custom-build-environment"
+}

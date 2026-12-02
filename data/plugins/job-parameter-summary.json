@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 04, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:job-parameter-summary:0.5",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17626/job-parameter-summary",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17626"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "job-parameter-summary",
+  "popularity": 577,
+  "previousTimestamp": "2017-01-04T09:43:33.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2017-01-04T09:45:23.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/job-parameter-summary-plugin",
+  "sha1": "aqchPtriEwF/V2KhNbnEXk1R2L4=",
+  "sha256": "4g/C+Z+AeiUtsIY9U+a0ebzLnNIBSldQf1TTlVuFT0c=",
+  "size": 8796,
+  "title": "Job Parameter Summary",
+  "url": "https://updates.jenkins.io/download/plugins/job-parameter-summary/0.5/job-parameter-summary.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/job-parameter-summary"
+}

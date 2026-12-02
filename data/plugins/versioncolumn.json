@@ -1,0 +1,43 @@
+{
+  "buildDate": "Nov 20, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin adds two node monitors, Java virtual machine (JVM) version and remoting version. The new node monitors add two additional columns to the &#34;Manage Nodes&#34; (/computer) page. The new node monitors allow administrators to take agents offline when agents and the controller have different versions of remoting or JVM.",
+  "gav": "org.jenkins-ci.plugins:versioncolumn:425.v523d71e209ff",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/versioncolumn-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/versioncolumn-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "monitoring"
+  ],
+  "name": "versioncolumn",
+  "popularity": 3749,
+  "previousTimestamp": "2025-12-31T19:39:08.00Z",
+  "previousVersion": "400.v3c5c3004f31d",
+  "releaseTimestamp": "2026-11-20T12:28:31.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/versioncolumn-plugin",
+  "sha1": "pWyJHZfevo1zf7/TmuPFO1PTlIw=",
+  "sha256": "slhTTGhh1ZMFJuFkjdq0a19vM4cH3AiNA0KvTodOO4o=",
+  "size": 26447,
+  "title": "Versions Node Monitors",
+  "url": "https://updates.jenkins.io/download/plugins/versioncolumn/425.v523d71e209ff/versioncolumn.hpi",
+  "version": "425.v523d71e209ff",
+  "wiki": "https://plugins.jenkins.io/versioncolumn"
+}

@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jun 08, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "artifactory-client-api",
+      "optional": false,
+      "version": "2.19.0-158.ve20b_86b_a_d36a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "jobcacher",
+      "optional": false,
+      "version": "826.v5e8436d03083"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Extension of jobcacher plugin that add JFrog artifactory for item storage.",
+  "gav": "io.jenkins.plugins:jobcacher-artifactory-storage:250.v0d119ef70b_87",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jobcacher-artifactory-storage",
+  "popularity": 104,
+  "previousTimestamp": "2026-04-25T08:31:53.00Z",
+  "previousVersion": "247.vd0519179835b_",
+  "releaseTimestamp": "2026-06-08T11:58:45.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin",
+  "sha1": "C7yrejk4jFSbEmTxMbjdkPwcc2k=",
+  "sha256": "ctl6oUofFbslxzJ5iG2gW9fK8fH8TY74m8wQ6GmYjAA=",
+  "size": 24314,
+  "title": "Jobcacher Artifactory Storage Extension",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher-artifactory-storage/250.v0d119ef70b_87/jobcacher-artifactory-storage.hpi",
+  "version": "250.v0d119ef70b_87",
+  "wiki": "https://plugins.jenkins.io/jobcacher-artifactory-storage"
+}

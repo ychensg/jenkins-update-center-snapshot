@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 21, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1337.v60b_d7b_c7b_c9f"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "439.va_3cb_0a_6a_fb_29"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "finitestateinc",
+      "name": "Finite"
+    }
+  ],
+  "excerpt": "The Finite State &#96;upload-binary-scan&#96; Plugin allows you to easily integrate the Finite State Platform into Jenkins.",
+  "gav": "io.jenkins.plugins:finite-state-binary-scan:36.vdb_053289b_a_e5",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/finite-state-binary-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/finite-state-binary-scan-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "finite-state-binary-scan",
+  "popularity": 4,
+  "releaseTimestamp": "2024-07-21T22:49:39.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/finite-state-binary-scan-plugin",
+  "sha1": "PeDUuIaIsY9ODgPb/WMavhFwaf4=",
+  "sha256": "k/YpUMbrZYyTlA2wb//TeTjDjDTKXSY1vpW/+R7oxWk=",
+  "size": 20394,
+  "title": "Upload Binary Scan",
+  "url": "https://updates.jenkins.io/download/plugins/finite-state-binary-scan/36.vdb_053289b_a_e5/finite-state-binary-scan.hpi",
+  "version": "36.vdb_053289b_a_e5",
+  "wiki": "https://plugins.jenkins.io/finite-state-binary-scan"
+}

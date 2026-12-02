@@ -1,0 +1,52 @@
+{
+  "buildDate": "Nov 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "This plugin provides a stable version of the jQuery Javascript Library",
+  "gav": "org.jenkins-ci.plugins:jquery:1.12.4-92.v6a_fca_7ffa_079",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jquery-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jquery-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "library",
+    "ui"
+  ],
+  "name": "jquery",
+  "popularity": 53321,
+  "previousTimestamp": "2024-10-22T21:41:03.00Z",
+  "previousVersion": "1.12.4-3",
+  "releaseTimestamp": "2026-11-23T17:01:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jquery-plugin",
+  "sha1": "BnZoTcrAQvtcZjEPBFOVQdQUGHY=",
+  "sha256": "kzpYUVS75k39dTnI7i8DDGfS5sNM/KU4/dOW5Blxbtw=",
+  "size": 147780,
+  "title": "jQuery",
+  "url": "https://updates.jenkins.io/download/plugins/jquery/1.12.4-92.v6a_fca_7ffa_079/jquery.hpi",
+  "version": "1.12.4-92.v6a_fca_7ffa_079",
+  "wiki": "https://plugins.jenkins.io/jquery"
+}

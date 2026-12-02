@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jun 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "This plugin adds another Timer trigger that supports advanced cron syntax, like <b>L</b>, <b>W</b> and <b>#</b>. So can schedule something to run only on the last day of a month, or only on the 2nd Tuesday of a month.",
+  "gav": "io.jenkins.plugins:extended-timer-trigger:62.v93d8b_9ef4288",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/extended-timer-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extended-timer-trigger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "extended-timer-trigger",
+  "popularity": 143,
+  "previousTimestamp": "2026-04-25T18:49:16.00Z",
+  "previousVersion": "58.vc0ea_9c8503c3",
+  "releaseTimestamp": "2026-06-14T10:20:54.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/extended-timer-trigger-plugin",
+  "sha1": "tCSHAJSDhBvx3ctP6rQ26cPhbhQ=",
+  "sha256": "gS4skYhYP5c2hlyEkzruSALooopgp5oCdsI/gSmBpFs=",
+  "size": 189430,
+  "title": "Extended Timer Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/extended-timer-trigger/62.v93d8b_9ef4288/extended-timer-trigger.hpi",
+  "version": "62.v93d8b_9ef4288",
+  "wiki": "https://plugins.jenkins.io/extended-timer-trigger"
+}

@@ -1,0 +1,72 @@
+{
+  "buildDate": "Mar 11, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "201.vd2a_b_5a_468a_a_6"
+    },
+    {
+      "name": "sshd",
+      "optional": false,
+      "version": "3.330.vc866a_8389b_58"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Allows Jenkins to act as a Git server.",
+  "gav": "org.jenkins-ci.plugins:git-server:137.ve0060b_432302",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17613/git-server",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17613"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "git",
+    "library"
+  ],
+  "name": "git-server",
+  "popularity": 84974,
+  "previousTimestamp": "2024-05-28T23:42:45.00Z",
+  "previousVersion": "126.v0d945d8d2b_39",
+  "releaseTimestamp": "2025-03-11T03:36:48.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/git-server-plugin",
+  "sha1": "zR7EgOJvQZLzDacrUg1DEplf3B0=",
+  "sha256": "zgpOBqh3PFIATQZcY4qOhn8C9M5NXEFXmuo5f9IohJc=",
+  "size": 30337,
+  "title": "Git server",
+  "url": "https://updates.jenkins.io/download/plugins/git-server/137.ve0060b_432302/git-server.hpi",
+  "version": "137.ve0060b_432302",
+  "wiki": "https://plugins.jenkins.io/git-server"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "May 04, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.93.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ariel_lenis",
+      "name": "ariel lenis"
+    }
+  ],
+  "excerpt": "This plugin ables you to execute your c# code as a jenkins build step.",
+  "gav": "org.jenkins-ci.plugins:dotnet-as-script:1.0.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dotnet-as-script-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dotnet-as-script-plugin/issues"
+    }
+  ],
+  "labels": [
+    "dotnet"
+  ],
+  "name": "dotnet-as-script",
+  "popularity": 267,
+  "previousTimestamp": "2017-05-04T05:42:20.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2017-05-04T05:55:37.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/dotnet-as-script-plugin",
+  "sha1": "5KdMmfm5nLD4WfWG1gUQUU99Tko=",
+  "sha256": "p4me030YPKDxlZj2OgGB64Y23XiAqO6TepmmgOfyEz4=",
+  "size": 100733,
+  "title": "DotNet as Script",
+  "url": "https://updates.jenkins.io/download/plugins/dotnet-as-script/1.0.2/dotnet-as-script.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/dotnet-as-script"
+}

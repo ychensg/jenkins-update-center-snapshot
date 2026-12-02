@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 01, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "840.v812f627cb_578"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "taksan",
+      "name": "taksan"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Adds an axis for matrix jobs that accepts the name of a label and will run the job on all nodes with that label.",
+  "gav": "org.jenkins-ci.plugins:elastic-axis:615.vb_f7c20ec040e",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/elastic-axis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/elastic-axis-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "agent",
+    "buildwrapper",
+    "slaves"
+  ],
+  "name": "elastic-axis",
+  "popularity": 639,
+  "previousTimestamp": "2023-06-03T11:17:45.00Z",
+  "previousVersion": "464.va_7ed499b_9d75",
+  "releaseTimestamp": "2024-11-01T15:12:16.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/elastic-axis-plugin",
+  "sha1": "Sg2FVEdlBO8nD1J9iTFW6f2/ewM=",
+  "sha256": "g3qj1qJGr8yADLn485Kmqpnx8YsmxYZMrqcljbnDy3k=",
+  "size": 14577,
+  "title": "Elastic Axis",
+  "url": "https://updates.jenkins.io/download/plugins/elastic-axis/615.vb_f7c20ec040e/elastic-axis.hpi",
+  "version": "615.vb_f7c20ec040e",
+  "wiki": "https://plugins.jenkins.io/elastic-axis"
+}

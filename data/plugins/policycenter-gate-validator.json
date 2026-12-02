@@ -1,0 +1,39 @@
+{
+  "buildDate": "Aug 02, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sang_parasoft",
+      "name": "Sang Seong"
+    }
+  ],
+  "excerpt": "This builder plugin is to check policy gate.",
+  "gav": "com.parasoft:policycenter-gate-validator:1.0.1",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21688/policycenter-gate-validator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21688"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc"
+  ],
+  "name": "policycenter-gate-validator",
+  "popularity": 18,
+  "previousTimestamp": "2016-08-01T18:51:01.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2016-08-02T22:58:09.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/policycenter-gate-validator-plugin",
+  "sha1": "PTnEDIRtiRXq3q9DnfP6XpHm3yI=",
+  "sha256": "stC5paosC0ZzGFcctOLVn9M59kQTp47wtZrwBsFlsUs=",
+  "size": 16369,
+  "title": "Parasoft Policy Center Gate Check Validator",
+  "url": "https://updates.jenkins.io/download/plugins/policycenter-gate-validator/1.0.1/policycenter-gate-validator.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/policycenter-gate-validator"
+}

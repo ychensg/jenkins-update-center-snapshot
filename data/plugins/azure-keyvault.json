@@ -1,0 +1,85 @@
+{
+  "buildDate": "Oct 27, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2136.veb_3a_554550b_f"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "426.v5627e6a_4c7a_7"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "728.v902a_273b_8947"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1986.v801e40614d00"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Azure Key Vault integration, provides a build wrapper, declarative pipeline step, credential provider and configuration-as-code integration.",
+  "gav": "org.jenkins-ci.plugins:azure-keyvault:381.vdfc9241e640e",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-keyvault-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-keyvault-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure"
+  ],
+  "name": "azure-keyvault",
+  "popularity": 1423,
+  "previousTimestamp": "2026-10-27T21:50:16.00Z",
+  "previousVersion": "380.v85d3f14457d9",
+  "releaseTimestamp": "2026-10-27T23:10:04.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/azure-keyvault-plugin",
+  "sha1": "ntdvdfQlDyQnp+5MXqWaVzxD+vk=",
+  "sha256": "ioZvg4nSfCS9lk+TzzRzkkTfLv2JnRP63N9X4W1XPa4=",
+  "size": 105020,
+  "title": "Azure Key Vault",
+  "url": "https://updates.jenkins.io/download/plugins/azure-keyvault/381.vdfc9241e640e/azure-keyvault.hpi",
+  "version": "381.vdfc9241e640e",
+  "wiki": "https://plugins.jenkins.io/azure-keyvault"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 06, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin uploads build artifacts to repository sites using SCP (SSH) protocol.",
+  "gav": "org.jvnet.hudson.plugins:scp:1.8",
+  "health": 6,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15576/scp",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15576"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/scp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scp-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "upload",
+    "adopt-this-plugin"
+  ],
+  "name": "scp",
+  "popularity": 2303,
+  "releaseTimestamp": "2011-01-06T15:06:03.00Z",
+  "requiredCore": "1.389",
+  "scm": "https://github.com/jenkinsci/scp-plugin",
+  "sha1": "9mS+ZOeydNbMV07rXC62xNFDwEw=",
+  "sha256": "Vbk3DQixc3qebK69Dq89fIIIKg8AAmHDwgLpXGs/oh4=",
+  "size": 200049,
+  "title": "SCP publisher",
+  "url": "https://updates.jenkins.io/download/plugins/scp/1.8/scp.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/scp"
+}

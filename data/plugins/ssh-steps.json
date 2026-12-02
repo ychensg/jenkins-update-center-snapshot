@@ -1,0 +1,58 @@
+{
+  "buildDate": "Jan 15, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-86.v42e010d9484b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nrayapati",
+      "name": "Naresh Rayapati"
+    },
+    {
+      "developerId": "ghenkes",
+      "name": "Gabriel Henkes"
+    },
+    {
+      "developerId": "wuchenwang",
+      "name": "Wuchen Wang"
+    }
+  ],
+  "excerpt": "Jenkins pipeline steps which provides SSH facilities such as command execution or file transfer for continuous delivery.",
+  "gav": "org.jenkins-ci.plugins:ssh-steps:2.0.92.vb_a_0583935f9b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23921/ssh-steps",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23921"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "ssh-steps",
+  "popularity": 20960,
+  "previousTimestamp": "2026-01-06T15:42:16.00Z",
+  "previousVersion": "2.0.91.v76620e7082d0",
+  "releaseTimestamp": "2026-01-15T19:45:41.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/ssh-steps-plugin",
+  "sha1": "vazGannKvBTE5D3HAorS/ymMot8=",
+  "sha256": "Z2uxAJMatQiOXCG/v3nmmaV8qFFVhDv2oLaxfLGveX8=",
+  "size": 809989,
+  "title": "SSH Pipeline Steps",
+  "url": "https://updates.jenkins.io/download/plugins/ssh-steps/2.0.92.vb_a_0583935f9b_/ssh-steps.hpi",
+  "version": "2.0.92.vb_a_0583935f9b_",
+  "wiki": "https://plugins.jenkins.io/ssh-steps"
+}

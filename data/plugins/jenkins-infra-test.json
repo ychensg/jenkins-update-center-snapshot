@@ -1,0 +1,48 @@
+{
+  "buildDate": "Oct 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "olblak",
+      "name": "Olivier Vernin"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Used for testing that the Jenkins Project Infrastructure is working correctly. No users should ever need to install this plugin. <a href=\"https://github.com/jenkinsci/jenkins-infra-test-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://github.com/jenkinsci/jenkins-infra-test-plugin</a>",
+  "gav": "io.jenkins.plugins:jenkins-infra-test:273.v86195d2a_b_660",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jenkins-infra-test-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jenkins-infra-test-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jenkins-infra-test",
+  "popularity": 7,
+  "previousTimestamp": "2026-09-16T07:09:16.00Z",
+  "previousVersion": "268.v727fb_f7a_9100",
+  "releaseTimestamp": "2026-10-11T21:15:35.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/jenkins-infra-test-plugin",
+  "sha1": "nru8Lfr2N5rNHfz4BNHiV2QBTI8=",
+  "sha256": "SMacRVv95MxF5wPY4GDrWSVg4ZbHHgHpvY7If7G540I=",
+  "size": 5332,
+  "title": "infrastructure test",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-infra-test/273.v86195d2a_b_660/jenkins-infra-test.hpi",
+  "version": "273.v86195d2a_b_660",
+  "wiki": "https://plugins.jenkins.io/jenkins-infra-test"
+}

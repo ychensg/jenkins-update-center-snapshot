@@ -1,0 +1,46 @@
+{
+  "buildDate": "Apr 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "idanhauser",
+      "name": "Idan"
+    },
+    {
+      "developerId": "avie",
+      "name": "Avie"
+    }
+  ],
+  "excerpt": "Appdome Build-2secure integrates Jenkins with <a href=\"https://www.appdome.com/devsecops-release-management/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Appdome</a>",
+  "gav": "io.jenkins.plugins:appdome-build-2secure:1.3.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appdome-build-2secure-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appdome-build-2secure-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "builder",
+    "devsecops",
+    "ios",
+    "security"
+  ],
+  "name": "appdome-build-2secure",
+  "popularity": 9,
+  "previousTimestamp": "2025-06-11T12:47:13.00Z",
+  "previousVersion": "1.3.0",
+  "releaseTimestamp": "2026-04-05T09:45:49.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/appdome-build-2secure-plugin",
+  "sha1": "3Np4U/dXGi0s9JS4veUyw8dr1zY=",
+  "sha256": "HK+5lVLc5+Ckodsw874ez8zZ4XT71wkNdT8R37UVdvQ=",
+  "size": 66480,
+  "title": "Appdome Build-2secure",
+  "url": "https://updates.jenkins.io/download/plugins/appdome-build-2secure/1.3.1/appdome-build-2secure.hpi",
+  "version": "1.3.1",
+  "wiki": "https://plugins.jenkins.io/appdome-build-2secure"
+}

@@ -1,0 +1,66 @@
+{
+  "buildDate": "Dec 16, 2023",
+  "dependencies": [
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.5.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.5.2"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.116"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "igalg",
+      "name": "Igal Gluh"
+    }
+  ],
+  "excerpt": "Trigger that can receive any HTTP request and trigger a multibranch job scan when token matched.",
+  "gav": "igalg.jenkins.plugins:multibranch-scan-webhook-trigger:1.0.11",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25134/multibranch-scan-webhook-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25134"
+    }
+  ],
+  "labels": [],
+  "name": "multibranch-scan-webhook-trigger",
+  "popularity": 5099,
+  "previousTimestamp": "2021-07-01T05:05:31.00Z",
+  "previousVersion": "1.0.9",
+  "releaseTimestamp": "2023-12-16T18:42:19.00Z",
+  "requiredCore": "2.263.1",
+  "scm": "https://github.com/jenkinsci/multibranch-scan-webhook-trigger",
+  "sha1": "nU1cHnrILM8tZCp9Gg13oIm94a4=",
+  "sha256": "+wwUFBosPwg8kGqM4/N4X/5VdMDKI+sHs5BtKbTrhNk=",
+  "size": 669426,
+  "title": "Multibranch Scan Webhook Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-scan-webhook-trigger/1.0.11/multibranch-scan-webhook-trigger.hpi",
+  "version": "1.0.11",
+  "wiki": "https://plugins.jenkins.io/multibranch-scan-webhook-trigger"
+}

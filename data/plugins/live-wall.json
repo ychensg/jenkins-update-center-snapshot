@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "eduardocerqueira",
+      "name": "Eduardo Cerqueira"
+    }
+  ],
+  "excerpt": "Adds a <b>Live Wall</b> view type: a full-screen wall of coloured tiles, one per job, scaled so that every job fits on the screen at once. Built for the television in the corner of an office rather than for a desk, so it carries job names and colour and very little else, never paginates, and ships palettes chosen to stay readable on a large panel from across a room.",
+  "gav": "io.jenkins.plugins:live-wall:45.v9890a_9d1e258",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/live-wall-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/live-wall-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "live-wall",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-24T18:04:02.00Z",
+  "previousVersion": "41.v000cc34fc2a_b_",
+  "releaseTimestamp": "2026-10-24T19:33:48.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/live-wall-plugin",
+  "sha1": "iSNQUAsUfgI3sqPEG3v25RgGdyQ=",
+  "sha256": "ZV5yidhYe+tvQigdgS9yG9RwBQ0siVtrHV7p6bslVjE=",
+  "size": 71342,
+  "title": "Live Wall",
+  "url": "https://updates.jenkins.io/download/plugins/live-wall/45.v9890a_9d1e258/live-wall.hpi",
+  "version": "45.v9890a_9d1e258",
+  "wiki": "https://plugins.jenkins.io/live-wall"
+}

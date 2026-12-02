@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 25, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1291.v51fd2a_625da_7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "337.v1b_04ea_4df7c8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "NKR8"
+    },
+    {
+      "developerId": "rpl17_alt",
+      "name": "Rohit"
+    }
+  ],
+  "excerpt": "This plugin integrates Reqtify Report Generation and allows user to call Reqtify functions.",
+  "gav": "io.jenkins.plugins:reqtify:4.0.2",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25620/reqtify",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25620"
+    }
+  ],
+  "labels": [
+    "builder",
+    "parameter"
+  ],
+  "name": "reqtify",
+  "popularity": 13,
+  "previousTimestamp": "2024-10-24T09:20:35.00Z",
+  "previousVersion": "4.0.1",
+  "releaseTimestamp": "2024-10-25T04:38:31.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/reqtify-plugin",
+  "sha1": "6QRxKItXpTUU1KX3+jtCUdXJVf8=",
+  "sha256": "OBmt0M6ZmGbE5ulQNogpemAPxCAqqsMl5MFPQFI7zzo=",
+  "size": 78849,
+  "title": "Reqtify",
+  "url": "https://updates.jenkins.io/download/plugins/reqtify/4.0.2/reqtify.hpi",
+  "version": "4.0.2",
+  "wiki": "https://plugins.jenkins.io/reqtify"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "shanbin",
+      "name": "Shanbin Wang"
+    }
+  ],
+  "excerpt": "Scoverage Plugin",
+  "gav": "org.jenkins-ci.plugins:scoverage:1.4.0",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18731/scoverage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18731"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "scoverage",
+  "popularity": 410,
+  "previousTimestamp": "2017-07-05T17:54:47.00Z",
+  "previousVersion": "1.3.3",
+  "releaseTimestamp": "2018-12-19T19:38:06.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/scoverage-plugin",
+  "sha1": "Dm9zPbcqHZRqpWmcuzscWFz/oxc=",
+  "sha256": "40JfmR2iA1lgfowIQuFBntJDWnsywDyJ+KQh9LNeQYs=",
+  "size": 2356595,
+  "title": "Scoverage",
+  "url": "https://updates.jenkins.io/download/plugins/scoverage/1.4.0/scoverage.hpi",
+  "version": "1.4.0",
+  "wiki": "https://plugins.jenkins.io/scoverage"
+}

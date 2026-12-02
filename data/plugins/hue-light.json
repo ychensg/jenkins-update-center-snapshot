@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 24, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mmore",
+      "name": "Mathias"
+    }
+  ],
+  "excerpt": "Control the <a href=\"http://meethue.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Philips hue lights</a> depending on the build state. If you are using an older version, you must re-save the global and jobs configuration.",
+  "gav": "org.jenkins-ci.plugins:hue-light:1.2.0",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18143/hue-light",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18143"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "hue-light",
+  "popularity": 27,
+  "previousTimestamp": "2014-05-29T12:10:44.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2014-08-24T11:40:08.00Z",
+  "requiredCore": "1.509.2",
+  "scm": "https://github.com/jenkinsci/hue-light-plugin",
+  "sha1": "6odgw91NDZ0V+upMhK5e7HqACKg=",
+  "sha256": "7CeboflWnSRv3n3fo4mVnd7DUSBOqc8s6sFW9WlAn74=",
+  "size": 338259,
+  "title": "hue-light",
+  "url": "https://updates.jenkins.io/download/plugins/hue-light/1.2.0/hue-light.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/hue-light"
+}

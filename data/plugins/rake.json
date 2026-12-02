@@ -1,0 +1,44 @@
+{
+  "buildDate": "Mar 13, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oli_at_jsi",
+      "name": "Olivier Dagenais"
+    }
+  ],
+  "excerpt": "The <a href=\"http://rake.rubyforge.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Rake</a> plugin allows to execute rake task from Jenkins.",
+  "gav": "org.jenkins-ci.plugins:rake:1.8.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15569/rake",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15569"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/rake-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rake-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "ruby"
+  ],
+  "name": "rake",
+  "popularity": 665,
+  "previousTimestamp": "2013-08-06T15:47:48.00Z",
+  "previousVersion": "1.7.8",
+  "releaseTimestamp": "2014-03-13T18:34:51.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/rake-plugin",
+  "sha1": "CY3XyEpEAo0I1fMsjcctzYzZtqs=",
+  "sha256": "XSQNMJUw6VvHvT1IZ44W9S6atALIJyd+2hiOSZYvsZ8=",
+  "size": 26265,
+  "title": "Rake",
+  "url": "https://updates.jenkins.io/download/plugins/rake/1.8.0/rake.hpi",
+  "version": "1.8.0",
+  "wiki": "https://plugins.jenkins.io/rake"
+}

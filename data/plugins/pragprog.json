@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jun 10, 2016",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "torsten",
+      "name": "Torsten Ehrhorn"
+    }
+  ],
+  "excerpt": "This plugin displays random tips extracted from <a href=\"http://pragprog.com/the-pragmatic-programmer/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> The Pragmatic Programmer </a> by Andrew Hunt and David Thomas.",
+  "gav": "org.jenkins-ci.plugins:pragprog:2.0.0",
+  "health": 25,
+  "labels": [
+    "ui"
+  ],
+  "name": "pragprog",
+  "popularity": 22,
+  "previousTimestamp": "2016-05-13T20:20:18.00Z",
+  "previousVersion": "1.0.5",
+  "releaseTimestamp": "2016-06-10T09:54:47.00Z",
+  "requiredCore": "1.642.3",
+  "sha1": "kgC2Mb/R4l/aqC3Oy+IudEdQjQc=",
+  "sha256": "e1D0WfWhDBijeGjdvjYg2Z9Xad+6OkWZAkfMe9N0qPo=",
+  "size": 38662,
+  "title": "Pragprog",
+  "url": "https://updates.jenkins.io/download/plugins/pragprog/2.0.0/pragprog.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/pragprog"
+}

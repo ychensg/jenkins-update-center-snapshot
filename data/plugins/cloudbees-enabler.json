@@ -1,0 +1,104 @@
+{
+  "buildDate": "Sep 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Makes CloudBees products available in Jenkins.",
+  "gav": "io.jenkins.plugins:cloudbees-enabler:1.48.v28527f2091f5",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28228/cloudbees-enabler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28228"
+    }
+  ],
+  "labels": [],
+  "name": "cloudbees-enabler",
+  "popularity": 128,
+  "previousTimestamp": "2024-04-18T21:11:55.00Z",
+  "previousVersion": "1.43.v5b_7c0c898e84",
+  "releaseTimestamp": "2026-09-30T09:03:18.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/cloudbees-enabler-plugin",
+  "sha1": "efdnRlt65+7T6qmpY4oIJdPg97M=",
+  "sha256": "RfcfgiAT6FIWfpB4CqYaToO+MbpX3PiFqIR1RHrWh0s=",
+  "size": 14690,
+  "title": "CloudBees Installation",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-enabler/1.48.v28527f2091f5/cloudbees-enabler.hpi",
+  "version": "1.48.v28527f2091f5",
+  "wiki": "https://plugins.jenkins.io/cloudbees-enabler"
+}

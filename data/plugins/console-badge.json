@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 02, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleksii",
+      "name": "Oleksii Khilkevych"
+    },
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin installs that badge that you always missed!",
+  "gav": "me.noroutine.jenkins.plugin:console-badge:1.1",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21679/console-badge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21679"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "console-badge",
+  "popularity": 353,
+  "previousTimestamp": "2016-08-02T10:00:05.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2016-08-02T10:20:01.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/console-badge-plugin",
+  "sha1": "HR/ZZ4+NVWD/UG8qrWk0RZxpyas=",
+  "sha256": "CpkARl13wi+t32hFHnw0zRMJOaU+i8bIPopPsi8FVVg=",
+  "size": 8447,
+  "title": "Console Badge",
+  "url": "https://updates.jenkins.io/download/plugins/console-badge/1.1/console-badge.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/console-badge"
+}

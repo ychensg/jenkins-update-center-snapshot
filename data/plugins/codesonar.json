@@ -1,0 +1,80 @@
+{
+  "buildDate": "May 16, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "608.v67378e9d3db_1"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.92"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    },
+    {
+      "developerId": "gt_dbechtold",
+      "name": "gt_dbechtold"
+    }
+  ],
+  "excerpt": "A plugin that integrates with the <a href=\"https://links.codesonar.com/product-home/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeSonar</a> static analyzer.",
+  "gav": "org.jenkins-ci.plugins:codesonar:3.6.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20630/codesonar",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20630"
+    }
+  ],
+  "labels": [
+    "devops",
+    "notifier",
+    "post-build",
+    "report"
+  ],
+  "name": "codesonar",
+  "popularity": 1644,
+  "previousTimestamp": "2023-11-06T19:31:13.00Z",
+  "previousVersion": "3.5.0",
+  "releaseTimestamp": "2025-05-16T18:46:30.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/codesonar-plugin",
+  "sha1": "dOl4/Xarsto8raLbRtpvTkfj01k=",
+  "sha256": "K/2mCBoJW8tQ6hEMHP/HnyBSQ01pGD893xS6+aaEVZM=",
+  "size": 1525476,
+  "title": "CodeSonar",
+  "url": "https://updates.jenkins.io/download/plugins/codesonar/3.6.0/codesonar.hpi",
+  "version": "3.6.0",
+  "wiki": "https://plugins.jenkins.io/codesonar"
+}

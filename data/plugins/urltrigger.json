@@ -1,0 +1,74 @@
+{
+  "buildDate": "Jan 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jersey2-api",
+      "optional": false,
+      "version": "2.47-165.ve7809a_3e87e0"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.10.0-202.va_9cc16c1e476"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "xtrigger-api",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to poll changes of URLs.",
+  "gav": "org.jenkins-ci.plugins:urltrigger:1.06",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15891/urltrigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15891"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/urltrigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/urltrigger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "urltrigger",
+  "popularity": 1816,
+  "previousTimestamp": "2025-02-19T18:29:44.00Z",
+  "previousVersion": "1.05",
+  "releaseTimestamp": "2026-01-08T21:49:09.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/urltrigger-plugin",
+  "sha1": "6CVYfMuooQbqTpaVp8i0FBlb2d8=",
+  "sha256": "4+JgtqOyrl0ZcUuH1ugjN+4/AlGUPCMZaZGMC3vSHtw=",
+  "size": 358622,
+  "title": "URLTrigger",
+  "url": "https://updates.jenkins.io/download/plugins/urltrigger/1.06/urltrigger.hpi",
+  "version": "1.06",
+  "wiki": "https://plugins.jenkins.io/urltrigger"
+}

@@ -1,0 +1,84 @@
+{
+  "buildDate": "Aug 08, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.29.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "ghprb",
+      "optional": false,
+      "version": "1.42.2"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.5.2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.34.2"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ayushk048",
+      "name": "Ayush kholiya"
+    },
+    {
+      "developerId": "anandpadiya_ai",
+      "name": "Anand Padiya"
+    }
+  ],
+  "excerpt": "Redpen Jenkins plugin is an open-sourced plugin that is used to integrate Jenkins with <a href=\"https://www.atlassian.com/software/jira\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jira Software</a>. This plugin is free to use and provides an easy, secure, and reliable way to send build and deployment information from your Jenkins server to your Jira Software.",
+  "gav": "org.jenkinsci.plugins:pipeline-reporter-by-redpen:1.054.v7b_9517b_6b_202",
+  "health": 58,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28920/pipeline-reporter-by-redpen",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28920"
+    }
+  ],
+  "labels": [
+    "jira",
+    "pipeline"
+  ],
+  "name": "pipeline-reporter-by-redpen",
+  "popularity": 13,
+  "previousTimestamp": "2022-06-30T09:48:38.00Z",
+  "previousVersion": "1.053.vfe24a_b_ece2ce",
+  "releaseTimestamp": "2022-08-08T13:02:11.00Z",
+  "requiredCore": "2.330",
+  "scm": "https://github.com/jenkinsci/pipeline-reporter-by-redpen-plugin",
+  "sha1": "TVYkLOCQklHL1mf+1XWPmyjmFwA=",
+  "sha256": "ReDfXsim2h6k5ng4NtTgP8t5RoubhELdDzHmIz4uU5Y=",
+  "size": 15669933,
+  "title": "Redpen - Pipeline Reporter for Jira",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-reporter-by-redpen/1.054.v7b_9517b_6b_202/pipeline-reporter-by-redpen.hpi",
+  "version": "1.054.v7b_9517b_6b_202",
+  "wiki": "https://plugins.jenkins.io/pipeline-reporter-by-redpen"
+}

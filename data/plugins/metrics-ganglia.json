@@ -1,0 +1,37 @@
+{
+  "buildDate": "Mar 19, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "3.0.0"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin streams Metrics to a ganglia server.",
+  "gav": "org.jenkins-ci.plugins:metrics-ganglia:3.0.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18735/metrics-ganglia",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18735"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "metrics-ganglia",
+  "popularity": 9,
+  "releaseTimestamp": "2014-03-19T17:48:28.00Z",
+  "requiredCore": "1.520",
+  "scm": "https://github.com/jenkinsci/metrics-ganglia-plugin",
+  "sha1": "cB3Sz2oXvmiUQq76zBNvHCytldg=",
+  "sha256": "j34nOqxFLIIOi6uynfZMBckmTmz8j1au9Hv6hrGeBJk=",
+  "size": 234514,
+  "title": "Metrics Ganglia Reporting",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-ganglia/3.0.0/metrics-ganglia.hpi",
+  "version": "3.0.0",
+  "wiki": "https://plugins.jenkins.io/metrics-ganglia"
+}

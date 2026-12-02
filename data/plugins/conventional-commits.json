@@ -1,0 +1,74 @@
+{
+  "buildDate": "Jun 15, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.12.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "garethjevans",
+      "name": "Gareth Evans"
+    },
+    {
+      "developerId": "olblak",
+      "name": "Olivier Vernin"
+    },
+    {
+      "developerId": "kwhetstone",
+      "name": "Kristin Whetstone"
+    },
+    {
+      "developerId": "kuro",
+      "name": "Aditya"
+    },
+    {
+      "developerId": "allan_burdajewicz",
+      "name": "Allan BURDAJEWICZ"
+    },
+    {
+      "developerId": "wildagsx",
+      "name": "Stéphane Philippart"
+    }
+  ],
+  "excerpt": "Steps to determine next or current version from conventional commits messages or configuration files.",
+  "gav": "io.jenkins.plugins:conventional-commits:0.11.2",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/conventional-commits-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/conventional-commits-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git"
+  ],
+  "name": "conventional-commits",
+  "popularity": 84,
+  "previousTimestamp": "2022-03-19T17:40:12.00Z",
+  "previousVersion": "0.11.1",
+  "releaseTimestamp": "2022-06-15T09:10:07.00Z",
+  "requiredCore": "2.332",
+  "scm": "https://github.com/jenkinsci/conventional-commits-plugin",
+  "sha1": "W3WQf7UPRF0PlqtZXmJJSoE2L4M=",
+  "sha256": "+qw9gq4mLiHHltv8MlG+4Uy4X2lni1RQ6ZB5qMZO4GI=",
+  "size": 363724,
+  "title": "Conventional Commits",
+  "url": "https://updates.jenkins.io/download/plugins/conventional-commits/0.11.2/conventional-commits.hpi",
+  "version": "0.11.2",
+  "wiki": "https://plugins.jenkins.io/conventional-commits"
+}

@@ -1,0 +1,58 @@
+{
+  "buildDate": "Dec 10, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.3"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "2.15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hugueschabot",
+      "name": "Hugues Chabot"
+    },
+    {
+      "developerId": "gmcdonald",
+      "name": "Gavin McDonald"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:svnmerge:2.6",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15739/svnmerge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15739"
+    }
+  ],
+  "labels": [
+    "scm-related"
+  ],
+  "name": "svnmerge",
+  "popularity": 439,
+  "previousTimestamp": "2015-01-10T02:20:47.00Z",
+  "previousVersion": "2.5",
+  "releaseTimestamp": "2015-12-10T22:02:29.00Z",
+  "requiredCore": "1.568",
+  "scm": "https://github.com/jenkinsci/svnmerge-plugin",
+  "sha1": "XmriZPOEMZvjvJUnqOIynK1TixU=",
+  "sha256": "n1EZc4ioN36nmTI625D7FmJ+HouA9JMnnEJwVW0/gQk=",
+  "size": 1191413,
+  "title": "svnmerge",
+  "url": "https://updates.jenkins.io/download/plugins/svnmerge/2.6/svnmerge.hpi",
+  "version": "2.6",
+  "wiki": "https://plugins.jenkins.io/svnmerge"
+}

@@ -1,0 +1,58 @@
+{
+  "buildDate": "Sep 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.84-291.v9f17b_21896e2"
+    },
+    {
+      "name": "publish-over",
+      "optional": false,
+      "version": "242.vf56f6892cb_b_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "patrickw",
+      "name": "Patrick Wilkerson"
+    },
+    {
+      "developerId": "gmcdonald",
+      "name": "Gavin McDonald"
+    }
+  ],
+  "excerpt": "Send build artifacts to a windows share (CIFS/SMB/samba)",
+  "gav": "org.jenkins-ci.plugins:publish-over-cifs:212.vf6ec0854efa_d",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/publish-over-cifs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/publish-over-cifs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "publish-over-cifs",
+  "popularity": 2920,
+  "previousTimestamp": "2026-08-15T09:47:03.00Z",
+  "previousVersion": "208.vb_7d942070b_0e",
+  "releaseTimestamp": "2026-09-05T16:48:49.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/publish-over-cifs-plugin",
+  "sha1": "A2G5SYQw5N7rMz3Jj+0pehLGPY8=",
+  "sha256": "RfBx2f6Ea+R1p/LB7T7pgpteG0J1gr1+X0eXV8v7J7Y=",
+  "size": 891684,
+  "title": "Publish Over CIFS",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-cifs/212.vf6ec0854efa_d/publish-over-cifs.hpi",
+  "version": "212.vf6ec0854efa_d",
+  "wiki": "https://plugins.jenkins.io/publish-over-cifs"
+}

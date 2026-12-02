@@ -1,0 +1,60 @@
+{
+  "buildDate": "Nov 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "poupas",
+      "name": "Joao Poupino"
+    }
+  ],
+  "excerpt": "Scan your web application for security vulnerabilities with <a href=\"https://probely.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Probely</a>.",
+  "gav": "io.jenkins.plugins:probely-security:1.3.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24923/probely-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24923"
+    }
+  ],
+  "labels": [
+    "devsecops",
+    "security"
+  ],
+  "name": "probely-security",
+  "popularity": 22,
+  "previousTimestamp": "2026-05-13T12:56:12.00Z",
+  "previousVersion": "1.2.4",
+  "releaseTimestamp": "2026-11-04T12:09:31.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/probely-security-plugin",
+  "sha1": "dm4MNSNS9Xg02JVPcKKreclEOSA=",
+  "sha256": "E/lcwcHXdi5gVeY6Av7KPwJcgRw5AR4Kd3rRi9jVeAc=",
+  "size": 2441407,
+  "title": "Probely Security Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/probely-security/1.3.0/probely-security.hpi",
+  "version": "1.3.0",
+  "wiki": "https://plugins.jenkins.io/probely-security"
+}

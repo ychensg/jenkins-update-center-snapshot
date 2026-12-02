@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jul 19, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin intercept a concurrent login to Jenkins.",
+  "gav": "hudson.plugins.concurrent_login:concurrent-login-plugin:0.7",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17820/concurrent-login-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17820"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "concurrent-login-plugin",
+  "popularity": 30,
+  "previousTimestamp": "2013-07-16T07:22:37.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2013-07-19T06:34:55.00Z",
+  "requiredCore": "1.513",
+  "scm": "https://github.com/jenkinsci/concurrent-login-plugin",
+  "sha1": "Pd69BYgv0y6NNGP774Vl4h3jldg=",
+  "sha256": "emXSZLyLtL0KOzFF7UreoLLNRERbHhLEOhf4EG2QcUQ=",
+  "size": 12965,
+  "title": "Concurrent Login",
+  "url": "https://updates.jenkins.io/download/plugins/concurrent-login-plugin/0.7/concurrent-login-plugin.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/concurrent-login-plugin"
+}

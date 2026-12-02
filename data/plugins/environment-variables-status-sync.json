@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 20, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-172.vda_da_1feeb_c6e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "thomson_519",
+      "name": "kun303-cloud"
+    }
+  ],
+  "excerpt": "Empowers third-party systems to seamlessly access real-time environment variables and execution status of Jenkins jobs.",
+  "gav": "io.jenkins.plugins:environment-variables-status-sync:2.0.2",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29521/environment-variables-status-sync",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29521"
+    }
+  ],
+  "labels": [],
+  "name": "environment-variables-status-sync",
+  "popularity": 15,
+  "previousTimestamp": "2024-10-13T16:12:42.00Z",
+  "previousVersion": "2.0.1",
+  "releaseTimestamp": "2024-10-20T16:16:42.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/environment-variables-status-sync-plugin",
+  "sha1": "60M10ylFeaat7Nsrf6UhAPlqO1Y=",
+  "sha256": "J7T4sF2doZr9YlotO1PAG+y9SVFAjPLleONb32wbFHA=",
+  "size": 1974790,
+  "title": "Job Environment Variables Status Sync",
+  "url": "https://updates.jenkins.io/download/plugins/environment-variables-status-sync/2.0.2/environment-variables-status-sync.hpi",
+  "version": "2.0.2",
+  "wiki": "https://plugins.jenkins.io/environment-variables-status-sync"
+}

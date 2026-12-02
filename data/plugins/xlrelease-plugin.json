@@ -1,0 +1,105 @@
+{
+  "buildDate": "Jun 27, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jdewinne",
+      "name": "Joris De Winne"
+    },
+    {
+      "developerId": "mbigorne",
+      "name": "Mathieu Bigorne"
+    },
+    {
+      "developerId": "byaminov",
+      "name": "Bulat Yaminov"
+    },
+    {
+      "developerId": "fellipeavanci",
+      "name": "Fellipe"
+    },
+    {
+      "developerId": "isaacsatish",
+      "name": "Isaac"
+    },
+    {
+      "developerId": "surendarsuyamprakasam",
+      "name": "Surendar Suyamprakasam"
+    },
+    {
+      "developerId": "balaji_digital_ai",
+      "name": "Balaji"
+    },
+    {
+      "developerId": "sgaikwad",
+      "name": "sachin"
+    },
+    {
+      "developerId": "ankur_soni",
+      "name": "Ankur"
+    },
+    {
+      "developerId": "vrushnim",
+      "name": "vrushni"
+    },
+    {
+      "developerId": "nvaddey",
+      "name": "Nithesh"
+    }
+  ],
+  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XebiaLabs XL Release</a>.",
+  "gav": "com.xebialabs.ci:xlrelease-plugin:22.0.1",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xlrelease-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xlrelease-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18733/xlrelease-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18733"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build"
+  ],
+  "name": "xlrelease-plugin",
+  "popularity": 181,
+  "previousTimestamp": "2022-05-17T03:50:56.00Z",
+  "previousVersion": "22.0.0",
+  "releaseTimestamp": "2022-06-27T10:16:41.00Z",
+  "requiredCore": "2.277.3",
+  "scm": "https://github.com/jenkinsci/xlrelease-plugin",
+  "sha1": "/YtE17QporIVzIsmw1pkMwtmSzQ=",
+  "sha256": "xGUNROVJlqkFbgEnvJdNCuwT7JuvOUfCsH9X9Ss9bA4=",
+  "size": 3277909,
+  "title": "XebiaLabs XL Release",
+  "url": "https://updates.jenkins.io/download/plugins/xlrelease-plugin/22.0.1/xlrelease-plugin.hpi",
+  "version": "22.0.1",
+  "wiki": "https://plugins.jenkins.io/xlrelease-plugin"
+}

@@ -1,0 +1,55 @@
+{
+  "buildDate": "Dec 31, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.8.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "svenjost",
+      "name": "Sven Jost"
+    },
+    {
+      "developerId": "vtintillier",
+      "name": "Vivien Tintillier"
+    }
+  ],
+  "excerpt": "This plugin is used to provide various support for handling flaky tests. It currently supports for Git and Maven. It includes support for the latest version of the Maven surefire plug-in which produces additional data about test flakiness using the new &#34;rerunFailingTestsCount&#34; option. It also supports re-running only failed tests for a failed build at the exact failed Git revision. Finally it aggregates statistics of tests (passes, fails and flakes) over Git revisions.",
+  "gav": "org.jenkins-ci.plugins:flaky-test-handler:1.3.172.v35b_30de7fa_5b_",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19823/flaky-test-handler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19823"
+    }
+  ],
+  "labels": [
+    "misc",
+    "post-build",
+    "test"
+  ],
+  "name": "flaky-test-handler",
+  "popularity": 1016,
+  "previousTimestamp": "2025-12-31T19:09:12.00Z",
+  "previousVersion": "1.3.171.v30a_551cf981c",
+  "releaseTimestamp": "2025-12-31T20:30:32.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/flaky-test-handler-plugin",
+  "sha1": "ZnO4cRz3zfDP/IieyYaXa7MFWtU=",
+  "sha256": "VFc05a7kTrhoZChAd8FB0mvmH/5PPNW+TvU8aqoJ/DQ=",
+  "size": 107739,
+  "title": "Flaky Test Handler",
+  "url": "https://updates.jenkins.io/download/plugins/flaky-test-handler/1.3.172.v35b_30de7fa_5b_/flaky-test-handler.hpi",
+  "version": "1.3.172.v35b_30de7fa_5b_",
+  "wiki": "https://plugins.jenkins.io/flaky-test-handler"
+}

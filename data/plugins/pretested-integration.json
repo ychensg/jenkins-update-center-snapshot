@@ -1,0 +1,86 @@
+{
+  "buildDate": "Apr 07, 2022",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.5.1"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.64"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.13"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.35.1"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "1.12.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    }
+  ],
+  "excerpt": "The Pretested Integration Plugin offers a branchy approach to pretested integration (also known as pre-tested commits), which upholds the invariant; that for a specific branch, known as the integration branch, all commits have been verified.",
+  "gav": "org.jenkins-ci.plugins:pretested-integration:3.1.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17624/pretested-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17624"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "post-build",
+    "scm-related"
+  ],
+  "name": "pretested-integration",
+  "popularity": 324,
+  "previousTimestamp": "2020-02-07T09:23:30.00Z",
+  "previousVersion": "3.1.1",
+  "releaseTimestamp": "2022-04-07T10:12:26.00Z",
+  "requiredCore": "2.19.4",
+  "scm": "https://github.com/jenkinsci/pretested-integration-plugin",
+  "sha1": "xIwMwGDiGC4d20xOTKShK4bLzxI=",
+  "sha256": "IjJBMvWp1WhDuDXOVG+9yx67+9TSbK9o7hmmta9y4ak=",
+  "size": 108549,
+  "title": "Pretested Integration",
+  "url": "https://updates.jenkins.io/download/plugins/pretested-integration/3.1.2/pretested-integration.hpi",
+  "version": "3.1.2",
+  "wiki": "https://plugins.jenkins.io/pretested-integration"
+}

@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jun 01, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plug-in collects the <a href=\"http://www.campwoodsw.com/sourcemonitor.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SourceMonitor</a> analysis results of the project and visualizes the checkpoints.",
+  "gav": "com.thalesgroup.hudson.plugins:sourcemonitor:0.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17648/sourcemonitor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17648"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "sourcemonitor",
+  "popularity": 61,
+  "releaseTimestamp": "2013-06-01T12:02:09.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/sourcemonitor-plugin",
+  "sha1": "8MHp+efEVW/MtBqcGYf0cF4/FwI=",
+  "sha256": "t4zqC8shxJMcyJgu2SRHUZhBNGWo95vN5rjNLnJcxcU=",
+  "size": 1552694,
+  "title": "SourceMonitor",
+  "url": "https://updates.jenkins.io/download/plugins/sourcemonitor/0.2/sourcemonitor.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/sourcemonitor"
+}

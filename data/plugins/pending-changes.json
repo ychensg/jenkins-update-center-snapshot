@@ -1,0 +1,40 @@
+{
+  "buildDate": "Feb 25, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.26"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin adds a view of all changes in the scm after the last build",
+  "gav": "org.jenkins-ci.plugins:pending-changes:0.3.0",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17510/pending-changes",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17510"
+    }
+  ],
+  "labels": [
+    "scm-related",
+    "adopt-this-plugin"
+  ],
+  "name": "pending-changes",
+  "popularity": 112,
+  "previousTimestamp": "2013-01-29T13:19:46.00Z",
+  "previousVersion": "0.2.1",
+  "releaseTimestamp": "2013-02-25T15:44:58.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/pendingchanges-plugin",
+  "sha1": "0BKreTt92zW7Dfsh5IDw2YNWn+8=",
+  "sha256": "ZSOGN7ZipBw8nWUYf7PsAbkfGEhx9ALjlvT7lpb1pgI=",
+  "size": 25144,
+  "title": "Pending Changes",
+  "url": "https://updates.jenkins.io/download/plugins/pending-changes/0.3.0/pending-changes.hpi",
+  "version": "0.3.0",
+  "wiki": "https://plugins.jenkins.io/pending-changes"
+}

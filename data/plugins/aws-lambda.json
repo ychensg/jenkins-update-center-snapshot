@@ -1,0 +1,44 @@
+{
+  "buildDate": "Mar 19, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cast",
+      "name": "Michael Willemse"
+    }
+  ],
+  "excerpt": "This Plugin allows you to upload a zip file or folder to AWS Lambda",
+  "gav": "org.jenkins-ci.plugins:aws-lambda:0.5.10",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20322/aws-lambda",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20322"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "aws-lambda",
+  "popularity": 1474,
+  "previousTimestamp": "2017-03-04T20:30:04.00Z",
+  "previousVersion": "0.5.9",
+  "releaseTimestamp": "2017-03-19T11:16:28.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/aws-lambda-plugin",
+  "sha1": "0myGNtDI36IY5u2ZaIt3cgnAR8c=",
+  "sha256": "mL1FQW+aD7JWzQ2b7ErOh0X4BWJr26KFdBpCz1OEhdg=",
+  "size": 5074083,
+  "title": "AWS Lambda",
+  "url": "https://updates.jenkins.io/download/plugins/aws-lambda/0.5.10/aws-lambda.hpi",
+  "version": "0.5.10",
+  "wiki": "https://plugins.jenkins.io/aws-lambda"
+}

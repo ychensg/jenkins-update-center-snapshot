@@ -1,0 +1,50 @@
+{
+  "buildDate": "Apr 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "chrisalbrecht",
+      "name": "Chris Albrecht"
+    },
+    {
+      "developerId": "froque",
+      "name": "Filipe Roque"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to invoke <a href=\"https://en.wikipedia.org/wiki/PowerShell\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">PowerShell</a> as build scripts. It uses PowerShell.exe on Windows and pwsh on Linux.",
+  "gav": "org.jenkins-ci.plugins:powershell:185.v7a_026da_c54ee",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16044/powershell",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16044"
+    }
+  ],
+  "labels": [
+    "builder",
+    "dotnet",
+    "windows"
+  ],
+  "name": "powershell",
+  "popularity": 16216,
+  "previousTimestamp": "2026-03-18T16:57:40.00Z",
+  "previousVersion": "182.v905646d861a_7",
+  "releaseTimestamp": "2026-04-07T11:52:39.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/powershell-plugin",
+  "sha1": "eM5TqYJanx+R66qnWb2XWe2OVuQ=",
+  "sha256": "6eG3KeC9JFoR5k10qypoQKrUBNEBNBTZsapUlfneihw=",
+  "size": 22454,
+  "title": "PowerShell",
+  "url": "https://updates.jenkins.io/download/plugins/powershell/185.v7a_026da_c54ee/powershell.hpi",
+  "version": "185.v7a_026da_c54ee",
+  "wiki": "https://plugins.jenkins.io/powershell"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 22, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "hashicorp-vault-plugin",
+      "optional": false,
+      "version": "336.v182c0fbaaeb7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "philmadden",
+      "name": "Phil Madden"
+    }
+  ],
+  "excerpt": "Enables pulling of vault values as a pipeline step.",
+  "gav": "io.jenkins.plugins:hashicorp-vault-pipeline:1.4",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24522/hashicorp-vault-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24522"
+    }
+  ],
+  "labels": [],
+  "name": "hashicorp-vault-pipeline",
+  "popularity": 2855,
+  "previousTimestamp": "2019-09-05T20:48:52.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2022-06-22T14:40:35.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/hashicorp-vault-pipeline-plugin",
+  "sha1": "XinvGmLi+np9AvBIKUHcN7wBPIY=",
+  "sha256": "wYHYQsRLDAgOySAVLLRsI+n8jxIWj/wr7nL/5AYYgVA=",
+  "size": 10226,
+  "title": "Hashicorp Vault Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/hashicorp-vault-pipeline/1.4/hashicorp-vault-pipeline.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/hashicorp-vault-pipeline"
+}

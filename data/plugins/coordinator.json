@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 13, 2023",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ace_jl_han",
+      "name": "Ace Han"
+    }
+  ],
+  "excerpt": "This plugin acts like a coordinator that makes other jobs to build in a particular sequence as pre-defined.<br /> There are serial and parallel building patterns, which should have already covered most scenarios",
+  "gav": "org.jenkins-ci.plugins:coordinator:1.5.0",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/coordinator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/coordinator-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "coordinator",
+  "popularity": 201,
+  "previousTimestamp": "2016-12-10T04:20:14.00Z",
+  "previousVersion": "1.4.0",
+  "releaseTimestamp": "2023-10-13T07:21:01.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/coordinator-plugin",
+  "sha1": "83/iTFS1AqDyL4Fi4AbotipIM9Q=",
+  "sha256": "wdH/V0T9PN4GN63pANriFm+htzzGlfRCbCISJ/zogP0=",
+  "size": 984617,
+  "title": "Coordinator",
+  "url": "https://updates.jenkins.io/download/plugins/coordinator/1.5.0/coordinator.hpi",
+  "version": "1.5.0",
+  "wiki": "https://plugins.jenkins.io/coordinator"
+}

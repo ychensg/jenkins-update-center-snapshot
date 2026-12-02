@@ -1,0 +1,95 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "359.v2191c4cf635f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.selenic.com/mercurial/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Mercurial SCM</a> with Jenkins. It includes repository browsing support for <code>hg serve</code>/<code>hgweb</code>, as well as hosted services like Google Code. Features include guaranteed clean builds, named branch support, module lists, Mercurial tool installation, and automatic caching.",
+  "gav": "org.jenkins-ci.plugins:mercurial:1337.vea_68390dca_5b_",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mercurial-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mercurial-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "mercurial",
+  "popularity": 34567,
+  "previousTimestamp": "2025-08-10T10:06:21.00Z",
+  "previousVersion": "1323.ve69d2a_db_8a_b_d",
+  "releaseTimestamp": "2026-11-28T17:21:32.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mercurial-plugin",
+  "sha1": "P+a/wLjkXC8RxtjFVv1fY0Fc50I=",
+  "sha256": "QRTscg9AbkvtWE4AlsI9D1wlBzppfesaBIBp4sx/tIc=",
+  "size": 228360,
+  "title": "Mercurial",
+  "url": "https://updates.jenkins.io/download/plugins/mercurial/1337.vea_68390dca_5b_/mercurial.hpi",
+  "version": "1337.vea_68390dca_5b_",
+  "wiki": "https://plugins.jenkins.io/mercurial"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Oct 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "525.v2458b_d8a_1a_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "froque",
+      "name": "Filipe Roque"
+    }
+  ],
+  "excerpt": "This plugin counts disk usage.",
+  "gav": "org.jenkins-ci.plugins:disk-usage:581.vc0d1ca_994d05",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15537/disk-usage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15537"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "disk-usage",
+  "popularity": 7215,
+  "previousTimestamp": "2026-02-13T00:19:57.00Z",
+  "previousVersion": "573.v5269a_8d16a_db_",
+  "releaseTimestamp": "2026-10-30T00:32:10.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/disk-usage-plugin",
+  "sha1": "X7peqkCDuZay0wkctsFUN9OubSE=",
+  "sha256": "DDJyTInC1HRbrXuNZyn8/wRmNe/SrDB+hN0v9g9QxKc=",
+  "size": 104718,
+  "title": "disk-usage",
+  "url": "https://updates.jenkins.io/download/plugins/disk-usage/581.vc0d1ca_994d05/disk-usage.hpi",
+  "version": "581.vc0d1ca_994d05",
+  "wiki": "https://plugins.jenkins.io/disk-usage"
+}

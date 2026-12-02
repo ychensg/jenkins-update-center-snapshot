@@ -1,0 +1,119 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "build-failure-analyzer",
+      "optional": true,
+      "version": "2.6.1"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4263.vd2edf31c1db_0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "badge",
+      "optional": true,
+      "version": "2.562.vc3c0b_6925377"
+    },
+    {
+      "name": "claim",
+      "optional": true,
+      "version": "617.v149399f86b_de"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1053.vd62fb_b_f7367b_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.1-428.vf8dd988fa_d8d"
+    },
+    {
+      "name": "junit-realtime-test-reporter",
+      "optional": true,
+      "version": "195.v25b_5f237c6b_4"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": true,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "scm-api",
+      "optional": true,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "view-job-filters",
+      "optional": true,
+      "version": "406.va_0ec67147ee2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "janmolak",
+      "name": "Jan Molak"
+    },
+    {
+      "developerId": "dcendents",
+      "name": "Daniel Beland"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Provides a highly visible view of the status of selected Jenkins jobs. It easily accommodates different computer screen sizes and is ideal as an Extreme Feedback Device to be displayed on a screen on your office wall.",
+  "gav": "org.jenkins-ci.plugins:build-monitor-plugin:1176.vfd8241782a_0a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17722/build-monitor-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17722"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-monitor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui",
+    "view"
+  ],
+  "name": "build-monitor-plugin",
+  "popularity": 11345,
+  "previousTimestamp": "2026-09-12T10:17:00.00Z",
+  "previousVersion": "1131.va_2d8e68fc912",
+  "releaseTimestamp": "2026-11-16T10:40:16.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/build-monitor-plugin",
+  "sha1": "fLwCvWmJczKlf3Etx1uk7afXgFQ=",
+  "sha256": "7mJNp/yTMbwStoURxHbEmX8dwsFYOAyyfUXBoHCwG5I=",
+  "size": 492694,
+  "title": "Build Monitor View",
+  "url": "https://updates.jenkins.io/download/plugins/build-monitor-plugin/1176.vfd8241782a_0a_/build-monitor-plugin.hpi",
+  "version": "1176.vfd8241782a_0a_",
+  "wiki": "https://plugins.jenkins.io/build-monitor-plugin"
+}

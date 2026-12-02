@@ -1,0 +1,69 @@
+{
+  "buildDate": "Sep 10, 2026",
+  "compatibleSinceVersion": "1.29",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-scm-step",
+      "optional": true,
+      "version": "1.14.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1442.v292d4234d1b_f"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.29"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ppeddamure",
+      "name": "Pavan Kumar"
+    },
+    {
+      "developerId": "agaurkhede",
+      "name": "Akshay"
+    }
+  ],
+  "excerpt": "PTC RV&amp;S for Configuration Management plug-in for Jenkins",
+  "gav": "org.jenkins-ci.plugins:integrity-plugin:2.7.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15920/integrity-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15920"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "integrity-plugin",
+  "popularity": 137,
+  "previousTimestamp": "2026-06-24T12:57:54.00Z",
+  "previousVersion": "2.7.1",
+  "releaseTimestamp": "2026-09-10T13:31:48.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/integrity-plugin",
+  "sha1": "hvg4FExSv7iJcY67KruZAtkgRao=",
+  "sha256": "wuNqQ09F+pJq2LDc2f/BboFpKwBt89rjQnMy6iBeWCg=",
+  "size": 5926219,
+  "title": "PTC RV&S CM",
+  "url": "https://updates.jenkins.io/download/plugins/integrity-plugin/2.7.2/integrity-plugin.hpi",
+  "version": "2.7.2",
+  "wiki": "https://plugins.jenkins.io/integrity-plugin"
+}

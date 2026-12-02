@@ -1,0 +1,54 @@
+{
+  "buildDate": "Aug 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.3-125.v4d77857a_b_402"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sue445",
+      "name": "sue445"
+    }
+  ],
+  "excerpt": "This plugin allows you to define a matrix build axis that is dynamically populated from a yaml file",
+  "gav": "org.jenkins-ci.plugins:yaml-axis:418.v1512370c17e3",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21129/yaml-axis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21129"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "yaml-axis",
+  "popularity": 177,
+  "previousTimestamp": "2026-07-24T05:14:20.00Z",
+  "previousVersion": "412.v0604894152d0",
+  "releaseTimestamp": "2026-08-06T17:42:22.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/yaml-axis-plugin",
+  "sha1": "z4hQPYM+EeO61+fj62Osfr6YQdQ=",
+  "sha256": "QzkVaU5ZH3S8wz3VmUQ8EwVC9X5zpjCTba7irb3xuQU=",
+  "size": 26075,
+  "title": "Yaml Axis",
+  "url": "https://updates.jenkins.io/download/plugins/yaml-axis/418.v1512370c17e3/yaml-axis.hpi",
+  "version": "418.v1512370c17e3",
+  "wiki": "https://plugins.jenkins.io/yaml-axis"
+}

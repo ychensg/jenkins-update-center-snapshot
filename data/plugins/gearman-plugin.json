@@ -1,0 +1,59 @@
+{
+  "buildDate": "Mar 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.11.0-85.v1f4e87273c33"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.24"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1496.v5b_18defc07f2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hashar",
+      "name": "Antoine Musso"
+    }
+  ],
+  "excerpt": "This plugin uses Gearman to support multiple Jenkins controllers.",
+  "gav": "org.jenkins-ci.plugins:gearman-plugin:0.8.0",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17647/gearman-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17647"
+    }
+  ],
+  "labels": [
+    "cluster"
+  ],
+  "name": "gearman-plugin",
+  "popularity": 194,
+  "previousTimestamp": "2024-09-09T09:47:52.00Z",
+  "previousVersion": "0.7.0",
+  "releaseTimestamp": "2025-03-03T15:35:04.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/gearman-plugin",
+  "sha1": "T3YzJqmbOzjeeED2hplWgTl1WlU=",
+  "sha256": "X+QvYr5Yn6ALhCTj3mQLUYhCPtmKRgGYRAHC5lWfTuY=",
+  "size": 159365,
+  "title": "Gearman",
+  "url": "https://updates.jenkins.io/download/plugins/gearman-plugin/0.8.0/gearman-plugin.hpi",
+  "version": "0.8.0",
+  "wiki": "https://plugins.jenkins.io/gearman-plugin"
+}

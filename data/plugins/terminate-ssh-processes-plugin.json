@@ -1,0 +1,31 @@
+{
+  "buildDate": "May 31, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin add action delete log to build page. If the build is build of matrix job, the action delete log for all its configurations too.",
+  "gav": "org.jenkins-ci.plugins:terminate-ssh-processes-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17537/terminate-ssh-processes-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17537"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "terminate-ssh-processes-plugin",
+  "popularity": 625,
+  "releaseTimestamp": "2012-05-31T13:57:46.00Z",
+  "requiredCore": "1.430",
+  "scm": "https://github.com/jenkinsci/sshProcess-check-plugin",
+  "sha1": "RQHrZsJbpU8TpJVTdXHyBddJYMc=",
+  "sha256": "75E/8SDIOQPWvQ5YSXSgO0+iycxyICpWDnQxE0qEbL8=",
+  "size": 11002,
+  "title": "Terminate ssh processes",
+  "url": "https://updates.jenkins.io/download/plugins/terminate-ssh-processes-plugin/1.0/terminate-ssh-processes-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/terminate-ssh-processes-plugin"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jan 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1026.ve06dfa_cf31c3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dszczepanik",
+      "name": "Damian Szczepanik"
+    }
+  ],
+  "excerpt": "Add links in the sidebar of the Jenkins main page, view tabs and project pages.<br />",
+  "gav": "org.jenkins-ci.plugins:sidebar-link:2.5.0",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15618/sidebar-link",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15618"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/sidebar-link-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sidebar-link-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "sidebar-link",
+  "popularity": 5623,
+  "previousTimestamp": "2025-10-19T19:34:19.00Z",
+  "previousVersion": "2.4.3",
+  "releaseTimestamp": "2026-01-15T17:05:39.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sidebar-link-plugin",
+  "sha1": "3hIrkwVmhX2XhMxY1v4D432tN20=",
+  "sha256": "SZFqxynpNcTFkgAz1toW89X2ao+DPOxl30qBRJ+xI1A=",
+  "size": 35876,
+  "title": "Sidebar Link",
+  "url": "https://updates.jenkins.io/download/plugins/sidebar-link/2.5.0/sidebar-link.hpi",
+  "version": "2.5.0",
+  "wiki": "https://plugins.jenkins.io/sidebar-link"
+}

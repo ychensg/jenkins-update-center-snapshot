@@ -1,0 +1,118 @@
+{
+  "buildDate": "Jan 05, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "56.v1b_1c8c49374e"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.15.1"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "839.v35e2736cfd5c"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": true,
+      "version": "3.8.1"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.487.vcf0ff9008a_c0"
+    },
+    {
+      "name": "ivy",
+      "optional": true,
+      "version": "2.1"
+    },
+    {
+      "name": "jobgenerator",
+      "optional": true,
+      "version": "1.22"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.8-65.v052c39de79b_2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "457.v3f72cb_e015e5"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "789.v57a_725b_63c79"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "3.10"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1251.vfe552ed55f8d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "avalanche123",
+      "name": "Bulat Shakirzyanov"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "fr123k",
+      "name": "Frank Ittermann"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin allows you to configure pre and post build actions that are executed when a release build is manually triggered.",
+  "gav": "org.jenkins-ci.plugins:release:2.19",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/release-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/release-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper",
+    "listview-column"
+  ],
+  "name": "release",
+  "popularity": 1926,
+  "previousTimestamp": "2023-07-19T08:03:35.00Z",
+  "previousVersion": "2.18",
+  "releaseTimestamp": "2024-01-05T10:48:11.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/release-plugin",
+  "sha1": "eMQRBNG1U8SSvhMOeVhX2lycq/o=",
+  "sha256": "/Yx8XoEILj8X/EoQqnYALa0CTLgnexNRm3SSn/5pr68=",
+  "size": 81986,
+  "title": "Release",
+  "url": "https://updates.jenkins.io/download/plugins/release/2.19/release.hpi",
+  "version": "2.19",
+  "wiki": "https://plugins.jenkins.io/release"
+}

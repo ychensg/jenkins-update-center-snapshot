@@ -1,0 +1,120 @@
+{
+  "buildDate": "Nov 02, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "commons-collections4-api",
+      "optional": false,
+      "version": "4.5.0-8.va_d5448ef9011"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "jersey3-api",
+      "optional": false,
+      "version": "3.1.11-4.v77818819c2e1"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.15.1-211.ve499f52b_da_33"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20260814-226.v20f9685d642c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1303.v9f3b_95dc329d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "p4",
+      "optional": true,
+      "version": "1.18.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "warden",
+      "name": "Radek Antoniuk "
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.atlassian.com/software/jira/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Atlassian Jira</a>.",
+  "gav": "org.jenkins-ci.plugins:jira:3.23-e6d2843d355d",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jira-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jira-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external",
+    "jira",
+    "maven"
+  ],
+  "name": "jira",
+  "popularity": 28612,
+  "previousTimestamp": "2026-08-10T08:42:27.00Z",
+  "previousVersion": "3.22",
+  "releaseTimestamp": "2026-11-02T23:12:28.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/jira-plugin",
+  "sha1": "d7Juz21q9XFOyZQmUDlSpM3qjFk=",
+  "sha256": "YC5xnhUS1Wj30HqgwAotpvc9KTkQVJt7/XoKev+X1z0=",
+  "size": 1327301,
+  "title": "Jira",
+  "url": "https://updates.jenkins.io/download/plugins/jira/3.23-e6d2843d355d/jira.hpi",
+  "version": "3.23-e6d2843d355d",
+  "wiki": "https://plugins.jenkins.io/jira"
+}

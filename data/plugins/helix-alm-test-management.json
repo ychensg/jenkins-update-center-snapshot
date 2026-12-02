@@ -1,0 +1,83 @@
+{
+  "buildDate": "Dec 06, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-157.v6852a_a_fa_ec11"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1307.v3757c78f17c3"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "325.vcb_307d2a_2782"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vincentp",
+      "name": "Paul vincent"
+    },
+    {
+      "developerId": "perforce_pjackson",
+      "name": "Peter Jackson"
+    },
+    {
+      "developerId": "jonathan_alley",
+      "name": "Jonathan"
+    },
+    {
+      "developerId": "callen12317",
+      "name": "Corey"
+    }
+  ],
+  "excerpt": "Publishes test results to Helix ALM Test Case Management. <a href=\"https://www.perforce.com/products/helix-alm\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Learn more</a> about Helix ALM. Maintained by <a href=\"https://www.perforce.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Perforce</a> for the community. See the <a href=\"https://help.perforce.com/alm/help.php?product&#61;helixalm&amp;type&#61;web&amp;topic&#61;JenkinsPlugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Helix ALM help</a> for more information about using the plug-in.",
+  "gav": "com.perforce.halm.jenkins:helix-alm-test-management:1.0.15",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/helix-alm-test-management-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/helix-alm-test-management-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier",
+    "report"
+  ],
+  "name": "helix-alm-test-management",
+  "popularity": 14,
+  "previousTimestamp": "2023-02-15T18:30:37.00Z",
+  "previousVersion": "1.0.14",
+  "releaseTimestamp": "2023-12-06T15:14:15.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/helix-alm-test-management-plugin",
+  "sha1": "7k9PHPZsMkLnZxrY0bCv5NNew6U=",
+  "sha256": "uOQmUBbl8JQNFxNtp9pYcjsdOKOk2cMwatdzqqf9FM0=",
+  "size": 4641504,
+  "title": "Helix ALM Test Management",
+  "url": "https://updates.jenkins.io/download/plugins/helix-alm-test-management/1.0.15/helix-alm-test-management.hpi",
+  "version": "1.0.15",
+  "wiki": "https://plugins.jenkins.io/helix-alm-test-management"
+}

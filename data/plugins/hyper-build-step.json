@@ -1,0 +1,48 @@
+{
+  "buildDate": "Nov 05, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "hyper-commons",
+      "optional": false,
+      "version": "0.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xjimmyshcn",
+      "name": "Jimmy Xu"
+    },
+    {
+      "developerId": "xlgao",
+      "name": "Xianglin Gao"
+    }
+  ],
+  "excerpt": "This plugin allows to add &#34;Execute shell in Hyper.sh&#34; to your job as build steps.",
+  "gav": "sh.hyper.plugins:hyper-build-step:0.1.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21703/hyper-build-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21703"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "hyper-build-step",
+  "popularity": 61,
+  "previousTimestamp": "2016-11-04T07:55:21.00Z",
+  "previousVersion": "0.1.4",
+  "releaseTimestamp": "2016-11-05T06:15:22.00Z",
+  "requiredCore": "2.7.2",
+  "scm": "https://github.com/jenkinsci/hyper-build-step-plugin",
+  "sha1": "JCazVYZ3PZUOAot6n07YJMbVyJ4=",
+  "sha256": "lwSLaXaZd9INaPg6RhU4ay9kSoScqtt5sNORsncvlMk=",
+  "size": 12463,
+  "title": "Hyper.sh Build Step",
+  "url": "https://updates.jenkins.io/download/plugins/hyper-build-step/0.1.5/hyper-build-step.hpi",
+  "version": "0.1.5",
+  "wiki": "https://plugins.jenkins.io/hyper-build-step"
+}

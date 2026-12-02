@@ -1,0 +1,102 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.16.0-167.va_269f38cc024"
+    },
+    {
+      "name": "mina-sshd-api-core",
+      "optional": false,
+      "version": "2.16.0-167.va_269f38cc024"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "eddsa-api",
+      "optional": false,
+      "version": "0.3.0.1-29.v67e9a_1c969b_b_"
+    },
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "787.ve2fef0efdca_6"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "mapdb-api",
+      "optional": false,
+      "version": "1.0.9-44.va_1e1310c9118"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.284.v1974ea_324382"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "didiez",
+      "name": "Diego Díez"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "nux",
+      "name": "Maciej Jaros"
+    }
+  ],
+  "excerpt": "This plugin adds <a href=\"https://subversion.apache.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache Subversion</a> support (via SVNKit) to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:subversion:1351.v86fb_1d6b_e10e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/subversion-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/subversion-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "subversion",
+  "popularity": 57835,
+  "previousTimestamp": "2026-11-14T23:29:23.00Z",
+  "previousVersion": "1349.v15e470a_46048",
+  "releaseTimestamp": "2026-11-15T01:42:23.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/subversion-plugin",
+  "sha1": "HCTUFmeoqAQgCpUZ4ihoNUcphNM=",
+  "sha256": "iR9jwPf/3JxGKVpiDkKc7qlXWdYJqhw87gPen9NQgAo=",
+  "size": 5851821,
+  "title": "Subversion",
+  "url": "https://updates.jenkins.io/download/plugins/subversion/1351.v86fb_1d6b_e10e/subversion.hpi",
+  "version": "1351.v86fb_1d6b_e10e",
+  "wiki": "https://plugins.jenkins.io/subversion"
+}

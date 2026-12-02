@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "miniorange",
+      "name": "info miniorange"
+    }
+  ],
+  "excerpt": "Secure login and restrict unauthorized access to Jenkins using this simple and easy to setup Two Factor Authentication app.",
+  "gav": "io.jenkins.plugins:miniorange-two-factor:1.3.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29220/miniorange-two-factor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29220"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "miniorange-two-factor",
+  "popularity": 682,
+  "previousTimestamp": "2026-09-14T12:15:05.00Z",
+  "previousVersion": "1.3.0",
+  "releaseTimestamp": "2026-09-15T04:56:30.00Z",
+  "requiredCore": "2.492.1",
+  "scm": "https://github.com/jenkinsci/miniorange-two-factor-plugin",
+  "sha1": "9o4FqNtOfHx8tvwDPRAso5l3EAs=",
+  "sha256": "BZCPuKcM8Aks+G5Y7vhE4HYBwkB1k4XWkkOqJg/OXYY=",
+  "size": 282985,
+  "title": "MFA/Two-Factor-Authentication(2FA)",
+  "url": "https://updates.jenkins.io/download/plugins/miniorange-two-factor/1.3.1/miniorange-two-factor.hpi",
+  "version": "1.3.1",
+  "wiki": "https://plugins.jenkins.io/miniorange-two-factor"
+}

@@ -1,0 +1,59 @@
+{
+  "buildDate": "Aug 09, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dszczepanik",
+      "name": "Damian Szczepanik"
+    }
+  ],
+  "excerpt": "This plug-in sets the display name and description of a build to something other than #1, #2, #3, ...",
+  "gav": "org.jenkins-ci.plugins:build-name-setter:2.5.1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15902/build-name-setter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15902"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-name-setter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-name-setter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "build-name-setter",
+  "popularity": 26944,
+  "previousTimestamp": "2025-02-11T17:13:51.00Z",
+  "previousVersion": "2.5.0",
+  "releaseTimestamp": "2025-08-09T07:36:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/build-name-setter-plugin",
+  "sha1": "XoV1XQ4oJFq8VpyKNe0PbNMDinU=",
+  "sha256": "68CydIc+88LjeUIMo+iP5YXuS77i0rcmBlDZzrVuwcM=",
+  "size": 24734,
+  "title": "Build Name and Description Setter",
+  "url": "https://updates.jenkins.io/download/plugins/build-name-setter/2.5.1/build-name-setter.hpi",
+  "version": "2.5.1",
+  "wiki": "https://plugins.jenkins.io/build-name-setter"
+}

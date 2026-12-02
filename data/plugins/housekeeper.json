@@ -1,0 +1,31 @@
+{
+  "buildDate": "Sep 29, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "scarytom",
+      "name": "Tom Denley"
+    }
+  ],
+  "excerpt": "This plugin performs housekeeping checks to ensure that builds do not leak resources.",
+  "gav": "org.jenkins-ci.plugins:housekeeper:1.1",
+  "health": 75,
+  "labels": [
+    "post-build"
+  ],
+  "name": "housekeeper",
+  "popularity": 28,
+  "previousTimestamp": "2014-09-25T09:38:05.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2014-09-29T10:42:16.00Z",
+  "requiredCore": "1.554.1",
+  "scm": "https://github.com/jenkinsci/housekeeper-plugin",
+  "sha1": "XgfmakTbL+ZcTLpXOkAVv+46YrY=",
+  "sha256": "eD/zE2k6yN6DiQjPHP2eG4TTgGoD0/29Pjr2ILIzp40=",
+  "size": 14595,
+  "title": "housekeeper",
+  "url": "https://updates.jenkins.io/download/plugins/housekeeper/1.1/housekeeper.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/housekeeper"
+}

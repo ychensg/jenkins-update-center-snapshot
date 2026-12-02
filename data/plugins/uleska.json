@@ -1,0 +1,64 @@
+{
+  "buildDate": "Jan 26, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gavinf17",
+      "name": "Gavin Fenton"
+    },
+    {
+      "developerId": "garyarobinson",
+      "name": "Gary Robinson"
+    },
+    {
+      "developerId": "tomjshore",
+      "name": "Tom Shore"
+    }
+  ],
+  "excerpt": "Easily integrate the <a href=\"http://www.uleska.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Uleska Platform</a> into your DevSecOps pipeline.",
+  "gav": "io.jenkins.plugins:uleska:38.v2f6e7a27eb0a",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27533/uleska",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27533"
+    }
+  ],
+  "labels": [
+    "devops",
+    "devsecops",
+    "security"
+  ],
+  "name": "uleska",
+  "popularity": 3,
+  "previousTimestamp": "2021-12-16T14:48:48.00Z",
+  "previousVersion": "20.v0cb0509e3d89",
+  "releaseTimestamp": "2022-01-26T09:55:44.00Z",
+  "requiredCore": "2.266",
+  "scm": "https://github.com/jenkinsci/uleska-plugin",
+  "sha1": "QTc92OE22dLlV59kJs/OglYlbnw=",
+  "sha256": "71SobVuF8z6yxxSZrEq5rUT5X6koxAebav33C67Hqg8=",
+  "size": 2358582,
+  "title": "Uleska",
+  "url": "https://updates.jenkins.io/download/plugins/uleska/38.v2f6e7a27eb0a/uleska.hpi",
+  "version": "38.v2f6e7a27eb0a",
+  "wiki": "https://plugins.jenkins.io/uleska"
+}

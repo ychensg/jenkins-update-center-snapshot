@@ -1,0 +1,51 @@
+{
+  "buildDate": "Mar 03, 2016",
+  "defaultBranch": "2.1.4",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "JavaScript GUI Lib: jQuery bundles (jQuery and jQuery UI) plugin.",
+  "gav": "org.jenkins-ci.ui:jquery-detached:1.2.1",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21133/jquery-detached",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21133"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "ui"
+  ],
+  "name": "jquery-detached",
+  "popularity": 40233,
+  "previousTimestamp": "2015-12-15T15:15:12.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2016-03-03T12:06:52.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/jquery-detached",
+  "sha1": "vuqbKZ3z2kJ78+Nc90ySO72bN9g=",
+  "sha256": "oFJzzSDBFVf/y33LdRUPIdNdyL4oNVVIuDHClg1/EcA=",
+  "size": 211945,
+  "title": "JavaScript GUI Lib: jQuery bundles (jQuery and jQuery UI)",
+  "url": "https://updates.jenkins.io/download/plugins/jquery-detached/1.2.1/jquery-detached.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/jquery-detached"
+}

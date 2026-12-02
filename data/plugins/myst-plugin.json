@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 20, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "fdouek",
+      "name": "Fabio Douek"
+    }
+  ],
+  "excerpt": "The Continuous Platform Delivery for Oracle Stack (SOA Suite, OSB, BPM, Webcenter, Weblogic, OEM, IDM, OPA, etc)<br /> More information at: <a href=\"http://www.rubiconred.com/myst\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">http://www.rubiconred.com/myst</a>",
+  "gav": "com.rubiconred.jenkins:myst-plugin:2.5.0.0",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18762/myst-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18762"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "misc",
+    "upload"
+  ],
+  "name": "myst-plugin",
+  "popularity": 58,
+  "previousTimestamp": "2014-05-11T12:51:25.00Z",
+  "previousVersion": "2.4.5.0",
+  "releaseTimestamp": "2014-05-20T14:26:16.00Z",
+  "requiredCore": "1.509.3",
+  "scm": "https://github.com/jenkinsci/myst-plugin",
+  "sha1": "/adzLteY4SLWnKuIYQPg9V1OWd8=",
+  "sha256": "ziCS0AHPGJzb/XSz+Kv+gQ0E9BDZH/lCf00Exrx0jrQ=",
+  "size": 28619,
+  "title": "myst-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/myst-plugin/2.5.0.0/myst-plugin.hpi",
+  "version": "2.5.0.0",
+  "wiki": "https://plugins.jenkins.io/myst-plugin"
+}

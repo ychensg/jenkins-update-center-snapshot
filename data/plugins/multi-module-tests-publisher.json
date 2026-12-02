@@ -1,0 +1,49 @@
+{
+  "buildDate": "May 18, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vimil",
+      "name": "vimil"
+    }
+  ],
+  "excerpt": "Allows test results to be grouped by module",
+  "gav": "org.jenkins-ci.plugins:multi-module-tests-publisher:1.44",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/multi-module-tests-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multi-module-tests-publisher-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17465/multi-module-tests-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17465"
+    }
+  ],
+  "labels": [
+    "post-build"
+  ],
+  "name": "multi-module-tests-publisher",
+  "popularity": 143,
+  "previousTimestamp": "2016-01-11T20:43:04.00Z",
+  "previousVersion": "1.42",
+  "releaseTimestamp": "2016-05-18T13:46:26.00Z",
+  "requiredCore": "1.587",
+  "scm": "https://github.com/jenkinsci/multi-module-tests-publisher-plugin",
+  "sha1": "TLRK9DIKCLEIW0q40B8VpGByucc=",
+  "sha256": "2oGU+sGYeVDKx9dnU7BCVwuuoWuQtzq2vJ4c+Z6SNig=",
+  "size": 2625566,
+  "title": "multi-module-tests-publisher",
+  "url": "https://updates.jenkins.io/download/plugins/multi-module-tests-publisher/1.44/multi-module-tests-publisher.hpi",
+  "version": "1.44",
+  "wiki": "https://plugins.jenkins.io/multi-module-tests-publisher"
+}

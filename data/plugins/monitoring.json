@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-cloudwatch",
+      "optional": true,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": true,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "evernat",
+      "name": "evernat"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "Jenkins&#39; monitoring with <a href=\"https://github.com/javamelody/javamelody/wiki\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaMelody</a>. Open <a href=\"../monitoring\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">report</a> after installation.",
+  "gav": "org.jvnet.hudson.plugins:monitoring:2.9.1",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15958/monitoring",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15958"
+    }
+  ],
+  "labels": [
+    "misc",
+    "monitoring"
+  ],
+  "name": "monitoring",
+  "popularity": 16570,
+  "previousTimestamp": "2026-10-04T21:57:18.00Z",
+  "previousVersion": "2.9.0",
+  "releaseTimestamp": "2026-10-15T21:40:10.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/monitoring-plugin",
+  "sha1": "EIzqs988W0My7LqkYWoniXfIwrw=",
+  "sha256": "jyVpt3eQ7TGPk+vcBbz8Siqzw5ZXFXmN6tJoArV0u5c=",
+  "size": 3229240,
+  "title": "Monitoring",
+  "url": "https://updates.jenkins.io/download/plugins/monitoring/2.9.1/monitoring.hpi",
+  "version": "2.9.1",
+  "wiki": "https://plugins.jenkins.io/monitoring"
+}

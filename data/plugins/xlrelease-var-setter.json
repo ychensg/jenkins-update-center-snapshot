@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 13, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "obeautier",
+      "name": "Olivier Beautier"
+    }
+  ],
+  "excerpt": "This plugin sets variables values into a running XL Release release..",
+  "gav": "com.arkea.satd:xlrelease-var-setter:0.4",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xlrelease-var-setter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xlrelease-var-setter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "xlrelease-var-setter",
+  "popularity": 29,
+  "previousTimestamp": "2017-06-12T10:10:13.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2017-06-13T07:19:22.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/xlrelease-var-setter-plugin",
+  "sha1": "ovW7jXj6MBE8OrEGhvmk3tOIphA=",
+  "sha256": "Rkw/43gLqTsgYXxPlUKvcMH58/D2Pc/o8hVPCr5W0No=",
+  "size": 1261294,
+  "title": "XLRelease Variables Setter",
+  "url": "https://updates.jenkins.io/download/plugins/xlrelease-var-setter/0.4/xlrelease-var-setter.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/xlrelease-var-setter"
+}

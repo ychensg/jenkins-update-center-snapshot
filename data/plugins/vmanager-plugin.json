@@ -1,0 +1,70 @@
+{
+  "buildDate": "Jan 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "74.v93d5eb_813d5f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.523.v673d549dfee5"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "400.v35420b_922dcb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tyanai",
+      "name": "Tal Yanai"
+    }
+  ],
+  "excerpt": "This plugin is used in order to interact from remote with Cadence Verisium Manager API.",
+  "gav": "org.jenkins-ci.plugins:vmanager-plugin:4.0.4-301.vb_28b_1924c787",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/vmanager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vmanager-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc"
+  ],
+  "name": "vmanager-plugin",
+  "popularity": 70,
+  "previousTimestamp": "2026-01-14T19:02:31.00Z",
+  "previousVersion": "4.0.3-299.v701e25c9b_421",
+  "releaseTimestamp": "2026-01-15T10:29:31.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/vmanager-plugin",
+  "sha1": "AMs6BQXyFn30hN56U/Km5/X5Bn0=",
+  "sha256": "QKViDxPzyNA3cMW8k1Lhw/u5u4xpHAnqyzA/9LdVETU=",
+  "size": 777142,
+  "title": "Cadence vManager",
+  "url": "https://updates.jenkins.io/download/plugins/vmanager-plugin/4.0.4-301.vb_28b_1924c787/vmanager-plugin.hpi",
+  "version": "4.0.4-301.vb_28b_1924c787",
+  "wiki": "https://plugins.jenkins.io/vmanager-plugin"
+}

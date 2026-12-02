@@ -1,0 +1,166 @@
+{
+  "buildDate": "Oct 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "5.5.1-5"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-1"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": true,
+      "version": "745.vdf6077913de0"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1336.vee415d95c521"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "795.ve0cb_1f45ca_9a_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "936.v9fa_77211ca_e1"
+    },
+    {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1202.vc51412f3ed84"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.7.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.90"
+    },
+    {
+      "name": "mercurial",
+      "optional": true,
+      "version": "1260.vdfb_723cdcc81"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "698.v8e3b_c788f0a_6"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "349.vb_8b_6b_9709f5b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1281.vc8837f91a_07a_"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.147.vb_73cc728a_32e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sdorra",
+      "name": "Sebastian Sdorra"
+    },
+    {
+      "developerId": "pfeuffer",
+      "name": "Rene Pfeuffer"
+    },
+    {
+      "developerId": "chrloose",
+      "name": "Christoph"
+    },
+    {
+      "developerId": "lgorzitze",
+      "name": "Laura"
+    },
+    {
+      "developerId": "tzerr",
+      "name": "Thomas"
+    },
+    {
+      "developerId": "tarikguersoy",
+      "name": "Tarik"
+    },
+    {
+      "developerId": "Vikegorov"
+    },
+    {
+      "developerId": "tidiegeler",
+      "name": "Till-André"
+    },
+    {
+      "developerId": "avetgit",
+      "name": "Anna"
+    }
+  ],
+  "excerpt": "Send build notification for commits to SCM-Manager v2",
+  "gav": "io.jenkins.plugins:scm-manager:1.13.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26920/scm-manager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26920"
+    }
+  ],
+  "labels": [
+    "git",
+    "scm"
+  ],
+  "name": "scm-manager",
+  "popularity": 178,
+  "previousTimestamp": "2026-09-16T14:13:13.00Z",
+  "previousVersion": "1.13.0",
+  "releaseTimestamp": "2026-10-23T11:39:30.00Z",
+  "requiredCore": "2.479.2",
+  "scm": "https://github.com/jenkinsci/scm-manager-plugin",
+  "sha1": "heJ+SDGmkraAUvLkRV5YGm3v70o=",
+  "sha256": "uGXobGitS619PMxobtu4FQAXcX2+xAnHcAOpyecTJx4=",
+  "size": 2524872,
+  "title": "SCM-Manager",
+  "url": "https://updates.jenkins.io/download/plugins/scm-manager/1.13.1/scm-manager.hpi",
+  "version": "1.13.1",
+  "wiki": "https://plugins.jenkins.io/scm-manager"
+}

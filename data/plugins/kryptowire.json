@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jan 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.58"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bschulte3",
+      "name": "Brian Schulte"
+    },
+    {
+      "developerId": "nkiourtis_quokka",
+      "name": "Nikos"
+    },
+    {
+      "developerId": "mbertelsen_quokka",
+      "name": "Mattias"
+    }
+  ],
+  "excerpt": "Provides Kryptowire platform integration in Jenkins",
+  "gav": "io.jenkins.plugins:kryptowire:0.4",
+  "health": 57,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23923/kryptowire",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23923"
+    }
+  ],
+  "labels": [],
+  "name": "kryptowire",
+  "popularity": 6,
+  "previousTimestamp": "2025-11-13T18:47:37.00Z",
+  "previousVersion": "0.2.1",
+  "releaseTimestamp": "2026-01-28T20:43:51.00Z",
+  "requiredCore": "2.536",
+  "scm": "https://github.com/jenkinsci/kryptowire-plugin",
+  "sha1": "UNnYLAqmSU1o90u9/RQggtwdjc8=",
+  "sha256": "RaOgnl8UDqM0DpgZmlug5P1QxMk2BPFgVUA+A435z3Y=",
+  "size": 8740336,
+  "title": "Kryptowire",
+  "url": "https://updates.jenkins.io/download/plugins/kryptowire/0.4/kryptowire.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/kryptowire"
+}

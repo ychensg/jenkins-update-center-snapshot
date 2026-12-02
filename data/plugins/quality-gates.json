@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 17, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ivanash",
+      "name": "Ivana Sh"
+    }
+  ],
+  "excerpt": "Fails the build whenever the Quality Gates criteria in the Sonar analysis aren't met (the project Quality Gates status is different than \"Passed\")",
+  "gav": "org.jenkins-ci.plugins:quality-gates:2.5",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21446/quality-gates",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21446"
+    }
+  ],
+  "labels": [],
+  "name": "quality-gates",
+  "popularity": 2496,
+  "previousTimestamp": "2016-04-19T10:36:21.00Z",
+  "previousVersion": "2.3",
+  "releaseTimestamp": "2016-05-17T12:14:39.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/quality-gates-plugin",
+  "sha1": "wc9/VZURzbmbASaoeiFHVh7BKo4=",
+  "sha256": "iLYXB2OXNOvjJPLPFEfWP/25Lvm98ipY0R5JiL9r0jw=",
+  "size": 1252318,
+  "title": "Quality Gates",
+  "url": "https://updates.jenkins.io/download/plugins/quality-gates/2.5/quality-gates.hpi",
+  "version": "2.5",
+  "wiki": "https://plugins.jenkins.io/quality-gates"
+}

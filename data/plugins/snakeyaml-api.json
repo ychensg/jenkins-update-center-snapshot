@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    }
+  ],
+  "excerpt": "This plugin provides org.yaml:snakeyaml:2.7 for other plugins.",
+  "gav": "io.jenkins.plugins:snakeyaml-api:2.7-152.vc672728cf536",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/snakeyaml-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/snakeyaml-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "library"
+  ],
+  "name": "snakeyaml-api",
+  "popularity": 220481,
+  "previousTimestamp": "2026-02-04T22:49:45.00Z",
+  "previousVersion": "2.5-149.v72471e9c6371",
+  "releaseTimestamp": "2026-10-05T21:29:12.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/snakeyaml-api-plugin",
+  "sha1": "k7Wh+uVOrpNMED1e/CaXh7rpBpM=",
+  "sha256": "v6WVooNjTI3WOqjRsDnPPT9S4JUgSAWPwLmkgmygZQg=",
+  "size": 298072,
+  "title": "SnakeYAML API",
+  "url": "https://updates.jenkins.io/download/plugins/snakeyaml-api/2.7-152.vc672728cf536/snakeyaml-api.hpi",
+  "version": "2.7-152.vc672728cf536",
+  "wiki": "https://plugins.jenkins.io/snakeyaml-api"
+}

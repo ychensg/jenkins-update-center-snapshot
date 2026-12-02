@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 10, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.7.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "giliadis",
+      "name": "Giannis Iliadis"
+    }
+  ],
+  "excerpt": "This plugin provides a way to keep track of builds by revision for subversion managed projects.",
+  "gav": "org.jenkins-ci.plugins:svn-partial-release-mgr:1.0.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22130/svn-partial-release-mgr",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22130"
+    }
+  ],
+  "labels": [],
+  "name": "svn-partial-release-mgr",
+  "popularity": 324,
+  "releaseTimestamp": "2017-05-10T20:37:31.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/svn-partial-release-mgr-plugin",
+  "sha1": "l96DT+VVQXvkZ7FuK+krknl6doU=",
+  "sha256": "FiNSa0RKRjxkPk+UbXK/s5pYGN9ksEBVUBF4jQZlCug=",
+  "size": 132604,
+  "title": "Subversion Partial Release Manager",
+  "url": "https://updates.jenkins.io/download/plugins/svn-partial-release-mgr/1.0.1/svn-partial-release-mgr.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/svn-partial-release-mgr"
+}

@@ -1,0 +1,60 @@
+{
+  "buildDate": "Nov 25, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pohkheng",
+      "name": "POH KHENG LIM"
+    },
+    {
+      "developerId": "poasungoh",
+      "name": "Goh PS"
+    },
+    {
+      "developerId": "tingwcho",
+      "name": "TING WEI CHOO"
+    },
+    {
+      "developerId": "curveenk",
+      "name": "Curveen Khoo"
+    }
+  ],
+  "excerpt": "Allow Jenkins administrators to add customized build step that integrated with DAI Rest API services to perform test execution.",
+  "gav": "io.jenkins.plugins:eggplant-runner:26.4.0_2.315.vde6f48e87a_f9",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/eggplant-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eggplant-runner-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "cli",
+    "devops",
+    "pipeline",
+    "test"
+  ],
+  "name": "eggplant-runner",
+  "popularity": 17,
+  "previousTimestamp": "2026-10-12T07:26:57.00Z",
+  "previousVersion": "26.3.1_2.314.v91f9694b_660d",
+  "releaseTimestamp": "2026-11-25T01:35:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/eggplant-runner-plugin",
+  "sha1": "eG1/C5ysFGSjuh6G2B0uvGIh3Ns=",
+  "sha256": "ZxhEdVT2uveGsyYNUfnav3a5W/AXsju7rgrOHGDkD6Y=",
+  "size": 32656,
+  "title": "Eggplant Runner",
+  "url": "https://updates.jenkins.io/download/plugins/eggplant-runner/26.4.0_2.315.vde6f48e87a_f9/eggplant-runner.hpi",
+  "version": "26.4.0_2.315.vde6f48e87a_f9",
+  "wiki": "https://plugins.jenkins.io/eggplant-runner"
+}

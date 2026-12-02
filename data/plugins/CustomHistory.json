@@ -1,0 +1,41 @@
+{
+  "buildDate": "Jul 01, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.10"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin collect and shows custom history from file",
+  "gav": "org.jenkins-ci.plugins:CustomHistory:1.6",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17664/CustomHistory",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17664"
+    }
+  ],
+  "labels": [
+    "report",
+    "scm-related",
+    "adopt-this-plugin"
+  ],
+  "name": "CustomHistory",
+  "popularity": 93,
+  "previousTimestamp": "2013-06-25T03:56:31.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2013-07-01T19:01:40.00Z",
+  "requiredCore": "1.495",
+  "scm": "https://github.com/jenkinsci/custom-history-plugin",
+  "sha1": "ynnBM2jWo25ZLDdP3ybBOnV/Pio=",
+  "sha256": "vw+1TnQDq3cPJbRgafBl3wf63GwemAelpTRkQ/TDD+Y=",
+  "size": 23099,
+  "title": "CustomHistory",
+  "url": "https://updates.jenkins.io/download/plugins/CustomHistory/1.6/CustomHistory.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/CustomHistory"
+}

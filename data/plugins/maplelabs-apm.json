@@ -1,0 +1,55 @@
+{
+  "buildDate": "Dec 15, 2023",
+  "defaultBranch": "releasev2_dev",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-138.v4e7d9a_7b_a_e61"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "4.1.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.0.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "Bhagavad_Geetha_ML"
+    },
+    {
+      "developerId": "APM_Jenkins_plugin_ML"
+    },
+    {
+      "developerId": "APM_Jenkins_plugin_sysnet_ML"
+    }
+  ],
+  "excerpt": "This plugin will automatically forward metrics, events, and service checks to your Snappyflow account.",
+  "gav": "io.jenkins.plugins:maplelabs-apm:1.181.v72a_25e99778e",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29224/maplelabs-apm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29224"
+    }
+  ],
+  "labels": [],
+  "name": "maplelabs-apm",
+  "popularity": 0,
+  "releaseTimestamp": "2023-12-15T05:04:13.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/maplelabs-apm-plugin",
+  "sha1": "+TcHtjL+kelaYvU5FCE6maD4Dgc=",
+  "sha256": "q+KCte1fAN2Il1MHLlAXPB0i623wAU0O2OF6cFpeSUM=",
+  "size": 127538,
+  "title": "Maplelabs APM",
+  "url": "https://updates.jenkins.io/download/plugins/maplelabs-apm/1.181.v72a_25e99778e/maplelabs-apm.hpi",
+  "version": "1.181.v72a_25e99778e",
+  "wiki": "https://plugins.jenkins.io/maplelabs-apm"
+}

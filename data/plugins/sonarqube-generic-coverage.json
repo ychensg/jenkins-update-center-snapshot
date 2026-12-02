@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jul 29, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "code-coverage-api",
+      "optional": false,
+      "version": "1.0.11"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cizezsy",
+      "name": "Shenyu Zheng"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:sonarqube-generic-coverage:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25626/sonarqube-generic-coverage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25626"
+    }
+  ],
+  "labels": [],
+  "name": "sonarqube-generic-coverage",
+  "popularity": 1056,
+  "releaseTimestamp": "2019-07-29T08:36:11.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/sonarqube-generic-coverage-plugin",
+  "sha1": "GYiDa1BTamLk1WA5lreOQEpcbe4=",
+  "sha256": "YHkquNtv1GGO1haKLQn5c15ZwNjs0OW4R40gTKtWVS0=",
+  "size": 9225,
+  "title": "SonarQube Generic Coverage",
+  "url": "https://updates.jenkins.io/download/plugins/sonarqube-generic-coverage/1.0/sonarqube-generic-coverage.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/sonarqube-generic-coverage"
+}

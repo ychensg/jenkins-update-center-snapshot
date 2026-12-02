@@ -1,0 +1,67 @@
+{
+  "buildDate": "Aug 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "johnniang",
+      "name": "John Niang"
+    }
+  ],
+  "excerpt": "Allows users to receive events fired by system via webhook.",
+  "gav": "io.jenkins.plugins:generic-event:54.vafb5314cd6a7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/generic-event-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/generic-event-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "generic-event",
+  "popularity": 231,
+  "previousTimestamp": "2026-01-10T03:20:30.00Z",
+  "previousVersion": "49.v8cdd8314e99d",
+  "releaseTimestamp": "2026-08-11T13:16:35.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/generic-event-plugin",
+  "sha1": "pzWf+Vp9ZlGnRIfCLgrvdh77J30=",
+  "sha256": "0x0fg+X3vwhEOlrzyDBgnjQacAmWjQL3Fj1cEPKnQRg=",
+  "size": 2157343,
+  "title": "Generic Event",
+  "url": "https://updates.jenkins.io/download/plugins/generic-event/54.vafb5314cd6a7/generic-event.hpi",
+  "version": "54.vafb5314cd6a7",
+  "wiki": "https://plugins.jenkins.io/generic-event"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Mar 10, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "apprenda",
+      "name": "Apprenda Developers"
+    }
+  ],
+  "excerpt": "This plugin can deploy projects to an Apprenda instance.",
+  "gav": "org.jenkins-ci.plugins:apprenda:2.2.0",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23451/apprenda",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23451"
+    }
+  ],
+  "labels": [],
+  "name": "apprenda",
+  "popularity": 2,
+  "previousTimestamp": "2018-03-09T00:47:27.00Z",
+  "previousVersion": "2.1.2",
+  "releaseTimestamp": "2018-03-10T07:06:04.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/apprenda-plugin",
+  "sha1": "5iJuxilyj+H/dWFZTBld6Qzr0yM=",
+  "sha256": "lhvC1ofgaf0oqTnXY9M5xQ7hwwhPE31SuPBHFPT93Fc=",
+  "size": 5041876,
+  "title": "Apprenda",
+  "url": "https://updates.jenkins.io/download/plugins/apprenda/2.2.0/apprenda.hpi",
+  "version": "2.2.0",
+  "wiki": "https://plugins.jenkins.io/apprenda"
+}

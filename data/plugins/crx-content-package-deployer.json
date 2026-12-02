@@ -1,0 +1,61 @@
+{
+  "buildDate": "Oct 04, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "1.0.3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.17"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madamcin",
+      "name": "Mark Adamcin"
+    }
+  ],
+  "excerpt": "Provides build steps and other magic to support package deployment and configuration management for Adobe Granite applications (CQ5.4&#43;, AEM 5.6.1&#43;, CRX 2.1&#43;).",
+  "gav": "org.jenkins-ci.plugins:crx-content-package-deployer:1.9",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18328/crx-content-package-deployer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18328"
+    }
+  ],
+  "labels": [
+    "builder",
+    "parameter",
+    "upload"
+  ],
+  "name": "crx-content-package-deployer",
+  "popularity": 92,
+  "previousTimestamp": "2018-01-12T22:39:22.00Z",
+  "previousVersion": "1.8.1",
+  "releaseTimestamp": "2019-10-04T17:11:12.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/crx-content-package-deployer-plugin",
+  "sha1": "W4MBHhW4+WP9F7SshVtc7aU8wK4=",
+  "sha256": "iroFN1z9Q+h1dQC4s1DjsoIcn9tnkj6khib2j6bs6q4=",
+  "size": 4626025,
+  "title": "CRX Content Package Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/crx-content-package-deployer/1.9/crx-content-package-deployer.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/crx-content-package-deployer"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 17, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ragnarlonn",
+      "name": "Ragnar Lonn"
+    }
+  ],
+  "excerpt": "This plugin allows you to run a <a href=\"https://loadimpact.com/features\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">LoadImpact</a> load test as a build-step (or post-build). The source code can be found on <a href=\"https://github.com/loadimpact/loadimpact-jenkins-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a>.",
+  "gav": "com.loadimpact:loadimpact-plugin:1.62",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19225/loadimpact-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19225"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "external",
+    "misc",
+    "post-build"
+  ],
+  "name": "loadimpact-plugin",
+  "popularity": 18,
+  "previousTimestamp": "2014-07-08T17:53:34.00Z",
+  "previousVersion": "1.58",
+  "releaseTimestamp": "2014-08-17T19:15:06.00Z",
+  "requiredCore": "1.509",
+  "scm": "https://github.com/jenkinsci/loadimpact-plugin",
+  "sha1": "WWl7nXgC2XSj1qcFNgSVvUR6bZE=",
+  "sha256": "QckmtHjPGK9OE9kVD3Sfb/23gmcjLlyd3Z2IblobA7U=",
+  "size": 5307759,
+  "title": "Load Impact",
+  "url": "https://updates.jenkins.io/download/plugins/loadimpact-plugin/1.62/loadimpact-plugin.hpi",
+  "version": "1.62",
+  "wiki": "https://plugins.jenkins.io/loadimpact-plugin"
+}

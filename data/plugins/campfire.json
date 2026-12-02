@@ -1,0 +1,40 @@
+{
+  "buildDate": "Dec 19, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.424"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin is a Campfire bot that can publish build statusses to Campfire rooms.",
+  "gav": "org.jenkins-ci.plugins:campfire:2.7",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15733/campfire",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15733"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "notifier"
+  ],
+  "name": "campfire",
+  "popularity": 2,
+  "previousTimestamp": "2012-12-01T21:28:55.00Z",
+  "previousVersion": "2.6",
+  "releaseTimestamp": "2013-12-19T20:00:21.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/campfire-plugin",
+  "sha1": "9jwmMZ+GsMdxsgyLSVDBVidBYWQ=",
+  "sha256": "9Lblesl0J0vkNRODyds84nq73H224rlzWakP9WeAv9s=",
+  "size": 526006,
+  "title": "Campfire",
+  "url": "https://updates.jenkins.io/download/plugins/campfire/2.7/campfire.hpi",
+  "version": "2.7",
+  "wiki": "https://plugins.jenkins.io/campfire"
+}

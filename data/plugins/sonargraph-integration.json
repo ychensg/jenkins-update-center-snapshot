@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 23, 2025",
+  "defaultBranch": "develop",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "andreashoyerh2m",
+      "name": "Andreas Hoyer"
+    },
+    {
+      "developerId": "builderh2m",
+      "name": "builder h2m"
+    },
+    {
+      "developerId": "a_zitzewitz",
+      "name": "Alexander"
+    },
+    {
+      "developerId": "dietmar_menges",
+      "name": "Dietmar Menges"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.hello2morrow.com/products/sonargraph\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Sonargraph</a> functionality into Jenkins, for Sonargraph versions 9 and 10",
+  "gav": "org.jenkins-ci.plugins:sonargraph-integration:5.0.3-rc316.005b_0ed72e5b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21430/sonargraph-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21430"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build",
+    "report"
+  ],
+  "name": "sonargraph-integration",
+  "popularity": 1405,
+  "previousTimestamp": "2023-06-15T14:16:45.00Z",
+  "previousVersion": "5.0.2",
+  "releaseTimestamp": "2025-10-23T13:01:08.00Z",
+  "requiredCore": "2.532",
+  "scm": "https://github.com/jenkinsci/sonargraph-integration-plugin",
+  "sha1": "+dFUJPNdWgvo68NeR8UustfFxbA=",
+  "sha256": "5Cji/e78aQgHK2g5h2IMD1uve7zKiQLwQ+kDA0RYgZQ=",
+  "size": 5690382,
+  "title": "Sonargraph Integration",
+  "url": "https://updates.jenkins.io/download/plugins/sonargraph-integration/5.0.3-rc316.005b_0ed72e5b_/sonargraph-integration.hpi",
+  "version": "5.0.3-rc316.005b_0ed72e5b_",
+  "wiki": "https://plugins.jenkins.io/sonargraph-integration"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 05, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides a way to manage Virtual Machines that are controlled by VMware&#39;s Lab Manager product.",
+  "gav": "org.jenkins-ci.plugins:labmanager:0.2.8",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15779/labmanager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15779"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "adopt-this-plugin"
+  ],
+  "name": "labmanager",
+  "popularity": 26,
+  "previousTimestamp": "2011-07-18T22:13:03.00Z",
+  "previousVersion": "0.2.7",
+  "releaseTimestamp": "2011-08-05T17:43:25.00Z",
+  "requiredCore": "1.403",
+  "scm": "https://github.com/jenkinsci/labmanager-plugin",
+  "sha1": "qc+HiOyoRAPvDCyvrtQ9W9pmLQ4=",
+  "sha256": "4pt1lact1hViRXHBcZV6al6njqFsBMYQxp9bzzc/MiM=",
+  "size": 7514129,
+  "title": "VMware Lab Manager Slaves",
+  "url": "https://updates.jenkins.io/download/plugins/labmanager/0.2.8/labmanager.hpi",
+  "version": "0.2.8",
+  "wiki": "https://plugins.jenkins.io/labmanager"
+}

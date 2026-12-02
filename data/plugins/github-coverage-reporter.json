@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jul 02, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.71"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jnewc",
+      "name": "Jack Newcombe"
+    }
+  ],
+  "excerpt": "Reports code coverage stats as a github status check",
+  "gav": "io.jenkins.plugins:github-coverage-reporter:1.10",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24021/github-coverage-reporter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24021"
+    }
+  ],
+  "labels": [
+    "github"
+  ],
+  "name": "github-coverage-reporter",
+  "popularity": 181,
+  "previousTimestamp": "2020-07-03T09:43:04.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2021-07-02T07:15:53.00Z",
+  "requiredCore": "2.150.2",
+  "scm": "https://github.com/jenkinsci/github-coverage-reporter-plugin",
+  "sha1": "oWXTelySVeq4E7ykDzOChP8+Fg0=",
+  "sha256": "nY06IpEevV9rg/BOIVJImwypVIname2D4JY4msartYc=",
+  "size": 1237537,
+  "title": "GitHub Coverage Reporter",
+  "url": "https://updates.jenkins.io/download/plugins/github-coverage-reporter/1.10/github-coverage-reporter.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/github-coverage-reporter"
+}

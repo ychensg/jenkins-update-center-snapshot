@@ -1,0 +1,75 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ericbn",
+      "name": "Eric Nielsen"
+    },
+    {
+      "developerId": "jm_meessen",
+      "name": "Jean-Marc Meessen"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "This plugin provides generic plotting (or graphing) capability.",
+  "gav": "org.jenkins-ci.plugins:plot:698.v42408994b_b_b_a_",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/plot-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/plot-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "maven",
+    "pipeline",
+    "report",
+    "ui"
+  ],
+  "name": "plot",
+  "popularity": 4352,
+  "previousTimestamp": "2025-02-17T23:37:13.00Z",
+  "previousVersion": "2.4.0",
+  "releaseTimestamp": "2026-08-07T15:29:26.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/plot-plugin",
+  "sha1": "c8epFKNH8BBfBexLAEiz//yoMCc=",
+  "sha256": "fEGxefgNsx5+WILGQzaONph86n3ZhSJjioalkfNIXbw=",
+  "size": 1121688,
+  "title": "Plot",
+  "url": "https://updates.jenkins.io/download/plugins/plot/698.v42408994b_b_b_a_/plot.hpi",
+  "version": "698.v42408994b_b_b_a_",
+  "wiki": "https://plugins.jenkins.io/plot"
+}

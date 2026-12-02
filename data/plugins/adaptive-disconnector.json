@@ -1,0 +1,39 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    },
+    {
+      "developerId": "ayyYoSam"
+    }
+  ],
+  "excerpt": "Adaptive Disconnector is a Jenkins plugin that automatically disconnects agents when node monitoring detects failures.",
+  "gav": "org.jenkins-ci.plugins:adaptive-disconnector:32.v331695d04768",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18745/adaptive-disconnector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18745"
+    }
+  ],
+  "labels": [],
+  "name": "adaptive-disconnector",
+  "popularity": 28,
+  "previousTimestamp": "2014-10-30T21:26:20.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2026-11-03T17:55:29.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/adaptive-disconnector-plugin",
+  "sha1": "YgSaSpM+9Fl2vr3H25ys4kvaHoI=",
+  "sha256": "HaGxcdPKP17yHReL/Sy0g1ovyS4xar9assJdNCwiY1Y=",
+  "size": 15294,
+  "title": "Adaptive Disconnector",
+  "url": "https://updates.jenkins.io/download/plugins/adaptive-disconnector/32.v331695d04768/adaptive-disconnector.hpi",
+  "version": "32.v331695d04768",
+  "wiki": "https://plugins.jenkins.io/adaptive-disconnector"
+}

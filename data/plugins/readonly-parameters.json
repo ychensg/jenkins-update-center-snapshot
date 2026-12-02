@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 26, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "yangli",
+      "name": "yang li"
+    }
+  ],
+  "excerpt": "This plugin is a readonly parameter plugin.",
+  "gav": "org.jenkins-ci.plugins:readonly-parameters:1.0.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/readonly-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/readonly-parameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "readonly-parameters",
+  "popularity": 1175,
+  "releaseTimestamp": "2015-11-26T12:50:49.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/readonly-parameter-plugin",
+  "sha1": "S14tVsz/1DKq6qb1xKR9/pkE6mA=",
+  "sha256": "PV4Jb9+kT/M+phz0wEbvhnYseO3Ktc1JlscYfMwFnFI=",
+  "size": 11988,
+  "title": "Readonly Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/readonly-parameters/1.0.0/readonly-parameters.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/readonly-parameters"
+}

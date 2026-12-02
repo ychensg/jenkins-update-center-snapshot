@@ -1,0 +1,40 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "shripal",
+      "name": "Shripal"
+    }
+  ],
+  "excerpt": "Failure Provenance records normalized failure signatures and links recurring build failures to their earlier occurrences.",
+  "gav": "io.jenkins.plugins:failure-provenance:5.vb_67d9309c8b_8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/failure-provenance-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/failure-provenance-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "failure-provenance",
+  "popularity": 0,
+  "releaseTimestamp": "2026-08-07T22:38:12.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/failure-provenance-plugin",
+  "sha1": "QLnvxqXipoAfn3HS2QNoeLsTzJE=",
+  "sha256": "utScvQmUbn+y2XkmB57PkGz0dERq0cGfN+8WvLV2Klo=",
+  "size": 14868,
+  "title": "Failure Provenance",
+  "url": "https://updates.jenkins.io/download/plugins/failure-provenance/5.vb_67d9309c8b_8/failure-provenance.hpi",
+  "version": "5.vb_67d9309c8b_8",
+  "wiki": "https://plugins.jenkins.io/failure-provenance"
+}

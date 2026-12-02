@@ -1,0 +1,95 @@
+{
+  "buildDate": "Aug 12, 2026",
+  "compatibleSinceVersion": "1.2-beta-4",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1546.v62a_c59c112dd"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "702.vfe613e537e88"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1442.v292d4234d1b_f"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    }
+  ],
+  "excerpt": "APIs for extension points used in Declarative Pipelines.",
+  "gav": "org.jenkinsci.plugins:pipeline-model-extensions:2.2293.v6e7193cec599",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "pipeline-model-extensions",
+  "popularity": 218813,
+  "previousTimestamp": "2026-06-06T23:25:07.00Z",
+  "previousVersion": "2.2291.v2934911987b_6",
+  "releaseTimestamp": "2026-08-12T20:37:54.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
+  "sha1": "sYgf4gNH5QgWqG5TbV/vpQdSF10=",
+  "sha256": "APvwk47xP2rtqgkA7EzQP8yYbjSxggvxP3YcLymDGGE=",
+  "size": 49796,
+  "title": "Pipeline: Declarative Extension Points API",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-extensions/2.2293.v6e7193cec599/pipeline-model-extensions.hpi",
+  "version": "2.2293.v6e7193cec599",
+  "wiki": "https://plugins.jenkins.io/pipeline-model-extensions"
+}

@@ -1,0 +1,46 @@
+{
+  "buildDate": "Apr 04, 2017",
+  "compatibleSinceVersion": "1.8.17",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vpuranik",
+      "name": "Vinay Puranik"
+    }
+  ],
+  "excerpt": "This plugin sends notifications to viber public accounts.",
+  "gav": "org.jenkins-ci.plugins:viber-notification:1.8.19",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22133/viber-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22133"
+    }
+  ],
+  "labels": [],
+  "name": "viber-notification",
+  "popularity": 6,
+  "releaseTimestamp": "2017-04-04T17:25:56.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/viber-notification-plugin",
+  "sha1": "HG7xroW/BOGIfDUapmkvGQf9iVE=",
+  "sha256": "1qX6F9L7aXUb3NEbH7HBiFcM+7X9Srr+OJK5UQbpQjQ=",
+  "size": 74228,
+  "title": "Viber Notification",
+  "url": "https://updates.jenkins.io/download/plugins/viber-notification/1.8.19/viber-notification.hpi",
+  "version": "1.8.19",
+  "wiki": "https://plugins.jenkins.io/viber-notification"
+}

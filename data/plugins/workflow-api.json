@@ -1,0 +1,86 @@
+{
+  "buildDate": "Oct 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Plugin that defines Pipeline API.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-api:1429.v7a_1b_efb_a_f7c5",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "misc"
+  ],
+  "name": "workflow-api",
+  "popularity": 230235,
+  "previousTimestamp": "2026-04-06T16:58:52.00Z",
+  "previousVersion": "1413.v2ff1a_5e720fa_",
+  "releaseTimestamp": "2026-10-22T15:32:33.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/workflow-api-plugin",
+  "sha1": "mtsb8S8lf3LsYE8HTkMJCZ4uYOE=",
+  "sha256": "eQAcN8EX3CnNLeKxloTRnm/neqVDm2CbohEd5agd+fs=",
+  "size": 190509,
+  "title": "Pipeline: API",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-api/1429.v7a_1b_efb_a_f7c5/workflow-api.hpi",
+  "version": "1429.v7a_1b_efb_a_f7c5",
+  "wiki": "https://plugins.jenkins.io/workflow-api"
+}

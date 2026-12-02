@@ -1,0 +1,44 @@
+{
+  "buildDate": "Dec 29, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1378.v6a_3e903058a_3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    }
+  ],
+  "excerpt": "Adds the ability to execute R scripts as build steps.",
+  "gav": "org.biouno.r:r:0.7",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17443/r",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17443"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "r",
+  "popularity": 89,
+  "previousTimestamp": "2020-06-16T23:44:31.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2024-12-29T08:37:54.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/r-plugin",
+  "sha1": "Hn/0IB/BNiwfOPdvybDHMBsipNE=",
+  "sha256": "UbmkzHsaLiMeEqTS4h1phaL8/aXZljYFUfI9c1uK5j8=",
+  "size": 11906,
+  "title": "R",
+  "url": "https://updates.jenkins.io/download/plugins/r/0.7/r.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/r"
+}

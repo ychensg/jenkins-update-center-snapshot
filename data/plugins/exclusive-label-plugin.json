@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jan 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Enable to determine exclusive labels for agents.",
+  "gav": "jenkins.ci.plugins.exclusive.label:exclusive-label-plugin:19.v40532946d413",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/exclusive-labels-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/exclusive-labels-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "exclusive-label-plugin",
+  "popularity": 37,
+  "previousTimestamp": "2026-01-15T07:58:53.00Z",
+  "previousVersion": "13.v82d52e0eb_438",
+  "releaseTimestamp": "2026-01-15T09:54:58.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/exclusive-labels-plugin",
+  "sha1": "h0LEo3GdxbglmISLE+TupExn8os=",
+  "sha256": "1cwkgvI2P2xi8snBq2MbiMAQcFx6JwBS1wStWIptoFw=",
+  "size": 12522,
+  "title": "Exclusive label",
+  "url": "https://updates.jenkins.io/download/plugins/exclusive-label-plugin/19.v40532946d413/exclusive-label-plugin.hpi",
+  "version": "19.v40532946d413",
+  "wiki": "https://plugins.jenkins.io/exclusive-label-plugin"
+}

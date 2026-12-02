@@ -1,0 +1,65 @@
+{
+  "buildDate": "Apr 06, 2018",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.37"
+    },
+    {
+      "name": "multiple-scms",
+      "optional": true,
+      "version": "0.6"
+    },
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    }
+  ],
+  "excerpt": "Enables the parsing of memory map files and their linker scripts. Currently supports Gcc and TexasInstruments compilers",
+  "gav": "net.praqma:memory-map:2.2.1",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17326/memory-map",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17326"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "report"
+  ],
+  "name": "memory-map",
+  "popularity": 153,
+  "previousTimestamp": "2017-01-11T14:14:34.00Z",
+  "previousVersion": "2.2.0",
+  "releaseTimestamp": "2018-04-06T07:49:49.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/memory-map-plugin",
+  "sha1": "6lqrAUFCNIut0yW+zWtiRkC5XDA=",
+  "sha256": "lRfX9mI501bbbuxJ+symNBF+VLtXubtrGW3yo8krH60=",
+  "size": 5818693,
+  "title": "Memory Map",
+  "url": "https://updates.jenkins.io/download/plugins/memory-map/2.2.1/memory-map.hpi",
+  "version": "2.2.1",
+  "wiki": "https://plugins.jenkins.io/memory-map"
+}

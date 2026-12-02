@@ -1,0 +1,54 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "publish-over",
+      "optional": false,
+      "version": "242.vf56f6892cb_b_a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gmcdonald",
+      "name": "Gavin McDonald"
+    }
+  ],
+  "excerpt": "Send build artifacts over FTP",
+  "gav": "org.jenkins-ci.plugins:publish-over-ftp:261.v87f1561f44a_8",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15791/publish-over-ftp",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15791"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "publish-over-ftp",
+  "popularity": 5613,
+  "previousTimestamp": "2024-11-23T14:40:10.00Z",
+  "previousVersion": "248.v1487ff759c7a_",
+  "releaseTimestamp": "2026-08-15T09:47:41.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/publish-over-ftp-plugin",
+  "sha1": "HGmKvJW2I9huAE9v7WwZaHr2u/I=",
+  "sha256": "fg8taCbVBmnXX4FUU7kfqXZqU2noL+S72WOvDTvcghQ=",
+  "size": 425156,
+  "title": "Publish Over FTP",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-ftp/261.v87f1561f44a_8/publish-over-ftp.hpi",
+  "version": "261.v87f1561f44a_8",
+  "wiki": "https://plugins.jenkins.io/publish-over-ftp"
+}

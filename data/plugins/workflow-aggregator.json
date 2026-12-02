@@ -1,0 +1,129 @@
+{
+  "buildDate": "Mar 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "744.v5b_556ee7c253"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1058.vcb_fc1e3a_21a_9"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4002.v80ca_d0f47d7f"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1398.vf6c9e89e5988"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1472.ve4d5eca_143c4"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "795.ve0cb_1f45ca_9a_"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "540.vb_e8849e1a_b_d8"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "495.ve9c153f6067b_"
+    },
+    {
+      "name": "pipeline-milestone-step",
+      "optional": false,
+      "version": "119.vdfdc43fc3b_9a_"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "312.v8cd10304c27a_"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2218.v56d0cda_37c72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    }
+  ],
+  "excerpt": "A suite of plugins that lets you orchestrate automation, simple or complex. See <a href=\"https://www.jenkins.io/solutions/pipeline/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Pipeline as Code with Jenkins</a> for more details.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-aggregator:608.v67378e9d3db_1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-aggregator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-aggregator-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cli",
+    "misc",
+    "slaves",
+    "trigger"
+  ],
+  "name": "workflow-aggregator",
+  "popularity": 211020,
+  "previousTimestamp": "2024-07-03T22:14:17.00Z",
+  "previousVersion": "600.vb_57cdd26fdd7",
+  "releaseTimestamp": "2025-03-19T13:55:47.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/workflow-aggregator-plugin",
+  "sha1": "eANmG3oOhy/WPb7IAb1lhOtju2s=",
+  "sha256": "e5QifBr6AbsmLBSRmtSjM0EvG1HZR8DyGQnsLa/zV9w=",
+  "size": 8317,
+  "title": "Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-aggregator/608.v67378e9d3db_1/workflow-aggregator.hpi",
+  "version": "608.v67378e9d3db_1",
+  "wiki": "https://plugins.jenkins.io/workflow-aggregator"
+}

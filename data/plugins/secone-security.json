@@ -1,0 +1,59 @@
+{
+  "buildDate": "Jul 02, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-41.v94e11e6de726"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1385.vb_58b_86ea_fff1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rahuldarekar",
+      "name": "Rahul"
+    },
+    {
+      "developerId": "saurabhthatte_sec1",
+      "name": "Saurabh"
+    }
+  ],
+  "excerpt": "Swiftly scan and secure code dependencies using our expansive, constantly updated open-source vulnerability database.",
+  "gav": "io.jenkins.plugins:secone-security:68.vd43912d34b_57",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29323/secone-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29323"
+    }
+  ],
+  "labels": [
+    "devsecops",
+    "security"
+  ],
+  "name": "secone-security",
+  "popularity": 7,
+  "previousTimestamp": "2024-02-01T13:27:43.00Z",
+  "previousVersion": "45.ve8817d88a_d1c",
+  "releaseTimestamp": "2024-07-02T06:56:22.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/secone-security-plugin",
+  "sha1": "Rpq1sq/HAyL8jzKblYMGVB/9h5w=",
+  "sha256": "DlBMCon5clfi6lI0NuVnN9fh6RoypKo0qwaRUwfV6so=",
+  "size": 21161,
+  "title": "Sec1 Security",
+  "url": "https://updates.jenkins.io/download/plugins/secone-security/68.vd43912d34b_57/secone-security.hpi",
+  "version": "68.vd43912d34b_57",
+  "wiki": "https://plugins.jenkins.io/secone-security"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 09, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson-annotations2-api",
+      "optional": false,
+      "version": "2.22-19.v10a_a_582ea_26e"
+    },
+    {
+      "name": "snakeyaml-engine-api",
+      "optional": false,
+      "version": "3.0.1-5.vd98ea_ff3b_92e"
+    },
+    {
+      "name": "woodstox-core-api",
+      "optional": false,
+      "version": "7.2.1-6.v3718a_a_11f5c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin exposes the Jackson 3 APIs to other Jenkins plugins.",
+  "gav": "io.jenkins.plugins:jackson3-api:3.3.0-106.v7fce5d2b_e547",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jackson3-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jackson3-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jackson3-api",
+  "popularity": 37135,
+  "previousTimestamp": "2026-10-19T04:48:11.00Z",
+  "previousVersion": "3.2.4-103.vf5a_b_3f4ea_cec",
+  "releaseTimestamp": "2026-11-09T05:54:12.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/jackson3-api-plugin",
+  "sha1": "QuvK5rnDo+tDKZ12f5otFacRVDQ=",
+  "sha256": "sA6a65Ya2aZOSyekcu0L39Dun3AKKQWNFMkFyg89fms=",
+  "size": 2757235,
+  "title": "Jackson 3 API",
+  "url": "https://updates.jenkins.io/download/plugins/jackson3-api/3.3.0-106.v7fce5d2b_e547/jackson3-api.hpi",
+  "version": "3.3.0-106.v7fce5d2b_e547",
+  "wiki": "https://plugins.jenkins.io/jackson3-api"
+}

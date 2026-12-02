@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "daspilker",
+      "name": "Daniel Spilker"
+    }
+  ],
+  "excerpt": "Lets you configure jobs to run on the same node, and if desired the same workspace, as another job.",
+  "gav": "org.jenkins-ci.plugins:job-node-stalker:1.0.5",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17628/job-node-stalker",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17628"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper",
+    "cluster",
+    "misc",
+    "slaves"
+  ],
+  "name": "job-node-stalker",
+  "popularity": 302,
+  "previousTimestamp": "2013-09-13T08:17:53.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2015-12-18T09:49:43.00Z",
+  "requiredCore": "1.480.3",
+  "scm": "https://github.com/jenkinsci/job-node-stalker-plugin",
+  "sha1": "XBvg58q6O9h+uVYWQZnG/VRuTfc=",
+  "sha256": "r2LEoQXqcb+tJrZQTAokQ1ldkLqo52LALl+owU09WOs=",
+  "size": 1705170,
+  "title": "Job Node Stalker",
+  "url": "https://updates.jenkins.io/download/plugins/job-node-stalker/1.0.5/job-node-stalker.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/job-node-stalker"
+}

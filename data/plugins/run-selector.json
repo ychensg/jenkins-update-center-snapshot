@@ -1,0 +1,59 @@
+{
+  "buildDate": "Jul 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "968.v8f17397e87b_8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alexsomai",
+      "name": "Alexandru Somai"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Provides Run Selector extension point, which can be used in plugins for flexible selection of builds.",
+  "gav": "org.jenkins-ci.plugins:run-selector:542.vb_293eb_fdf080",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21658/run-selector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21658"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "pipeline"
+  ],
+  "name": "run-selector",
+  "popularity": 710,
+  "previousTimestamp": "2020-01-09T11:51:52.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2026-07-24T11:26:08.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/run-selector-plugin",
+  "sha1": "+h9u7jsvE0zCr2pnQ0F8O11bRns=",
+  "sha256": "bIb+nXBf4qSNvPe777IcP8U7Qbuua5GQ0IRnGu8dqb4=",
+  "size": 108630,
+  "title": "Run Selector",
+  "url": "https://updates.jenkins.io/download/plugins/run-selector/542.vb_293eb_fdf080/run-selector.hpi",
+  "version": "542.vb_293eb_fdf080",
+  "wiki": "https://plugins.jenkins.io/run-selector"
+}

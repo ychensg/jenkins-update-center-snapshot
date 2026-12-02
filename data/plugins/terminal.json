@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 23, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery-ui",
+      "optional": false,
+      "version": "1.0.2"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin allows you to execute OS commands and list/change node.",
+  "gav": "org.jenkins-ci.plugins:terminal:1.4",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15972/terminal",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15972"
+    }
+  ],
+  "labels": [
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "terminal",
+  "popularity": 313,
+  "previousTimestamp": "2011-03-01T23:27:26.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2013-05-23T09:35:56.00Z",
+  "requiredCore": "1.515",
+  "scm": "https://github.com/jenkinsci/terminal-plugin",
+  "sha1": "j88efddC/8w/CWaHKhuNomSR1Qo=",
+  "sha256": "9UAQek/MGP+prlTCQcz6R5+QHU4xgc1Z5VnjwEWKV4w=",
+  "size": 8826,
+  "title": "Terminal",
+  "url": "https://updates.jenkins.io/download/plugins/terminal/1.4/terminal.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/terminal"
+}

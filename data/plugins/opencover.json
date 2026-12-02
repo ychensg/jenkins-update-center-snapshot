@@ -1,0 +1,58 @@
+{
+  "buildDate": "Jan 22, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "code-coverage-api",
+      "optional": false,
+      "version": "4.99.0"
+    },
+    {
+      "name": "coverage",
+      "optional": false,
+      "version": "1.9.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "asavanchuk",
+      "name": "Alaiksei Savanchuk"
+    },
+    {
+      "developerId": "cizezsy",
+      "name": "Shenyu Zheng"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "The OpenCover plug-in reached end-of-life. OpenCover coverage has been integrated into the Coverage Plugin. Please migrate your steps to the new recordCoverage step provided by the Coverage Plugin.",
+  "gav": "io.jenkins.plugins:opencover:79.v78d40e1fc27e",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/opencover-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/opencover-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "report"
+  ],
+  "name": "opencover",
+  "popularity": 103,
+  "previousTimestamp": "2023-12-31T09:50:00.00Z",
+  "previousVersion": "67.v35d155a_1ffdf",
+  "releaseTimestamp": "2024-01-22T08:15:07.00Z",
+  "requiredCore": "2.426.2",
+  "scm": "https://github.com/jenkinsci/opencover-plugin",
+  "sha1": "qtebvUUXwQdK1XdRm1ZwZkTd/kU=",
+  "sha256": "b3BT2w7JjQMWacosUo6K+lOx1AfgOLmBFiP+iQDuiD8=",
+  "size": 15457,
+  "title": "OpenCover",
+  "url": "https://updates.jenkins.io/download/plugins/opencover/79.v78d40e1fc27e/opencover.hpi",
+  "version": "79.v78d40e1fc27e",
+  "wiki": "https://plugins.jenkins.io/opencover"
+}

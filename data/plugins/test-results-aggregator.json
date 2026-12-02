@@ -1,0 +1,58 @@
+{
+  "buildDate": "Apr 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.3-285.vc03c0256d517"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1119.1121.vc43d0fc45561"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "435.v79ef3972b_5c7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "socrates",
+      "name": "Socrates Sidereas"
+    }
+  ],
+  "excerpt": "This plugin aggregates Jobs and Test results in a single HTML Report and sends results via email.",
+  "gav": "org.jenkins-ci.plugins:test-results-aggregator:3.3",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26222/test-results-aggregator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26222"
+    }
+  ],
+  "labels": [
+    "email",
+    "notification",
+    "pipeline",
+    "report",
+    "test"
+  ],
+  "name": "test-results-aggregator",
+  "popularity": 1518,
+  "previousTimestamp": "2025-08-04T10:20:39.00Z",
+  "previousVersion": "3.2",
+  "releaseTimestamp": "2026-04-09T13:15:10.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/test-results-aggregator-plugin",
+  "sha1": "RcUHXaHihMxeVmSfsbCL40Q/n4k=",
+  "sha256": "MjToNLT8Y4Y7cHxFu/8MS2Etbydb0PqwpQ+o46dP/44=",
+  "size": 12342526,
+  "title": "Test Results Aggregator",
+  "url": "https://updates.jenkins.io/download/plugins/test-results-aggregator/3.3/test-results-aggregator.hpi",
+  "version": "3.3",
+  "wiki": "https://plugins.jenkins.io/test-results-aggregator"
+}

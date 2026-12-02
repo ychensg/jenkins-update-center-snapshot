@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 01, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ibain",
+      "name": "Ian"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with Diversion for SCM operations. This plugin enables Jenkins to use Diversion repositories as SCM sources for both traditional pipeline jobs and Global Pipeline Libraries.",
+  "gav": "io.jenkins.plugins:diversion-scm:72.v49e27570b_938",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/diversion-scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/diversion-scm-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "diversion-scm",
+  "popularity": 26,
+  "previousTimestamp": "2026-04-01T05:41:00.00Z",
+  "previousVersion": "68.va_f19b_2fb_f134",
+  "releaseTimestamp": "2026-09-01T14:03:33.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/diversion-scm-plugin",
+  "sha1": "n5Z0NemgbKo+IZNTecSmfBOOewY=",
+  "sha256": "iBXJ9CPPszvtc3LQitjZDuxNMaDOuuvrtHIAdFho3y8=",
+  "size": 62369,
+  "title": "Diversion SCM",
+  "url": "https://updates.jenkins.io/download/plugins/diversion-scm/72.v49e27570b_938/diversion-scm.hpi",
+  "version": "72.v49e27570b_938",
+  "wiki": "https://plugins.jenkins.io/diversion-scm"
+}

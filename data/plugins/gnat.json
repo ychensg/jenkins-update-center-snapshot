@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 11, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "xunit",
+      "optional": false,
+      "version": "1.39"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin provides GNAT(GNU NYU Ada Translator) support in Jenkins.",
+  "gav": "org.jenkins-ci.plugins:gnat:0.14",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15921/gnat",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15921"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "gnat",
+  "popularity": 89,
+  "previousTimestamp": "2012-02-14T22:30:34.00Z",
+  "previousVersion": "0.13",
+  "releaseTimestamp": "2012-10-11T16:43:38.00Z",
+  "requiredCore": "1.410",
+  "scm": "https://github.com/jenkinsci/gnat-plugin",
+  "sha1": "lSvvdGIK13pLiOLEkyjEOug+YUE=",
+  "sha256": "JaXrT9loEwbVw/nfqKzv/txO5M/4Q5UrToWd7+wTsOY=",
+  "size": 93621,
+  "title": "GNAT",
+  "url": "https://updates.jenkins.io/download/plugins/gnat/0.14/gnat.hpi",
+  "version": "0.14",
+  "wiki": "https://plugins.jenkins.io/gnat"
+}

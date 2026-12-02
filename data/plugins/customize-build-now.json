@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jan 18, 2026",
+  "compatibleSinceVersion": "17",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "uday",
+      "name": "Udaypal Aarkoti"
+    },
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "This plugin allows users to provide an alternate phrase to the &#34;Build Now&#34; and &#34;Build with Parameters&#34; links and the &#34;Build&#34; button on the parameters page to build a job. Sometimes is more intuitive for users to call &#34;Deploy now&#34; instead of &#34;Build Now&#34; to execute a job.",
+  "gav": "org.jenkins-ci.plugins:customize-build-now:53.v64eb_d7d017d2",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/customize-build-now-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/customize-build-now-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "customize-build-now",
+  "popularity": 500,
+  "previousTimestamp": "2025-04-15T19:49:18.00Z",
+  "previousVersion": "45.v783928138223",
+  "releaseTimestamp": "2026-01-18T16:02:56.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/customize-build-now-plugin",
+  "sha1": "44PhqpvR805zjY8xQUwvnGOnv1E=",
+  "sha256": "DrUIX3g/z0qS1w+6gLmrPVC17alf6Bx8y4CkZVNQwsY=",
+  "size": 13866,
+  "title": "Customize Build Now Label",
+  "url": "https://updates.jenkins.io/download/plugins/customize-build-now/53.v64eb_d7d017d2/customize-build-now.hpi",
+  "version": "53.v64eb_d7d017d2",
+  "wiki": "https://plugins.jenkins.io/customize-build-now"
+}

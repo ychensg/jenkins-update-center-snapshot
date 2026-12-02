@@ -1,0 +1,265 @@
+{
+  "buildDate": "Oct 13, 2026",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6-183.ve5a_8a_b_e71e59"
+    },
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.9.1-189.vb_5ef2964da_91"
+    },
+    {
+      "name": "commons-collections4-api",
+      "optional": false,
+      "version": "4.5.0-8.va_d5448ef9011"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-math3-api",
+      "optional": false,
+      "version": "3.6.1-70.v4fe220fa_63dd"
+    },
+    {
+      "name": "gitlab-api",
+      "optional": false,
+      "version": "6.2.0-111.vf174d6b_8c12e"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.6-12.vb_1833c1231d3"
+    },
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-143.v5979df3304e6"
+    },
+    {
+      "name": "jersey3-api",
+      "optional": false,
+      "version": "3.1.11-4.v77818819c2e1"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.10.0-202.va_9cc16c1e476"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-143.v93b_c004f89de"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4254.v0c8e228524ea_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1010.vb_b_39488a_9841"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "conditional-buildstep",
+      "optional": true,
+      "version": "1.5.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "extended-choice-parameter",
+      "optional": true,
+      "version": "346.vd87693c5a_86c"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.8.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "jenkins-multijob-plugin",
+      "optional": true,
+      "version": "627.v7c23cef20a_6a"
+    },
+    {
+      "name": "jquery",
+      "optional": true,
+      "version": "1.12.4-3"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "525.v2458b_d8a_1a_71"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "nodelabelparameter",
+      "optional": true,
+      "version": "1.10.3.1"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "873.v8b_e37dd8418f"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "584.vdb_a_2cc3a_d07a_"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "540.v14b_100d754dd"
+    },
+    {
+      "name": "random-string-parameter",
+      "optional": true,
+      "version": "1.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "sonar",
+      "optional": true,
+      "version": "2.14"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1303.vcfd9679fb_c12"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": true,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "buzas",
+      "name": "Laura Buzas"
+    },
+    {
+      "developerId": "andreibangau",
+      "name": "Andrei"
+    },
+    {
+      "developerId": "abarbura",
+      "name": "Razvan"
+    },
+    {
+      "developerId": "tudordecea",
+      "name": "Tudor"
+    }
+  ],
+  "excerpt": "This plugin enables integration with OpenText Application Quality Management, OpenText Software Delivery Management, OpenText Functional Testing, OpenText Performance Engineering, and OpenText Enterprise Performance Engineering.",
+  "gav": "org.jenkins-ci.plugins:hp-application-automation-tools-plugin:26.4",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hpe-application-automation-tools-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hpe-application-automation-tools-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "hp-application-automation-tools-plugin",
+  "popularity": 1204,
+  "previousTimestamp": "2026-07-14T09:57:14.00Z",
+  "previousVersion": "26.3",
+  "releaseTimestamp": "2026-10-13T15:03:47.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/hp-application-automation-tools-plugin",
+  "sha1": "nhz1taWZL2yCzk+GW8T2UN+73Ls=",
+  "sha256": "JchdocmfniyEBNe4Nbdy5QKCvaqHwFqdGBQLa8INy1k=",
+  "size": 18245780,
+  "title": "OpenText Application Automation Tools",
+  "url": "https://updates.jenkins.io/download/plugins/hp-application-automation-tools-plugin/26.4/hp-application-automation-tools-plugin.hpi",
+  "version": "26.4",
+  "wiki": "https://plugins.jenkins.io/hp-application-automation-tools-plugin"
+}

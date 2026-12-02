@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 05, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "Contributes the <code>keepEnv</code> build step that filters out undeclared environment variables in Pipelines.",
+  "gav": "io.jenkins.plugins:pipeline-keepenv-step:1.17.v407d68513ea_6",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-keepenv-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-keepenv-step-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-keepenv-step",
+  "popularity": 161,
+  "previousTimestamp": "2023-08-29T09:29:58.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2025-08-05T18:28:46.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/pipeline-keepenv-step-plugin",
+  "sha1": "vly7fV5cgWFTehumENdHLSM/Uqo=",
+  "sha256": "Fl/b4TTyU3tzvbx0wQ9dEmhjys+SqCvnK7R+cA4+kaQ=",
+  "size": 11911,
+  "title": "Pipeline: Keep Environment Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-keepenv-step/1.17.v407d68513ea_6/pipeline-keepenv-step.hpi",
+  "version": "1.17.v407d68513ea_6",
+  "wiki": "https://plugins.jenkins.io/pipeline-keepenv-step"
+}

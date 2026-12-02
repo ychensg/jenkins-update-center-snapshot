@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jun 02, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "romankulikov",
+      "name": "Roman Kulikov"
+    }
+  ],
+  "excerpt": "Parallels Desktop Cloud plugin",
+  "gav": "com.parallels:parallels-desktop:0.6",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20851/parallels-desktop",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20851"
+    }
+  ],
+  "labels": [
+    "cluster"
+  ],
+  "name": "parallels-desktop",
+  "popularity": 20,
+  "previousTimestamp": "2017-01-26T13:49:08.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2017-06-02T19:07:36.00Z",
+  "requiredCore": "1.651.1",
+  "scm": "https://github.com/jenkinsci/parallels-desktop-plugin",
+  "sha1": "Nm1rqXvCsiQPdI9KVwqqscbYRMQ=",
+  "sha256": "PWFpUQGIjaRbdPtu5ef/YRdshNBokRaegfBcVEKbjPY=",
+  "size": 1121903,
+  "title": "Parallels Desktop Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/parallels-desktop/0.6/parallels-desktop.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/parallels-desktop"
+}

@@ -1,0 +1,56 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-200.vedb_720a_cf1f8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "legalalien",
+      "name": "Igor Matlin"
+    },
+    {
+      "developerId": "oliver_williams",
+      "name": "Oliver"
+    }
+  ],
+  "excerpt": "This plugin can be used to upload mobile applications to Zimperium (zScan) to be scanned for vulnerabilities. Use of this plugin simplifies integrating mobile application security testing into CI/CD process and enables detection and remediation of vulnerabilities earlier in the application SDLC.<br /><br /> For more information on zScan, please see <a href=\"https://www.zimperium.com/zscan/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Continuous Mobile Application Security Scanning</a>.",
+  "gav": "io.jenkins.plugins:zscan-upload:2.5.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29726/zscan-upload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29726"
+    }
+  ],
+  "labels": [],
+  "name": "zscan-upload",
+  "popularity": 2,
+  "previousTimestamp": "2026-05-27T14:49:13.00Z",
+  "previousVersion": "2.4.6",
+  "releaseTimestamp": "2026-09-18T22:01:33.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/zscan-upload-plugin",
+  "sha1": "50ocIlfyKHTs5ETpD2v/se/wOh4=",
+  "sha256": "9nrrB2yqZefjvOF2UlVPJFez62sLPZLbfWnu1XP7u9s=",
+  "size": 1820857,
+  "title": "Upload to zScan",
+  "url": "https://updates.jenkins.io/download/plugins/zscan-upload/2.5.0/zscan-upload.hpi",
+  "version": "2.5.0",
+  "wiki": "https://plugins.jenkins.io/zscan-upload"
+}

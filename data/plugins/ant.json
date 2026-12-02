@@ -1,0 +1,61 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "armfergom",
+      "name": "Armando Fernandez"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Adds Apache Ant support to Jenkins",
+  "gav": "org.jenkins-ci.plugins:ant:536.vd42b_474b_74b_f",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ant-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ant-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "ant",
+  "popularity": 188670,
+  "previousTimestamp": "2025-10-15T14:10:13.00Z",
+  "previousVersion": "520.vd082ecfb_16a_9",
+  "releaseTimestamp": "2026-11-28T17:22:32.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ant-plugin",
+  "sha1": "liXpA2G4kzY6dQ3VWCqZyKW/O6U=",
+  "sha256": "fcN2qD+/FHeXvU2FUt80heBA3ZDJXlLJioOVzrlzsKs=",
+  "size": 84945,
+  "title": "Ant",
+  "url": "https://updates.jenkins.io/download/plugins/ant/536.vd42b_474b_74b_f/ant.hpi",
+  "version": "536.vd42b_474b_74b_f",
+  "wiki": "https://plugins.jenkins.io/ant"
+}

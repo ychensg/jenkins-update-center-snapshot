@@ -1,0 +1,67 @@
+{
+  "buildDate": "Aug 15, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "android-emulator",
+      "optional": false,
+      "version": "3.0"
+    },
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.12.4-0"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "justice3120",
+      "name": "Masayoshi Sakamoto"
+    },
+    {
+      "developerId": "lukzeg",
+      "name": "Lukasz Zeglinski"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "Reserve a STF device before a build, then release it after.",
+  "gav": "org.jenkins-ci.plugins:open-stf:1.0.9",
+  "health": 43,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/open-stf-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/open-stf-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21672/open-stf",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21672"
+    }
+  ],
+  "labels": [
+    "android"
+  ],
+  "name": "open-stf",
+  "popularity": 20,
+  "previousTimestamp": "2018-05-12T00:48:06.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2018-08-15T08:27:53.00Z",
+  "requiredCore": "2.107.3",
+  "scm": "https://github.com/jenkinsci/open-stf-plugin",
+  "sha1": "qLR+muyKt96e06nFLr4QqlL6uxc=",
+  "sha256": "YBDpN5wBk7DDSvruJXV0M95Z6pt2KzWAkKLrzb6TLjU=",
+  "size": 3053550,
+  "title": "Open STF",
+  "url": "https://updates.jenkins.io/download/plugins/open-stf/1.0.9/open-stf.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/open-stf"
+}

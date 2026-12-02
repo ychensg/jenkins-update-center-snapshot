@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "369.v7cc1d6d0b_601"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Solarized themes for Jenkins.",
+  "gav": "io.jenkins.plugins:solarized-theme:46.ve8d0b_28b_7283",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/solarized-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/solarized-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme"
+  ],
+  "name": "solarized-theme",
+  "popularity": 3111,
+  "previousTimestamp": "2026-11-29T17:29:42.00Z",
+  "previousVersion": "45.vd9fe0fc81ec5",
+  "releaseTimestamp": "2026-11-29T18:46:39.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/solarized-theme-plugin",
+  "sha1": "4yzjUPDCDWWzp01+Z81kkGEGvis=",
+  "sha256": "4fl27/76fqN8vHnesxT2skbCnzFdyBPQ7B8Bhs8stMQ=",
+  "size": 12870,
+  "title": "Solarized Theme",
+  "url": "https://updates.jenkins.io/download/plugins/solarized-theme/46.ve8d0b_28b_7283/solarized-theme.hpi",
+  "version": "46.ve8d0b_28b_7283",
+  "wiki": "https://plugins.jenkins.io/solarized-theme"
+}

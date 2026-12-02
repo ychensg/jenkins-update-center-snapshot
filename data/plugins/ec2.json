@@ -1,0 +1,188 @@
+{
+  "buildDate": "Oct 28, 2026",
+  "compatibleSinceVersion": "1.45",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "aws-java-sdk2-ec2",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "mina-sshd-api-core",
+      "optional": false,
+      "version": "2.14.0-143.v2b_362fc39576"
+    },
+    {
+      "name": "mina-sshd-api-scp",
+      "optional": false,
+      "version": "2.14.0-143.v2b_362fc39576"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "248.v78a_dcfc9db_ff"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "123.v37cfdc92ef67"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "node-iterator-api",
+      "optional": false,
+      "version": "72.vc90e81737df1"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "359.v2191c4cf635f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "thoulen",
+      "name": "FABRIZIO MANFREDI"
+    },
+    {
+      "developerId": "julienduchesne",
+      "name": "Julien Duchesne"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    },
+    {
+      "developerId": "raihaan",
+      "name": "Raihaan Shouhell"
+    },
+    {
+      "developerId": "froblesmartin",
+      "name": "Francisco Robles Martin"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"http://aws.amazon.com/ec2/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Amazon EC2</a> or anything else implementing the EC2 APIs.",
+  "gav": "org.jenkins-ci.plugins:ec2:2068.vd80935072db_b_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ec2-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ec2-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "aws",
+    "cloud",
+    "cluster",
+    "spotinst"
+  ],
+  "name": "ec2",
+  "popularity": 9324,
+  "previousTimestamp": "2026-09-16T01:13:46.00Z",
+  "previousVersion": "2064.v79de4fd2d03b_",
+  "releaseTimestamp": "2026-10-28T09:38:35.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ec2-plugin",
+  "sha1": "pbOc9mKP+Wi3wzkWPvm9qXcBBxw=",
+  "sha256": "a/3vTpvoW0eY2xdxcX64tdaUV29IL9kZniEUAMrEjJk=",
+  "size": 1251726,
+  "title": "Amazon EC2",
+  "url": "https://updates.jenkins.io/download/plugins/ec2/2068.vd80935072db_b_/ec2.hpi",
+  "version": "2068.vd80935072db_b_",
+  "wiki": "https://plugins.jenkins.io/ec2"
+}

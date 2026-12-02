@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "donhui",
+      "name": "donhui"
+    }
+  ],
+  "excerpt": "This plugin is used to check if pom.xml contains SNAPSHOT.",
+  "gav": "org.jenkins-ci.plugins:maven-snapshot-check:1178.v8ce1a_755955d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/maven-snapshot-check-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-snapshot-check-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25126/maven-snapshot-check",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25126"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline"
+  ],
+  "name": "maven-snapshot-check",
+  "popularity": 744,
+  "previousTimestamp": "2026-04-26T16:02:27.00Z",
+  "previousVersion": "1169.v68a_7a_50a_cd2c",
+  "releaseTimestamp": "2026-08-07T11:35:50.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/maven-snapshot-check-plugin",
+  "sha1": "7MJYj+nhgtZaujO9dhQFA4VDv4I=",
+  "sha256": "EJcY8RQHGr6tQI6FZXV/vqyvBzxU1dgPfgwPj+4f+Iw=",
+  "size": 14611,
+  "title": "Maven SNAPSHOT Check",
+  "url": "https://updates.jenkins.io/download/plugins/maven-snapshot-check/1178.v8ce1a_755955d/maven-snapshot-check.hpi",
+  "version": "1178.v8ce1a_755955d",
+  "wiki": "https://plugins.jenkins.io/maven-snapshot-check"
+}

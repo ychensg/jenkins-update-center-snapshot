@@ -1,0 +1,49 @@
+{
+  "buildDate": "Mar 12, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1809.v088b_5f22c768"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stevenfoster",
+      "name": "Steven Foster"
+    },
+    {
+      "developerId": "l3ender",
+      "name": "Ross"
+    }
+  ],
+  "excerpt": "GitHub Branch Source trait to define custom context labels for GitHub build status notifications.",
+  "gav": "org.jenkins-ci.plugins:github-scm-trait-notification-context:45.v8ef831829589",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23429/github-scm-trait-notification-context",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23429"
+    }
+  ],
+  "labels": [
+    "github",
+    "scm"
+  ],
+  "name": "github-scm-trait-notification-context",
+  "popularity": 1382,
+  "previousTimestamp": "2023-09-24T20:56:58.00Z",
+  "previousVersion": "40.vfa_7f31a_b_d7f8",
+  "releaseTimestamp": "2025-03-12T01:46:25.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/github-scm-trait-notification-context-plugin",
+  "sha1": "y9hJ0eVFg5Id4lq1M0QMoMbqq7Y=",
+  "sha256": "BIi4iJvG7I17QHUwQfdVXvte1vo7EdsVLhkEuH2qAAk=",
+  "size": 11361,
+  "title": "GitHub Custom Notification Context SCM Behaviour",
+  "url": "https://updates.jenkins.io/download/plugins/github-scm-trait-notification-context/45.v8ef831829589/github-scm-trait-notification-context.hpi",
+  "version": "45.v8ef831829589",
+  "wiki": "https://plugins.jenkins.io/github-scm-trait-notification-context"
+}

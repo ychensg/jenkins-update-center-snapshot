@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 19, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tylerlong",
+      "name": "Tyler Long"
+    }
+  ],
+  "excerpt": "Outbound WebHook for Jenkins build events.",
+  "gav": "org.jenkins-ci.plugins:outbound-webhook:0.3.0",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/outbound-webhook-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/outbound-webhook-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "outbound-webhook",
+  "popularity": 458,
+  "previousTimestamp": "2018-03-15T02:06:26.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2020-06-19T22:50:33.00Z",
+  "requiredCore": "2.200",
+  "scm": "https://github.com/jenkinsci/outbound-webhook-plugin",
+  "sha1": "mDycTiqAi8KZ8znWfU+jWxzWN8M=",
+  "sha256": "hHmctDDC8khRpuLNeQ/VY1+2Oso0+tASwsKw2ZlgIpM=",
+  "size": 3047383,
+  "title": "Outbound WebHook for build events",
+  "url": "https://updates.jenkins.io/download/plugins/outbound-webhook/0.3.0/outbound-webhook.hpi",
+  "version": "0.3.0",
+  "wiki": "https://plugins.jenkins.io/outbound-webhook"
+}

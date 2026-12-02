@@ -1,0 +1,54 @@
+{
+  "buildDate": "Dec 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.5.3"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1.54"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vellu",
+      "name": "Veli-Matti Luoto"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://deveo.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Deveo</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:deveo:1.1.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/deveo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/deveo-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "deveo",
+  "popularity": 13,
+  "previousTimestamp": "2015-10-29T16:24:45.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2015-12-18T13:59:26.00Z",
+  "requiredCore": "1.627",
+  "scm": "https://github.com/jenkinsci/deveo-plugin",
+  "sha1": "XTY4eMZZ4vmgFVKIfFZCmMVVZX8=",
+  "sha256": "m98dsTo/5r9irZANr8opKU86c0kzP9AcBlRtRYLhye8=",
+  "size": 29216,
+  "title": "Deveo",
+  "url": "https://updates.jenkins.io/download/plugins/deveo/1.1.2/deveo.hpi",
+  "version": "1.1.2",
+  "wiki": "https://plugins.jenkins.io/deveo"
+}

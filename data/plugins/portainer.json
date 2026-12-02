@@ -1,0 +1,62 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "hashicorp-vault-plugin",
+      "optional": true,
+      "version": "383.v7529eea_ef531"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.1-443.vc91f592333c4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlinops",
+      "name": "Lina"
+    }
+  ],
+  "excerpt": "Connect Jenkins to Portainer via the Portainer API (Access token). Global configuration under Manage Jenkins → System (<b>Portainer</b>). Freestyle/Pipeline steps: <b>Portainer Stack Deployment</b> (<code>portainerStack</code>), <b>Portainer Stack Config</b> (<code>portainerStackConfig</code>), <b>Portainer Stack Secret</b> (<code>portainerStackSecret</code>), <b>Portainer Manifest Deployment</b> (<code>portainerManifest</code>), <b>Portainer Helm Deployment</b> (<code>portainerHelm</code>).",
+  "gav": "io.jenkins.plugins:portainer:54.ve71a_38dcb_9b_9",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/portainer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/portainer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "portainer",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-31T07:52:04.00Z",
+  "previousVersion": "50.v1a_37741951a_3",
+  "releaseTimestamp": "2026-09-18T07:57:11.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/portainer-plugin",
+  "sha1": "TL70DRdzJ9UaLsdeWgNsDhk/S50=",
+  "sha256": "09T0N1FzWw5zveKxy5AbvIef1FLY4KXUkSkTREdnUq8=",
+  "size": 277644,
+  "title": "Portainer",
+  "url": "https://updates.jenkins.io/download/plugins/portainer/54.ve71a_38dcb_9b_9/portainer.hpi",
+  "version": "54.ve71a_38dcb_9b_9",
+  "wiki": "https://plugins.jenkins.io/portainer"
+}

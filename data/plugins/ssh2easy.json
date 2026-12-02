@@ -1,0 +1,59 @@
+{
+  "buildDate": "Aug 06, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.8-65.v052c39de79b_2"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.1.10"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.84.v72119de229b_7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jerrycai",
+      "name": "Jerry Cai"
+    }
+  ],
+  "excerpt": "This plugin allows you to ssh2 remote server to execute linux commands, shell, sftp upload, download, etc.",
+  "gav": "org.jenkins-ci.plugins:ssh2easy:1.6",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ssh2easy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ssh2easy-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20647/ssh2easy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20647"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "ssh2easy",
+  "popularity": 4344,
+  "previousTimestamp": "2016-06-03T05:06:40.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2023-08-06T18:24:56.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/ssh2easy-plugin",
+  "sha1": "CxZoiLDkQII9uVh8Fe/CeFnNQvo=",
+  "sha256": "rwr2eYMEjs54+HtalfAof/iwmhkcQKzkQKznZ5r+hbc=",
+  "size": 59671,
+  "title": "SSH2 Easy",
+  "url": "https://updates.jenkins.io/download/plugins/ssh2easy/1.6/ssh2easy.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/ssh2easy"
+}

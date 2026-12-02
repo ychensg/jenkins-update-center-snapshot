@@ -1,0 +1,69 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "345.va_96187909426"
+    },
+    {
+      "name": "pipeline-utility-steps",
+      "optional": false,
+      "version": "3.810.va_7672d206740"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "benjamin_jin",
+      "name": "Benjamin"
+    }
+  ],
+  "excerpt": "YAML-based Jenkins stage loader plugin — eliminates Script Security approval overhead",
+  "gav": "io.jenkins.plugins:stagefy:43.v478f70417fd7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/stagefy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stagefy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "stagefy",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-03T02:25:04.00Z",
+  "previousVersion": "40.v85c5e46a_5a_a_b_",
+  "releaseTimestamp": "2026-11-30T00:04:15.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/stagefy-plugin",
+  "sha1": "fZhVI++R3H/5K48/Jvzb0oO9yys=",
+  "sha256": "+BCcGBalkwTM7YIvYEVZWmgZcjXVpabbM6QcosUPA6E=",
+  "size": 21261,
+  "title": "Stagefy",
+  "url": "https://updates.jenkins.io/download/plugins/stagefy/43.v478f70417fd7/stagefy.hpi",
+  "version": "43.v478f70417fd7",
+  "wiki": "https://plugins.jenkins.io/stagefy"
+}

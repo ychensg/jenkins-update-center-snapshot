@@ -1,0 +1,52 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "368.v587224fde1f6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lewisbirks",
+      "name": "Lewis Birks"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    },
+    {
+      "developerId": "catppuccin",
+      "name": "Catppuccin"
+    }
+  ],
+  "excerpt": "The Catppuccin themes for Jenkins.",
+  "gav": "io.jenkins.plugins:catppuccin-theme:44.vb_1b_a_4dc5d1e7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/catppuccin-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/catppuccin-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme"
+  ],
+  "name": "catppuccin-theme",
+  "popularity": 739,
+  "previousTimestamp": "2026-11-30T11:04:29.00Z",
+  "previousVersion": "41.v94ea_99734846",
+  "releaseTimestamp": "2026-11-30T23:49:15.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/catppuccin-theme-plugin",
+  "sha1": "ZQtkkiTS4rEW5Dm7FuymRfj+r4Y=",
+  "sha256": "d79+LPh//Un7fKAvVNQoxE7BUBZRY3QtJCiFQ74GjoY=",
+  "size": 22133,
+  "title": "Catppuccin Theme",
+  "url": "https://updates.jenkins.io/download/plugins/catppuccin-theme/44.vb_1b_a_4dc5d1e7/catppuccin-theme.hpi",
+  "version": "44.vb_1b_a_4dc5d1e7",
+  "wiki": "https://plugins.jenkins.io/catppuccin-theme"
+}

@@ -1,0 +1,80 @@
+{
+  "buildDate": "Apr 05, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "839.v35e2736cfd5c"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.0.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1166.va_436e268e972"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jguereca",
+      "name": "Julio Guereca"
+    },
+    {
+      "developerId": "robstemen",
+      "name": "Rob Stemen"
+    },
+    {
+      "developerId": "jcardozo",
+      "name": "Juan Diego"
+    },
+    {
+      "developerId": "ccrist",
+      "name": "Chris"
+    },
+    {
+      "developerId": "goodwinjeremyr",
+      "name": "Jeremy"
+    },
+    {
+      "developerId": "shikhag",
+      "name": "Shikha"
+    },
+    {
+      "developerId": "pbaker",
+      "name": "Paul"
+    },
+    {
+      "developerId": "lukej7",
+      "name": "Luke"
+    }
+  ],
+  "excerpt": "Notifies <a href=\"http://bigpanda.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BigPanda</a> of Jenkins builds",
+  "gav": "org.jenkins-ci.plugins:bigpanda-jenkins:1.58.va_f372a_c29b_d5",
+  "health": 67,
+  "labels": [
+    "notifier"
+  ],
+  "name": "bigpanda-jenkins",
+  "popularity": 17,
+  "previousTimestamp": "2022-02-03T16:05:09.00Z",
+  "previousVersion": "1.4.0",
+  "releaseTimestamp": "2023-04-05T16:08:35.00Z",
+  "requiredCore": "2.387",
+  "scm": "https://github.com/jenkinsci/bigpanda-plugin",
+  "sha1": "IOEVLVEsc/vMGiisCIyN21/E3qU=",
+  "sha256": "zJGuYOTP6XRtZt5KcQc4h8zbjm0EL711BFuV9N+v73E=",
+  "size": 1327168,
+  "title": "BigPanda Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/bigpanda-jenkins/1.58.va_f372a_c29b_d5/bigpanda-jenkins.hpi",
+  "version": "1.58.va_f372a_c29b_d5",
+  "wiki": "https://plugins.jenkins.io/bigpanda-jenkins"
+}

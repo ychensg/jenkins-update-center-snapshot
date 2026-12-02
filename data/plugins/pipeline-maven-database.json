@@ -1,0 +1,70 @@
+{
+  "buildDate": "Jul 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "h2-api",
+      "optional": true,
+      "version": "11.1.4.199-36.vb_ee07e965744"
+    },
+    {
+      "name": "mysql-api",
+      "optional": true,
+      "version": "9.6.0-83.v04c82b_70c653"
+    },
+    {
+      "name": "postgresql-api",
+      "optional": true,
+      "version": "42.7.11-94.v50c5c1c8f3b_d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "pipeline-maven-api",
+      "optional": false,
+      "version": "1760.v9a_a_e6dcb_0444"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alobato",
+      "name": "Alvaro Lobato"
+    },
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "bguerin",
+      "name": "Benoit"
+    }
+  ],
+  "excerpt": "Pipeline Maven Plugin API",
+  "gav": "org.jenkins-ci.plugins:pipeline-maven-database:1760.v9a_a_e6dcb_0444",
+  "health": 97,
+  "labels": [
+    "maven",
+    "pipeline"
+  ],
+  "name": "pipeline-maven-database",
+  "popularity": 849,
+  "previousTimestamp": "2026-06-05T13:56:13.00Z",
+  "previousVersion": "1735.v63b_5b_1b_d25d9",
+  "releaseTimestamp": "2026-07-30T22:20:22.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/pipeline-maven-plugin",
+  "sha1": "uOjVozMWhwOBE6djJVDKHHsh0gY=",
+  "sha256": "xB/mkyBprJswftDiN/LMtjkIf1nN7TI9TOcrH7HenMU=",
+  "size": 226649,
+  "title": "Pipeline Maven Plugin Database",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-maven-database/1760.v9a_a_e6dcb_0444/pipeline-maven-database.hpi",
+  "version": "1760.v9a_a_e6dcb_0444",
+  "wiki": "https://plugins.jenkins.io/pipeline-maven-database"
+}

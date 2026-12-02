@@ -1,0 +1,25 @@
+{
+  "buildDate": "Jan 23, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides integration with Serena&#39;s PVCS Version Manager SCM.",
+  "gav": "org.jenkins-ci.plugins:pvcs_scm:1.2",
+  "health": 65,
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "pvcs_scm",
+  "popularity": 20,
+  "releaseTimestamp": "2018-01-23T19:27:23.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/pvcs_scm-plugin",
+  "sha1": "9R5qHgn0Khvjdeld9cdjB3iVXHI=",
+  "sha256": "lw6KaMivhz3ntMX5+bkWllWGpXzdmcyEnEeGgk06iOs=",
+  "size": 3290329,
+  "title": "PVCS SCM",
+  "url": "https://updates.jenkins.io/download/plugins/pvcs_scm/1.2/pvcs_scm.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/pvcs_scm"
+}

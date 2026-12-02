@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dtheobald",
+      "name": "Doug Theobald"
+    },
+    {
+      "developerId": "rrinehart",
+      "name": "Raleigh rinehart"
+    }
+  ],
+  "excerpt": "Adds build step for interacting with a Worksoft Execution Manager.",
+  "gav": "org.jenkins-ci.plugins:ws-execution-manager:10.0.3.503",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24640/ws-execution-manager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24640"
+    }
+  ],
+  "labels": [],
+  "name": "ws-execution-manager",
+  "popularity": 10,
+  "previousTimestamp": "2019-08-16T11:06:42.00Z",
+  "previousVersion": "10.0.2.27",
+  "releaseTimestamp": "2021-11-01T18:39:05.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/ws-execution-manager-plugin",
+  "sha1": "6Dj+bOMsqJIWAFTrHDH+f9dnQLU=",
+  "sha256": "olvIYpLlYiVK04LjgvM59Zaaw7J/aZmqVocyOZetBwc=",
+  "size": 6922025,
+  "title": "Worksoft Execution Manager",
+  "url": "https://updates.jenkins.io/download/plugins/ws-execution-manager/10.0.3.503/ws-execution-manager.hpi",
+  "version": "10.0.3.503",
+  "wiki": "https://plugins.jenkins.io/ws-execution-manager"
+}

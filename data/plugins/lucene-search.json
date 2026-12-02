@@ -1,0 +1,65 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "lucene-search",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markch",
+      "name": "Hao"
+    },
+    {
+      "developerId": "tdraebing",
+      "name": "Thomas Draebing"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Stores build data in a Lucene database for faster search.",
+  "gav": "org.jenkins-ci.plugins:lucene-search:486.v708da_92d46f5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20828/lucene-search",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20828"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/lucene-search-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lucene-search-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "lucene-search",
+  "popularity": 566,
+  "previousTimestamp": "2026-10-14T05:46:21.00Z",
+  "previousVersion": "485.vd8607eb_0dec5",
+  "releaseTimestamp": "2026-10-14T17:10:26.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/lucene-search-plugin",
+  "sha1": "W3YGrtKWaXJZpZjMeIeukwNHH9M=",
+  "sha256": "+83vDyTEeWwS6ZLBX0RWEG9t0jVaYCq3RvQblzD0zSo=",
+  "size": 6380686,
+  "title": "Lucene-Search",
+  "url": "https://updates.jenkins.io/download/plugins/lucene-search/486.v708da_92d46f5/lucene-search.hpi",
+  "version": "486.v708da_92d46f5",
+  "wiki": "https://plugins.jenkins.io/lucene-search"
+}

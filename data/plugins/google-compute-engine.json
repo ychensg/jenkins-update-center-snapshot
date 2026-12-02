@@ -1,0 +1,151 @@
+{
+  "buildDate": "Nov 14, 2026",
+  "compatibleSinceVersion": "4.1.0",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "664.v2b_e7a_dfff66c"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "1.346.v712b_a_e0d1e60"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.1-428.vf8dd988fa_d8d"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.284.v1974ea_324382"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "evanbrown",
+      "name": "Evan Brown"
+    },
+    {
+      "developerId": "stephenshank",
+      "name": "Stephen Shank"
+    },
+    {
+      "developerId": "craigbarber",
+      "name": "Craig Barber"
+    },
+    {
+      "developerId": "donmccasland",
+      "name": "Don McCasland"
+    },
+    {
+      "developerId": "tarahernandez",
+      "name": "Tara Hernandez"
+    },
+    {
+      "developerId": "vishalapatel",
+      "name": "Vishal Patel"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "ampuscas",
+      "name": "Andra Maria Puscas"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "borisyaoa",
+      "name": "Boris Yao"
+    },
+    {
+      "developerId": "gbhat",
+      "name": "Guruprasad"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to provision dynamic worker nodes on Google Compute Engine.",
+  "gav": "org.jenkins-ci.plugins:google-compute-engine:4.833.v2f71f6b_b_1809",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-compute-engine-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-compute-engine-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23530/google-compute-engine",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23530"
+    }
+  ],
+  "labels": [
+    "google-cloud"
+  ],
+  "name": "google-compute-engine",
+  "popularity": 1305,
+  "previousTimestamp": "2026-10-12T18:15:44.00Z",
+  "previousVersion": "4.829.v42a_59a_59831b_",
+  "releaseTimestamp": "2026-11-14T19:29:08.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/google-compute-engine-plugin",
+  "sha1": "Jy2fK4M54xeXx3vZb9HvwZd4BXc=",
+  "sha256": "5yrJwGTdeMKnsEcqk/rsWAnsu+U9BNh0GkmwzdU0qzE=",
+  "size": 4504725,
+  "title": "Google Compute Engine",
+  "url": "https://updates.jenkins.io/download/plugins/google-compute-engine/4.833.v2f71f6b_b_1809/google-compute-engine.hpi",
+  "version": "4.833.v2f71f6b_b_1809",
+  "wiki": "https://plugins.jenkins.io/google-compute-engine"
+}

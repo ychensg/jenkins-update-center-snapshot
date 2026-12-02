@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds the ability to fingerprint files as build steps.",
+  "gav": "org.jenkins-ci.plugins:create-fingerprint:25.v0a_b_e60b_42fa_4",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17434/create-fingerprint",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17434"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "create-fingerprint",
+  "popularity": 483,
+  "previousTimestamp": "2011-12-31T15:01:38.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2022-12-21T17:49:00.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/create-fingerprint-plugin",
+  "sha1": "Aeg/NZi3x1HBg6O01t9UKM5z9Bw=",
+  "sha256": "5d8DJcOaAOFuqpda0ub58DSPSUFlLEmtDsxUnGSMM40=",
+  "size": 18581,
+  "title": "Fingerprint",
+  "url": "https://updates.jenkins.io/download/plugins/create-fingerprint/25.v0a_b_e60b_42fa_4/create-fingerprint.hpi",
+  "version": "25.v0a_b_e60b_42fa_4",
+  "wiki": "https://plugins.jenkins.io/create-fingerprint"
+}

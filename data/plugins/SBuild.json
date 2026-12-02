@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 20, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tobiasroeser",
+      "name": "Tobias Roeser"
+    }
+  ],
+  "excerpt": "This plugin enables direct execution of SBuild targets.",
+  "gav": "org.jenkins-ci.plugins:SBuild:1.0.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18162/SBuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18162"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "SBuild",
+  "popularity": 6,
+  "previousTimestamp": "2013-12-21T13:40:39.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2014-03-20T23:28:47.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/sbuild-plugin",
+  "sha1": "EH5jmznwr7rdixa1Wh96N7ddvSE=",
+  "sha256": "I/sSgM7dBTwnHZZAhszbm4yEKzJBaZrn2Pls5fHQqfQ=",
+  "size": 19704,
+  "title": "SBuild",
+  "url": "https://updates.jenkins.io/download/plugins/SBuild/1.0.2/SBuild.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/SBuild"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Mar 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "This is plugin able to pull binaries to jenkins from koji-like services. By default it contains api for http://koji.fedoraproject.org/ and for internal fake-koji server (which have its own api on top of real-koji like api)",
+  "gav": "io.jenkins.plugins:koji-scm:3.1",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/koji-scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/koji-scm-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "koji-scm",
+  "popularity": 3,
+  "previousTimestamp": "2026-03-02T15:57:29.00Z",
+  "previousVersion": "3.0",
+  "releaseTimestamp": "2026-03-30T17:03:15.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/koji-scm-plugin",
+  "sha1": "pK547LrLl15w1wFvytzrzgTS7+c=",
+  "sha256": "lwkjopPg+b+wqbYAF1NLvS0P1f1yKN114ZFrnlO5KXk=",
+  "size": 3816792,
+  "title": "SCM Koji",
+  "url": "https://updates.jenkins.io/download/plugins/koji-scm/3.1/koji-scm.hpi",
+  "version": "3.1",
+  "wiki": "https://plugins.jenkins.io/koji-scm"
+}

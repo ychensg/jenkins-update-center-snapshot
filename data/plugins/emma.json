@@ -1,0 +1,74 @@
+{
+  "buildDate": "Jun 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.1"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.447"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://emma.sf.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EMMA code coverage reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:emma:1.31",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15539/emma",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15539"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "emma",
+  "popularity": 683,
+  "previousTimestamp": "2021-06-01T10:00:31.00Z",
+  "previousVersion": "1.30",
+  "releaseTimestamp": "2021-06-01T10:47:38.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/emma-plugin",
+  "sha1": "TcuTfoBP0uYGepj6GKH3lgaR6tM=",
+  "sha256": "rmJYzKFW9s9jt7hNMddRP6s6XnN26sHUOErxtGm7tdU=",
+  "size": 1974411,
+  "title": "Emma",
+  "url": "https://updates.jenkins.io/download/plugins/emma/1.31/emma.hpi",
+  "version": "1.31",
+  "wiki": "https://plugins.jenkins.io/emma"
+}

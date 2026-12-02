@@ -1,0 +1,52 @@
+{
+  "buildDate": "Feb 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.81"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.39"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "The Jenkins Plugins Parent POM Project",
+  "gav": "io.jenkins.plugins:gating-core:1.2",
+  "health": 80,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "gating-core",
+  "popularity": 28,
+  "previousTimestamp": "2021-01-28T19:10:42.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2021-02-25T09:17:11.00Z",
+  "requiredCore": "2.190.3",
+  "scm": "https://github.com/jenkinsci/gating-core-plugin",
+  "sha1": "AVxJsr3JvoWbwzS4qJeqv3aKjOA=",
+  "sha256": "789KdAW3Y/QilSfqonDJFO7Q9onXH3YSqTwL4HCcmkI=",
+  "size": 29517,
+  "title": "Gating Core",
+  "url": "https://updates.jenkins.io/download/plugins/gating-core/1.2/gating-core.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/gating-core"
+}

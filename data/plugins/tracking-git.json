@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 18, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.0.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "deanaldinger",
+      "name": "Dean Aldinger"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:tracking-git:1.0",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18728/tracking-git",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18728"
+    }
+  ],
+  "labels": [
+    "scm-related"
+  ],
+  "name": "tracking-git",
+  "popularity": 304,
+  "releaseTimestamp": "2014-02-18T21:51:08.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/tracking-git-plugin",
+  "sha1": "wWRhrOKu+sjTTsB3ZF2f0mp+WNg=",
+  "sha256": "UTyWL1jnKR8+Y2ToFXdL/x2ScnZeecEd6XIQJ9LqtaA=",
+  "size": 31942,
+  "title": "Tracking Git",
+  "url": "https://updates.jenkins.io/download/plugins/tracking-git/1.0/tracking-git.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/tracking-git"
+}

@@ -1,0 +1,64 @@
+{
+  "buildDate": "Sep 15, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1384.vdc05a_48f535f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "liuweigl",
+      "name": "liu wei"
+    },
+    {
+      "developerId": "bobdu",
+      "name": "Bob"
+    }
+  ],
+  "excerpt": "钉钉 Jenkins 插件",
+  "gav": "io.jenkins.plugins:dingding-notifications:2.9.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dingtalk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dingtalk-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21920/dingding-notifications",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21920"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "dingding-notifications",
+  "popularity": 5619,
+  "previousTimestamp": "2026-09-04T09:55:43.00Z",
+  "previousVersion": "2.9.0",
+  "releaseTimestamp": "2026-09-15T06:10:18.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/dingtalk-plugin",
+  "sha1": "S/hz4bRuyWN0FO468ZrEuYb5rnA=",
+  "sha256": "cUJbd0cXJLRyLJHAygkMiV9ViMu8a87EiQ6xd+rgEbE=",
+  "size": 122020,
+  "title": "DingTalk",
+  "url": "https://updates.jenkins.io/download/plugins/dingding-notifications/2.9.1/dingding-notifications.hpi",
+  "version": "2.9.1",
+  "wiki": "https://plugins.jenkins.io/dingding-notifications"
+}

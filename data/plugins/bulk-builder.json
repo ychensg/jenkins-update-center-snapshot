@@ -1,0 +1,35 @@
+{
+  "buildDate": "Mar 04, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Trigger multiple builds with ease. Useful for Jenkins users with many jobs.",
+  "gav": "org.jvnet.hudson.plugins:bulk-builder:1.5",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15774/bulk-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15774"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "bulk-builder",
+  "popularity": 606,
+  "previousTimestamp": "2011-11-13T12:57:23.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2012-03-04T22:15:34.00Z",
+  "requiredCore": "1.388",
+  "scm": "https://github.com/jenkinsci/bulk-builder-plugin",
+  "sha1": "oxuygc8GHIZWT3EG/OUvZhApg3A=",
+  "sha256": "ix7eTEZng3GsImqI7jlmbtD7oSj14ZddVjx6eGbmlLY=",
+  "size": 28567,
+  "title": "Bulk Builder",
+  "url": "https://updates.jenkins.io/download/plugins/bulk-builder/1.5/bulk-builder.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/bulk-builder"
+}

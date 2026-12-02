@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jun 28, 2018",
+  "compatibleSinceVersion": "0.17",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "donatello_rapid7",
+      "name": "Donatello Rapid7"
+    }
+  ],
+  "excerpt": "Forwards console output for a build to Rapid7 Insight Platform",
+  "gav": "org.jenkins-ci.plugins:r7insight-log-forwarder:0.0.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23820/r7insight-log-forwarder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23820"
+    }
+  ],
+  "labels": [],
+  "name": "r7insight-log-forwarder",
+  "popularity": 8,
+  "releaseTimestamp": "2018-06-28T14:39:33.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/r7insight-log-forwarder-plugin",
+  "sha1": "6CHdimu7RJf8TzSfVlLYpGNB1Is=",
+  "sha256": "MOSHQ80x2aIkWFhCHnE2gtTp1Ihb8yFfgBirXH2YaPk=",
+  "size": 13320,
+  "title": "Rapid7 InsightOps Log Forwarder",
+  "url": "https://updates.jenkins.io/download/plugins/r7insight-log-forwarder/0.0.1/r7insight-log-forwarder.hpi",
+  "version": "0.0.1",
+  "wiki": "https://plugins.jenkins.io/r7insight-log-forwarder"
+}

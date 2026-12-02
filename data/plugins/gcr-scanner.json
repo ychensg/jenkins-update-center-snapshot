@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 01, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wilkhu90",
+      "name": "Sumeet Wilkhu"
+    }
+  ],
+  "excerpt": "The plugin is meant for GCR Image scanning",
+  "gav": "io.jenkins.plugins:gcr-scanner:2",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27246/gcr-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27246"
+    }
+  ],
+  "labels": [],
+  "name": "gcr-scanner",
+  "popularity": 11,
+  "previousTimestamp": "2020-05-26T22:50:44.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2022-08-01T13:14:51.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/gcr-scanner-plugin",
+  "sha1": "m26qTB9u/I3Ljj8EW6cBwsmL82U=",
+  "sha256": "p/t2B7JXpegQp9vCkUnDzbyxjHwb1lNlqbGYol22AN8=",
+  "size": 23428222,
+  "title": "GCR Vulnerability Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/gcr-scanner/2/gcr-scanner.hpi",
+  "version": "2",
+  "wiki": "https://plugins.jenkins.io/gcr-scanner"
+}

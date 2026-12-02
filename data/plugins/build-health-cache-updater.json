@@ -1,0 +1,40 @@
+{
+  "buildDate": "Dec 11, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    }
+  ],
+  "excerpt": "Updates the Job&#39;s build health report cache whenever a run is finalized.",
+  "gav": "io.jenkins.plugins:build-health-cache-updater:1.1",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26523/build-health-cache-updater",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26523"
+    }
+  ],
+  "labels": [],
+  "name": "build-health-cache-updater",
+  "popularity": 11,
+  "previousTimestamp": "2019-12-11T09:34:25.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2019-12-11T14:17:35.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/build-health-cache-updater-plugin",
+  "sha1": "dxTLD14B/NiFCzRhcM9JKYWwZpY=",
+  "sha256": "kNhFeGestoPr1yfahQmEu4dJEjZZhcd0Dqdzi3n9pOE=",
+  "size": 6622,
+  "title": "BuildHealth cache Updater",
+  "url": "https://updates.jenkins.io/download/plugins/build-health-cache-updater/1.1/build-health-cache-updater.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/build-health-cache-updater"
+}

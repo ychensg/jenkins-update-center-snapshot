@@ -1,0 +1,40 @@
+{
+  "buildDate": "Feb 01, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rmohr",
+      "name": "Roman Mohr"
+    }
+  ],
+  "excerpt": "chroot environment management plugin for clean build environments.",
+  "gav": "org.jenkins-ci.plugins:chroot:0.1.4",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19222/chroot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19222"
+    }
+  ],
+  "labels": [
+    "builder",
+    "buildwrapper",
+    "misc"
+  ],
+  "name": "chroot",
+  "popularity": 89,
+  "previousTimestamp": "2014-07-13T12:22:29.00Z",
+  "previousVersion": "0.1.3",
+  "releaseTimestamp": "2015-02-01T20:39:56.00Z",
+  "requiredCore": "1.480.3",
+  "scm": "https://github.com/jenkinsci/chroot-plugin",
+  "sha1": "ybddY3y9sxYkKfNsU0MaYv0jwYE=",
+  "sha256": "pH/3k93093pdiMQD+vtVjIJhk2gHuOEjYAzPWQVBVdc=",
+  "size": 302534,
+  "title": "Chroot",
+  "url": "https://updates.jenkins.io/download/plugins/chroot/0.1.4/chroot.hpi",
+  "version": "0.1.4",
+  "wiki": "https://plugins.jenkins.io/chroot"
+}

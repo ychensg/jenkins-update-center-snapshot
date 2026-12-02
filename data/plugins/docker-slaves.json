@@ -1,0 +1,64 @@
+{
+  "buildDate": "Jul 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "134.v025a_5fcf9dea_"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "472.vee120e23d3a_c"
+    },
+    {
+      "name": "durable-task",
+      "optional": true,
+      "version": "686.v80ff80875b_82"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ydubreuil",
+      "name": "Yoann Dubreuil"
+    }
+  ],
+  "excerpt": "Uses <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Docker</a> containers to run Jenkins build agents.",
+  "gav": "io.jenkins.plugins:docker-slaves:259.v43582a_63e8b_9",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20839/docker-slaves",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20839"
+    }
+  ],
+  "labels": [
+    "docker"
+  ],
+  "name": "docker-slaves",
+  "popularity": 3365,
+  "previousTimestamp": "2017-07-24T15:19:13.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2026-07-25T07:24:54.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/docker-slaves-plugin",
+  "sha1": "bDLVDf8xtKFafwjJOn2mVSKhugE=",
+  "sha256": "rpWhR5VwR+dSRm2x4j+Am5ti6akyEK5b7JbWhI+HcZ8=",
+  "size": 869980,
+  "title": "Docker Slaves",
+  "url": "https://updates.jenkins.io/download/plugins/docker-slaves/259.v43582a_63e8b_9/docker-slaves.hpi",
+  "version": "259.v43582a_63e8b_9",
+  "wiki": "https://plugins.jenkins.io/docker-slaves"
+}

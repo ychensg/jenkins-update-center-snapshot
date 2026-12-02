@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jan 27, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This user-invisible library plugin allows other multi-modal plugins to behave differently depending on where they run.",
+  "gav": "org.jenkins-ci.plugins:variant:70.va_d9f17f859e0",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/variant-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/variant-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "variant",
+  "popularity": 212017,
+  "previousTimestamp": "2023-09-04T09:21:52.00Z",
+  "previousVersion": "60.v7290fc0eb_b_cd",
+  "releaseTimestamp": "2025-01-27T16:38:06.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/variant-plugin",
+  "sha1": "Bi4fV/WlPFYFgzr0gbAjIkL0OJ0=",
+  "sha256": "EuIU6mlEaaRGG1WIHstAdK5d+wR5fbwNrTkPb0vHWq8=",
+  "size": 9870,
+  "title": "Variant",
+  "url": "https://updates.jenkins.io/download/plugins/variant/70.va_d9f17f859e0/variant.hpi",
+  "version": "70.va_d9f17f859e0",
+  "wiki": "https://plugins.jenkins.io/variant"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 05, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "larsenfed",
+      "name": "Federico Larsen"
+    }
+  ],
+  "excerpt": "Copado Jenkins plugin to trigger jobs within Copado.",
+  "gav": "com.copado.jenkins:copado:1.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21033/copado",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21033"
+    }
+  ],
+  "labels": [],
+  "name": "copado",
+  "popularity": 47,
+  "previousTimestamp": "2016-02-23T15:15:46.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2016-06-05T15:03:32.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/copado-plugin",
+  "sha1": "eII1dDuVxzQUBmuNSd6GQc2IEgE=",
+  "sha256": "nd7asyw4dh8b0foYbwi4k1OPs/VZq+0UcZ8DMgdNvls=",
+  "size": 1721173,
+  "title": "Copado",
+  "url": "https://updates.jenkins.io/download/plugins/copado/1.2/copado.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/copado"
+}

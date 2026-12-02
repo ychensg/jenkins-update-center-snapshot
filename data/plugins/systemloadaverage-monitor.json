@@ -1,0 +1,37 @@
+{
+  "buildDate": "Aug 13, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stefanbrausch",
+      "name": "Stefan Brausch"
+    }
+  ],
+  "excerpt": "This plugin checks the slaves system load average.",
+  "gav": "org.jvnet.hudson.plugins:systemloadaverage-monitor:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16065/systemloadaverage-monitor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16065"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "slaves"
+  ],
+  "name": "systemloadaverage-monitor",
+  "popularity": 560,
+  "releaseTimestamp": "2011-08-13T18:48:09.00Z",
+  "requiredCore": "1.395",
+  "scm": "https://github.com/jenkinsci/systemloadaverage-monitor-plugin",
+  "sha1": "4g0Wp80C+xGOCyphSZNMYjBjA4Q=",
+  "sha256": "+pAnklCz/oQRN/TUXeb0TPHynzwOSJ68NU8yfPGY5TE=",
+  "size": 8674,
+  "title": "Slave Monitor for system load average",
+  "url": "https://updates.jenkins.io/download/plugins/systemloadaverage-monitor/1.2/systemloadaverage-monitor.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/systemloadaverage-monitor"
+}

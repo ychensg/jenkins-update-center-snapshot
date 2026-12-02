@@ -1,0 +1,63 @@
+{
+  "buildDate": "May 10, 2021",
+  "compatibleSinceVersion": "1.3.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.19"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.27"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ngoctran_ntq",
+      "name": "ngoc"
+    }
+  ],
+  "excerpt": "SmileHub Notifier is notifier that can publish build status to SmileHub channels. Channels need to be public",
+  "gav": "io.jenkins.plugins:smilehubnotifier:1.4.22",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/smilehubnotifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/smilehubnotifier-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "smilehubnotifier",
+  "popularity": 11,
+  "previousTimestamp": "2021-03-18T04:47:20.00Z",
+  "previousVersion": "1.4.18",
+  "releaseTimestamp": "2021-05-10T09:39:08.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/smilehubnotifier-plugin",
+  "sha1": "++ONMg1RUWZRZw3SMzGwyZGw1A4=",
+  "sha256": "KsFc/fhy3NxYVk99YWNHn9x0FjqVIZ3HRqqxu6WLs2U=",
+  "size": 5146117,
+  "title": "SmileHub Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/smilehubnotifier/1.4.22/smilehubnotifier.hpi",
+  "version": "1.4.22",
+  "wiki": "https://plugins.jenkins.io/smilehubnotifier"
+}

@@ -1,0 +1,59 @@
+{
+  "buildDate": "Mar 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gkr",
+      "name": "G. Kr."
+    },
+    {
+      "developerId": "magnayn",
+      "name": "magnayn"
+    },
+    {
+      "developerId": "bgermann",
+      "name": "Bastian Germann"
+    },
+    {
+      "developerId": "m_jeanson",
+      "name": "Michael"
+    }
+  ],
+  "excerpt": "This plugin enables libvirt-controlled build agents (including start before build, shutdown after build).",
+  "gav": "org.jenkins-ci.plugins:libvirt-slave:325.ve30f881b_95c9",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15985/libvirt-slave",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15985"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "libvirt-slave",
+  "popularity": 206,
+  "previousTimestamp": "2025-08-27T16:00:20.00Z",
+  "previousVersion": "315.v5d33b_333a_551",
+  "releaseTimestamp": "2026-03-26T21:05:31.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/libvirt-agent-plugin",
+  "sha1": "9rQQE3vXfbXIO8yjI5VMmshLk4g=",
+  "sha256": "XOehk2N+COkE/bRMNF/EcQhCAPMfENZAu8yKYvDJVKo=",
+  "size": 173797,
+  "title": "Libvirt Agents",
+  "url": "https://updates.jenkins.io/download/plugins/libvirt-slave/325.ve30f881b_95c9/libvirt-slave.hpi",
+  "version": "325.ve30f881b_95c9",
+  "wiki": "https://plugins.jenkins.io/libvirt-slave"
+}

@@ -1,0 +1,37 @@
+{
+  "buildDate": "Jan 21, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "chadrosenquist",
+      "name": "Chad Rosenquist"
+    }
+  ],
+  "excerpt": "Block build when upstream/downstream project is building. Optional final projects may be given.",
+  "gav": "org.jenkins-ci.plugins:block-build-final-project:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21957/block-build-final-project",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21957"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc"
+  ],
+  "name": "block-build-final-project",
+  "popularity": 142,
+  "releaseTimestamp": "2017-01-21T14:40:21.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/block-build-final-project-plugin",
+  "sha1": "+2dYvbmv8dpPWSI5PvY7rVxpIh8=",
+  "sha256": "ZxvNe4P9mX73V9mt4WCQvyVgJd5vYNQq23kRds9938I=",
+  "size": 24476,
+  "title": "Block Build Final Project",
+  "url": "https://updates.jenkins.io/download/plugins/block-build-final-project/1.0/block-build-final-project.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/block-build-final-project"
+}

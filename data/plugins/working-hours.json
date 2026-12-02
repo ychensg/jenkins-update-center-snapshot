@@ -1,0 +1,82 @@
+{
+  "buildDate": "Nov 24, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.32"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.31"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.21"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.39"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jeffpearce",
+      "name": "Jeff Pearce"
+    }
+  ],
+  "excerpt": "Provides step to prevent a job from running outside configured working hours.",
+  "gav": "org.jenkins-ci.plugins:working-hours:1.1",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23434/working-hours",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23434"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/working-hours-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/working-hours-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "working-hours",
+  "popularity": 153,
+  "previousTimestamp": "2018-11-29T21:27:14.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2020-11-24T19:18:52.00Z",
+  "requiredCore": "2.150.1",
+  "scm": "https://github.com/jenkinsci/working-hours-plugin",
+  "sha1": "eeHnBZDskrrYO154j04HDesYLak=",
+  "sha256": "KyvmZ6kA3gQ/pDWyplxIFdBv9fVYOSV4NvjNI5JZhrs=",
+  "size": 28446,
+  "title": "Working Hours",
+  "url": "https://updates.jenkins.io/download/plugins/working-hours/1.1/working-hours.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/working-hours"
+}

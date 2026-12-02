@@ -1,0 +1,64 @@
+{
+  "buildDate": "Aug 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "azure-sdk",
+      "optional": false,
+      "version": "284.vb_4128d6c7561"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.0-166.v72a_6d74b_870f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "421.vb_ffd07e951a_2"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Provides steps for interacting with Azure Cosmos DB",
+  "gav": "io.jenkins.plugins:azure-cosmosdb:213.v79877c5c3a_ed",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-cosmosdb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-cosmosdb-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure"
+  ],
+  "name": "azure-cosmosdb",
+  "popularity": 30,
+  "previousTimestamp": "2022-07-05T10:27:24.00Z",
+  "previousVersion": "2.v738e7ec0eeea_",
+  "releaseTimestamp": "2026-08-02T21:36:30.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/azure-cosmosdb-plugin",
+  "sha1": "PX0jm07NCZ95WNN4gZY9Z+1oxjU=",
+  "sha256": "uNMzTTyVEsdDErNd9SiYvp7tSxcqPcBznUVQbvsZLjk=",
+  "size": 5559331,
+  "title": "Azure Cosmos DB",
+  "url": "https://updates.jenkins.io/download/plugins/azure-cosmosdb/213.v79877c5c3a_ed/azure-cosmosdb.hpi",
+  "version": "213.v79877c5c3a_ed",
+  "wiki": "https://plugins.jenkins.io/azure-cosmosdb"
+}

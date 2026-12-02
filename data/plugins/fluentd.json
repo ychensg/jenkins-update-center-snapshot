@@ -1,0 +1,49 @@
+{
+  "buildDate": "Apr 06, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gerrit-trigger",
+      "optional": true,
+      "version": "2.15.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jimilian",
+      "name": "Alexander A"
+    },
+    {
+      "developerId": "sschuberth",
+      "name": "Sebastian Schuberth"
+    }
+  ],
+  "excerpt": "This plugin adds logger for Fluentd to project.",
+  "gav": "org.jenkins-ci.plugins:fluentd:0.1.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21928/fluentd",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21928"
+    }
+  ],
+  "labels": [
+    "aws",
+    "report"
+  ],
+  "name": "fluentd",
+  "popularity": 80,
+  "previousTimestamp": "2018-03-05T12:40:30.00Z",
+  "previousVersion": "0.1.4",
+  "releaseTimestamp": "2018-04-06T14:47:32.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/fluentd-plugin",
+  "sha1": "YLpgbjsbpJ+QCe5K6de2AnlbMxE=",
+  "sha256": "OleJNzqGfY0T8eoovUqe5ws+D+vxrbNxocThQjTQ8OI=",
+  "size": 11630874,
+  "title": "Fluentd",
+  "url": "https://updates.jenkins.io/download/plugins/fluentd/0.1.5/fluentd.hpi",
+  "version": "0.1.5",
+  "wiki": "https://plugins.jenkins.io/fluentd"
+}

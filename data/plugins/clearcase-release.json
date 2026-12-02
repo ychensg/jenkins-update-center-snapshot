@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 17, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "clearcase",
+      "optional": false,
+      "version": "1.3.5"
+    }
+  ],
+  "developers": [],
+  "excerpt": "A plug-in that enables users to promote UCM baselines to the release promotion level.",
+  "gav": "org.jvnet.hudson.plugins:clearcase-release:0.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16042/clearcase-release",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16042"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "clearcase-release",
+  "popularity": 27,
+  "releaseTimestamp": "2011-02-17T21:36:37.00Z",
+  "requiredCore": "1.358",
+  "scm": "https://github.com/jenkinsci/clearcase-release-plugin",
+  "sha1": "wJ5JCXLgN+2LYyJM83A+dfmsIUk=",
+  "sha256": "6XXSqB/uLNyevo6wmyu0/FCd8X3GQvH/r1X/zfPupYg=",
+  "size": 52437,
+  "title": "ClearCase Release",
+  "url": "https://updates.jenkins.io/download/plugins/clearcase-release/0.3/clearcase-release.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/clearcase-release"
+}

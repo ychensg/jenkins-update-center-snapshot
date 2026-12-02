@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jan 08, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.0"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hoegertn",
+      "name": "Thorsten Hoeger"
+    }
+  ],
+  "excerpt": "",
+  "gav": "de.taimos:pipeline-deploymon:1.0",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23420/pipeline-deploymon",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23420"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-deploymon",
+  "popularity": 390,
+  "releaseTimestamp": "2018-01-08T12:51:03.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/pipeline-deploymon-plugin",
+  "sha1": "0bKTQvAjmb4wp7nAyPq5ooJhBNI=",
+  "sha256": "fdYrLYRqKIu7cMGL0qFJTEikXzu4h/TM/sDv9/1d2Pc=",
+  "size": 997293,
+  "title": "Pipeline: Deploymon.io Steps",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-deploymon/1.0/pipeline-deploymon.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/pipeline-deploymon"
+}

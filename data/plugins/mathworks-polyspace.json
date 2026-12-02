@@ -1,0 +1,56 @@
+{
+  "buildDate": "May 06, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpreve",
+      "name": "Cyril Preve"
+    },
+    {
+      "developerId": "sbobin",
+      "name": "Stephane BOBIN"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.mathworks.com/products/polyspace.html/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Polyspace (R)</a> products with Jenkins for automated analysis. <a href=\"https://www.mathworks.com/products/polyspace.html/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Polyspace (R)</a> static code analysis products can prove absence of critical run-time errors using formal methods, find hundreds of classes of bugs, and check for adherence to coding rules (MISRA C, MISRA C&#43;&#43;, JSF&#43;&#43;) and security rules (CWE, CERT-C, CERT-C&#43;&#43;, ISO/IEC 17961).",
+  "gav": "io.jenkins.plugins:mathworks-polyspace:1.0.12",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24931/mathworks-polyspace",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24931"
+    }
+  ],
+  "labels": [],
+  "name": "mathworks-polyspace",
+  "popularity": 132,
+  "previousTimestamp": "2024-06-19T13:16:48.00Z",
+  "previousVersion": "1.0.11",
+  "releaseTimestamp": "2025-05-06T13:06:38.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mathworks-polyspace-plugin",
+  "sha1": "4WaN6TDrvif5O6GIMExlXWCmIlE=",
+  "sha256": "kge0C5YPSF0pU9j/frHkiUJfS4tyzsuc+SfHF2m/jpc=",
+  "size": 49595,
+  "title": "MathWorks Polyspace",
+  "url": "https://updates.jenkins.io/download/plugins/mathworks-polyspace/1.0.12/mathworks-polyspace.hpi",
+  "version": "1.0.12",
+  "wiki": "https://plugins.jenkins.io/mathworks-polyspace"
+}

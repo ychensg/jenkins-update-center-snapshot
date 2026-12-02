@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mansion",
+      "name": "Olivier Mansion"
+    }
+  ],
+  "excerpt": "This plugin adds Python support to Jenkins with some useful builders (standard Python builder, <a href=\"http://pypi.python.org/pypi/virtualenv\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">virtualenv</a> builder, ...) and the ability to use a Python axis in multi-configuration projects (for testing on multiple versions of Python).",
+  "gav": "org.jenkins-ci.plugins:shiningpanda:0.24",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15961/shiningpanda",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15961"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "shiningpanda",
+  "popularity": 2982,
+  "previousTimestamp": "2016-06-25T12:17:21.00Z",
+  "previousVersion": "0.23",
+  "releaseTimestamp": "2018-07-19T20:01:59.00Z",
+  "requiredCore": "1.609",
+  "scm": "https://github.com/jenkinsci/shiningpanda-plugin",
+  "sha1": "E+90vQYGCyn+iUQ07uHLDQ6pj7Y=",
+  "sha256": "ivIzjMVSoGJsMFQ9uN9b08zzekSMU/B3uqF+Fg+IhC8=",
+  "size": 2197342,
+  "title": "ShiningPanda",
+  "url": "https://updates.jenkins.io/download/plugins/shiningpanda/0.24/shiningpanda.hpi",
+  "version": "0.24",
+  "wiki": "https://plugins.jenkins.io/shiningpanda"
+}

@@ -1,0 +1,31 @@
+{
+  "buildDate": "Aug 11, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Forwards console output for a build to logentries.com",
+  "gav": "org.jenkins-ci.plugins:logentries:0.0.2",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18032/logentries",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18032"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "logentries",
+  "popularity": 12,
+  "releaseTimestamp": "2013-08-11T09:57:08.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/logentries-plugin",
+  "sha1": "EOq6ua5+uZqr0HIjapg9Ea53cC8=",
+  "sha256": "DiZ2Qjt6ZAwbpYrEZtWJRZ6J/NEqb6YfsAKUG2xMIBA=",
+  "size": 13709,
+  "title": "Logentries Forwarder",
+  "url": "https://updates.jenkins.io/download/plugins/logentries/0.0.2/logentries.hpi",
+  "version": "0.0.2",
+  "wiki": "https://plugins.jenkins.io/logentries"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "damienbiggs",
+      "name": "Damien Biggs"
+    }
+  ],
+  "excerpt": "Allows user to define a range of parameters, an unused value will be picked per build",
+  "gav": "org.jenkins-ci.plugins:parameter-pool:1.0.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20642/parameter-pool",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20642"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "parameter-pool",
+  "popularity": 225,
+  "previousTimestamp": "2015-10-23T15:41:05.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2017-08-05T21:14:53.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/parameter-pool-plugin",
+  "sha1": "iOELuJz53ZkISkmwPYbNtcjso1c=",
+  "sha256": "Shp5s7gfScJ5Ok373lXatVt+pHvts9xemdzNjFyLDyM=",
+  "size": 18907,
+  "title": "Parameter Pool",
+  "url": "https://updates.jenkins.io/download/plugins/parameter-pool/1.0.3/parameter-pool.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/parameter-pool"
+}

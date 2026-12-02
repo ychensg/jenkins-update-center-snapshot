@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jul 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "463.vff8a_5631a_09d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alobato",
+      "name": "Alvaro Lobato"
+    },
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "bguerin",
+      "name": "Benoit"
+    }
+  ],
+  "excerpt": "Pipeline Maven Plugin API",
+  "gav": "org.jenkins-ci.plugins:pipeline-maven-api:1760.v9a_a_e6dcb_0444",
+  "health": 97,
+  "labels": [
+    "maven",
+    "pipeline"
+  ],
+  "name": "pipeline-maven-api",
+  "popularity": 17643,
+  "previousTimestamp": "2026-06-05T13:56:11.00Z",
+  "previousVersion": "1735.v63b_5b_1b_d25d9",
+  "releaseTimestamp": "2026-07-30T22:20:21.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/pipeline-maven-plugin",
+  "sha1": "D4/akbc3IIjq6Ob3xT1cBsURLJI=",
+  "sha256": "x7gKrElFcH9Dvd+FcA3w5WxXeRTFK/D+D/XIw3EP+Bg=",
+  "size": 30339,
+  "title": "Pipeline Maven Plugin API",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-maven-api/1760.v9a_a_e6dcb_0444/pipeline-maven-api.hpi",
+  "version": "1760.v9a_a_e6dcb_0444",
+  "wiki": "https://plugins.jenkins.io/pipeline-maven-api"
+}

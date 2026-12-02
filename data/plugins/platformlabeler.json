@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 07, 2026",
+  "compatibleSinceVersion": "5.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Assigns labels on nodes automatically based on the computer operating system.",
+  "gav": "org.jvnet.hudson.plugins:platformlabeler:3528.v40cf7b_2079a_1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/platformlabeler-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/platformlabeler-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "misc"
+  ],
+  "name": "platformlabeler",
+  "popularity": 198,
+  "previousTimestamp": "2026-08-01T18:02:31.00Z",
+  "previousVersion": "3421.vcc413d2b_20b_f",
+  "releaseTimestamp": "2026-11-07T13:45:29.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/platformlabeler-plugin",
+  "sha1": "kPE1Nrp7qxBu+c7P562w1LhmYOs=",
+  "sha256": "wUkYfpYl/H7epMN2RraAFA6KJa8ScohSpQP9D6+LPe0=",
+  "size": 38475,
+  "title": "Platform Labeler",
+  "url": "https://updates.jenkins.io/download/plugins/platformlabeler/3528.v40cf7b_2079a_1/platformlabeler.hpi",
+  "version": "3528.v40cf7b_2079a_1",
+  "wiki": "https://plugins.jenkins.io/platformlabeler"
+}

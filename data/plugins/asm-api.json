@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 19, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://asm.ow2.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ASM</a> APIs (v9.11.1) for other plugins.",
+  "gav": "io.jenkins.plugins:asm-api:9.11.1-226.vff833a_e4c58e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/asm-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/asm-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "asm-api",
+  "popularity": 173142,
+  "previousTimestamp": "2026-10-11T16:05:45.00Z",
+  "previousVersion": "9.11-224.v369c884f7a_a_b_",
+  "releaseTimestamp": "2026-10-19T04:45:29.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/asm-api-plugin",
+  "sha1": "2xELCnFSSN8nybqvnQXohJ8tIvw=",
+  "sha256": "ujFf5ye+AxHNURUgWgmiq7VQtzKHzE7gevX372UC8fg=",
+  "size": 385654,
+  "title": "ASM API",
+  "url": "https://updates.jenkins.io/download/plugins/asm-api/9.11.1-226.vff833a_e4c58e/asm-api.hpi",
+  "version": "9.11.1-226.vff833a_e4c58e",
+  "wiki": "https://plugins.jenkins.io/asm-api"
+}

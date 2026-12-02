@@ -1,0 +1,62 @@
+{
+  "buildDate": "Apr 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": false,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.3-125.v4d77857a_b_402"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cesan3",
+      "name": "Cesar"
+    }
+  ],
+  "excerpt": "Validating Yaml Parameter",
+  "gav": "io.jenkins.plugins:validating-yaml-parameter:368.va_3f58ce0025e",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/validating-yaml-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/validating-yaml-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "validating-yaml-parameter",
+  "popularity": 84,
+  "previousTimestamp": "2025-08-27T14:08:40.00Z",
+  "previousVersion": "344.vd34ea_1a_82e90",
+  "releaseTimestamp": "2026-04-30T03:58:24.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/validating-yaml-parameter-plugin",
+  "sha1": "MI1zxOa6TluNHDCPXXWa1O/4NWM=",
+  "sha256": "zvL/U5KwhujeVV2vpIEfP6dwFxnxRP8oe4HlIRjS8YY=",
+  "size": 18307,
+  "title": "ValidatingYamlParameter",
+  "url": "https://updates.jenkins.io/download/plugins/validating-yaml-parameter/368.va_3f58ce0025e/validating-yaml-parameter.hpi",
+  "version": "368.va_3f58ce0025e",
+  "wiki": "https://plugins.jenkins.io/validating-yaml-parameter"
+}

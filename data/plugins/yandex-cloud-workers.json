@@ -1,0 +1,87 @@
+{
+  "buildDate": "Feb 08, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20231013-3.v20f3c247f2fe"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.77-225.v26ea_c9455fd9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1311.vcf0a_900b_37c2"
+    },
+    {
+      "name": "node-iterator-api",
+      "optional": false,
+      "version": "55.v3b_77d4032326"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "308.ve4497b_ccd8f4"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.133.vfb_8a_7b_9c5dd1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ademenev",
+      "name": "Anton"
+    },
+    {
+      "developerId": "sbondarev",
+      "name": "Sam"
+    },
+    {
+      "developerId": "th3ch3shir3cat",
+      "name": "Gerbert"
+    },
+    {
+      "developerId": "petrovich",
+      "name": "Alexander"
+    }
+  ],
+  "excerpt": "Dynamic cloud workers on <a href=\"https://github.com/yandex-cloud\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Yandex Cloud</a> for debian based systems.",
+  "gav": "io.jenkins.plugins:yandex-cloud-workers:78.v72635c3503a_c",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/yandex-cloud-workers-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/yandex-cloud-workers-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud"
+  ],
+  "name": "yandex-cloud-workers",
+  "popularity": 16,
+  "previousTimestamp": "2024-02-06T11:20:18.00Z",
+  "previousVersion": "74.vf0d6c315a_d74",
+  "releaseTimestamp": "2024-02-08T07:47:21.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/yandex-cloud-workers-plugin",
+  "sha1": "LcnHi90vrsCqR/LJ9qG5p6uSO7w=",
+  "sha256": "zvpo8Pwfxzpyvm98DBVnX64X/ojgzGbH8/1bg5UoE4U=",
+  "size": 66751292,
+  "title": "Yandex Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/yandex-cloud-workers/78.v72635c3503a_c/yandex-cloud-workers.hpi",
+  "version": "78.v72635c3503a_c",
+  "wiki": "https://plugins.jenkins.io/yandex-cloud-workers"
+}

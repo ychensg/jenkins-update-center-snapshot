@@ -1,0 +1,69 @@
+{
+  "buildDate": "Apr 23, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.119"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jmcfar",
+      "name": "Josh  McFarlane"
+    },
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "suryanb",
+      "name": "Surya Bala"
+    },
+    {
+      "developerId": "yubangxi",
+      "name": "bangxi yu"
+    },
+    {
+      "developerId": "feverlu",
+      "name": "Binbin Lu"
+    },
+    {
+      "developerId": "q13117god",
+      "name": "Wei Xie"
+    },
+    {
+      "developerId": "alena",
+      "name": "Alena Kastsiukavets"
+    }
+  ],
+  "excerpt": "This plugin provides a &#34;post-build&#34; step for AWS CodeDeploy.",
+  "gav": "com.amazonaws:codedeploy:1.23",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20920/codedeploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20920"
+    }
+  ],
+  "labels": [
+    "aws",
+    "upload"
+  ],
+  "name": "codedeploy",
+  "popularity": 1522,
+  "previousTimestamp": "2020-02-28T19:25:12.00Z",
+  "previousVersion": "1.22",
+  "releaseTimestamp": "2020-04-23T05:43:42.00Z",
+  "requiredCore": "1.612",
+  "scm": "https://github.com/jenkinsci/aws-codedeploy-plugin",
+  "sha1": "y51rEoIF6VVjYYVHoHhXXNfIGmA=",
+  "sha256": "oPHDRkbYL4bOBZJp4KoijkTlHXwTo1p/nKx5HHSQt7A=",
+  "size": 26077,
+  "title": "AWS CodeDeploy",
+  "url": "https://updates.jenkins.io/download/plugins/codedeploy/1.23/codedeploy.hpi",
+  "version": "1.23",
+  "wiki": "https://plugins.jenkins.io/codedeploy"
+}

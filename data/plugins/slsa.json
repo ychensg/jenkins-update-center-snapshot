@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 01, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.0.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "netomi",
+      "name": "Thomas Neidhart"
+    }
+  ],
+  "excerpt": "Plugin to generate provenance attestations for build artifacts in <a href=\"https://slsa.dev/provenance\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SLSA</a> format.",
+  "gav": "io.jenkins.plugins:slsa:40.v733b_0005fa_fd",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/slsa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/slsa-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "slsa",
+  "popularity": 20,
+  "previousTimestamp": "2023-09-01T18:22:05.00Z",
+  "previousVersion": "39.ve91374971a_8f",
+  "releaseTimestamp": "2023-09-01T18:26:22.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/slsa-plugin",
+  "sha1": "fuWikPcbZv65C5W4OjFFhez503E=",
+  "sha256": "dpTBmqKOAnVkw/7YnVCOykW2x5ktwG91rfJgblcGu9E=",
+  "size": 2167404,
+  "title": "SLSA Provenance Attestation",
+  "url": "https://updates.jenkins.io/download/plugins/slsa/40.v733b_0005fa_fd/slsa.hpi",
+  "version": "40.v733b_0005fa_fd",
+  "wiki": "https://plugins.jenkins.io/slsa"
+}

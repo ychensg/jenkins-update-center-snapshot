@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 04, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "xjimmyshcn",
+      "name": "Jimmy Xu"
+    },
+    {
+      "developerId": "xlgao",
+      "name": "Xianglin Gao"
+    }
+  ],
+  "excerpt": "This plugin provides common functions for other hyper plugins.",
+  "gav": "sh.hyper.plugins:hyper-commons:0.1.5",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21702/hyper-commons",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21702"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "hyper-commons",
+  "popularity": 95,
+  "previousTimestamp": "2016-09-07T08:44:24.00Z",
+  "previousVersion": "0.1.4",
+  "releaseTimestamp": "2016-11-04T07:00:24.00Z",
+  "requiredCore": "2.7.1",
+  "scm": "https://github.com/jenkinsci/hyper-commons-plugin",
+  "sha1": "ccOlrARfGSq55RzuSBTp3+5zA3w=",
+  "sha256": "YwQFiDrv1zzFrASXF60xXbBN2c7Y8y4ECD2xRH2lBls=",
+  "size": 21294,
+  "title": "Hyper.sh Commons",
+  "url": "https://updates.jenkins.io/download/plugins/hyper-commons/0.1.5/hyper-commons.hpi",
+  "version": "0.1.5",
+  "wiki": "https://plugins.jenkins.io/hyper-commons"
+}

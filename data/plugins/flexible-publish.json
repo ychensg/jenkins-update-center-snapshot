@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "compatibleSinceVersion": "0.15",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "243.v3c3f94e46a_8b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Use a publisher more than once. Select the execution order of the publishers. Use run conditions to decide whether a publisher should be run.",
+  "gav": "org.jenkins-ci.plugins:flexible-publish:0.17",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16130/flexible-publish",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16130"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "flexible-publish",
+  "popularity": 4965,
+  "previousTimestamp": "2021-01-02T04:21:06.00Z",
+  "previousVersion": "0.16.1",
+  "releaseTimestamp": "2026-08-10T21:47:33.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/flexible-publish-plugin",
+  "sha1": "SxjKSQg3MW8XrwlDZap34I95L4g=",
+  "sha256": "cV2y6nXfE2jnY49QP7tSDV2vRZJ64ncEt5mzm/5J40c=",
+  "size": 67804,
+  "title": "Flexible Publish",
+  "url": "https://updates.jenkins.io/download/plugins/flexible-publish/0.17/flexible-publish.hpi",
+  "version": "0.17",
+  "wiki": "https://plugins.jenkins.io/flexible-publish"
+}

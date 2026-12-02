@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 13, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin records <a href=\"http://www.concordion.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Concordion</a> test result pages.",
+  "gav": "org.jenkins-ci.plugins:concordionpresenter:0.7",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16094/concordionpresenter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16094"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "concordionpresenter",
+  "popularity": 30,
+  "releaseTimestamp": "2011-08-13T15:22:38.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/concordionpresenter-plugin",
+  "sha1": "PIqeFs0L9RLWPIRYRc8xzbVJoNA=",
+  "sha256": "xXQWqRXDTGLzwb+JMokgdpzLX5QoOtfzk7NHXbQrdVc=",
+  "size": 10871,
+  "title": "Concordion Presenter",
+  "url": "https://updates.jenkins.io/download/plugins/concordionpresenter/0.7/concordionpresenter.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/concordionpresenter"
+}

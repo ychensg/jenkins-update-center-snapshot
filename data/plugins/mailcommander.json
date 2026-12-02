@@ -1,0 +1,34 @@
+{
+  "buildDate": "Mar 29, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plug-in provides function that read a mail subject as a CLI Command.",
+  "gav": "org.jenkins-ci.plugins:mailcommander:1.0.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16056/mailcommander",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16056"
+    }
+  ],
+  "labels": [
+    "email",
+    "misc",
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "mailcommander",
+  "popularity": 185,
+  "releaseTimestamp": "2011-03-29T09:40:18.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/mail-commander-plugin",
+  "sha1": "VIMj7SMq0q1KjiWU3XV2LoKl4ck=",
+  "sha256": "QK+/BP569dJuEnYJZ45o0NkbAP/Ob79bz2F0wfKw1gc=",
+  "size": 27449,
+  "title": "Mail Commander Plugin for Jenkins-ci",
+  "url": "https://updates.jenkins.io/download/plugins/mailcommander/1.0.0/mailcommander.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/mailcommander"
+}

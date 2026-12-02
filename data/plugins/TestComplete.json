@@ -1,0 +1,65 @@
+{
+  "buildDate": "Jul 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1202.v79a_986785076"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sb_devops",
+      "name": "SmartBear"
+    },
+    {
+      "developerId": "rinconedgar",
+      "name": "Edgar"
+    },
+    {
+      "developerId": "mrunkle_sb",
+      "name": "Matt"
+    },
+    {
+      "developerId": "yamini_sethu",
+      "name": "Yamini"
+    }
+  ],
+  "excerpt": "Runs automated tests with TestComplete or TestExecute from Jenkins.",
+  "gav": "org.jenkins-ci.plugins:TestComplete:2.11",
+  "health": 91,
+  "labels": [
+    "builder",
+    "report"
+  ],
+  "name": "TestComplete",
+  "popularity": 1250,
+  "previousTimestamp": "2025-07-25T21:21:29.00Z",
+  "previousVersion": "2.10",
+  "releaseTimestamp": "2026-07-15T12:50:16.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/testcomplete-plugin",
+  "sha1": "h1YuWXdpW6hjzN7u7z05/o1S4rc=",
+  "sha256": "7LowZsp/ByXC33HcAoUk26p4EXY0s7qLJ68Mkz+8o9w=",
+  "size": 107575,
+  "title": "TestComplete support",
+  "url": "https://updates.jenkins.io/download/plugins/TestComplete/2.11/TestComplete.hpi",
+  "version": "2.11",
+  "wiki": "https://plugins.jenkins.io/TestComplete"
+}

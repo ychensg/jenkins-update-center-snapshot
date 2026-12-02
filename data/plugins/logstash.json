@@ -1,0 +1,93 @@
+{
+  "buildDate": "Aug 19, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1549.vc8d7f497b_22f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rgerard",
+      "name": "Rusty Gerard"
+    },
+    {
+      "developerId": "jbochenski",
+      "name": "Jakub Bochenski"
+    }
+  ],
+  "excerpt": "Adds the possibility to push builds logs and build data to a Logstash indexer such as Redis, RabbitMQ, Elastic Search or to Syslog.",
+  "gav": "org.jenkins-ci.plugins:logstash:2.5.0245.vcea_8885467f7",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17517/logstash",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17517"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "external",
+    "logging",
+    "post-build",
+    "report"
+  ],
+  "name": "logstash",
+  "popularity": 2791,
+  "previousTimestamp": "2026-04-22T22:23:03.00Z",
+  "previousVersion": "2.5.0236.v8fc08ee0b_78d",
+  "releaseTimestamp": "2026-08-19T16:32:46.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/logstash-plugin",
+  "sha1": "Mwdl/cR4O5DIONDWTTxabslK6xg=",
+  "sha256": "8DVfH61J1ItcrK1rxvnl2bjR3u5v8ecr+0r4gua5SrQ=",
+  "size": 1700094,
+  "title": "Logstash",
+  "url": "https://updates.jenkins.io/download/plugins/logstash/2.5.0245.vcea_8885467f7/logstash.hpi",
+  "version": "2.5.0245.vcea_8885467f7",
+  "wiki": "https://plugins.jenkins.io/logstash"
+}

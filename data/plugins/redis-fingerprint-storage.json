@@ -1,0 +1,54 @@
+{
+  "buildDate": "Aug 15, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stellargo",
+      "name": "stellargo"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "ma3oxuct",
+      "name": "Andrey Falko"
+    }
+  ],
+  "excerpt": "This plugin allows configuring Redis as an external fingerprint storage.",
+  "gav": "io.jenkins.plugins:redis-fingerprint-storage:1.0-rc-3",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27238/redis-fingerprint-storage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27238"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "fingerprint",
+    "redis"
+  ],
+  "name": "redis-fingerprint-storage",
+  "popularity": 55,
+  "previousTimestamp": "2020-07-28T13:48:09.00Z",
+  "previousVersion": "1.0-rc-2",
+  "releaseTimestamp": "2020-08-15T06:04:32.00Z",
+  "requiredCore": "2.248",
+  "scm": "https://github.com/jenkinsci/redis-fingerprint-storage-plugin",
+  "sha1": "3ClyX+MJr2T9TN5XJKe5kKTBKHo=",
+  "sha256": "9M89S7zXFXePramzEbXelYc0prK0FjTCGB7nOpkuGa8=",
+  "size": 2008196,
+  "title": "Redis Fingerprint Storage",
+  "url": "https://updates.jenkins.io/download/plugins/redis-fingerprint-storage/1.0-rc-3/redis-fingerprint-storage.hpi",
+  "version": "1.0-rc-3",
+  "wiki": "https://plugins.jenkins.io/redis-fingerprint-storage"
+}

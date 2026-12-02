@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jun 20, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.0.2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "adamkobusifm",
+      "name": "Adam Kobus"
+    }
+  ],
+  "excerpt": "Adds registration form with configurable restrictions",
+  "gav": "com.infullmobile.jenkins.plugin:restricted-register:0.1.7",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21632/restricted-register",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21632"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "restricted-register",
+  "popularity": 36,
+  "releaseTimestamp": "2016-06-20T09:18:33.00Z",
+  "requiredCore": "1.610",
+  "scm": "https://github.com/jenkinsci/restricted-register-plugin",
+  "sha1": "93mihTGWfYO2fkAk2QOuIqT4+zU=",
+  "sha256": "PKkr9WftXmmErv23nRwy3lLZwGYncPWkyW9eZchQDu4=",
+  "size": 1916057,
+  "title": "Restricted Registration",
+  "url": "https://updates.jenkins.io/download/plugins/restricted-register/0.1.7/restricted-register.hpi",
+  "version": "0.1.7",
+  "wiki": "https://plugins.jenkins.io/restricted-register"
+}

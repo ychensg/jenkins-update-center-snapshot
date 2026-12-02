@@ -1,0 +1,67 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "265.v8422a_f384cd9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "azeemsidd3",
+      "name": "Azeem"
+    }
+  ],
+  "excerpt": "Identifies which change between the last successful build and a failed build most likely caused the regression. Combines deterministic evidence collected directly from Jenkins (SCM changes since the last success, a redacted failure log excerpt, build metadata) with an optional, clearly-separated AI assessment from an OpenAI-compatible provider you configure.",
+  "gav": "io.jenkins.plugins:build-change-investigator:37.v10b_7e57e545a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-change-investigator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-change-investigator-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ai",
+    "devops",
+    "pipeline",
+    "scm"
+  ],
+  "name": "build-change-investigator",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-16T20:07:42.00Z",
+  "previousVersion": "35.va_a_b_434cdc115",
+  "releaseTimestamp": "2026-09-18T19:46:20.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/build-change-investigator-plugin",
+  "sha1": "dpr5RcsWuuS9+p8cZmKdCa73sbY=",
+  "sha256": "6omvwGcfPaEKZiHMIU9hK5zkwhIntrXDC/yipuz7/0o=",
+  "size": 5903358,
+  "title": "Build Change Investigator",
+  "url": "https://updates.jenkins.io/download/plugins/build-change-investigator/37.v10b_7e57e545a_/build-change-investigator.hpi",
+  "version": "37.v10b_7e57e545a_",
+  "wiki": "https://plugins.jenkins.io/build-change-investigator"
+}

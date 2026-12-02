@@ -1,0 +1,66 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.12.1-113.v347686d6729f"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250107-125.v28b_a_ffa_eb_f01"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hsluoyz",
+      "name": "Yang Luo"
+    },
+    {
+      "developerId": "abingcbc",
+      "name": "bingchang chen"
+    }
+  ],
+  "excerpt": "This is the authentication plugin using Casdoor OAuth.",
+  "gav": "io.jenkins.plugins:casdoor-auth:28.vc4122822c301",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/casdoor-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/casdoor-auth-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "casdoor-auth",
+  "popularity": 32,
+  "previousTimestamp": "2022-12-20T05:21:45.00Z",
+  "previousVersion": "18.v131a_41f5b_e2e",
+  "releaseTimestamp": "2026-08-04T05:40:46.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/casdoor-auth-plugin",
+  "sha1": "F16XQH0efDUF5k9IU6fQ1ih335Q=",
+  "sha256": "AJGpl8J3vNCIb8t+bvLp5Yih0fPKG/KoyhFOdl4Ez6Q=",
+  "size": 1541940,
+  "title": "Casdoor Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/casdoor-auth/28.vc4122822c301/casdoor-auth.hpi",
+  "version": "28.vc4122822c301",
+  "wiki": "https://plugins.jenkins.io/casdoor-auth"
+}

@@ -1,0 +1,56 @@
+{
+  "buildDate": "Jul 09, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "687.v619cb_15e923f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1413.va_51c53703df1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "343.vdcf37b_a_c81d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "42crunch_plugins",
+      "name": "42Crunch Plugins"
+    }
+  ],
+  "excerpt": "Performs API contract security audit to get a detailed analysis of the possible vulnerabilities and other issues in the API contract.",
+  "gav": "io.jenkins.plugins:42crunch-security-audit:6.2",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27235/42crunch-security-audit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27235"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "security",
+    "test"
+  ],
+  "name": "42crunch-security-audit",
+  "popularity": 76,
+  "previousTimestamp": "2025-05-08T13:05:22.00Z",
+  "previousVersion": "6.1",
+  "releaseTimestamp": "2025-07-09T14:53:43.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/42crunch-security-audit-plugin",
+  "sha1": "FLyAxgCwl9IIXgls3jCn5RRNI5U=",
+  "sha256": "StNcVublQmmkgW4nU6AO4KeOPli8OZYMlp2ODjgjrNI=",
+  "size": 7063111,
+  "title": "42Crunch REST API Static Security Testing",
+  "url": "https://updates.jenkins.io/download/plugins/42crunch-security-audit/6.2/42crunch-security-audit.hpi",
+  "version": "6.2",
+  "wiki": "https://plugins.jenkins.io/42crunch-security-audit"
+}

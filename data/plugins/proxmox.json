@@ -1,0 +1,48 @@
+{
+  "buildDate": "Mar 25, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "justnom",
+      "name": "Harry Macey"
+    },
+    {
+      "developerId": "maxhy",
+      "name": "Maxime Chamley"
+    }
+  ],
+  "excerpt": "Enables proxmox machines to be used as slaves. Supports reverting from a snapshot",
+  "gav": "org.jenkins-ci.plugins:proxmox:0.7.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/proxmox-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/proxmox-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18052/proxmox",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18052"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "slaves"
+  ],
+  "name": "proxmox",
+  "popularity": 192,
+  "previousTimestamp": "2022-03-11T14:55:36.00Z",
+  "previousVersion": "0.7.0",
+  "releaseTimestamp": "2022-03-25T08:47:13.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/proxmox-plugin",
+  "sha1": "8g5+NU3YSLtwR/LewD2FiUSzRFA=",
+  "sha256": "wE9UYx2DSxGrJu/1dUDCRsr1q+X35drZqF4ClHXSlEA=",
+  "size": 2051181,
+  "title": "Proxmox",
+  "url": "https://updates.jenkins.io/download/plugins/proxmox/0.7.1/proxmox.hpi",
+  "version": "0.7.1",
+  "wiki": "https://plugins.jenkins.io/proxmox"
+}

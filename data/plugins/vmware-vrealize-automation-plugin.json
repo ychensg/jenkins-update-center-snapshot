@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 06, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "inkysea",
+      "name": "Kris Thieler"
+    }
+  ],
+  "excerpt": "A Jenkins plugin that provides integrations for VMware vRealize Automation 7.x",
+  "gav": "com.inkysea.vmware.vra:vmware-vrealize-automation-plugin:1.2.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21121/vmware-vrealize-automation-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21121"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "vmware-vrealize-automation-plugin",
+  "popularity": 31,
+  "previousTimestamp": "2016-03-30T15:48:10.00Z",
+  "previousVersion": "1.2.2",
+  "releaseTimestamp": "2016-04-06T02:14:29.00Z",
+  "requiredCore": "1.642.2",
+  "scm": "https://github.com/jenkinsci/vmware-vrealize-automation-plugin",
+  "sha1": "JMtolhBDbAR5r+q3mjQlhRZcqtU=",
+  "sha256": "Rrfh0pmFrGnCuYg7Ww+LzYdWRO5oYZ9nIgwdSJnTAAU=",
+  "size": 14954433,
+  "title": "VMware vRealize Automation",
+  "url": "https://updates.jenkins.io/download/plugins/vmware-vrealize-automation-plugin/1.2.3/vmware-vrealize-automation-plugin.hpi",
+  "version": "1.2.3",
+  "wiki": "https://plugins.jenkins.io/vmware-vrealize-automation-plugin"
+}

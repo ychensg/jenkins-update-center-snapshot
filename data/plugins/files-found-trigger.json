@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 14, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stevengbrown",
+      "name": "Steven G Brown"
+    }
+  ],
+  "excerpt": "Schedules a build when certain files exist.",
+  "gav": "org.jenkins-ci.plugins:files-found-trigger:1.5",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15750/files-found-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15750"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "files-found-trigger",
+  "popularity": 531,
+  "previousTimestamp": "2015-08-15T05:37:47.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2017-03-14T11:48:43.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/files-found-trigger-plugin",
+  "sha1": "Sz1VUqQsFcfb1zmB4ELH0UR7dOI=",
+  "sha256": "JmJVZnRPsFa6sBFGZes6GhNnOIXx+O3duOH9YeWDEKs=",
+  "size": 31560,
+  "title": "Files Found Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/files-found-trigger/1.5/files-found-trigger.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/files-found-trigger"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jul 31, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.523"
+    }
+  ],
+  "developers": [],
+  "excerpt": "A plug-in that enables you to instantly run a job on a busy Jenkins cluster (top of the queue, can kill a build to execute now)",
+  "gav": "org.terracotta.jenkins.plugins:accelerated-build-now-plugin:1.0.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18026/accelerated-build-now-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18026"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "trigger"
+  ],
+  "name": "accelerated-build-now-plugin",
+  "popularity": 246,
+  "releaseTimestamp": "2013-07-31T15:49:14.00Z",
+  "requiredCore": "1.523",
+  "scm": "https://github.com/jenkinsci/accelerated-build-now-plugin",
+  "sha1": "3unyVqpC+qiGqcwjnwd1WOzV41c=",
+  "sha256": "AeN9o5PpHaJ2l37W0ShwjX9vKczrRtGdCtCFfOG+dRM=",
+  "size": 159254,
+  "title": "accelerated-build-now-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/accelerated-build-now-plugin/1.0.1/accelerated-build-now-plugin.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/accelerated-build-now-plugin"
+}

@@ -1,0 +1,72 @@
+{
+  "buildDate": "Apr 13, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4275.vb_0565eb_a_3d36"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1079.vc0975c2de294"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "krzysztofkrzeslak",
+      "name": "Krzysztof"
+    }
+  ],
+  "excerpt": "Enables UI-defined build parameters on Jenkins Multibranch Pipeline jobs. Parameters defined at the folder level are injected into all branch builds and survive branch index rescans.",
+  "gav": "io.jenkins.plugins:multibranch-params:33.v02c014b_486b_3",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/multibranch-params-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multibranch-params-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "multibranch-params",
+  "popularity": 0,
+  "previousTimestamp": "2026-04-12T13:01:16.00Z",
+  "previousVersion": "28.v1f73992b_4733",
+  "releaseTimestamp": "2026-04-13T15:42:32.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/multibranch-params-plugin",
+  "sha1": "SGNuompvMGyCeo2KA2FzTbv4pkQ=",
+  "sha256": "yeZvZ2hycRX7WklHa59F9nvjFRzqsKRTgq1GJ3pnwlE=",
+  "size": 27750,
+  "title": "Multibranch Pipeline Parameterization",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-params/33.v02c014b_486b_3/multibranch-params.hpi",
+  "version": "33.v02c014b_486b_3",
+  "wiki": "https://plugins.jenkins.io/multibranch-params"
+}

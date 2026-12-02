@@ -1,0 +1,80 @@
+{
+  "buildDate": "Oct 29, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gerrit-trigger",
+      "optional": true,
+      "version": "3.1969.v65d614ec771a_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1079.vc0975c2de294"
+    },
+    {
+      "name": "gerrit-code-review",
+      "optional": true,
+      "version": "0.5.0"
+    },
+    {
+      "name": "lucene-search",
+      "optional": false,
+      "version": "425.v2ccf4cc3a_d55"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tdraebing",
+      "name": "Thomas Draebing"
+    },
+    {
+      "developerId": "lucamilanesio",
+      "name": "Luca Domenico Milanesio"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "This plugin allows to query for Runs working on <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> patchsets. It supports Jobs using the gerrit-trigger plugin or the gerrit-code-review plugin.",
+  "gav": "io.jenkins.plugins:gerrit-checks-api:95.v1435e65dcfc9",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gerrit-checks-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gerrit-checks-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gerrit-checks-api",
+  "popularity": 456,
+  "previousTimestamp": "2026-10-17T18:54:32.00Z",
+  "previousVersion": "85.v58b_7c71615a_1",
+  "releaseTimestamp": "2026-10-29T19:58:12.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/gerrit-checks-api-plugin",
+  "sha1": "rbxCn03JK1oRajDZzfRhcycMegc=",
+  "sha256": "FBqd3lvZTuKYpxIbyMAbSSPJRorEBy1sUfgkYczAJcY=",
+  "size": 76400,
+  "title": "Gerrit Checks API",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-checks-api/95.v1435e65dcfc9/gerrit-checks-api.hpi",
+  "version": "95.v1435e65dcfc9",
+  "wiki": "https://plugins.jenkins.io/gerrit-checks-api"
+}

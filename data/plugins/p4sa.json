@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "michael_baron",
+      "name": "Michael"
+    }
+  ],
+  "excerpt": "A plugin for Perforce Static Analysis tools (Klocwork and Helix QAC). Helps automate the scans and retrieval of issue metrics for quality gating.",
+  "gav": "io.jenkins.plugins:p4sa:1.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/p4sa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/p4sa-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "p4sa",
+  "popularity": 51,
+  "previousTimestamp": "2025-07-07T12:17:59.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2026-10-07T09:31:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/p4sa-plugin",
+  "sha1": "hcLK3FYsY7Z9Bm9eQtNnvOL3eJM=",
+  "sha256": "+QxdKE+Yv/UAOIRHFxu/1iOTq4ejkEAvk263Aj/xz74=",
+  "size": 26317,
+  "title": "Perforce Static Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/p4sa/1.1/p4sa.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/p4sa"
+}

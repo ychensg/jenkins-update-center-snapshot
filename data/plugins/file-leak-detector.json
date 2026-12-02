@@ -1,0 +1,46 @@
+{
+  "buildDate": "Oct 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Monitors and detects file handle leaks in Jenkins.",
+  "gav": "com.cloudbees.jenkins.plugins:file-leak-detector:208.veeb_75437d7db_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/file-leak-detector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/file-leak-detector-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "file-leak-detector",
+  "popularity": 584,
+  "previousTimestamp": "2025-02-11T21:16:16.00Z",
+  "previousVersion": "1.14",
+  "releaseTimestamp": "2026-10-10T23:04:34.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/file-leak-detector-plugin",
+  "sha1": "84QUR6GwhMX9VZM0DPwSoN8qKE0=",
+  "sha256": "JO+/6vUaCabIQGCetjWXnnnAk1FdUkRAhKRFJLc9YcA=",
+  "size": 502068,
+  "title": "CloudBees File Leak Detector",
+  "url": "https://updates.jenkins.io/download/plugins/file-leak-detector/208.veeb_75437d7db_/file-leak-detector.hpi",
+  "version": "208.veeb_75437d7db_",
+  "wiki": "https://plugins.jenkins.io/file-leak-detector"
+}

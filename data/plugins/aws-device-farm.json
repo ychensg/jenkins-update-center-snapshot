@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 13, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.28"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nikdabn",
+      "name": "Nikhil Dabhade"
+    },
+    {
+      "developerId": "aws_device_farm_jenkins",
+      "name": "AWS Device Farm"
+    }
+  ],
+  "excerpt": "This plugin schedules test runs on AWS Device Farm.",
+  "gav": "org.jenkins-ci.plugins:aws-device-farm:1.37",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20653/aws-device-farm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20653"
+    }
+  ],
+  "labels": [
+    "android",
+    "post-build",
+    "upload"
+  ],
+  "name": "aws-device-farm",
+  "popularity": 666,
+  "previousTimestamp": "2025-08-04T13:50:07.00Z",
+  "previousVersion": "1.36",
+  "releaseTimestamp": "2025-08-13T03:14:42.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/aws-device-farm-plugin",
+  "sha1": "DORzGlLuYqptbV04bwh8PzMLGqk=",
+  "sha256": "+9XO0ECih3iz14Co9s+J6AURzoOodcacU/oRSQDMojk=",
+  "size": 284324483,
+  "title": "aws-device-farm",
+  "url": "https://updates.jenkins.io/download/plugins/aws-device-farm/1.37/aws-device-farm.hpi",
+  "version": "1.37",
+  "wiki": "https://plugins.jenkins.io/aws-device-farm"
+}

@@ -1,0 +1,45 @@
+{
+  "buildDate": "Aug 11, 2026",
+  "compatibleSinceVersion": "0.8",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mallowlabs",
+      "name": "mallowlabs mallowlabs"
+    }
+  ],
+  "excerpt": "This is an authentication plugin for bitbucket.org users",
+  "gav": "org.jenkins-ci.plugins:bitbucket-oauth:0.19",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17643/bitbucket-oauth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17643"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "bitbucket-oauth",
+  "popularity": 2295,
+  "previousTimestamp": "2026-05-24T11:08:49.00Z",
+  "previousVersion": "0.18",
+  "releaseTimestamp": "2026-08-11T11:11:48.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-oauth-plugin",
+  "sha1": "k41suTaO84c1iJzcFdsT64iGogQ=",
+  "sha256": "bssulrdCR9Nva4FyBxauQdOcUayL8SsBrSTcY5vBOM0=",
+  "size": 104862,
+  "title": "Bitbucket OAuth",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-oauth/0.19/bitbucket-oauth.hpi",
+  "version": "0.19",
+  "wiki": "https://plugins.jenkins.io/bitbucket-oauth"
+}

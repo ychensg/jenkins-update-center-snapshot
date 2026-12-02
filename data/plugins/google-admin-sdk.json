@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 29, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yacut",
+      "name": "Roman Rogozhnikov"
+    }
+  ],
+  "excerpt": "Google Admin SDK shared libraries plugin",
+  "gav": "org.jenkins-ci.plugins:google-admin-sdk:1.2.2",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23744/google-admin-sdk",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23744"
+    }
+  ],
+  "labels": [],
+  "name": "google-admin-sdk",
+  "popularity": 60,
+  "previousTimestamp": "2018-06-29T06:36:16.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2018-06-29T07:19:19.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/google-admin-sdk-plugin",
+  "sha1": "V1H6/pPDprvndrgLdQot4S3/XUg=",
+  "sha256": "uqvqYAGOZk+KsI8tf/AHwpGZoPYLHyMWNkBCuPeoAWE=",
+  "size": 4072103,
+  "title": "Google Admin SDK",
+  "url": "https://updates.jenkins.io/download/plugins/google-admin-sdk/1.2.2/google-admin-sdk.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/google-admin-sdk"
+}

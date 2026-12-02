@@ -1,0 +1,77 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "472.vee120e23d3a_c"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "jdk-tool",
+      "optional": false,
+      "version": "83.v417146707a_3d"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": true,
+      "version": "372.va_250881b_08cd"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    }
+  ],
+  "excerpt": "Yet Another Docker plugin. Provides Docker cloud provisioning: dynamically starts build agents in Docker containers and removes them when they are no longer needed.",
+  "gav": "com.github.kostyasha.yet-another-docker:yet-another-docker-plugin:0.4.0",
+  "health": 25,
+  "labels": [
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "yet-another-docker-plugin",
+  "popularity": 905,
+  "previousTimestamp": "2026-08-03T22:12:36.00Z",
+  "previousVersion": "0.3.2",
+  "releaseTimestamp": "2026-11-21T10:59:53.00Z",
+  "requiredCore": "2.541.3",
+  "sha1": "VqTxXVII/1vSnNxsFSOvcmP6y8I=",
+  "sha256": "r8aON5Q0y1mkZeckcfmSyhSXHmxo2SEHeb2CME1J4G0=",
+  "size": 33677364,
+  "title": "Yet Another Docker",
+  "url": "https://updates.jenkins.io/download/plugins/yet-another-docker-plugin/0.4.0/yet-another-docker-plugin.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/yet-another-docker-plugin"
+}

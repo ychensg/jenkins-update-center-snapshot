@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 20, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin notifies build results with <a href=\"http://thingm.com/products/blink-1.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">blink(1)</a>",
+  "gav": "org.jenkins-ci.plugins:blink1:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17448/blink1",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17448"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "blink1",
+  "popularity": 12,
+  "previousTimestamp": "2012-12-16T15:08:18.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2012-12-20T13:46:10.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/blink1-plugin",
+  "sha1": "Ga4ZFkUrbwosjuvCmnNSvxG2/oc=",
+  "sha256": "wJdFMCNFmL8/S4nRkW+bUmHFKV78PUH5FItAPtA5cxs=",
+  "size": 11390,
+  "title": "BLINK(1) Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/blink1/1.1/blink1.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/blink1"
+}

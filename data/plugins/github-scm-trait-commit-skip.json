@@ -1,0 +1,51 @@
+{
+  "buildDate": "Feb 06, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.20"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.3.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "askalski85",
+      "name": "Arkadiusz Skalski"
+    }
+  ],
+  "excerpt": "Allows to ignore GitHub branches/pull requests/commits based on the content of commit messages",
+  "gav": "org.jenkins-ci.plugins:github-scm-trait-commit-skip:0.4.0",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23142/github-scm-trait-commit-skip",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23142"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "github",
+    "pipeline"
+  ],
+  "name": "github-scm-trait-commit-skip",
+  "popularity": 1059,
+  "previousTimestamp": "2019-02-05T23:19:02.00Z",
+  "previousVersion": "0.3.0",
+  "releaseTimestamp": "2019-02-06T21:48:31.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/scm-trait-commit-skip-plugin/github-scm-trait-commit-skip",
+  "sha1": "dSG5ZvHOo+B3D3UVZQDPsSxciac=",
+  "sha256": "yOXgcx0EozDNBy1f0ILYoh+CGXPi6pvhH4XrFPXG3cQ=",
+  "size": 349862,
+  "title": "GitHub Commit Skip SCM Behaviour",
+  "url": "https://updates.jenkins.io/download/plugins/github-scm-trait-commit-skip/0.4.0/github-scm-trait-commit-skip.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/github-scm-trait-commit-skip"
+}

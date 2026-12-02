@@ -1,0 +1,90 @@
+{
+  "buildDate": "Jun 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-restrictions",
+      "optional": true,
+      "version": "216.v0732cc7fb_076"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1053.vd62fb_b_f7367b_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "emsa23",
+      "name": "Magnus Sandberg"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "fr123k",
+      "name": "Frank Ittermann"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows for the build queue to be sorted based on pre-assigned priorities for each job.",
+  "gav": "org.jenkins-ci.plugins:PrioritySorter:936.937.v5581d0b_2ccb_a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/priority-sorter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/priority-sorter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "listview-column",
+    "misc",
+    "orchestration",
+    "queue"
+  ],
+  "name": "PrioritySorter",
+  "popularity": 4041,
+  "previousTimestamp": "2026-01-29T17:53:15.00Z",
+  "previousVersion": "936.v2c01c6b_84449",
+  "releaseTimestamp": "2026-06-10T02:00:35.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/priority-sorter-plugin",
+  "sha1": "Ye1WBCeLNps7qurN65BtQDU3RVU=",
+  "sha256": "jP/X3Ug+rCPibP6KlIVDa3LBayoaU+tTiGhs89NJb4c=",
+  "size": 117800,
+  "title": "Priority Sorter",
+  "url": "https://updates.jenkins.io/download/plugins/PrioritySorter/936.937.v5581d0b_2ccb_a_/PrioritySorter.hpi",
+  "version": "936.937.v5581d0b_2ccb_a_",
+  "wiki": "https://plugins.jenkins.io/PrioritySorter"
+}

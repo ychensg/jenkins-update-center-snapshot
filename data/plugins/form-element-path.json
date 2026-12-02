@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "Adds Path designators to form elements to simplify Selenium testing of Jenkins.",
+  "gav": "org.jenkins-ci.plugins:form-element-path:1.12",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17482/form-element-path",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17482"
+    }
+  ],
+  "labels": [],
+  "name": "form-element-path",
+  "popularity": 251,
+  "previousTimestamp": "2021-10-27T19:19:01.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2021-12-01T22:30:45.00Z",
+  "requiredCore": "2.323",
+  "scm": "https://github.com/jenkinsci/form-element-path-plugin",
+  "sha1": "+VlCz9kVVqO8xaPfyo8hCoOMcxo=",
+  "sha256": "sZvOryA0wKE9bnpBsLDGKBPDZa0Aoe6Dki1NPGd9UeY=",
+  "size": 4518,
+  "title": "Form element path",
+  "url": "https://updates.jenkins.io/download/plugins/form-element-path/1.12/form-element-path.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/form-element-path"
+}

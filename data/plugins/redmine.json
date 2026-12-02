@@ -1,0 +1,45 @@
+{
+  "buildDate": "Aug 20, 2017",
+  "compatibleSinceVersion": "0.14",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.0.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ljader",
+      "name": "Łukasz Jąder"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.redmine.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Redmine</a> project management into Jenkins.",
+  "gav": "org.jenkins-ci.plugins:redmine:0.21",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15570/redmine",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15570"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "redmine",
+  "popularity": 667,
+  "previousTimestamp": "2016-10-25T22:33:32.00Z",
+  "previousVersion": "0.20",
+  "releaseTimestamp": "2017-08-20T10:36:22.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/redmine-plugin",
+  "sha1": "9x/ucJxmrK7XYafQoihhINFoGkY=",
+  "sha256": "hzaX2s+lgnflPhpMsEj7bNNoQilgcbtgHkEl/OzUDFY=",
+  "size": 2213631,
+  "title": "Redmine",
+  "url": "https://updates.jenkins.io/download/plugins/redmine/0.21/redmine.hpi",
+  "version": "0.21",
+  "wiki": "https://plugins.jenkins.io/redmine"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Mar 20, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jdamick",
+      "name": "Jeffrey Damick"
+    }
+  ],
+  "excerpt": "Packer Plugin executes <a href=\"http://packer.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Packer</a> as a Publish step.",
+  "gav": "biz.neustar.jenkins.plugins:packer:1.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/packer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/packer-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18827/packer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18827"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "packer",
+  "popularity": 832,
+  "previousTimestamp": "2016-04-22T13:22:05.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2018-03-20T13:52:07.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/packer-plugin",
+  "sha1": "UYR5Os+scRdo9wH4tCpCrA2Vf2I=",
+  "sha256": "w48ai2igX0mCZzqToFPPFGoW2ZbXq0q3DVdkGyiY9po=",
+  "size": 26466,
+  "title": "packer",
+  "url": "https://updates.jenkins.io/download/plugins/packer/1.5/packer.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/packer"
+}

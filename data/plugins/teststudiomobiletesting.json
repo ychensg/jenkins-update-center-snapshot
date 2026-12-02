@@ -1,0 +1,27 @@
+{
+  "buildDate": "Feb 05, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "deyan_kalinov",
+      "name": "Deyan Kalinov"
+    }
+  ],
+  "excerpt": "Progress MobileStudio Test Runner",
+  "gav": "org.jenkins-ci.plugins:teststudiomobiletesting:1.0.1",
+  "health": 84,
+  "labels": [],
+  "name": "teststudiomobiletesting",
+  "popularity": 2,
+  "releaseTimestamp": "2018-02-05T09:26:44.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/teststudiomobiletesting-plugin",
+  "sha1": "Rh8BH4vFaRrkrjLrtJM3wZNf3C0=",
+  "sha256": "2hRrGcKD5lW8dLksDYx3EttYwuMK3JA6OJHLopZ6p60=",
+  "size": 15553,
+  "title": "Progress MobileStudio",
+  "url": "https://updates.jenkins.io/download/plugins/teststudiomobiletesting/1.0.1/teststudiomobiletesting.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/teststudiomobiletesting"
+}

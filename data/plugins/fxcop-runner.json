@@ -1,0 +1,35 @@
+{
+  "buildDate": "Feb 28, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "FxCopCmd.exe support plugin.",
+  "gav": "org.jenkins-ci.plugins:fxcop-runner:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17571/fxcop-runner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17571"
+    }
+  ],
+  "labels": [
+    "builder",
+    "dotnet",
+    "adopt-this-plugin"
+  ],
+  "name": "fxcop-runner",
+  "popularity": 285,
+  "previousTimestamp": "2013-02-26T13:23:56.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-02-28T13:14:14.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/fxcop-runner-plugin",
+  "sha1": "PkZR/RuUUxBYwxwVwhg8qd7xxWY=",
+  "sha256": "0+Ek7lUy7mX1eKW4CtneT8IEeW0Pn15WwTc1yrFqoL4=",
+  "size": 24018,
+  "title": "FxCop Runner",
+  "url": "https://updates.jenkins.io/download/plugins/fxcop-runner/1.1/fxcop-runner.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/fxcop-runner"
+}

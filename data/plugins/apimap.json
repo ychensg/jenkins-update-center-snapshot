@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 01, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.78"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "msulland",
+      "name": "Magnus Sulland"
+    }
+  ],
+  "excerpt": "API management plugin interacting with an ApiMap.io instance to publish API documentation.",
+  "gav": "io.jenkins.plugins:apimap:1-rc26.87a_0f950121f",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/apimap-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/apimap-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "apimap",
+  "popularity": 2,
+  "previousTimestamp": "2022-08-21T16:43:06.00Z",
+  "previousVersion": "1-rc25.78353b_138745",
+  "releaseTimestamp": "2022-09-01T14:45:28.00Z",
+  "requiredCore": "2.319.2",
+  "scm": "https://github.com/jenkinsci/apimap-plugin",
+  "sha1": "6LTsmHc261Fig1sBDm6lxfD0a3g=",
+  "sha256": "GQ4m21WRXvmGAchzxG5zvSWLgf/C7UUhHOnMUKLndzQ=",
+  "size": 4425509,
+  "title": "Apimap.io",
+  "url": "https://updates.jenkins.io/download/plugins/apimap/1-rc26.87a_0f950121f/apimap.hpi",
+  "version": "1-rc26.87a_0f950121f",
+  "wiki": "https://plugins.jenkins.io/apimap"
+}

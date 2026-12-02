@@ -1,0 +1,64 @@
+{
+  "buildDate": "Nov 26, 2024",
+  "compatibleSinceVersion": "2024.11.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1371.vfee6b_095f0a_3"
+    },
+    {
+      "name": "htmlpublisher",
+      "optional": false,
+      "version": "1.35"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "defensics_oss",
+      "name": "Team Defensics"
+    },
+    {
+      "developerId": "synhal",
+      "name": "Mari Halkoaho"
+    },
+    {
+      "developerId": "synomtv",
+      "name": "Matti Varanka"
+    }
+  ],
+  "excerpt": "Defensics plugin for fuzz testing.",
+  "gav": "io.jenkins.plugins:defensics:2024.11.0",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27252/defensics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27252"
+    }
+  ],
+  "labels": [
+    "security",
+    "test"
+  ],
+  "name": "defensics",
+  "popularity": 30,
+  "previousTimestamp": "2023-09-08T09:06:27.00Z",
+  "previousVersion": "2023.9.0",
+  "releaseTimestamp": "2024-11-26T14:38:42.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/defensics-plugin",
+  "sha1": "+StH83/BwrFPWDbPi7O1JO9+h5w=",
+  "sha256": "DBtuq35xrGbc3L9xr6OZwPe8fMdW2bnhCEUR9PmbPWA=",
+  "size": 2408680,
+  "title": "Defensics",
+  "url": "https://updates.jenkins.io/download/plugins/defensics/2024.11.0/defensics.hpi",
+  "version": "2024.11.0",
+  "wiki": "https://plugins.jenkins.io/defensics"
+}

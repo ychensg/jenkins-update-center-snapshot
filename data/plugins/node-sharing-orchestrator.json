@@ -1,0 +1,49 @@
+{
+  "buildDate": "Dec 08, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.17.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "scoheb",
+      "name": "Scott Hebert"
+    },
+    {
+      "developerId": "pajasoft",
+      "name": "Pavel Janoušek"
+    }
+  ],
+  "excerpt": "Coordinate exclusive sharing of predefined set of machines.",
+  "gav": "org.jenkins-ci.plugins.nodesharing:node-sharing-orchestrator:2.0.8",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21466/node-sharing-orchestrator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21466"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "cloud"
+  ],
+  "name": "node-sharing-orchestrator",
+  "popularity": 6,
+  "previousTimestamp": "2020-06-01T14:58:19.00Z",
+  "previousVersion": "2.0.7",
+  "releaseTimestamp": "2020-12-08T07:57:45.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/node-sharing-plugin",
+  "sha1": "X7zQjXnRG5xK/XYHofJxUF0ASFI=",
+  "sha256": "fiRIIoVlgqrdcxCfEp9R9xKVtU7yjE49DW/84EwTPow=",
+  "size": 590784,
+  "title": "Node sharing orchestrator",
+  "url": "https://updates.jenkins.io/download/plugins/node-sharing-orchestrator/2.0.8/node-sharing-orchestrator.hpi",
+  "version": "2.0.8",
+  "wiki": "https://plugins.jenkins.io/node-sharing-orchestrator"
+}

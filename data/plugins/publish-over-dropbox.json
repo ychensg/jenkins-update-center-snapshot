@@ -1,0 +1,68 @@
+{
+  "buildDate": "Aug 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.12.1-113.v347686d6729f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "publish-over",
+      "optional": false,
+      "version": "242.vf56f6892cb_b_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rcgroot",
+      "name": "René de Groot"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Send build artifacts to a Dropbox account.",
+  "gav": "org.jenkins-ci.plugins:publish-over-dropbox:132.v3c5a_89404660",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20844/publish-over-dropbox",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20844"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "publish-over-dropbox",
+  "popularity": 200,
+  "previousTimestamp": "2026-06-06T09:57:17.00Z",
+  "previousVersion": "128.v3e04f149270a_",
+  "releaseTimestamp": "2026-08-17T01:50:17.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/publish-over-dropbox-plugin",
+  "sha1": "OlG1pZIXRt2QLMAPk6I8oqISbAI=",
+  "sha256": "sdMp51Xwi6Fk+iyhUwpKa+yruk5WOSzollmzvAE+5Ho=",
+  "size": 131309,
+  "title": "Publish Over Dropbox",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-dropbox/132.v3c5a_89404660/publish-over-dropbox.hpi",
+  "version": "132.v3c5a_89404660",
+  "wiki": "https://plugins.jenkins.io/publish-over-dropbox"
+}

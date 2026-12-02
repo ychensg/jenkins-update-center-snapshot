@@ -1,0 +1,46 @@
+{
+  "buildDate": "Oct 05, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "opslevel",
+      "name": "Ken"
+    },
+    {
+      "developerId": "jasonopslevel",
+      "name": "Jason"
+    }
+  ],
+  "excerpt": "OpsLevel Plugin",
+  "gav": "io.jenkins.plugins:opslevel:1.2.6",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/opslevel-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/opslevel-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "opslevel",
+  "popularity": 13,
+  "previousTimestamp": "2021-10-05T15:45:05.00Z",
+  "previousVersion": "1.2.5",
+  "releaseTimestamp": "2021-10-05T16:13:47.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/opslevel-plugin",
+  "sha1": "bnrjqoK7RihwIOIsHE9wpzTFjik=",
+  "sha256": "1HsQzxM/3NcpgUNjumgnv5hUkSz05qWru1fQM30uy58=",
+  "size": 4047379,
+  "title": "OpsLevel",
+  "url": "https://updates.jenkins.io/download/plugins/opslevel/1.2.6/opslevel.hpi",
+  "version": "1.2.6",
+  "wiki": "https://plugins.jenkins.io/opslevel"
+}

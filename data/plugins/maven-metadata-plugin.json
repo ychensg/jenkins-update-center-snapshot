@@ -1,0 +1,60 @@
+{
+  "buildDate": "Jul 12, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "1.34"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.6-1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1087.1089.v2f1b_9a_b_040e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gesh",
+      "name": "Gesh Markov"
+    },
+    {
+      "developerId": "marcrohlfs",
+      "name": "Marc Rohlfs"
+    }
+  ],
+  "excerpt": "Adds a build parameter that presents versions of an artifact from a maven repository as a drop down list.",
+  "gav": "eu.markov.jenkins.plugin.mvnmeta:maven-metadata-plugin:2.2",
+  "health": 52,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17226/maven-metadata-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17226"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "maven",
+    "parameter"
+  ],
+  "name": "maven-metadata-plugin",
+  "popularity": 1528,
+  "previousTimestamp": "2022-05-18T19:18:45.00Z",
+  "previousVersion": "2.1",
+  "releaseTimestamp": "2022-07-12T17:38:09.00Z",
+  "requiredCore": "2.332.3",
+  "scm": "https://github.com/jenkinsci/maven-metadata-plugin",
+  "sha1": "v5OEFXII3gOHsbAcwWq2rEVn1Rk=",
+  "sha256": "1eyY98uXVDF4+B6nhed/Z5R3ArID2ETcrlZ4r7HsNzs=",
+  "size": 38247,
+  "title": "Maven Metadata Plugin for Jenkins CI server",
+  "url": "https://updates.jenkins.io/download/plugins/maven-metadata-plugin/2.2/maven-metadata-plugin.hpi",
+  "version": "2.2",
+  "wiki": "https://plugins.jenkins.io/maven-metadata-plugin"
+}

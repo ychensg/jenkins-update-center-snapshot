@@ -1,0 +1,62 @@
+{
+  "buildDate": "Sep 05, 2026",
+  "compatibleSinceVersion": "1.5.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nrayapati",
+      "name": "Naresh Rayapati"
+    }
+  ],
+  "excerpt": "Jenkins Pipeline Steps for integration with JIRA.",
+  "gav": "org.jenkins-ci.plugins:jira-steps:2.1.197.vdd1b_3987e040",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21974/jira-steps",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21974"
+    }
+  ],
+  "labels": [
+    "devops",
+    "jira",
+    "pipeline"
+  ],
+  "name": "jira-steps",
+  "popularity": 4603,
+  "previousTimestamp": "2025-12-18T00:10:07.00Z",
+  "previousVersion": "2.1.185.vf95b_e8a_f13fe",
+  "releaseTimestamp": "2026-09-05T22:31:51.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jira-steps-plugin",
+  "sha1": "HIsi3fQwF6RsPFVZ3dG56b26aNo=",
+  "sha256": "sEKNgRGYvEqi/gcFgzEUvlbPhvJg+x8jYkYiQ8dcwSo=",
+  "size": 6722756,
+  "title": "JIRA Pipeline Steps",
+  "url": "https://updates.jenkins.io/download/plugins/jira-steps/2.1.197.vdd1b_3987e040/jira-steps.hpi",
+  "version": "2.1.197.vdd1b_3987e040",
+  "wiki": "https://plugins.jenkins.io/jira-steps"
+}

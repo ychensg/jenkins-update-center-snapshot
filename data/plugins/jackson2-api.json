@@ -1,0 +1,107 @@
+{
+  "buildDate": "Oct 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson-annotations2-api",
+      "optional": false,
+      "version": "2.22-19.v10a_a_582ea_26e"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.9-19.v2b_a_5b_44d9a_1c"
+    },
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-143.v5979df3304e6"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "woodstox-core-api",
+      "optional": false,
+      "version": "7.2.1-6.v3718a_a_11f5c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    }
+  ],
+  "excerpt": "This plugin exposes the Jackson 2 JSON APIs to other Jenkins plugins.",
+  "gav": "org.jenkins-ci.plugins:jackson2-api:2.22.4-449.v4ee9f4ec4123",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23528/jackson2-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23528"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jackson2-api",
+  "popularity": 228681,
+  "previousTimestamp": "2026-10-08T12:45:35.00Z",
+  "previousVersion": "2.22.3-447.v6a_93ce7d2c82",
+  "releaseTimestamp": "2026-10-26T17:51:39.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/jackson2-api-plugin",
+  "sha1": "V4CZChA5PlzAv43m8y1F3MWyxuk=",
+  "sha256": "MzM4DvIRdTJHN5Lb3RwgbWjoosG1NMWlpI0fpZIFA64=",
+  "size": 2768305,
+  "title": "Jackson 2 API",
+  "url": "https://updates.jenkins.io/download/plugins/jackson2-api/2.22.4-449.v4ee9f4ec4123/jackson2-api.hpi",
+  "version": "2.22.4-449.v4ee9f4ec4123",
+  "wiki": "https://plugins.jenkins.io/jackson2-api"
+}

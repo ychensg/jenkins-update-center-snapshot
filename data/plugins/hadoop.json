@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jun 29, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:hadoop:1.4",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15596/hadoop",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15596"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "adopt-this-plugin"
+  ],
+  "name": "hadoop",
+  "popularity": 8,
+  "releaseTimestamp": "2011-06-29T22:00:57.00Z",
+  "requiredCore": "1.403",
+  "scm": "https://github.com/jenkinsci/hadoop-plugin",
+  "sha1": "S4P+I7mwmD4wGaps43neIfH/fJg=",
+  "sha256": "dBo4n0Cc803ElAPO8fEZCwc1ujjlgBWMYFOIy96K0KE=",
+  "size": 8061215,
+  "title": "Hadoop",
+  "url": "https://updates.jenkins.io/download/plugins/hadoop/1.4/hadoop.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/hadoop"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jun 26, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "1.1.17"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1.41"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.40"
+    }
+  ],
+  "developers": [],
+  "excerpt": "",
+  "gav": "com.cloudbees.jenkins.plugins:xpdev:1.0",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17492/xpdev",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17492"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "xpdev",
+  "popularity": 1,
+  "releaseTimestamp": "2012-06-26T09:42:31.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/xpdev-plugin",
+  "sha1": "jtb/FToA+IR4YXH/lTCNu6uBW5Y=",
+  "sha256": "NZmmAGRqRd6J2L3lCxJosYavhWHFgTNjH1luBFEwIPw=",
+  "size": 7393,
+  "title": "XP-Dev",
+  "url": "https://updates.jenkins.io/download/plugins/xpdev/1.0/xpdev.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/xpdev"
+}

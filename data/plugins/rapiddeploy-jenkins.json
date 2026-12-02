@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jun 23, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2725.v7b_c717eb_12ce"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "midvision",
+      "name": "MidVision Ltd"
+    },
+    {
+      "developerId": "sepsyk",
+      "name": "Karoly Sepsy"
+    }
+  ],
+  "excerpt": "Allows Jenkins users to use the RapidDeploy functionality on a Jenkins job or pipeline.",
+  "gav": "org.jenkins-ci.plugins:rapiddeploy-jenkins:4.9",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18023/rapiddeploy-jenkins",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18023"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "rapiddeploy-jenkins",
+  "popularity": 24,
+  "previousTimestamp": "2022-03-29T16:37:37.00Z",
+  "previousVersion": "4.8",
+  "releaseTimestamp": "2022-06-23T09:27:50.00Z",
+  "requiredCore": "2.332.3",
+  "scm": "https://github.com/jenkinsci/rapiddeploy-plugin",
+  "sha1": "4xPJ3f0lteZkJs9W1kQ4sSelbVw=",
+  "sha256": "q43VIjqfcUEfDuG8eoYbtEpMKMBkoqSxgvWZgpF2pmQ=",
+  "size": 2400043,
+  "title": "RapidDeploy",
+  "url": "https://updates.jenkins.io/download/plugins/rapiddeploy-jenkins/4.9/rapiddeploy-jenkins.hpi",
+  "version": "4.9",
+  "wiki": "https://plugins.jenkins.io/rapiddeploy-jenkins"
+}

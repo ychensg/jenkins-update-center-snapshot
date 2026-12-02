@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 02, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.27"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yana_gusti",
+      "name": "Yana Gusti"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"https://geteasyqa.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EasyQA</a>",
+  "gav": "com.geteasyqa:easyqa:1.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22925/easyqa",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22925"
+    }
+  ],
+  "labels": [],
+  "name": "easyqa",
+  "popularity": 3,
+  "releaseTimestamp": "2017-06-02T11:29:55.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/easyqa-plugin",
+  "sha1": "km3KZInQ0aH8jpjzKpXu1PIoIcw=",
+  "sha256": "V0ko5AOX9Ipcx/3PAJssWMh840LfMpP/LxKX9tXTCvU=",
+  "size": 6269859,
+  "title": "EasyQA",
+  "url": "https://updates.jenkins.io/download/plugins/easyqa/1.0/easyqa.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/easyqa"
+}

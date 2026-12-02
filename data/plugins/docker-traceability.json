@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jul 01, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "ataylor",
+      "name": "Alex Taylor"
+    }
+  ],
+  "excerpt": "Provides an ability to trace server deployments via fingerprints",
+  "gav": "org.jenkins-ci.plugins:docker-traceability:1.2",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20626/docker-traceability",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20626"
+    }
+  ],
+  "labels": [
+    "docker"
+  ],
+  "name": "docker-traceability",
+  "popularity": 727,
+  "previousTimestamp": "2015-08-19T08:52:47.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2016-07-01T13:41:50.00Z",
+  "requiredCore": "1.565.3",
+  "scm": "https://github.com/jenkinsci/docker-traceability-plugin",
+  "sha1": "UBvX8G1Pr7ueOdM1GJRPsOQUIts=",
+  "sha256": "7giZffZVF/tbKz6JmiAVzcvGg3t1EQM32yXuYe5GHsU=",
+  "size": 12621326,
+  "title": "CloudBees Docker Traceability",
+  "url": "https://updates.jenkins.io/download/plugins/docker-traceability/1.2/docker-traceability.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/docker-traceability"
+}

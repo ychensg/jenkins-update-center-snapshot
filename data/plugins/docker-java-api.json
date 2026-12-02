@@ -1,0 +1,74 @@
+{
+  "buildDate": "Apr 02, 2026",
+  "compatibleSinceVersion": "3.2",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-150.veb_76e719855b_"
+    },
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.26.1-2"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ydubreuil",
+      "name": "Yoann Dubreuil"
+    },
+    {
+      "developerId": "ericcitaire",
+      "name": "Eric Citaire"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides <a href=\"https://github.com/docker-java/docker-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">docker-java</a> API for other plugins.",
+  "gav": "org.jenkins-ci.plugins:docker-java-api:3.7.1-136.v5d70f77a_c3d6",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/docker-java-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-java-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "docker"
+  ],
+  "name": "docker-java-api",
+  "popularity": 39719,
+  "previousTimestamp": "2025-11-21T23:52:17.00Z",
+  "previousVersion": "3.7.0-133.v93b_8fb_c17a_77",
+  "releaseTimestamp": "2026-04-02T11:36:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/docker-java-api-plugin",
+  "sha1": "hq/I9afuQiEapM0O/FAFWQA3Xfc=",
+  "sha256": "sJ7yZc+FthLnlh9C7xhiUtZCX/b13OZsQwImaBRwn8I=",
+  "size": 844930,
+  "title": "Docker API",
+  "url": "https://updates.jenkins.io/download/plugins/docker-java-api/3.7.1-136.v5d70f77a_c3d6/docker-java-api.hpi",
+  "version": "3.7.1-136.v5d70f77a_c3d6",
+  "wiki": "https://plugins.jenkins.io/docker-java-api"
+}

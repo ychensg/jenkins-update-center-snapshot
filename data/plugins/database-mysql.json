@@ -1,0 +1,54 @@
+{
+  "buildDate": "Mar 01, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mysql-api",
+      "optional": false,
+      "version": "9.2.0-53.v708a_e33e6cb_6"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "274.vea_2e859b_2661"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "davidvanlaatum",
+      "name": "David van Laatum"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Adds MySQL connectivity to the database plugin",
+  "gav": "org.jenkins-ci.plugins:database-mysql:142.vc259713f0032",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-mysql-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-mysql-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "library"
+  ],
+  "name": "database-mysql",
+  "popularity": 1596,
+  "previousTimestamp": "2025-02-03T14:03:21.00Z",
+  "previousVersion": "134.vb_98470b_d4d2d",
+  "releaseTimestamp": "2025-03-01T13:54:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/database-mysql-plugin",
+  "sha1": "jjDfFBhcL4gUs5g2FfNThAlcYXs=",
+  "sha256": "F7uqexEbCytm55HWpbfmrcd/GVxL7tOQLbVzI6rxeIA=",
+  "size": 7226,
+  "title": "MySQL Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-mysql/142.vc259713f0032/database-mysql.hpi",
+  "version": "142.vc259713f0032",
+  "wiki": "https://plugins.jenkins.io/database-mysql"
+}

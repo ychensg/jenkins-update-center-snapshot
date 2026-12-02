@@ -1,0 +1,62 @@
+{
+  "buildDate": "Dec 02, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20231013-17.v1c97069404b_e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1309.v8835d63eb_d8a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "testkube",
+      "name": "Testkube"
+    }
+  ],
+  "excerpt": "This plugin provides build steps for setting up and configuring the Testkube CLI.",
+  "gav": "io.jenkins.plugins:testkube-cli:97.va_4b_ca_24f8306",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/testkube-cli-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testkube-cli-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "testkube-cli",
+  "popularity": 13,
+  "previousTimestamp": "2024-12-02T13:05:01.00Z",
+  "previousVersion": "94.v7c329e00b_cfb_",
+  "releaseTimestamp": "2024-12-02T13:29:05.00Z",
+  "requiredCore": "2.426.1",
+  "scm": "https://github.com/jenkinsci/testkube-cli-plugin",
+  "sha1": "l9SbTczkw13HTxIX6+w7OTfcVCw=",
+  "sha256": "7GUMs+sF8UOj6numuQYWMLpWVE+5730RK72Rbg47wOA=",
+  "size": 995218,
+  "title": "Testkube CLI",
+  "url": "https://updates.jenkins.io/download/plugins/testkube-cli/97.va_4b_ca_24f8306/testkube-cli.hpi",
+  "version": "97.va_4b_ca_24f8306",
+  "wiki": "https://plugins.jenkins.io/testkube-cli"
+}

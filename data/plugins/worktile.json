@@ -1,0 +1,108 @@
+{
+  "buildDate": "May 17, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.37"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.36"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "3.3"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "3.0.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.0.0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "shaunxu",
+      "name": "Shaun Xu"
+    },
+    {
+      "developerId": "luodongjia",
+      "name": "dj l"
+    },
+    {
+      "developerId": "sunjingyun",
+      "name": "Sun Jingyun"
+    },
+    {
+      "developerId": "cheerfyt",
+      "name": "Fan fyt"
+    },
+    {
+      "developerId": "13111179550",
+      "name": "han wang"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"https://open.pingcode.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">pingcode</a>",
+  "gav": "io.jenkins.plugins:worktile:1.1.17",
+  "health": 78,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27247/worktile",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27247"
+    }
+  ],
+  "labels": [],
+  "name": "worktile",
+  "popularity": 63,
+  "previousTimestamp": "2022-05-17T08:50:18.00Z",
+  "previousVersion": "1.1.16",
+  "releaseTimestamp": "2022-05-17T11:03:41.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/pingcode-plugin",
+  "sha1": "auYbCeZr81KTjwiGULmgblx6Pdo=",
+  "sha256": "a9QKpDMRJFcWYzQ+HXv3WrOIAAVyUazTg8e9VZwb1cE=",
+  "size": 3643622,
+  "title": "PingCode",
+  "url": "https://updates.jenkins.io/download/plugins/worktile/1.1.17/worktile.hpi",
+  "version": "1.1.17",
+  "wiki": "https://plugins.jenkins.io/worktile"
+}

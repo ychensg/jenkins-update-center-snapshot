@@ -1,0 +1,63 @@
+{
+  "buildDate": "Dec 14, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.11.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "lathasekar",
+      "name": "Latha Sekar"
+    },
+    {
+      "developerId": "mide",
+      "name": "David Olorundare"
+    }
+  ],
+  "excerpt": "Audit logging for Jenkins with predefined audit events",
+  "gav": "io.jenkins.plugins:audit-log:1.3",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24638/audit-log",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24638"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/audit-log-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/audit-log-plugin/issues"
+    }
+  ],
+  "labels": [
+    "logging",
+    "security"
+  ],
+  "name": "audit-log",
+  "popularity": 929,
+  "previousTimestamp": "2020-10-19T20:19:33.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2021-12-14T17:05:16.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/audit-log-plugin",
+  "sha1": "DeTX+of8Mr8NtgoOSa9Tz4w2Z0I=",
+  "sha256": "pkXqysN5BPZkJrLHLlUlzmhJakndZvPGsH5p9BzSaKM=",
+  "size": 2542653,
+  "title": "Audit Log",
+  "url": "https://updates.jenkins.io/download/plugins/audit-log/1.3/audit-log.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/audit-log"
+}

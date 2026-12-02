@@ -1,0 +1,58 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mathworks_ci_team",
+      "name": "MathWorks Ci Team"
+    }
+  ],
+  "excerpt": "This plugin integrates MATLAB (R) with Jenkins and provides Jenkins interface to run MATLAB and Simulink (R) tests.",
+  "gav": "org.jenkins-ci.plugins:matlab:1134.v9990a_b_b_a_dc91",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25032/matlab",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25032"
+    }
+  ],
+  "labels": [],
+  "name": "matlab",
+  "popularity": 364,
+  "previousTimestamp": "2026-09-01T07:42:29.00Z",
+  "previousVersion": "1127.v19a_66f86d1b_0",
+  "releaseTimestamp": "2026-12-01T06:20:59.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/matlab-plugin",
+  "sha1": "5pd+dSGNOtc9a+Nfjf8629+Da14=",
+  "sha256": "Ph4ztIFukYgvKlyg0rkPyka8fTtQA512cq+Phv7tcys=",
+  "size": 10964690,
+  "title": "MATLAB",
+  "url": "https://updates.jenkins.io/download/plugins/matlab/1134.v9990a_b_b_a_dc91/matlab.hpi",
+  "version": "1134.v9990a_b_b_a_dc91",
+  "wiki": "https://plugins.jenkins.io/matlab"
+}

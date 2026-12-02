@@ -1,0 +1,116 @@
+{
+  "buildDate": "Oct 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Commonly used steps for Pipelines.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-basic-steps:1129.v60e3c7e6654d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-basic-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-basic-steps-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "workflow-basic-steps",
+  "popularity": 221512,
+  "previousTimestamp": "2025-09-23T12:13:41.00Z",
+  "previousVersion": "1098.v808b_fd7f8cf4",
+  "releaseTimestamp": "2026-10-26T16:43:11.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/workflow-basic-steps-plugin",
+  "sha1": "CqElezPeUNiYNkpKXUwAaCxxAv8=",
+  "sha256": "K/Ad6Ftlnv44JWAjfjxJdgy25TkHTmrzGvzV58J4dSc=",
+  "size": 157753,
+  "title": "Pipeline: Basic Steps",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-basic-steps/1129.v60e3c7e6654d/workflow-basic-steps.hpi",
+  "version": "1129.v60e3c7e6654d",
+  "wiki": "https://plugins.jenkins.io/workflow-basic-steps"
+}

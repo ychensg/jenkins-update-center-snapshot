@@ -1,0 +1,57 @@
+{
+  "buildDate": "May 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6-191.vb_47e2b_41c698"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "pjdarton",
+      "name": "pjdarton"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides additional tool installers",
+  "gav": "io.jenkins.plugins:extra-tool-installers:234.v67a_eca_496b_8b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/extra-tool-installers-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extra-tool-installers-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "extra-tool-installers",
+  "popularity": 530,
+  "previousTimestamp": "2025-10-31T15:40:47.00Z",
+  "previousVersion": "211.v880567f652f0",
+  "releaseTimestamp": "2026-05-02T07:35:57.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/extra-tool-installers-plugin",
+  "sha1": "aIKLR2SMxOUrVNAZNgFIcNChm2Q=",
+  "sha256": "xRXUlyheIbGSTitqYrM8hyP1HobtC89gP9lmAbwLn9c=",
+  "size": 17964099,
+  "title": "Extra Tool Installers",
+  "url": "https://updates.jenkins.io/download/plugins/extra-tool-installers/234.v67a_eca_496b_8b_/extra-tool-installers.hpi",
+  "version": "234.v67a_eca_496b_8b_",
+  "wiki": "https://plugins.jenkins.io/extra-tool-installers"
+}

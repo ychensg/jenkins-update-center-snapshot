@@ -1,0 +1,75 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.19.0-192.v2b_a_7b_2c1dc71"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "372.va_250881b_08cd"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sobhe_higaze",
+      "name": "Sobhe"
+    }
+  ],
+  "excerpt": "Provisions ephemeral Jenkins agents as Namespace micro-VM instances. Define machine profiles once, label them, and jobs that ask for a label get a fresh instance for the build and nothing left running afterwards. Community plugin. Not affiliated with, endorsed by, or supported by Namespace Labs.",
+  "gav": "io.jenkins.plugins:namespace-cloud:11.v34896f7fda_78",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/namespace-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/namespace-cloud-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "namespace-cloud",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-05T05:34:33.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/namespace-cloud-plugin",
+  "sha1": "YGb6vmqrc24+u/rZ2D4FLPnI+is=",
+  "sha256": "WRkXxy6Vrc0Q4cliM67I3BIseE447r1TlHcv5cHrsW4=",
+  "size": 17803509,
+  "title": "Namespace Cloud Agents",
+  "url": "https://updates.jenkins.io/download/plugins/namespace-cloud/11.v34896f7fda_78/namespace-cloud.hpi",
+  "version": "11.v34896f7fda_78",
+  "wiki": "https://plugins.jenkins.io/namespace-cloud"
+}

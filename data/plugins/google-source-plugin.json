@@ -1,0 +1,86 @@
+{
+  "buildDate": "Oct 23, 2019",
+  "dependencies": [
+    {
+      "name": "git-client",
+      "optional": true,
+      "version": "1.10.2"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "2.2.7"
+    },
+    {
+      "name": "google-metadata-plugin",
+      "optional": false,
+      "version": "0.2"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "0.3"
+    },
+    {
+      "name": "mercurial",
+      "optional": true,
+      "version": "1.49"
+    },
+    {
+      "name": "multiple-scms",
+      "optional": true,
+      "version": "0.3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "astroilov",
+      "name": "Andrey Stroilov"
+    },
+    {
+      "developerId": "gunan",
+      "name": "Gunhan Gulsoy"
+    },
+    {
+      "developerId": "tcnghia",
+      "name": "Nghia Tran"
+    },
+    {
+      "developerId": "viglesias",
+      "name": "Vic Iglesias"
+    }
+  ],
+  "excerpt": "This plugin exposes a credential for use with the Git plugin for authenticating with Google source code hosting as a service account.",
+  "gav": "org.jenkins-ci.plugins:google-source-plugin:0.4",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-source-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-source-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm",
+    "scm-related"
+  ],
+  "name": "google-source-plugin",
+  "popularity": 471,
+  "previousTimestamp": "2016-10-19T04:26:49.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2019-10-23T17:14:39.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/google-source-plugin-plugin",
+  "sha1": "czPD4k8oeETWkDizXVhvtR0koOg=",
+  "sha256": "SLxtDDPyt3/bo3Uh9DHpYt3T0UU/HfpYgkvybGnOL0c=",
+  "size": 2432376,
+  "title": "Google Authenticated Source",
+  "url": "https://updates.jenkins.io/download/plugins/google-source-plugin/0.4/google-source-plugin.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/google-source-plugin"
+}

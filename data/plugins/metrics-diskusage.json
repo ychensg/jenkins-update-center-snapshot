@@ -1,0 +1,42 @@
+{
+  "buildDate": "Mar 19, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "3.0.0"
+    },
+    {
+      "name": "disk-usage",
+      "optional": false,
+      "version": "0.23"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin adds metrics from the Disk Usage plugin to the Metrics.",
+  "gav": "org.jenkins-ci.plugins:metrics-diskusage:3.0.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18736/metrics-diskusage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18736"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "metrics-diskusage",
+  "popularity": 561,
+  "releaseTimestamp": "2014-03-19T17:48:01.00Z",
+  "requiredCore": "1.520",
+  "scm": "https://github.com/jenkinsci/metrics-diskusage-plugin",
+  "sha1": "QK5p7AbRMPgsi6qnS6AcAIfErvQ=",
+  "sha256": "peDdfrVZSPDgzmUlG0bdyASA3kNeB8U+OfszPNdJFDk=",
+  "size": 11463,
+  "title": "Metrics Disk Usage",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-diskusage/3.0.0/metrics-diskusage.hpi",
+  "version": "3.0.0",
+  "wiki": "https://plugins.jenkins.io/metrics-diskusage"
+}

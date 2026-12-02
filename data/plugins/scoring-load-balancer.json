@@ -1,0 +1,50 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "viceice",
+      "name": "Michael Kriese"
+    }
+  ],
+  "excerpt": "Decides a build run on which node by scoring nodes.",
+  "gav": "jp.ikedam.jenkins.plugins:scoring-load-balancer:234.304.v20b_f7547b_ca_7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/scoring-load-balancer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scoring-load-balancer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "queue"
+  ],
+  "name": "scoring-load-balancer",
+  "popularity": 1470,
+  "previousTimestamp": "2026-11-30T16:31:08.00Z",
+  "previousVersion": "234.303.vb_b_33962b_b_b_0f",
+  "releaseTimestamp": "2026-11-30T17:33:04.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/scoring-load-balancer-plugin",
+  "sha1": "PkeoCyGCEY5ye5/ZjaQ2hz/2wBA=",
+  "sha256": "Nnvj4dcc0ybzs/Guv9/BdodjKq4mKQJJgNHJFcWzKqk=",
+  "size": 74906,
+  "title": "Scoring Load Balancer",
+  "url": "https://updates.jenkins.io/download/plugins/scoring-load-balancer/234.304.v20b_f7547b_ca_7/scoring-load-balancer.hpi",
+  "version": "234.304.v20b_f7547b_ca_7",
+  "wiki": "https://plugins.jenkins.io/scoring-load-balancer"
+}

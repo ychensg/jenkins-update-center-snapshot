@@ -1,0 +1,61 @@
+{
+  "buildDate": "Sep 07, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.13"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.22"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "titosand",
+      "name": "Cuauhtemoc Sandoval"
+    },
+    {
+      "developerId": "colinmsphere",
+      "name": "Colin  "
+    }
+  ],
+  "excerpt": "Deploy applications to Marathon after a build.",
+  "gav": "com.mesosphere.velocity:marathon:1.6.0",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21625/marathon",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21625"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc",
+    "pipeline",
+    "post-build"
+  ],
+  "name": "marathon",
+  "popularity": 100,
+  "previousTimestamp": "2017-05-31T21:29:58.00Z",
+  "previousVersion": "1.5.0",
+  "releaseTimestamp": "2017-09-07T17:53:49.00Z",
+  "requiredCore": "1.642.1",
+  "scm": "https://github.com/jenkinsci/marathon-plugin",
+  "sha1": "FvgHeMbPSh8sos3FE9AsDY8u4dg=",
+  "sha256": "iWryaFZSwVRuG7T00hix574IfZndlZ39POLuxJMu/sw=",
+  "size": 8419996,
+  "title": "Marathon Deployment",
+  "url": "https://updates.jenkins.io/download/plugins/marathon/1.6.0/marathon.hpi",
+  "version": "1.6.0",
+  "wiki": "https://plugins.jenkins.io/marathon"
+}

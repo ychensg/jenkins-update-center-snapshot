@@ -1,0 +1,43 @@
+{
+  "buildDate": "May 13, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "damercie",
+      "name": "Daniel Mercier"
+    }
+  ],
+  "excerpt": "Benchmark all your boolean and numerical test results alike.",
+  "gav": "org.jenkins-ci.plugins:benchmark:93.vce1cf2c4175e",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/benchmark-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/benchmark-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23227/benchmark",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23227"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "benchmark",
+  "popularity": 91,
+  "previousTimestamp": "2019-09-23T18:59:42.00Z",
+  "previousVersion": "1.0.11",
+  "releaseTimestamp": "2023-05-13T17:22:44.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/benchmark-plugin",
+  "sha1": "eBWjVEphPHwravDgKiLbAAA77Pw=",
+  "sha256": "NJBsqahUu3wGQWYYC2iOh/gN8sIKqGSLH6hcxKF/Oa8=",
+  "size": 687418,
+  "title": "Benchmark",
+  "url": "https://updates.jenkins.io/download/plugins/benchmark/93.vce1cf2c4175e/benchmark.hpi",
+  "version": "93.vce1cf2c4175e",
+  "wiki": "https://plugins.jenkins.io/benchmark"
+}

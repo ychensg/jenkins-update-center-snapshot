@@ -1,0 +1,147 @@
+{
+  "buildDate": "Aug 26, 2026",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.37.3.1"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.11.0-95.v22a_d30ee5d36"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "770.v1a_d0708dd1f6"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "block-queued-job",
+      "optional": true,
+      "version": "0.2.0"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1128.v717130d4f816"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.858.v898218f3609d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1311.vcf0a_900b_37c2"
+    },
+    {
+      "name": "email-ext",
+      "optional": true,
+      "version": "2.103"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "4.6.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.318-461.v7a_c09c9fa_d63"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.87"
+    },
+    {
+      "name": "jucies",
+      "optional": true,
+      "version": "0.2.1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "463.vedf8358e006b_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "822.v01b_8c85d16d2"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "676.v886669a_199a_a_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1313.v7a_6067dc7087"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "308.ve4497b_ccd8f4"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "325.vcb_307d2a_2782"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "400.v35420b_922dcb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    }
+  ],
+  "excerpt": "GitHub Integration Plugin for Jenkins",
+  "gav": "org.jenkins-ci.plugins:github-pullrequest:0.7.5",
+  "health": 87,
+  "labels": [
+    "emailext",
+    "trigger"
+  ],
+  "name": "github-pullrequest",
+  "popularity": 10998,
+  "previousTimestamp": "2026-05-26T11:08:04.00Z",
+  "previousVersion": "0.7.4",
+  "releaseTimestamp": "2026-08-26T12:45:16.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/github-integration-plugin",
+  "sha1": "n9b7VsC5G7FGG5Y9VxXtfg9IU+0=",
+  "sha256": "/PUBzES4BHDc/WPsHHP55OvryNFxmzsf4s7/mpozR5Q=",
+  "size": 407283,
+  "title": "GitHub Integration",
+  "url": "https://updates.jenkins.io/download/plugins/github-pullrequest/0.7.5/github-pullrequest.hpi",
+  "version": "0.7.5",
+  "wiki": "https://plugins.jenkins.io/github-pullrequest"
+}

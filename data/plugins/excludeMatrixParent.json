@@ -1,0 +1,38 @@
+{
+  "buildDate": "Sep 11, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "m_jeanson",
+      "name": "Michael"
+    }
+  ],
+  "excerpt": "Allows excluding a node from running matrix parents jobs.",
+  "gav": "hudson.plugins.excludeMatrixParent:excludeMatrixParent:26.vea_96c11cf217",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16057/excludeMatrixParent",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16057"
+    }
+  ],
+  "labels": [
+    "slaves"
+  ],
+  "name": "excludeMatrixParent",
+  "popularity": 68,
+  "previousTimestamp": "2011-06-08T08:23:33.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2025-09-11T18:59:17.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/exclude-matrix-parent-plugin",
+  "sha1": "oNAtNstc9flaDY2Kbq57e/X3BwM=",
+  "sha256": "g/EFZUuXNaY3E4KinyX7uLP4eWC8dGkLalIpbMilJok=",
+  "size": 8386,
+  "title": "excludeMatrixParent",
+  "url": "https://updates.jenkins.io/download/plugins/excludeMatrixParent/26.vea_96c11cf217/excludeMatrixParent.hpi",
+  "version": "26.vea_96c11cf217",
+  "wiki": "https://plugins.jenkins.io/excludeMatrixParent"
+}

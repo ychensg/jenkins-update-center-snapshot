@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 02, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.18"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "commanderjenkinsplugin",
+      "name": "commander"
+    }
+  ],
+  "excerpt": "This plug-in enables Jenkins to interact with Snow Commander.",
+  "gav": "io.jenkins.plugins:embotics-vcommander:2.0",
+  "health": 85,
+  "labels": [],
+  "name": "embotics-vcommander",
+  "popularity": 9,
+  "previousTimestamp": "2019-11-21T20:04:50.00Z",
+  "previousVersion": "1.10",
+  "releaseTimestamp": "2021-11-02T14:30:26.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/snowsoftware-commander-plugin",
+  "sha1": "rGudaaFiKLLIN2Vc3ctKqDcIjg4=",
+  "sha256": "K/xgmHuDZJnCw30wYoWpRCMFXr3OKQp/7UBvC4CO+DE=",
+  "size": 2709023,
+  "title": "Snow Commander",
+  "url": "https://updates.jenkins.io/download/plugins/embotics-vcommander/2.0/embotics-vcommander.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/embotics-vcommander"
+}

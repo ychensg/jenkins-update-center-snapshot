@@ -1,0 +1,27 @@
+{
+  "buildDate": "Apr 02, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "orrc",
+      "name": "Christopher Orr"
+    }
+  ],
+  "excerpt": "Triggers builds based on incoming DeployDB webhooks, and reports the results back to DeployDB",
+  "gav": "org.jenkins-ci.plugins:deploydb:0.1",
+  "health": 25,
+  "labels": [
+    "trigger"
+  ],
+  "name": "deploydb",
+  "popularity": 25,
+  "releaseTimestamp": "2015-04-02T23:44:13.00Z",
+  "requiredCore": "1.580.1",
+  "sha1": "OR1pz2hH4i1BRKsOiIbh4SCZyjQ=",
+  "sha256": "4iXcuMDHR+M0gyNLWmQeNFeuakKtLaNFa7UOyMfZSAg=",
+  "size": 18736306,
+  "title": "DeployDB",
+  "url": "https://updates.jenkins.io/download/plugins/deploydb/0.1/deploydb.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/deploydb"
+}

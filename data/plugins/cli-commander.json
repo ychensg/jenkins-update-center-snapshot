@@ -1,0 +1,41 @@
+{
+  "buildDate": "Jul 03, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "Run CLI commands from Jenkins UI",
+  "gav": "org.jenkins-ci.plugins:cli-commander:0.3",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20324/cli-commander",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20324"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/cli-commander-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cli-commander-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cli-commander",
+  "popularity": 220,
+  "previousTimestamp": "2015-04-17T10:28:07.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2015-07-03T08:58:09.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/cli-commander-plugin",
+  "sha1": "VKB+fRC1095r9g4j+TpOk54XDuk=",
+  "sha256": "dnB2iziPOEUMigkziBhYLqVzWt6CoG8ktFl9Yi+h/fQ=",
+  "size": 14823,
+  "title": "CLI Commander",
+  "url": "https://updates.jenkins.io/download/plugins/cli-commander/0.3/cli-commander.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/cli-commander"
+}

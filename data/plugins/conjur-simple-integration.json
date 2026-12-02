@@ -1,0 +1,55 @@
+{
+  "buildDate": "May 14, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.9"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.10.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mcamposv",
+      "name": "Miguel Campos Varea"
+    }
+  ],
+  "excerpt": "Plugin to retrieve secrets from CyberArk/Conjur in a Simplified way",
+  "gav": "io.jenkins.plugins:conjur-simple-integration:0.0.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27236/conjur-simple-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27236"
+    }
+  ],
+  "labels": [],
+  "name": "conjur-simple-integration",
+  "popularity": 367,
+  "releaseTimestamp": "2020-05-14T08:15:03.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/conjur-simple-integration-plugin",
+  "sha1": "L2sNEDH2hjNVAFWpbvALpHwGXOw=",
+  "sha256": "lU+lY+J1gQCSH2MTPd24fp8ARAFltuOsGNCvaljXD6c=",
+  "size": 2840720,
+  "title": "ConjurSimpleIntegration",
+  "url": "https://updates.jenkins.io/download/plugins/conjur-simple-integration/0.0.1/conjur-simple-integration.hpi",
+  "version": "0.0.1",
+  "wiki": "https://plugins.jenkins.io/conjur-simple-integration"
+}

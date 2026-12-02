@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jun 02, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.70"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.32"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    }
+  ],
+  "excerpt": "A Jenkins Plugin Triggers Builds by AWS SQS Messages",
+  "gav": "io.jenkins.plugins:aws-sqs-trigger:1.2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-sqs-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-sqs-trigger-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "aws-sqs-trigger",
+  "popularity": 197,
+  "previousTimestamp": "2022-06-01T14:20:16.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2022-06-02T06:28:47.00Z",
+  "requiredCore": "2.263.1",
+  "scm": "https://github.com/jenkinsci/aws-sqs-trigger-plugin",
+  "sha1": "5uWIkcpr2oF6NifBI2UkkkCnF/U=",
+  "sha256": "7w2G8OGnSuw5zRS/JB4a6ajli/g3e82dUWt/yiUp+GI=",
+  "size": 334885,
+  "title": "AWS SQS trigger",
+  "url": "https://updates.jenkins.io/download/plugins/aws-sqs-trigger/1.2/aws-sqs-trigger.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/aws-sqs-trigger"
+}

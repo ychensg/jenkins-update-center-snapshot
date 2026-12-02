@@ -1,0 +1,64 @@
+{
+  "buildDate": "Dec 19, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.10.1-3.vb_25b_599b_e4f8"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.3-372.v309620682326"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "463.vedf8358e006b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "recampbell",
+      "name": "Ryan Campbell"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "Allows you to log in to Jenkins with a Google account and restrict access to a Google Apps Domain.",
+  "gav": "org.jenkins-ci.plugins:google-login:109.v022b_cf87b_e5b_",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19828/google-login",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19828"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "google-login",
+  "popularity": 4052,
+  "previousTimestamp": "2023-08-28T09:00:04.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2023-12-19T17:04:26.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/google-login-plugin",
+  "sha1": "cSIn5ZqN/WhSU6OH/Tutl2ACvhs=",
+  "sha256": "yidsjFXe5RPyA2dH3I3HlLbUmHBhFReqBvRIuamRaG0=",
+  "size": 985202,
+  "title": "Google Login",
+  "url": "https://updates.jenkins.io/download/plugins/google-login/109.v022b_cf87b_e5b_/google-login.hpi",
+  "version": "109.v022b_cf87b_e5b_",
+  "wiki": "https://plugins.jenkins.io/google-login"
+}

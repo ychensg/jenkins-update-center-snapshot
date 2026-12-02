@@ -1,0 +1,83 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "compatibleSinceVersion": "883",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "426.v5627e6a_4c7a_7"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Azure plugin to provision and deprovision agents",
+  "gav": "org.jenkins-ci.plugins:azure-vm-agents:1124.v89b_2f7a_76f35",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-vm-agents-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-vm-agents-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "azure",
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "azure-vm-agents",
+  "popularity": 1222,
+  "previousTimestamp": "2026-10-15T14:19:29.00Z",
+  "previousVersion": "1119.v7351da_53454f",
+  "releaseTimestamp": "2026-11-03T16:51:19.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/azure-vm-agents-plugin",
+  "sha1": "SOxWLI1t+4v0Vrt7uZlXBipNtAo=",
+  "sha256": "EpF9EpkRtFmT0cDvStmEDNTknO5yVWSeiISBVvzlark=",
+  "size": 1859414,
+  "title": "Azure VM Agents",
+  "url": "https://updates.jenkins.io/download/plugins/azure-vm-agents/1124.v89b_2f7a_76f35/azure-vm-agents.hpi",
+  "version": "1124.v89b_2f7a_76f35",
+  "wiki": "https://plugins.jenkins.io/azure-vm-agents"
+}

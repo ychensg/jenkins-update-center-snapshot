@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 19, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "janasrikanth",
+      "name": "Jana"
+    }
+  ],
+  "excerpt": "This plugin is used to monitor devices that may be needed for Jenkins tasks i.e. embedded devices",
+  "gav": "org.jenkins-ci.plugins:device-watcher:36.v584f65b_8e185",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/device-watcher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/device-watcher-plugin/issues"
+    }
+  ],
+  "labels": [
+    "administrative-monitor",
+    "notifier"
+  ],
+  "name": "device-watcher",
+  "popularity": 44,
+  "previousTimestamp": "2017-01-21T19:59:17.00Z",
+  "previousVersion": "0.9",
+  "releaseTimestamp": "2024-04-19T12:52:39.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/device-watcher-plugin",
+  "sha1": "j3qxzEW5QjnSG84uuHeMbsW04zw=",
+  "sha256": "Ilv5M34tG8gD4m5pbUjrcNuqP+mxkiOkbwK5StsKFDw=",
+  "size": 9809,
+  "title": "Device Watcher",
+  "url": "https://updates.jenkins.io/download/plugins/device-watcher/36.v584f65b_8e185/device-watcher.hpi",
+  "version": "36.v584f65b_8e185",
+  "wiki": "https://plugins.jenkins.io/device-watcher"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 11, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aminemesb",
+      "name": "AMine Mesbahi"
+    }
+  ],
+  "excerpt": "Ostorlab Mobile Application Security and Privacy Scanner",
+  "gav": "io.jenkins.plugins:ostorlab:1.11",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28222/ostorlab",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28222"
+    }
+  ],
+  "labels": [],
+  "name": "ostorlab",
+  "popularity": 1,
+  "previousTimestamp": "2023-04-08T06:33:55.00Z",
+  "previousVersion": "1.10",
+  "releaseTimestamp": "2025-02-11T11:04:48.00Z",
+  "requiredCore": "2.263.3",
+  "scm": "https://github.com/jenkinsci/ostorlab-plugin",
+  "sha1": "+YdvuPsteyoMHjKtijBQWOwZWoU=",
+  "sha256": "dWWQcAg8/ZoXj/FKNIpP3X4IuywjIkbFIUz2ZxhDK8A=",
+  "size": 1690198,
+  "title": "Ostorlab Security And Privacy Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/ostorlab/1.11/ostorlab.hpi",
+  "version": "1.11",
+  "wiki": "https://plugins.jenkins.io/ostorlab"
+}

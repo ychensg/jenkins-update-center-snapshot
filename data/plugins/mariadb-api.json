@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin is a shared library. It provides the MariaDB Connector Java (v4.0.0) jar so that other plugins can consume MariaDB Connector Java without duplication and without classpath collisions.",
+  "gav": "io.jenkins.plugins:mariadb-api:4.0.0-212.v0c55d89d2c44",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mariadb-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mariadb-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "mariadb-api",
+  "popularity": 51,
+  "previousTimestamp": "2026-11-02T07:22:19.00Z",
+  "previousVersion": "3.5.11-209.vc83d76e63f6b_",
+  "releaseTimestamp": "2026-11-03T13:58:07.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/mariadb-api-plugin",
+  "sha1": "a3zHSqVjie9NjS1nSVg3PEyz9cw=",
+  "sha256": "1kDk/4uqaBSdZ6lJlQ8C7R+B8AlAmTBaydvGgsnCpB4=",
+  "size": 770109,
+  "title": "MariaDB API",
+  "url": "https://updates.jenkins.io/download/plugins/mariadb-api/4.0.0-212.v0c55d89d2c44/mariadb-api.hpi",
+  "version": "4.0.0-212.v0c55d89d2c44",
+  "wiki": "https://plugins.jenkins.io/mariadb-api"
+}

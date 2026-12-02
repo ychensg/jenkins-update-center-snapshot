@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 22, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "jenkinsci:unreliable-slave-plugin:1.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17458/unreliable-slave-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17458"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "unreliable-slave-plugin",
+  "popularity": 22,
+  "previousTimestamp": "2013-02-28T11:42:57.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-08-22T07:46:03.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/unreliable-slave-plugin",
+  "sha1": "WSTdCIcVtafbEYDGo407sYxrmSc=",
+  "sha256": "JDKxqhzXP2Zb8SrGGKH5kJBl6rpDNq7oe4Vu9XdeKJM=",
+  "size": 16074,
+  "title": "unreliable-slave-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/unreliable-slave-plugin/1.2/unreliable-slave-plugin.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/unreliable-slave-plugin"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 10, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    }
+  ],
+  "excerpt": "BuildSteps as Code plugin executes builders from the defined json configuration.",
+  "gav": "com.spcow.plugins:build-steps-from-json:1.0",
+  "health": 62,
+  "labels": [],
+  "name": "build-steps-from-json",
+  "popularity": 296,
+  "releaseTimestamp": "2016-08-10T15:49:44.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/build-steps-from-json-plugin",
+  "sha1": "CKbXVgReq+8InYHpggzEavNKw+s=",
+  "sha256": "s6wWURXUkPTxAtgJbcEv4U8HzExnd5JACoBApAZ0Uzg=",
+  "size": 1348841,
+  "title": "Build Steps from Json",
+  "url": "https://updates.jenkins.io/download/plugins/build-steps-from-json/1.0/build-steps-from-json.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/build-steps-from-json"
+}

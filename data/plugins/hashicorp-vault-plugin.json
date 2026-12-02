@@ -1,0 +1,108 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.0-153.v91dcd89e2a_22"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1947.v7d33fe23569c"
+    },
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": true,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1366.vf1fb_e1a_f6b_22"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.999.v42253c105443"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "687.v619cb_15e923f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1413.va_51c53703df1"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "355.v9b_e5b_cde5003"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "343.vdcf37b_a_c81d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ptierno",
+      "name": "Peter Tierno"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "dineshba",
+      "name": "Dinesh B"
+    }
+  ],
+  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in HashiCorp&#39;s <a href=\"http://vaultproject.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Vault</a>",
+  "gav": "com.datapipe.jenkins.plugins:hashicorp-vault-plugin:384.vda_86ec66c537",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hashicorp-vault-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hashicorp-vault-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21682/hashicorp-vault-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21682"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "hashicorp-vault-plugin",
+  "popularity": 9465,
+  "previousTimestamp": "2026-06-04T05:02:23.00Z",
+  "previousVersion": "383.v7529eea_ef531",
+  "releaseTimestamp": "2026-08-05T12:48:22.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/hashicorp-vault-plugin",
+  "sha1": "9xZEu7pS98SKJLJZ/zg+IzWt6Rg=",
+  "sha256": "f7Up1nkf8+FMbUfxIk6m/LSvt8lnWB7kLb8jm7o/5rY=",
+  "size": 295548,
+  "title": "HashiCorp Vault",
+  "url": "https://updates.jenkins.io/download/plugins/hashicorp-vault-plugin/384.vda_86ec66c537/hashicorp-vault-plugin.hpi",
+  "version": "384.vda_86ec66c537",
+  "wiki": "https://plugins.jenkins.io/hashicorp-vault-plugin"
+}

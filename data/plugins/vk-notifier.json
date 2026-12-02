@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 02, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "625.vd896b_f445a_f8"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.11.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "spliterash",
+      "name": "Ilya Uskov"
+    }
+  ],
+  "excerpt": "Notifier plugin in vk conversation",
+  "gav": "io.jenkins.plugins:vk-notifier:1.0.3",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/vk-notifier/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vk-notifier/issues"
+    }
+  ],
+  "labels": [],
+  "name": "vk-notifier",
+  "popularity": 0,
+  "previousTimestamp": "2022-08-31T13:51:44.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2022-09-02T22:29:33.00Z",
+  "requiredCore": "2.289.3",
+  "scm": "https://github.com/jenkinsci/vk-notifier-plugin",
+  "sha1": "Qjh16yxF1UEG08sTDKi14f6oqz8=",
+  "sha256": "UxU8qA+SJ1FwewH8alWkMHNA+Ak38Q/gRKFpsQ5IqhE=",
+  "size": 20084,
+  "title": "VK Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/vk-notifier/1.0.3/vk-notifier.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/vk-notifier"
+}

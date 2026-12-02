@@ -1,0 +1,41 @@
+{
+  "buildDate": "Feb 07, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jdamato",
+      "name": "Joe Damato"
+    },
+    {
+      "developerId": "capotej",
+      "name": "Julio Capote"
+    }
+  ],
+  "excerpt": "This plugin allows pushing of built artifacts to packagecloud.i",
+  "gav": "org.jenkins-ci.plugins:packagecloud:1.12",
+  "health": 70,
+  "labels": [
+    "post-build"
+  ],
+  "name": "packagecloud",
+  "popularity": 13,
+  "previousTimestamp": "2016-12-13T22:23:57.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2018-02-07T03:41:57.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/packagecloud-plugin",
+  "sha1": "Fw+4Y/LUuDhL3IoXO/0qjN0vjDM=",
+  "sha256": "aDclIX/280qFL6/obaEFCTLkBzZPqFE45RHk6glzhqI=",
+  "size": 3077494,
+  "title": "packagecloud",
+  "url": "https://updates.jenkins.io/download/plugins/packagecloud/1.12/packagecloud.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/packagecloud"
+}

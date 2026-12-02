@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 29, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "toranainc",
+      "name": "toranainc toranainc"
+    }
+  ],
+  "excerpt": "This is ICEDQ plugin .",
+  "gav": "com.icedq.ci.plugin:icedq:1.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23620/icedq",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23620"
+    }
+  ],
+  "labels": [],
+  "name": "icedq",
+  "popularity": 1,
+  "previousTimestamp": "2018-06-29T13:43:06.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2018-06-29T13:48:20.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/icedq-plugin",
+  "sha1": "hW2oADYRZunGm1eGuqpLB+LjtXw=",
+  "sha256": "QbtAxXwmxO2tkmeUa+bDnUP1kPScKEtMI7nvNR70ufc=",
+  "size": 8532842,
+  "title": "iCEDQ",
+  "url": "https://updates.jenkins.io/download/plugins/icedq/1.5/icedq.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/icedq"
+}

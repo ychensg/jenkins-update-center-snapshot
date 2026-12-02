@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "froque",
+      "name": "Filipe Roque"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to build a Visual Basic 6 project (.vbp).",
+  "gav": "org.jenkins-ci.plugins:visual-basic-6:99.v6e533106c94a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21722/visual-basic-6",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21722"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "visual-basic-6",
+  "popularity": 68,
+  "previousTimestamp": "2026-02-12T18:41:57.00Z",
+  "previousVersion": "95.v6d8527942038",
+  "releaseTimestamp": "2026-02-12T23:26:08.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/visual-basic-6-plugin",
+  "sha1": "FOe2027owW1bcmxXO5z7Xwj89QM=",
+  "sha256": "iIgVoAUwMj9lUgC8Qjos2Xp4nfvEup9MSJ5w3gBaUpQ=",
+  "size": 10793,
+  "title": "Visual Basic 6",
+  "url": "https://updates.jenkins.io/download/plugins/visual-basic-6/99.v6e533106c94a_/visual-basic-6.hpi",
+  "version": "99.v6e533106c94a_",
+  "wiki": "https://plugins.jenkins.io/visual-basic-6"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "Jul 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.8.7.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "agentgonzo",
+      "name": "Steve Arch"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "JWT-Support plugin: Enables JWT based API authentication",
+  "gav": "io.jenkins.plugins:jwt-support:0.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23753/jwt-support",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23753"
+    }
+  ],
+  "labels": [],
+  "name": "jwt-support",
+  "popularity": 72,
+  "releaseTimestamp": "2018-07-19T14:24:31.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/jwt-support-plugin",
+  "sha1": "eQiXXKPrO6J8joSqfHPvrUBhd0k=",
+  "sha256": "qkRzbGAWUf4OBid8mejffUSVzPj6sElyfUhJ2hNdhaM=",
+  "size": 275200,
+  "title": "JWT Support",
+  "url": "https://updates.jenkins.io/download/plugins/jwt-support/0.5/jwt-support.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/jwt-support"
+}

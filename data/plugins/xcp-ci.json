@@ -1,0 +1,43 @@
+{
+  "buildDate": "Mar 22, 2016",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joaori",
+      "name": "João Ribeiro"
+    }
+  ],
+  "excerpt": "Allows the generation and deployment of Documentum xCP applications.",
+  "gav": "com.viltgroup.xcp.jenkins:xcp-ci:0.5.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20635/xcp-ci",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20635"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "xcp-ci",
+  "popularity": 10,
+  "previousTimestamp": "2016-03-02T22:20:10.00Z",
+  "previousVersion": "0.5.4",
+  "releaseTimestamp": "2016-03-22T22:23:24.00Z",
+  "requiredCore": "1.617",
+  "scm": "https://github.com/jenkinsci/jenkins-xcp-ci-plugin",
+  "sha1": "bQDToI6s3oXNRqNuUZBGDsfSQC4=",
+  "sha256": "+fijuGhyXcIytQrqsBkTPHB2KVkJUyeHW+iYyzPJXwI=",
+  "size": 37908,
+  "title": "Documentum xCP",
+  "url": "https://updates.jenkins.io/download/plugins/xcp-ci/0.5.5/xcp-ci.hpi",
+  "version": "0.5.5",
+  "wiki": "https://plugins.jenkins.io/xcp-ci"
+}

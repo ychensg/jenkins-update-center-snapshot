@@ -1,0 +1,83 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gitlab-api",
+      "optional": false,
+      "version": "6.2.0-111.vf174d6b_8c12e"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.6-12.vb_1833c1231d3"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.8.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "525.v2458b_d8a_1a_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "elhabib_med",
+      "name": "Mohamed El Habib"
+    },
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    }
+  ],
+  "excerpt": "This is the an authentication plugin using gitlab OAuth.",
+  "gav": "org.jenkins-ci.plugins:gitlab-oauth:1.31",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21470/gitlab-oauth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21470"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "gitlab-oauth",
+  "popularity": 11330,
+  "previousTimestamp": "2026-05-23T19:27:42.00Z",
+  "previousVersion": "1.30",
+  "releaseTimestamp": "2026-11-06T01:58:09.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/gitlab-oauth-plugin",
+  "sha1": "FO6K/+SGq0olBLXD1Iry6FcR4y4=",
+  "sha256": "yqRhB7AMncTMGpvpGqSKi4HW+zPOPzIV4m46tgrha1c=",
+  "size": 55241,
+  "title": "GitLab Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-oauth/1.31/gitlab-oauth.hpi",
+  "version": "1.31",
+  "wiki": "https://plugins.jenkins.io/gitlab-oauth"
+}

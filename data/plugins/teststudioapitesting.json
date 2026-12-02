@@ -1,0 +1,34 @@
+{
+  "buildDate": "Feb 04, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "deyan_kalinov",
+      "name": "Deyan Kalinov"
+    }
+  ],
+  "excerpt": "Progress TestStudio for API Test Runner",
+  "gav": "org.jenkins-ci.plugins:teststudioapitesting:1.0.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23442/teststudioapitesting",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23442"
+    }
+  ],
+  "labels": [],
+  "name": "teststudioapitesting",
+  "popularity": 5,
+  "releaseTimestamp": "2018-02-04T13:36:20.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/teststudioapitesting-plugin",
+  "sha1": "/+nZnYiXeHi7SB0HI1u+5r66odU=",
+  "sha256": "8ln7XWannvAAYJXzFV6DuAYR7iMYTOLHOFwJMrnu6jo=",
+  "size": 14704,
+  "title": "Progress TestStudio for API",
+  "url": "https://updates.jenkins.io/download/plugins/teststudioapitesting/1.0.1/teststudioapitesting.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/teststudioapitesting"
+}

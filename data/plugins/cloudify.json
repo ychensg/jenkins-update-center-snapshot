@@ -1,0 +1,68 @@
+{
+  "buildDate": "Feb 02, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.28"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "4.0.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.7"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.11.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "isaac_s",
+      "name": "Isaac Shabtay"
+    },
+    {
+      "developerId": "cosmo_admin",
+      "name": "cosmo admin"
+    },
+    {
+      "developerId": "alexmolev",
+      "name": "Alex Molev"
+    }
+  ],
+  "excerpt": "This plugin provides integration between Jenkins and Cloudify.",
+  "gav": "io.jenkins.plugins:cloudify:1.0.11",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudify-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudify-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "orchestration"
+  ],
+  "name": "cloudify",
+  "popularity": 16,
+  "previousTimestamp": "2022-01-31T21:30:46.00Z",
+  "previousVersion": "1.0.10",
+  "releaseTimestamp": "2022-02-02T09:00:32.00Z",
+  "requiredCore": "2.222.1",
+  "scm": "https://github.com/jenkinsci/cloudify-plugin",
+  "sha1": "w4NBFR4CoyhBy7QoSa/XzO0tff4=",
+  "sha256": "mT6vMlAWmnBphH63YBvq3ixqDdjRgQZOKr3JkTj29Zo=",
+  "size": 8391747,
+  "title": "Cloudify",
+  "url": "https://updates.jenkins.io/download/plugins/cloudify/1.0.11/cloudify.hpi",
+  "version": "1.0.11",
+  "wiki": "https://plugins.jenkins.io/cloudify"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 03, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "isparkes",
+      "name": "Ian Sparkes"
+    },
+    {
+      "developerId": "laszlomiklosik",
+      "name": "Laszlo Miklosik"
+    }
+  ],
+  "excerpt": "This plugin can update Jira issues by changing their workflow status and adding comments.",
+  "gav": "info.bluefloyd.jenkins:jenkins-jira-issue-updater:1.18",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17590/jenkins-jira-issue-updater",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17590"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "jenkins-jira-issue-updater",
+  "popularity": 1518,
+  "previousTimestamp": "2015-10-21T18:14:07.00Z",
+  "previousVersion": "1.17",
+  "releaseTimestamp": "2015-12-03T21:36:17.00Z",
+  "requiredCore": "1.600",
+  "scm": "https://github.com/jenkinsci/jira-issue-updater-plugin",
+  "sha1": "sAOhD7DDmajli8qDmKr/zodVgsg=",
+  "sha256": "bklh6dgbXuEyJs20OsOfw2JWCSur3q7VV/i5JHwec90=",
+  "size": 1378519,
+  "title": "Jira Issue Updater",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-jira-issue-updater/1.18/jenkins-jira-issue-updater.hpi",
+  "version": "1.18",
+  "wiki": "https://plugins.jenkins.io/jenkins-jira-issue-updater"
+}

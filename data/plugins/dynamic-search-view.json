@@ -1,0 +1,43 @@
+{
+  "buildDate": "Sep 14, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "kmartens27",
+      "name": "Kevin Martens"
+    }
+  ],
+  "excerpt": "Provides a dynamic View, which allows users to set search filters directly on the main page.",
+  "gav": "com.synopsys.arc.jenkinsci:dynamic-search-view:0.4.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17668/dynamic-search-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17668"
+    }
+  ],
+  "labels": [
+    "ui",
+    "view"
+  ],
+  "name": "dynamic-search-view",
+  "popularity": 355,
+  "previousTimestamp": "2018-02-27T07:52:34.00Z",
+  "previousVersion": "0.3.0",
+  "releaseTimestamp": "2022-09-14T18:31:25.00Z",
+  "requiredCore": "2.346.3",
+  "scm": "https://github.com/jenkinsci/dynamic-search-view-plugin",
+  "sha1": "b6v8mcS7CpQlOd+hzfINDccE2ww=",
+  "sha256": "eK93P1NjPgp1FnknYneN/62b3RNyb/FIZ7pkOzWmpWY=",
+  "size": 22423,
+  "title": "Dynamic Search View",
+  "url": "https://updates.jenkins.io/download/plugins/dynamic-search-view/0.4.0/dynamic-search-view.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/dynamic-search-view"
+}

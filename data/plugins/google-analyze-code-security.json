@@ -1,0 +1,51 @@
+{
+  "buildDate": "Mar 28, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sanyam803",
+      "name": "sanyam"
+    },
+    {
+      "developerId": "adishagarwal",
+      "name": "Adish"
+    }
+  ],
+  "excerpt": "This plugin provides functionality to scan code for vulnerability during the build step of the project.",
+  "gav": "io.jenkins.plugins:google-analyze-code-security:47.v1c5fa_28b_0e8d",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29324/google-analyze-code-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29324"
+    }
+  ],
+  "labels": [],
+  "name": "google-analyze-code-security",
+  "popularity": 10,
+  "previousTimestamp": "2024-02-19T21:06:26.00Z",
+  "previousVersion": "45.v6d8a_fd46b_887",
+  "releaseTimestamp": "2024-03-28T11:39:29.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/google-analyze-code-security-plugin",
+  "sha1": "ROj77DCqay7JBqTaUeKRGGBh2wQ=",
+  "sha256": "p6KNXhTnOLbWXuPHFfJ2KYjcXf1zCKxQjhFWkXL0N1c=",
+  "size": 5161793,
+  "title": "Google Analyze Code Security",
+  "url": "https://updates.jenkins.io/download/plugins/google-analyze-code-security/47.v1c5fa_28b_0e8d/google-analyze-code-security.hpi",
+  "version": "47.v1c5fa_28b_0e8d",
+  "wiki": "https://plugins.jenkins.io/google-analyze-code-security"
+}

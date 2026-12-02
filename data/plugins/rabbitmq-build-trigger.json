@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 12, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rabbitmq-consumer",
+      "optional": false,
+      "version": "2.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rin_ne",
+      "name": "rin_ne"
+    }
+  ],
+  "excerpt": "This plugin triggers build using remote build message in RabbitMQ queue.",
+  "gav": "org.jenkins-ci.plugins:rabbitmq-build-trigger:2.5",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17475/rabbitmq-build-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17475"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "rabbitmq-build-trigger",
+  "popularity": 194,
+  "previousTimestamp": "2014-08-19T06:27:15.00Z",
+  "previousVersion": "2.3",
+  "releaseTimestamp": "2017-10-12T09:19:33.00Z",
+  "requiredCore": "1.625",
+  "scm": "https://github.com/jenkinsci/rabbitmq-build-trigger-plugin",
+  "sha1": "85+0cfRvw1vZ+aUTf3lRtOILX1E=",
+  "sha256": "4SrL7OYpbIH1vtqCCHPmXuL7yzjogljTuNq+v0ggKVw=",
+  "size": 475979,
+  "title": "RabbitMQ Build Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/rabbitmq-build-trigger/2.5/rabbitmq-build-trigger.hpi",
+  "version": "2.5",
+  "wiki": "https://plugins.jenkins.io/rabbitmq-build-trigger"
+}

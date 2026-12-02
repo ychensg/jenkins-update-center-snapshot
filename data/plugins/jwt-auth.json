@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 24, 2022",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "435.v79ef3972b_5c7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dnuevo",
+      "name": "Dario Nuevo"
+    }
+  ],
+  "excerpt": "Authentication plugin that uses a configurable HTTP header (that should be provided upstream) assumed to be a JWT token. This JWT token can be used as a source for user authentication.",
+  "gav": "io.jenkins.plugins:jwt-auth:0.3.0",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jwt-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jwt-auth-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jwt-auth",
+  "popularity": 189,
+  "previousTimestamp": "2021-10-22T11:08:55.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2022-10-24T05:08:03.00Z",
+  "requiredCore": "2.332.4",
+  "scm": "https://github.com/jenkinsci/jwt-auth-plugin",
+  "sha1": "CKQnvmnjA8DEGkyF6EvRc2+9Il0=",
+  "sha256": "49J90EVYQAynszvRjc5M08oXaTTq3eH76DvSYZhJvxk=",
+  "size": 289553,
+  "title": "JWT Auth",
+  "url": "https://updates.jenkins.io/download/plugins/jwt-auth/0.3.0/jwt-auth.hpi",
+  "version": "0.3.0",
+  "wiki": "https://plugins.jenkins.io/jwt-auth"
+}

@@ -1,0 +1,60 @@
+{
+  "buildDate": "Oct 11, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "neotyspluginsupport",
+      "name": "Neotys Dev"
+    }
+  ],
+  "excerpt": "Integrates NeoLoad results, generates trend graphs, and links to NeoLoad reports.",
+  "gav": "org.jenkins-ci.plugins:neoload-jenkins-plugin:2.2.11",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18149/neoload-jenkins-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18149"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc"
+  ],
+  "name": "neoload-jenkins-plugin",
+  "popularity": 191,
+  "previousTimestamp": "2021-06-04T11:42:59.00Z",
+  "previousVersion": "2.2.10",
+  "releaseTimestamp": "2021-10-11T12:55:38.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/neoload-plugin",
+  "sha1": "BGfmeS0wYG+OrA2X5rHF9AlD4lw=",
+  "sha256": "LlaERkDIM6ebN4LQikIcPBjloi1fYIBkS++myHX1Plo=",
+  "size": 3350700,
+  "title": "NeoLoad",
+  "url": "https://updates.jenkins.io/download/plugins/neoload-jenkins-plugin/2.2.11/neoload-jenkins-plugin.hpi",
+  "version": "2.2.11",
+  "wiki": "https://plugins.jenkins.io/neoload-jenkins-plugin"
+}

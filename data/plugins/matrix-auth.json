@@ -1,0 +1,56 @@
+{
+  "buildDate": "Jul 14, 2026",
+  "compatibleSinceVersion": "3.2",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2036.v0b_c2de701dcb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1100.ve9eed61d16c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    }
+  ],
+  "excerpt": "Offers matrix-based security authorization strategies (global and per-project).",
+  "gav": "org.jenkins-ci.plugins:matrix-auth:3.3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18131/matrix-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18131"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "matrix-auth",
+  "popularity": 208818,
+  "previousTimestamp": "2026-04-28T09:03:29.00Z",
+  "previousVersion": "3.2.10",
+  "releaseTimestamp": "2026-07-14T08:49:45.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/matrix-auth-plugin",
+  "sha1": "yn+Sw+hN9t+xbXTDwnTSP8uKLJY=",
+  "sha256": "uPepFvHeCHLUwWJkvPlgT9tbLaGCd2R0WUbHrF9hOUg=",
+  "size": 183653,
+  "title": "Matrix Authorization Strategy",
+  "url": "https://updates.jenkins.io/download/plugins/matrix-auth/3.3/matrix-auth.hpi",
+  "version": "3.3",
+  "wiki": "https://plugins.jenkins.io/matrix-auth"
+}

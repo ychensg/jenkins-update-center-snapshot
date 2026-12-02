@@ -1,0 +1,86 @@
+{
+  "buildDate": "Nov 17, 2026",
+  "compatibleSinceVersion": "1.5",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0.0"
+    },
+    {
+      "name": "clover",
+      "optional": true,
+      "version": "4.7.1"
+    },
+    {
+      "name": "cobertura",
+      "optional": true,
+      "version": "1.17"
+    },
+    {
+      "name": "cucumber-testresult-plugin",
+      "optional": true,
+      "version": "0.9.7"
+    },
+    {
+      "name": "jacoco",
+      "optional": true,
+      "version": "2.1.0"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1.47"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1336.vf33a_a_9863911"
+    },
+    {
+      "name": "testng-plugin",
+      "optional": true,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fengxx",
+      "name": "Ted Xiao"
+    },
+    {
+      "developerId": "srv_splunk_devops_uploader",
+      "name": "Ted Xiao"
+    }
+  ],
+  "excerpt": "Splunk plugin for Jenkins provides deep insights into your Jenkins controller and agent infrastructure, job and build details such as console logs, status, artifacts, and an incredibly efficient way to analyze test results.",
+  "gav": "com.splunk.splunkins:splunk-devops:1.11.3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21829/splunk-devops",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21829"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build",
+    "report"
+  ],
+  "name": "splunk-devops",
+  "popularity": 2884,
+  "previousTimestamp": "2026-02-09T17:35:12.00Z",
+  "previousVersion": "1.11.2",
+  "releaseTimestamp": "2026-11-17T13:43:57.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/splunk-devops-plugin",
+  "sha1": "2CnUrhAmMyFwRG+Hg6K67zGLGZM=",
+  "sha256": "ZdxORumd9rvnSszUx2FIBXKG/UkZoJyTYfkbbRrSOug=",
+  "size": 1495843,
+  "title": "Splunk",
+  "url": "https://updates.jenkins.io/download/plugins/splunk-devops/1.11.3/splunk-devops.hpi",
+  "version": "1.11.3",
+  "wiki": "https://plugins.jenkins.io/splunk-devops"
+}

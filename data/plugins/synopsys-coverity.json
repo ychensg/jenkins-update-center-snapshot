@@ -1,0 +1,86 @@
+{
+  "buildDate": "Aug 30, 2024",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1139.veb_9579fca_33b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "2729.2732.vda_e3f07b_5a_f8"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.83"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1203.v7b_7023424efe"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "622.vb_8e7c15b_c95a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bdsoss",
+      "name": "Black Duck Software"
+    },
+    {
+      "developerId": "jcroall",
+      "name": "James Croall"
+    },
+    {
+      "developerId": "sshreyas",
+      "name": "Shreyas Satyanarayana"
+    },
+    {
+      "developerId": "schatti",
+      "name": "Suresh"
+    },
+    {
+      "developerId": "akamen",
+      "name": "Ari Kamen"
+    }
+  ],
+  "excerpt": "Synopsys Coverity plugin",
+  "gav": "org.jenkins-ci.plugins:synopsys-coverity:3.0.5",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24024/synopsys-coverity",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24024"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "synopsys-coverity",
+  "popularity": 982,
+  "previousTimestamp": "2024-08-13T07:01:38.00Z",
+  "previousVersion": "3.0.4",
+  "releaseTimestamp": "2024-08-30T06:05:49.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/synopsys-coverity-plugin",
+  "sha1": "wMbORujZv00SwzewL+nkKI6/gMM=",
+  "sha256": "MxCLuSAMrwroxCn3AmVaFL66yrTbGQN01xiBR/jFChg=",
+  "size": 25024525,
+  "title": "Synopsys Coverity",
+  "url": "https://updates.jenkins.io/download/plugins/synopsys-coverity/3.0.5/synopsys-coverity.hpi",
+  "version": "3.0.5",
+  "wiki": "https://plugins.jenkins.io/synopsys-coverity"
+}

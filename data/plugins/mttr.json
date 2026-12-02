@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jan 31, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is used to statistics the mean time to repair for job&#39;s builds.",
+  "gav": "org.jenkins-ci.plugins:mttr:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17565/mttr",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17565"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "mttr",
+  "popularity": 102,
+  "releaseTimestamp": "2013-01-31T13:24:03.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/mttr-plugin",
+  "sha1": "/AnGwcRKQYoeOKtx4KoWXEpM1hY=",
+  "sha256": "EyC24dAbfiPlqgIjMTHiLVqR8UerVyxzoll7mmpnJvE=",
+  "size": 30626,
+  "title": "mean time to repair",
+  "url": "https://updates.jenkins.io/download/plugins/mttr/1.1/mttr.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/mttr"
+}

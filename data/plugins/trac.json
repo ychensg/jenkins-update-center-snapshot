@@ -1,0 +1,45 @@
+{
+  "buildDate": "Feb 08, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": true,
+      "version": "1.1.14"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.3"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://trac.edgewall.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Edgewall Trac</a> to Hudson.",
+  "gav": "org.jenkins-ci.plugins:trac:1.13",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15494/trac",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15494"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "trac",
+  "popularity": 117,
+  "previousTimestamp": "2011-11-04T16:10:48.00Z",
+  "previousVersion": "1.12",
+  "releaseTimestamp": "2012-02-08T19:56:14.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/trac-plugin",
+  "sha1": "z8tyrD9yYpCGZ0TEnoNgYNGax40=",
+  "sha256": "rE8cL5hEkxOhohgBwqHIQSsdGLw+tXZ+mLSNaMbfTKY=",
+  "size": 33658,
+  "title": "Edgewall Trac",
+  "url": "https://updates.jenkins.io/download/plugins/trac/1.13/trac.hpi",
+  "version": "1.13",
+  "wiki": "https://plugins.jenkins.io/trac"
+}

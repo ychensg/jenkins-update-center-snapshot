@@ -1,0 +1,66 @@
+{
+  "buildDate": "Jan 15, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1810.v9b_c30a_249a_4c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1385.vb_58b_86ea_fff1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1337.v60b_d7b_c7b_c9f"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "540.vb_e8849e1a_b_d8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "isacholm",
+      "name": "Isac Holm"
+    },
+    {
+      "developerId": "magnusbaeck",
+      "name": "Magnus Bäck"
+    }
+  ],
+  "excerpt": "Broadcasts Eiffel messages on an MQ server.",
+  "gav": "com.axis.jenkins.plugins.eiffel:eiffel-broadcaster:2.10.3",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/eiffel-broadcaster-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eiffel-broadcaster-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "eiffel-broadcaster",
+  "popularity": 21,
+  "previousTimestamp": "2024-08-06T13:27:19.00Z",
+  "previousVersion": "2.10.2",
+  "releaseTimestamp": "2025-01-15T22:04:58.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/eiffel-broadcaster-plugin",
+  "sha1": "iUxAIjzvf928NUKg69kO9gSGwSk=",
+  "sha256": "2gNYUhjRjd+Twd8p/paau+s0EnaVhDYIW05zdXHDZjw=",
+  "size": 4475990,
+  "title": "Eiffel Broadcaster",
+  "url": "https://updates.jenkins.io/download/plugins/eiffel-broadcaster/2.10.3/eiffel-broadcaster.hpi",
+  "version": "2.10.3",
+  "wiki": "https://plugins.jenkins.io/eiffel-broadcaster"
+}

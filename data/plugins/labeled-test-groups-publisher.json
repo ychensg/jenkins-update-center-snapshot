@@ -1,0 +1,49 @@
+{
+  "buildDate": "Aug 11, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lbordowitz",
+      "name": "Larry Bordowitz"
+    }
+  ],
+  "excerpt": "Allows test results to be grouped by type (unit, smoke, regression etc).",
+  "gav": "org.jenkins-ci.plugins:labeled-test-groups-publisher:1.2.9",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16071/labeled-test-groups-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16071"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "labeled-test-groups-publisher",
+  "popularity": 93,
+  "previousTimestamp": "2015-11-20T18:56:36.00Z",
+  "previousVersion": "1.2.8",
+  "releaseTimestamp": "2017-08-11T22:21:58.00Z",
+  "requiredCore": "1.577",
+  "scm": "https://github.com/jenkinsci/labeled-test-groups-publisher-plugin",
+  "sha1": "DrnZ6k1mWFUMVvRYLj9WEOtrNn4=",
+  "sha256": "FmGP9oyzNj6PNvE+tMzHFdG/ao7cuEL6j0DX7BLZlBI=",
+  "size": 55241,
+  "title": "Labeled Test Groups Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/labeled-test-groups-publisher/1.2.9/labeled-test-groups-publisher.hpi",
+  "version": "1.2.9",
+  "wiki": "https://plugins.jenkins.io/labeled-test-groups-publisher"
+}

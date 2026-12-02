@@ -1,0 +1,142 @@
+{
+  "buildDate": "Aug 29, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.23"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.34"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1291.v51fd2a_625da_7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "657.v03b_e8115821b_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "865.v43e78cc44e0d"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.200.vb_9327d658781"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1259.v65ffcef24a_88"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "463.vedf8358e006b_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "822.824.v14451b_c0fd42"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.2.21-449.v6960d7c54c69"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "683.vb_16722fb_b_80b_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1321.va_73c0795b_923"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.17.3"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "400.v35420b_922dcb_"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.133.vfb_8a_7b_9c5dd1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "devennorton",
+      "name": "Deven Norton"
+    },
+    {
+      "developerId": "sour0205",
+      "name": "Sourabh Jain"
+    },
+    {
+      "developerId": "SumoApps"
+    }
+  ],
+  "excerpt": "Send build info to Sumologic.",
+  "gav": "org.jenkins-ci.plugins:sumologic-publisher:2.2.7",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sumologic-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sumologic-publisher-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20845/sumologic-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20845"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build"
+  ],
+  "name": "sumologic-publisher",
+  "popularity": 327,
+  "previousTimestamp": "2024-03-05T07:03:50.00Z",
+  "previousVersion": "2.2.6",
+  "releaseTimestamp": "2025-08-29T10:42:42.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/sumologic-publisher-plugin",
+  "sha1": "8PPReSSSr8/hVw4bSfGjrsEa2nA=",
+  "sha256": "h0160irDKS3XzsLnNNO4aRL2TNfeXCRPtMNWJmF62XY=",
+  "size": 4039631,
+  "title": "Sumologic Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/sumologic-publisher/2.2.7/sumologic-publisher.hpi",
+  "version": "2.2.7",
+  "wiki": "https://plugins.jenkins.io/sumologic-publisher"
+}

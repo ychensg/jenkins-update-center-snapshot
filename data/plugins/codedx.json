@@ -1,0 +1,52 @@
+{
+  "buildDate": "Nov 14, 2024",
+  "compatibleSinceVersion": "4.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.11"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bobbyf_synopsys",
+      "name": "Bobby"
+    },
+    {
+      "developerId": "tylerc_synopsys",
+      "name": "Tyler"
+    }
+  ],
+  "excerpt": "Allows Jenkins to push source and build artifacts to <a href=\"https://codedx.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Code Dx</a> and display the aggregated results of its <a href=\"http://codedx.com/supported-tools/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">full suite</a> of Static Analysis tools.",
+  "gav": "org.jenkins-ci.plugins:codedx:4.1.0",
+  "health": 90,
+  "labels": [
+    "report"
+  ],
+  "name": "codedx",
+  "popularity": 52,
+  "previousTimestamp": "2024-10-30T16:34:04.00Z",
+  "previousVersion": "4.0.3",
+  "releaseTimestamp": "2024-11-14T19:54:41.00Z",
+  "requiredCore": "2.200",
+  "scm": "https://github.com/jenkinsci/codedx-plugin",
+  "sha1": "WpREl9D5I564U8U84oJFfntj++w=",
+  "sha256": "uUpRa/JUGLQqKlJEakeJfHEAN25D/JOMgT5gEROKVp8=",
+  "size": 1657342,
+  "title": "Code Dx",
+  "url": "https://updates.jenkins.io/download/plugins/codedx/4.1.0/codedx.hpi",
+  "version": "4.1.0",
+  "wiki": "https://plugins.jenkins.io/codedx"
+}

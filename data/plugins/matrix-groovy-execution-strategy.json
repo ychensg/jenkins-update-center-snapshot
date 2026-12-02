@@ -1,0 +1,55 @@
+{
+  "buildDate": "Sep 24, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.15"
+    },
+    {
+      "name": "envinject",
+      "optional": true,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jeremym",
+      "name": "Jeremy Marshall"
+    }
+  ],
+  "excerpt": "Matrix Groovy Execution Strategy Plugin",
+  "gav": "org.jenkins-ci.plugins:matrix-groovy-execution-strategy:1.0.8",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/matrix-groovy-execution-strategy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-groovy-execution-strategy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "groovy-related",
+    "misc"
+  ],
+  "name": "matrix-groovy-execution-strategy",
+  "popularity": 727,
+  "previousTimestamp": "2017-08-23T21:07:06.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2022-09-24T10:55:33.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/matrix-groovy-execution-strategy-plugin",
+  "sha1": "0Lc13fIdjiAwmvM3zcxVpoblA2Q=",
+  "sha256": "70erO4v1yLetLYYBNI4N6l4cHWMShw91rl2n3See70U=",
+  "size": 65989,
+  "title": "Matrix Groovy Execution Strategy",
+  "url": "https://updates.jenkins.io/download/plugins/matrix-groovy-execution-strategy/1.0.8/matrix-groovy-execution-strategy.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/matrix-groovy-execution-strategy"
+}

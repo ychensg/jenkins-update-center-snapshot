@@ -1,0 +1,56 @@
+{
+  "buildDate": "Feb 05, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-172.vda_da_1feeb_c6e"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4009.v0089238351a_9"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "508.v584c0e9a_2177"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jasperyue",
+      "name": "Tongshu"
+    }
+  ],
+  "excerpt": "Pipeline Input Step Notification Plugin",
+  "gav": "io.jenkins.plugins:pipeline-input-notification:17.v3401b_efd3f89",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-input-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-input-notification-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devops",
+    "notification",
+    "pipeline"
+  ],
+  "name": "pipeline-input-notification",
+  "popularity": 448,
+  "previousTimestamp": "2023-01-18T10:08:16.00Z",
+  "previousVersion": "15.v175f12f20f9e",
+  "releaseTimestamp": "2025-02-05T01:42:57.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/pipeline-input-notification-plugin",
+  "sha1": "vjvsNa8+mGsqsHocWB0PS0tRuX8=",
+  "sha256": "1NFmDRh3C6dCTIhWbAxDSTBWlfKRAlkGDInEb0w3aXQ=",
+  "size": 2482110,
+  "title": "Pipeline Input Step Notification",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-input-notification/17.v3401b_efd3f89/pipeline-input-notification.hpi",
+  "version": "17.v3401b_efd3f89",
+  "wiki": "https://plugins.jenkins.io/pipeline-input-notification"
+}

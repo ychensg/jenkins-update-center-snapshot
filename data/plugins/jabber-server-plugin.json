@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 16, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "peter_rader",
+      "name": "Peter Rader"
+    }
+  ],
+  "excerpt": "Create a XMPP-Server for <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Standard&#43;Security&#43;Setup\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkin&#39;s standard user database </a>.",
+  "gav": "de.e-nexus:jabber-server-plugin:1.9",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jabber-server-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jabber-server-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19230/jabber-server-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19230"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "trigger"
+  ],
+  "name": "jabber-server-plugin",
+  "popularity": 3,
+  "previousTimestamp": "2014-07-15T06:33:23.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2014-07-16T20:20:32.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/jabber-server-plugin",
+  "sha1": "3Ad31N9LG9aT77fgdWgzv4hjAGk=",
+  "sha256": "8JuvYUcGGqFvW5cQIMleci2YeqDY+061LXI4jD1IGqY=",
+  "size": 1723636,
+  "title": "Jabber Server",
+  "url": "https://updates.jenkins.io/download/plugins/jabber-server-plugin/1.9/jabber-server-plugin.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/jabber-server-plugin"
+}

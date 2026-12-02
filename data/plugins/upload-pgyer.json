@@ -1,0 +1,60 @@
+{
+  "buildDate": "Oct 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1384.vf0a_2ed06f9c6"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rexshi",
+      "name": "rex"
+    }
+  ],
+  "excerpt": "Upload Android, iOS and HarmonyOS builds to PGYER (pgyer.com) for beta distribution.",
+  "gav": "ren.helloworld:upload-pgyer:3.62.v54f89f8cd3c9",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/upload-pgyer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/upload-pgyer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "ios"
+  ],
+  "name": "upload-pgyer",
+  "popularity": 711,
+  "previousTimestamp": "2026-10-21T03:30:42.00Z",
+  "previousVersion": "3.60.v999dc2460b_b_a_",
+  "releaseTimestamp": "2026-10-25T02:57:26.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/upload-pgyer-plugin",
+  "sha1": "oN2xCw4HnTaCsmnyJnJDKECnaXs=",
+  "sha256": "30NPWhmsL5sMGh09fsrjutiEEXFcM0Mf54+p80uaMew=",
+  "size": 63294,
+  "title": "Upload to PGYER",
+  "url": "https://updates.jenkins.io/download/plugins/upload-pgyer/3.62.v54f89f8cd3c9/upload-pgyer.hpi",
+  "version": "3.62.v54f89f8cd3c9",
+  "wiki": "https://plugins.jenkins.io/upload-pgyer"
+}

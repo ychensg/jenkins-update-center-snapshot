@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4331.v9d06ed4658ff"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "725.ve52b_2328a_fde"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "HarryJ"
+    }
+  ],
+  "excerpt": "AuditFlow - Lightweight audit log dashboard for Jenkins. Captures authentication, builds, job lifecycle, and configuration changes with filtering, search, and export. Logs stored in $JENKINS_HOME/auditflow-logs/.",
+  "gav": "io.jenkins.plugins:auditflow:92.v7b_d3a_8f69344",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/auditflow-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/auditflow-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "auditflow",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-29T13:50:30.00Z",
+  "previousVersion": "91.v5fc641e7256d",
+  "releaseTimestamp": "2026-11-15T05:25:25.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/auditflow-plugin",
+  "sha1": "TXfhFEJz9mYGJOd8LgtSpJSsY4g=",
+  "sha256": "R+3rQrn0LTDtknCUMuC9uoHVBO8jl6z6yhfSTGsrVt0=",
+  "size": 289439,
+  "title": "AuditFlow",
+  "url": "https://updates.jenkins.io/download/plugins/auditflow/92.v7b_d3a_8f69344/auditflow.hpi",
+  "version": "92.v7b_d3a_8f69344",
+  "wiki": "https://plugins.jenkins.io/auditflow"
+}

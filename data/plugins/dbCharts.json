@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jun 29, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Add charts based on JDBC database data series.",
+  "gav": "org.jenkins-ci.plugins:dbCharts:0.5.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15706/dbCharts",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15706"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "dbCharts",
+  "popularity": 42,
+  "previousTimestamp": "2011-02-17T19:30:07.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2013-06-29T10:55:00.00Z",
+  "requiredCore": "1.495",
+  "scm": "https://github.com/jenkinsci/dbCharts-plugin",
+  "sha1": "/zOZXie7z7Qo0+4xjAaAg4oFyB4=",
+  "sha256": "0GDkbutNf6f+/d0dQTVHGVA1Mum3f1RoMlYBzb57DII=",
+  "size": 5009757,
+  "title": "dbCharts",
+  "url": "https://updates.jenkins.io/download/plugins/dbCharts/0.5.2/dbCharts.hpi",
+  "version": "0.5.2",
+  "wiki": "https://plugins.jenkins.io/dbCharts"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 11, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "31.v4757b_6987003"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin introduces templates for workflows (pipelines).",
+  "gav": "org.jenkins.plugin.templateWorkflows:template-workflows:41.v32d86a_313b_4a",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17584/template-workflows",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17584"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "template-workflows",
+  "popularity": 299,
+  "previousTimestamp": "2022-11-11T13:42:01.00Z",
+  "previousVersion": "40.v5ca_b_f49b_c5a_a",
+  "releaseTimestamp": "2022-11-11T14:02:06.00Z",
+  "requiredCore": "2.346.1",
+  "scm": "https://github.com/jenkinsci/template-workflows-plugin",
+  "sha1": "3yD31aTqEKGH3DZTENmB5+N04QE=",
+  "sha256": "bUU8RZRaF+1V8H/stNgyGuYFvs4/1HmZC9yXyvwtUJc=",
+  "size": 24831,
+  "title": "Template Workflows",
+  "url": "https://updates.jenkins.io/download/plugins/template-workflows/41.v32d86a_313b_4a/template-workflows.hpi",
+  "version": "41.v32d86a_313b_4a",
+  "wiki": "https://plugins.jenkins.io/template-workflows"
+}

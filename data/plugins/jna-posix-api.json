@@ -1,0 +1,30 @@
+{
+  "buildDate": "Jun 25, 2018",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides <a href=\"https://github.com/jenkinsci/jna-posix\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jna-posix</a> API for other plugins.",
+  "gav": "io.jenkins.plugins:jna-posix-api:1.0.3-jenkins-1",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23821/jna-posix-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23821"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "jna-posix-api",
+  "popularity": 88,
+  "releaseTimestamp": "2018-06-25T08:24:22.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/jna-posix-api-api-plugin",
+  "sha1": "nqbsa7wKZey4Tb6qJ1BfpL3XM4g=",
+  "sha256": "KFZ0xQkJ4E5OaJblCOzEbzWkIE41EngSmM2PUkDWa40=",
+  "size": 85140,
+  "title": "jnr-posix API",
+  "url": "https://updates.jenkins.io/download/plugins/jna-posix-api/1.0.3-jenkins-1/jna-posix-api.hpi",
+  "version": "1.0.3-jenkins-1",
+  "wiki": "https://plugins.jenkins.io/jna-posix-api"
+}

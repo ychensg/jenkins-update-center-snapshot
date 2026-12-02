@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jun 30, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oversecured",
+      "name": "Sergey"
+    }
+  ],
+  "excerpt": "Oversecured",
+  "gav": "io.jenkins.plugins:oversecured:1.1",
+  "health": 80,
+  "labels": [
+    "android",
+    "devops",
+    "devsecops",
+    "security"
+  ],
+  "name": "oversecured",
+  "popularity": 3,
+  "previousTimestamp": "2021-01-11T11:50:28.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2022-06-30T12:04:34.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/oversecured-plugin",
+  "sha1": "4pegExSiziGyXfSw9Vij+skMl2o=",
+  "sha256": "suacK0L/frunNuCoqmB2PbgKEb0AbKhr5G3wJsvRFwc=",
+  "size": 850333,
+  "title": "Oversecured",
+  "url": "https://updates.jenkins.io/download/plugins/oversecured/1.1/oversecured.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/oversecured"
+}

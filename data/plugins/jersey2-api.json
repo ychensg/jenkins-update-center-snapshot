@@ -1,0 +1,59 @@
+{
+  "buildDate": "Apr 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "jaxb",
+      "optional": true,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": true,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": true,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://jcp.org/en/jsr/detail?id&#61;370\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JAX-RS 2.1</a> and <a href=\"https://eclipse-ee4j.github.io/jersey/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jersey 2</a> APIs for other plugins.",
+  "gav": "io.jenkins.plugins:jersey2-api:2.48-180.ve47b_264f849b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jersey2-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jersey2-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jersey2-api",
+  "popularity": 58528,
+  "previousTimestamp": "2025-06-15T14:12:47.00Z",
+  "previousVersion": "2.47-165.ve7809a_3e87e0",
+  "releaseTimestamp": "2026-04-01T16:46:43.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jersey2-api-plugin",
+  "sha1": "LlKTAlhXM+coaimucu0OFhfUiSY=",
+  "sha256": "N+PFhdYLxlIkodSF/lNiAgYvSGVuq7AZ+aLnQXdwR68=",
+  "size": 5151923,
+  "title": "Jersey 2 API",
+  "url": "https://updates.jenkins.io/download/plugins/jersey2-api/2.48-180.ve47b_264f849b_/jersey2-api.hpi",
+  "version": "2.48-180.ve47b_264f849b_",
+  "wiki": "https://plugins.jenkins.io/jersey2-api"
+}

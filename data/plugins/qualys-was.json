@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1502.v5c95e620ddfe"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qualys",
+      "name": "Qualys Plugins"
+    }
+  ],
+  "excerpt": "Provides a post-deploy step to run a vulnerability scan using the Qualys Web Application Scanning (WAS) service.",
+  "gav": "com.qualys.plugins:qualys-was:3.1.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26228/qualys-was",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26228"
+    }
+  ],
+  "labels": [],
+  "name": "qualys-was",
+  "popularity": 298,
+  "previousTimestamp": "2026-05-26T07:37:45.00Z",
+  "previousVersion": "3.0.1",
+  "releaseTimestamp": "2026-10-06T11:51:14.00Z",
+  "requiredCore": "2.568.2",
+  "scm": "https://github.com/jenkinsci/qualys-was-plugin",
+  "sha1": "ZKIvlfqWULJD2RgDgqTVAmiqxYk=",
+  "sha256": "yZ/1vwnK6lDTrRbs9GlMnW0QNXs+2DoWCUScs6ImCDI=",
+  "size": 2708548,
+  "title": "Qualys Web App Scanning Connector",
+  "url": "https://updates.jenkins.io/download/plugins/qualys-was/3.1.0/qualys-was.hpi",
+  "version": "3.1.0",
+  "wiki": "https://plugins.jenkins.io/qualys-was"
+}

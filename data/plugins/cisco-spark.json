@@ -1,0 +1,69 @@
+{
+  "buildDate": "Sep 16, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "2.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.15"
+    },
+    {
+      "name": "email-ext",
+      "optional": false,
+      "version": "2.41"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fujian",
+      "name": "jian fu"
+    }
+  ],
+  "excerpt": "This plugin allows you to publish content to Cisco spark room.",
+  "gav": "org.jenkins-ci.plugins:cisco-spark:1.1.1",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21475/cisco-spark",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21475"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/cisco-spark-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cisco-spark-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "cisco-spark",
+  "popularity": 53,
+  "previousTimestamp": "2017-09-16T07:50:09.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2017-09-16T08:28:15.00Z",
+  "requiredCore": "1.609.2",
+  "scm": "https://github.com/jenkinsci/cisco-spark-plugin",
+  "sha1": "Vl06ZvdyLEbbX+tdfXh42JdwQ4M=",
+  "sha256": "Jk4tefvE4Ono314vtsrouivgE1bVV7WYgE5dTqj7qy4=",
+  "size": 70177,
+  "title": "Cisco Spark",
+  "url": "https://updates.jenkins.io/download/plugins/cisco-spark/1.1.1/cisco-spark.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/cisco-spark"
+}

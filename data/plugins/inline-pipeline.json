@@ -1,0 +1,74 @@
+{
+  "buildDate": "May 22, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "806.vb_b_688f609ee9"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1217.v43d8b_b_d8b_2c7"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1012.v79a_86a_1ea_c1f"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "343.vdcf37b_a_c81d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "Allows you to define a multibranch pipeline directly in Jenkins.",
+  "gav": "org.jenkins-ci.plugins:inline-pipeline:1.0.32.vf433f2d57630",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24824"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/inline-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/inline-pipeline-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "inline-pipeline",
+  "popularity": 1172,
+  "previousTimestamp": "2023-08-29T10:53:23.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2025-05-22T06:39:32.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/inline-pipeline-plugin",
+  "sha1": "7qhkAM4Ic2UpiE2S9U5rlydo6do=",
+  "sha256": "QSEhX/MEAO1Te4DqCplTwr/cBolbXfJPj7yHOpJb36s=",
+  "size": 12150,
+  "title": "Multibranch Pipeline Inline Definition",
+  "url": "https://updates.jenkins.io/download/plugins/inline-pipeline/1.0.32.vf433f2d57630/inline-pipeline.hpi",
+  "version": "1.0.32.vf433f2d57630",
+  "wiki": "https://plugins.jenkins.io/inline-pipeline"
+}

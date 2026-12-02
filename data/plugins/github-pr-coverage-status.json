@@ -1,0 +1,65 @@
+{
+  "buildDate": "Nov 18, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-httpclient3-api",
+      "optional": false,
+      "version": "3.1-3"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.303-400.v35c2d8258028"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.3-285.vc03c0256d517"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "terma",
+      "name": "Artem Stasiuk"
+    },
+    {
+      "developerId": "dmotpan",
+      "name": "Dmitrii Motpan"
+    }
+  ],
+  "excerpt": "Addon for <a href=\"https://plugins.jenkins.io/ghprb/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub Pull Request Builder</a> gives you the possibility of publishing code coverage status (Cobertura and Jenkins) to Pull Request Commits. You will see coverage of your PR and comparison with the main branch.",
+  "gav": "org.jenkins-ci.plugins:github-pr-coverage-status:2.2.0",
+  "health": 52,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-pr-coverage-status-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-pr-coverage-status-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21452/github-pr-coverage-status",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21452"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report",
+    "scm-related"
+  ],
+  "name": "github-pr-coverage-status",
+  "popularity": 1113,
+  "previousTimestamp": "2019-10-03T13:44:31.00Z",
+  "previousVersion": "2.1.1",
+  "releaseTimestamp": "2022-11-18T22:05:03.00Z",
+  "requiredCore": "2.319.1",
+  "scm": "https://github.com/jenkinsci/github-pr-coverage-status-plugin",
+  "sha1": "A/HG2iL+6qyIi/pvLmwnZtTmxjg=",
+  "sha256": "Fp65zL4pPir/gW3Ur+NbgxHeM01TrUBw9b05BTQM1QM=",
+  "size": 423772,
+  "title": "GitHub Pull Request Coverage Status",
+  "url": "https://updates.jenkins.io/download/plugins/github-pr-coverage-status/2.2.0/github-pr-coverage-status.hpi",
+  "version": "2.2.0",
+  "wiki": "https://plugins.jenkins.io/github-pr-coverage-status"
+}

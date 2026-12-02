@@ -1,0 +1,43 @@
+{
+  "buildDate": "Nov 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.1"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.400"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://codecover.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeCover code coverage reports</a> to Hudson.",
+  "gav": "org.jenkins-ci.plugins:codecover:1.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17563/codecover",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17563"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "codecover",
+  "popularity": 123,
+  "releaseTimestamp": "2011-11-04T15:33:04.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/codecover-plugin",
+  "sha1": "a4YmbqXIiaEQtD2oQvQB1AsP21E=",
+  "sha256": "prxQB0P/+JdQxxmQnPtAbdwrlqNoio86O1erT6ggJsY=",
+  "size": 3482945,
+  "title": "CodeCover",
+  "url": "https://updates.jenkins.io/download/plugins/codecover/1.1/codecover.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/codecover"
+}

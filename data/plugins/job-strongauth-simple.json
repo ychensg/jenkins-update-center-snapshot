@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 17, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides strong-auth for Jenkins job at execution.",
+  "gav": "org.jenkins-ci.plugins:job-strongauth-simple:0.5",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17485/job-strongauth-simple",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17485"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "job-strongauth-simple",
+  "popularity": 14,
+  "previousTimestamp": "2012-12-08T01:47:10.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2012-12-17T02:58:15.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/job-strongauth-simple-plugin",
+  "sha1": "gwM1pQC1RLQKw7GCP8q6aYvfuh4=",
+  "sha256": "K5W0bQbSSC8yD5Qvb/LzwQrBvfWkYRLeeALkV2jT/vg=",
+  "size": 26189,
+  "title": "Job StrongAuthSimple",
+  "url": "https://updates.jenkins.io/download/plugins/job-strongauth-simple/0.5/job-strongauth-simple.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/job-strongauth-simple"
+}

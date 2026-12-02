@@ -1,0 +1,65 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "compatibleSinceVersion": "640.v424a_7cc1087a_",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.28.0-3"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "repolevedavaj",
+      "name": "Jonas Bamberger"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides caching for dependencies and build artefacts to reduce build execution times. This is especially useful for Jenkins setups with ephemeral executors which always start from a clean state, such as container based ones.",
+  "gav": "org.jenkins-ci.plugins:jobcacher:847.v4db_09c58b_7b_3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobcacher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobcacher-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "pipeline"
+  ],
+  "name": "jobcacher",
+  "popularity": 1526,
+  "previousTimestamp": "2026-05-19T21:50:37.00Z",
+  "previousVersion": "842.v74b_a_026267b_6",
+  "releaseTimestamp": "2026-08-07T06:01:53.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/jobcacher-plugin",
+  "sha1": "hnVYrNTCYnS9RoE2/UKcTRF1eX4=",
+  "sha256": "S5AMhlV18EKDbY0CgWjqaZl7vfXpXTvfrsAU3evNn64=",
+  "size": 91635,
+  "title": "Job Cacher",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher/847.v4db_09c58b_7b_3/jobcacher.hpi",
+  "version": "847.v4db_09c58b_7b_3",
+  "wiki": "https://plugins.jenkins.io/jobcacher"
+}

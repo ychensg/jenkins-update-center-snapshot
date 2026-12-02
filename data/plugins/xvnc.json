@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 10, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "levsa",
+      "name": "Levon Saldamli"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin allows projects to run <tt>xvnc</tt> during a build.",
+  "gav": "org.jenkins-ci.plugins:xvnc:1.28",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15588/xvnc",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15588"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "xvnc",
+  "popularity": 961,
+  "previousTimestamp": "2020-07-21T10:02:59.00Z",
+  "previousVersion": "1.25",
+  "releaseTimestamp": "2021-10-10T08:02:26.00Z",
+  "requiredCore": "2.277.3",
+  "scm": "https://github.com/jenkinsci/xvnc-plugin",
+  "sha1": "pg8cdujyi050XE33+O6SCqMFQcE=",
+  "sha256": "X7Ix+xUv6JB7GMzaaFkTuUcJDBTTlejFFgZ6EIb3hxM=",
+  "size": 22417,
+  "title": "Xvnc",
+  "url": "https://updates.jenkins.io/download/plugins/xvnc/1.28/xvnc.hpi",
+  "version": "1.28",
+  "wiki": "https://plugins.jenkins.io/xvnc"
+}

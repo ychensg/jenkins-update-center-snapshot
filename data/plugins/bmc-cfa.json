@@ -1,0 +1,120 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-895.v4d0d8e47fea_d"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "2.3.4-1451.vb_0b_5238f9054"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.0.0-1165.vd1283a_3e37d4"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.1.0-882.v1dfb_771e3278"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-619.vdb_10e002501a_"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "6.1192.v30fe6e2837ff"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-143.v93b_c004f89de"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1004.veee3a_d67cdb_9"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "712.v8846fdd68c88"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mcohen",
+      "name": "Marit Cohen"
+    }
+  ],
+  "excerpt": "BMC AMI DevOps for Application Checkpoint Analysis automates the process of reporting application checkpoints/commit information from IMS and DB2 logs.",
+  "gav": "com.bmc.ims:bmc-cfa:200.va3bf13f31cdd",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bmc-cfa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bmc-cfa-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "devops"
+  ],
+  "name": "bmc-cfa",
+  "popularity": 6,
+  "previousTimestamp": "2025-11-18T17:47:20.00Z",
+  "previousVersion": "198.vfe106798d1a6",
+  "releaseTimestamp": "2026-08-07T21:04:18.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/bmc-cfa-plugin",
+  "sha1": "L4XMk4fxTvJ3BQ8ADddWWEzmldw=",
+  "sha256": "/uUiiOwb/EdeWsd0bLjmWyVE+kfTlQTuV/2UxGuy8kI=",
+  "size": 658775,
+  "title": "BMC AMI DevOps for Application Checkpoint Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/bmc-cfa/200.va3bf13f31cdd/bmc-cfa.hpi",
+  "version": "200.va3bf13f31cdd",
+  "wiki": "https://plugins.jenkins.io/bmc-cfa"
+}

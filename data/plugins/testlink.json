@@ -1,0 +1,49 @@
+{
+  "buildDate": "Feb 07, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.11"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins and TestLink.",
+  "gav": "org.jenkins-ci.plugins:testlink:3.16",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15754/testlink",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15754"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "testlink",
+  "popularity": 342,
+  "previousTimestamp": "2018-12-28T23:01:01.00Z",
+  "previousVersion": "3.15",
+  "releaseTimestamp": "2019-02-07T04:29:19.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/testlink-plugin",
+  "sha1": "RtBn6rec87BAGED2hFiV1/AWvTk=",
+  "sha256": "O6HY660G+MIW3RUqX5gyHMVzowuJiOxtN9XW9TZoNv4=",
+  "size": 3580273,
+  "title": "TestLink",
+  "url": "https://updates.jenkins.io/download/plugins/testlink/3.16/testlink.hpi",
+  "version": "3.16",
+  "wiki": "https://plugins.jenkins.io/testlink"
+}

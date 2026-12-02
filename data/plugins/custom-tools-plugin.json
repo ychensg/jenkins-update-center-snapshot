@@ -1,0 +1,61 @@
+{
+  "buildDate": "Mar 10, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "extended-choice-parameter",
+      "optional": false,
+      "version": "0.28"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rhernandezm",
+      "name": "Roberto"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "microscotch",
+      "name": "Microscotch"
+    }
+  ],
+  "excerpt": "A generic tool installer. You define how tools get installed, and the plugin will automatically install them when needed.",
+  "gav": "com.cloudbees.jenkins.plugins:custom-tools-plugin:0.8",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16520/custom-tools-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16520"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "custom-tools-plugin",
+  "popularity": 3277,
+  "previousTimestamp": "2019-08-16T21:11:10.00Z",
+  "previousVersion": "0.7",
+  "releaseTimestamp": "2021-03-10T15:21:09.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/custom-tools-plugin",
+  "sha1": "hsxX0xHoH1PB/SUOHI3w8m43h2w=",
+  "sha256": "HHHw/O8N7JuDCcoPGOe0qf4QBigtB/D1/kZJ4HXD3KY=",
+  "size": 52726,
+  "title": "Custom Tools",
+  "url": "https://updates.jenkins.io/download/plugins/custom-tools-plugin/0.8/custom-tools-plugin.hpi",
+  "version": "0.8",
+  "wiki": "https://plugins.jenkins.io/custom-tools-plugin"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "Apr 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.3-2.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "magnayn",
+      "name": "magnayn"
+    }
+  ],
+  "excerpt": "SnowGlobe plugin for Jenkins",
+  "gav": "com.nirima.snowglobe.jenkins:snowglobe:0.4.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23545/snowglobe",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23545"
+    }
+  ],
+  "labels": [],
+  "name": "snowglobe",
+  "popularity": 3,
+  "previousTimestamp": "2018-04-18T16:17:24.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2018-04-19T13:08:18.00Z",
+  "requiredCore": "2.107",
+  "scm": "https://github.com/jenkinsci/snowglobe-plugin",
+  "sha1": "xsCv2e86+lG5EjmBYKkeqC3MTz8=",
+  "sha256": "hq069FJFbWRAdOXB5BS/9lDmWdVWEWrQJgcgh3DRMTs=",
+  "size": 2165385,
+  "title": "SnowGlobe",
+  "url": "https://updates.jenkins.io/download/plugins/snowglobe/0.4.1/snowglobe.hpi",
+  "version": "0.4.1",
+  "wiki": "https://plugins.jenkins.io/snowglobe"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Mar 29, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rapid7",
+      "name": "Rapid7 User"
+    }
+  ],
+  "excerpt": "The Rapid7 InsightVM Container Assessment plugin. Visit <a href=\"https://rapid7.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">rapid7.com</a> for more information.",
+  "gav": "org.jenkins-ci.plugins:rapid7-insightvm-container-assessment:1.0.21",
+  "health": 47,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25023/rapid7-insightvm-container-assessment",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25023"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "rapid7-insightvm-container-assessment",
+  "popularity": 86,
+  "previousTimestamp": "2022-03-23T21:16:51.00Z",
+  "previousVersion": "1.0.20",
+  "releaseTimestamp": "2022-03-29T17:48:37.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/rapid7-insightvm-container-assessment-plugin",
+  "sha1": "8lL4eYbyZnEGCSJoFAdbjbDHDuU=",
+  "sha256": "aOLi/dBFmHjRJrtsRKTRbsMG2AzFGHFgTJNqfm5/AeE=",
+  "size": 21917360,
+  "title": "InsightVM Container Image Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/rapid7-insightvm-container-assessment/1.0.21/rapid7-insightvm-container-assessment.hpi",
+  "version": "1.0.21",
+  "wiki": "https://plugins.jenkins.io/rapid7-insightvm-container-assessment"
+}

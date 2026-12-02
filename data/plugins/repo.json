@@ -1,0 +1,46 @@
+{
+  "buildDate": "Oct 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "typz",
+      "name": "Francois Ferrand"
+    },
+    {
+      "developerId": "victor_yousician",
+      "name": "Victor Balakine"
+    }
+  ],
+  "excerpt": "This plugin allows use of <a href=\"https://gerrit.googlesource.com/git-repo\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Repo</a> as an SCM tool. A repo binary is required.",
+  "gav": "org.jenkins-ci.plugins:repo:255.v4efa_31f18c81",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/repo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/repo-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "repo",
+  "popularity": 2780,
+  "previousTimestamp": "2025-12-29T00:54:20.00Z",
+  "previousVersion": "1.17.0",
+  "releaseTimestamp": "2026-10-22T18:58:51.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/repo-plugin",
+  "sha1": "jZvxceTRSHw/vaoiJGNDBvo1S18=",
+  "sha256": "wtLUGdcnNMhFkK38Y7tO0EHANU3kgzEINYWAfgsskiY=",
+  "size": 46489,
+  "title": "REPO",
+  "url": "https://updates.jenkins.io/download/plugins/repo/255.v4efa_31f18c81/repo.hpi",
+  "version": "255.v4efa_31f18c81",
+  "wiki": "https://plugins.jenkins.io/repo"
+}

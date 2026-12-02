@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 30, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "chaitanyachannella",
+      "name": "Chaitanya Channella"
+    }
+  ],
+  "excerpt": "This plugin creates pretty Behave html reports on jenkins",
+  "gav": "net.jenkins:behave-testresults-publisher:0.0.11",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20849/behave-testresults-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20849"
+    }
+  ],
+  "labels": [],
+  "name": "behave-testresults-publisher",
+  "popularity": 103,
+  "releaseTimestamp": "2015-09-30T14:39:33.00Z",
+  "requiredCore": "1.565.3",
+  "scm": "https://github.com/jenkinsci/behave-testresults-publisher-plugin",
+  "sha1": "VsuqjC+N/Ftu2InEplxA1Hc9cRg=",
+  "sha256": "4CR4yrT5rs2bk4u0M+r/5AGROut539TN15EJM/GvgWM=",
+  "size": 8821998,
+  "title": "behave-testresults-publisher",
+  "url": "https://updates.jenkins.io/download/plugins/behave-testresults-publisher/0.0.11/behave-testresults-publisher.hpi",
+  "version": "0.0.11",
+  "wiki": "https://plugins.jenkins.io/behave-testresults-publisher"
+}

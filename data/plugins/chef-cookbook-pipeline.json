@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 16, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean",
+      "optional": false,
+      "version": "1.2.4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rhass",
+      "name": "Ryan Hass"
+    }
+  ],
+  "excerpt": "Set up a pipeline for testing Chef cookbooks.",
+  "gav": "io.chef.jenkins-ci.plugins:chef-cookbook-pipeline:0.1.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23733/chef-cookbook-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23733"
+    }
+  ],
+  "labels": [],
+  "name": "chef-cookbook-pipeline",
+  "popularity": 28,
+  "releaseTimestamp": "2018-07-16T16:53:41.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/chef-cookbook-pipeline-plugin",
+  "sha1": "C1gyyrnnih8GeoqWmO+8Ll6H4GE=",
+  "sha256": "PMBPAO8TvEmryWy/JF3gbYXoW8QQsqhGkZmRgMW4M0A=",
+  "size": 628101,
+  "title": "Chef Cookbook Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/chef-cookbook-pipeline/0.1.0/chef-cookbook-pipeline.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/chef-cookbook-pipeline"
+}

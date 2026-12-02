@@ -1,0 +1,101 @@
+{
+  "buildDate": "Nov 08, 2026",
+  "compatibleSinceVersion": "2.26",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Defines a new job type for pipelines and provides their generic user interface.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-job:1624.ve973eb_34e031",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-job-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "workflow-job",
+  "popularity": 225256,
+  "previousTimestamp": "2026-10-26T15:37:56.00Z",
+  "previousVersion": "1622.vc41c189cb_e5f",
+  "releaseTimestamp": "2026-11-08T22:11:39.00Z",
+  "requiredCore": "2.568.1",
+  "scm": "https://github.com/jenkinsci/workflow-job-plugin",
+  "sha1": "XhwgPT/8oQC6Iwxw0W57/b8ypvE=",
+  "sha256": "f7274giNgPsf14BzMheeh5ocToX/CKfnuUW6nURw+7A=",
+  "size": 138581,
+  "title": "Pipeline: Job",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-job/1624.ve973eb_34e031/workflow-job.hpi",
+  "version": "1624.ve973eb_34e031",
+  "wiki": "https://plugins.jenkins.io/workflow-job"
+}

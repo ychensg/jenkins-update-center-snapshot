@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jul 15, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cashlalala",
+      "name": "KaiHsiang Chang"
+    }
+  ],
+  "excerpt": "This plugin allows users to customize messages in build badge &amp; description in build history &amp; status.",
+  "gav": "org.jenkins-ci.plugins:customized-build-message:1.1",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22525/customized-build-message",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22525"
+    }
+  ],
+  "labels": [],
+  "name": "customized-build-message",
+  "popularity": 356,
+  "previousTimestamp": "2017-05-16T14:58:04.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2018-07-15T17:39:39.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/customized-build-message-plugin",
+  "sha1": "nLLJP1eFiXrpC0M8uciFwIVBwis=",
+  "sha256": "5S3xXlv8P2QBd0GJeOVHR1smtsLTxshpbyIUdhOoadU=",
+  "size": 631883,
+  "title": "Customized Build Message",
+  "url": "https://updates.jenkins.io/download/plugins/customized-build-message/1.1/customized-build-message.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/customized-build-message"
+}

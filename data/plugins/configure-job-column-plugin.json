@@ -1,0 +1,47 @@
+{
+  "buildDate": "Dec 04, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "31.v4757b_6987003"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    }
+  ],
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/configure-job-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Configure Job Column Plugin</a> provides a fast-path configure job link available for views.",
+  "gav": "org.jenkins-ci.plugins:configure-job-column-plugin:84.v792c9269f95a",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/configure-job-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/configure-job-column-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "misc",
+    "ui",
+    "view"
+  ],
+  "name": "configure-job-column-plugin",
+  "popularity": 490,
+  "previousTimestamp": "2022-11-11T12:27:30.00Z",
+  "previousVersion": "78.vefe9d783e15d",
+  "releaseTimestamp": "2022-12-04T18:56:32.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/configure-job-column-plugin",
+  "sha1": "MMC2ux3xWpeb7nss+ToTtaQIt9Q=",
+  "sha256": "F7jZYCyimzVEGLWRBRYzBhKu/A13/++vPOAPmjCJQug=",
+  "size": 22077,
+  "title": "Configure Job Column",
+  "url": "https://updates.jenkins.io/download/plugins/configure-job-column-plugin/84.v792c9269f95a/configure-job-column-plugin.hpi",
+  "version": "84.v792c9269f95a",
+  "wiki": "https://plugins.jenkins.io/configure-job-column-plugin"
+}

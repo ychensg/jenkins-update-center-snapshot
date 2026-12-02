@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.1-443.vc91f592333c4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlinops",
+      "name": "Lina"
+    }
+  ],
+  "excerpt": "Build parameter that lists branches and/or tags from a GitLab project repository.",
+  "gav": "io.jenkins.plugins:gitlab-repository-refs-parameter:13.va_d50d385b_692",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-repository-refs-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-repository-refs-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitlab-repository-refs-parameter",
+  "popularity": 0,
+  "releaseTimestamp": "2026-08-24T09:07:13.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/gitlab-repository-refs-parameter-plugin",
+  "sha1": "otwCPJr9KoK2x2Uxiz/oMx75nKg=",
+  "sha256": "bIsaMuJiZ2+NeVT5cczLKta+QLKvQ2jjdPjvmntoXTQ=",
+  "size": 44332,
+  "title": "GitLab Repository Refs Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-repository-refs-parameter/13.va_d50d385b_692/gitlab-repository-refs-parameter.hpi",
+  "version": "13.va_d50d385b_692",
+  "wiki": "https://plugins.jenkins.io/gitlab-repository-refs-parameter"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 10, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.10.0"
+    }
+  ],
+  "developers": [],
+  "excerpt": "A GraphQL implementation of the Jenkins API",
+  "gav": "io.jenkins.plugins:graphql-server:0.0.5",
+  "health": 49,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25526/graphql-server",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25526"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "adopt-this-plugin"
+  ],
+  "name": "graphql-server",
+  "popularity": 3,
+  "previousTimestamp": "2019-09-21T21:13:13.00Z",
+  "previousVersion": "0.0.4",
+  "releaseTimestamp": "2019-11-10T18:30:58.00Z",
+  "requiredCore": "2.150.1",
+  "scm": "https://github.com/jenkinsci/graphql-server-plugin",
+  "sha1": "ailKDnNZd0BX1OuozHWzGj2tvzc=",
+  "sha256": "xbopVf0lvjFeRrPG0vy2Em/pgcjhmSJwCRHPOO3SvO0=",
+  "size": 4760142,
+  "title": "GraphQL API Server",
+  "url": "https://updates.jenkins.io/download/plugins/graphql-server/0.0.5/graphql-server.hpi",
+  "version": "0.0.5",
+  "wiki": "https://plugins.jenkins.io/graphql-server"
+}

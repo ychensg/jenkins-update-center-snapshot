@@ -1,0 +1,74 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.1-92.vd25c2e23c180"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4360.v2020e8819a_d6"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1403.vd9d1413fd205"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "The <a href=\"https://modelcontextprotocol.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MCP (Model Context Protocol)</a> Server Plugin for Jenkins implements the server-side component of the Model Context Protocol. This plugin enables Jenkins to act as an MCP server, providing context, tools, and capabilities to MCP clients, such as LLM-powered applications or IDEs.",
+  "gav": "io.jenkins.plugins:mcp-server:0.231.v79b_26fb_c8182",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mcp-server-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mcp-server-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ai",
+    "mcp"
+  ],
+  "name": "mcp-server",
+  "popularity": 1500,
+  "previousTimestamp": "2026-11-16T10:21:01.00Z",
+  "previousVersion": "0.228.vfa_37b_2127d97",
+  "releaseTimestamp": "2026-11-26T10:30:43.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/mcp-server-plugin",
+  "sha1": "QPSoDkjxzUXLlXKqmCsVuE8BK8A=",
+  "sha256": "NTVLJHQ3tXVsfMU8GNKtDApSRLfsEeMG9fwB3ZjH4ic=",
+  "size": 3444157,
+  "title": "MCP Server",
+  "url": "https://updates.jenkins.io/download/plugins/mcp-server/0.231.v79b_26fb_c8182/mcp-server.hpi",
+  "version": "0.231.v79b_26fb_c8182",
+  "wiki": "https://plugins.jenkins.io/mcp-server"
+}

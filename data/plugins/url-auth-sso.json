@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 10, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pgmann",
+      "name": "Peter Gordon"
+    }
+  ],
+  "excerpt": "Allows users to be logged in to Jenkins automatically when they are logged into another site.",
+  "gav": "cf.pgmann.plugins:url-auth-sso:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21476/url-auth-sso",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21476"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "url-auth-sso",
+  "popularity": 197,
+  "releaseTimestamp": "2016-06-10T14:49:01.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/url-auth-sso-plugin",
+  "sha1": "WSBnrHrhCOm2fay/Ng7OWAE9jps=",
+  "sha256": "85gsJA6ZGCVfF76zn2yQyLwLVJHwJIVZgohLrwsfzVo=",
+  "size": 1362925,
+  "title": "URL Auth",
+  "url": "https://updates.jenkins.io/download/plugins/url-auth-sso/1.0/url-auth-sso.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/url-auth-sso"
+}

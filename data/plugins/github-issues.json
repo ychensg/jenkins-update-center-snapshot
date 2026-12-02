@@ -1,0 +1,60 @@
+{
+  "buildDate": "Nov 04, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.90"
+    },
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.22.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "daniel15",
+      "name": "Daniel Lo Nigro"
+    }
+  ],
+  "excerpt": "This plugin creates GitHub issues when builds fail, and automatically closes the issue when the build starts passing again.",
+  "gav": "org.jenkins-ci.plugins:github-issues:1.2.4",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21923/github-issues",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21923"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-issues-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-issues-plugin/issues"
+    }
+  ],
+  "labels": [
+    "github",
+    "notifier"
+  ],
+  "name": "github-issues",
+  "popularity": 707,
+  "previousTimestamp": "2017-07-23T05:12:35.00Z",
+  "previousVersion": "1.2.3",
+  "releaseTimestamp": "2017-11-04T23:10:27.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/github-issues-plugin",
+  "sha1": "vFptDiZy+qm59vEd+GilKTfZEfY=",
+  "sha256": "kKnZisAxVdyjnHeivixkE9Ft3V0Z4CVtYahqttqWgKo=",
+  "size": 30515,
+  "title": "GitHub Issues",
+  "url": "https://updates.jenkins.io/download/plugins/github-issues/1.2.4/github-issues.hpi",
+  "version": "1.2.4",
+  "wiki": "https://plugins.jenkins.io/github-issues"
+}

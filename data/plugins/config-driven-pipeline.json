@@ -1,0 +1,119 @@
+{
+  "buildDate": "Jun 15, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.27"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.53"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.21"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.21"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.15"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.9.1"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.4.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.12.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "justinharringa",
+      "name": "Justin Harringa"
+    }
+  ],
+  "excerpt": "Share your Jenkinsfiles in a configurable way, driven by SCM.",
+  "gav": "org.jenkins-ci.plugins:config-driven-pipeline:1.3",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/config-driven-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/config-driven-pipeline-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25129/config-driven-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25129"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "config-driven-pipeline",
+  "popularity": 188,
+  "previousTimestamp": "2019-10-24T19:47:40.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2020-06-15T15:52:25.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/config-driven-pipeline-plugin",
+  "sha1": "KVSRXpa1uXOlhYZMlYz0g/72H/s=",
+  "sha256": "7fqi9FKdTpfShtHsEY27L0DRMXkBBo+ZXl3+jO5ji3I=",
+  "size": 502514,
+  "title": "Config-Driven Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/config-driven-pipeline/1.3/config-driven-pipeline.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/config-driven-pipeline"
+}

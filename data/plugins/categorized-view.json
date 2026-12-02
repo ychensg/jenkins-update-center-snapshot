@@ -1,0 +1,60 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ownership",
+      "optional": true,
+      "version": "373.vb_41d439617c2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "taksan",
+      "name": "taksan"
+    },
+    {
+      "developerId": "takeuchi",
+      "name": "Gabriel Takeuchi"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "phonicura",
+      "name": "Lukas Mundt"
+    }
+  ],
+  "excerpt": "This plugin introduces a new view on which you can create collapsible groups of jobs based on regular expressions.",
+  "gav": "org.jenkins-ci.plugins:categorized-view:252.v006658cc05b_b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17638/categorized-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17638"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/categorized-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/categorized-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "categorized-view",
+  "popularity": 3477,
+  "previousTimestamp": "2026-11-19T11:57:15.00Z",
+  "previousVersion": "246.ve02ea_a_a_d21a_7",
+  "releaseTimestamp": "2026-11-26T18:33:12.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/categorized-view-plugin",
+  "sha1": "+VhAsfMeSNxufMeQX+yuGdXyy7g=",
+  "sha256": "0NeG7mbUy8YTBNhHeL44x/sQrriiOeF28GUSlkFIgkc=",
+  "size": 52596,
+  "title": "categorized-view",
+  "url": "https://updates.jenkins.io/download/plugins/categorized-view/252.v006658cc05b_b_/categorized-view.hpi",
+  "version": "252.v006658cc05b_b_",
+  "wiki": "https://plugins.jenkins.io/categorized-view"
+}

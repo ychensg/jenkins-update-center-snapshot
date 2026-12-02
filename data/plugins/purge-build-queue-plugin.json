@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jun 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "82.v0597178874e1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    }
+  ],
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/purge-build-queue-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Purge Build Queue Plugin</a> provides an easy mechanism to purge the build queue.",
+  "gav": "org.jenkins-ci.plugins:purge-build-queue-plugin:125.v09ee2147746f",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/purge-build-queue-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/purge-build-queue-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "purge-build-queue-plugin",
+  "popularity": 2866,
+  "previousTimestamp": "2022-12-04T19:11:48.00Z",
+  "previousVersion": "88.v23b_97b_f2c7a_d",
+  "releaseTimestamp": "2025-06-19T11:16:06.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/purge-build-queue-plugin",
+  "sha1": "W0DiLZu1PXRfA3FZ066x9sQW0A0=",
+  "sha256": "IQf0lGPh7weN+ZQqRzo6Tp/XenlP6IpmwY8Fko+5WWs=",
+  "size": 19381,
+  "title": "Purge Build Queue",
+  "url": "https://updates.jenkins.io/download/plugins/purge-build-queue-plugin/125.v09ee2147746f/purge-build-queue-plugin.hpi",
+  "version": "125.v09ee2147746f",
+  "wiki": "https://plugins.jenkins.io/purge-build-queue-plugin"
+}

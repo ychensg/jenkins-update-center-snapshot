@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 20, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ec2",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Adds an axis for matrix builds to run over an arbitrary number of EC2 instances, which will be dinamically allocated or reused if possible. Requires the EC2 plugin.",
+  "gav": "org.jenkins-ci.plugins:ec2-cloud-axis:1.2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18148/ec2-cloud-axis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18148"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/ec2-cloud-axis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ec2-cloud-axis-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "cluster",
+    "slaves"
+  ],
+  "name": "ec2-cloud-axis",
+  "popularity": 73,
+  "previousTimestamp": "2013-11-07T22:39:48.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2013-11-20T01:15:21.00Z",
+  "requiredCore": "1.538",
+  "scm": "https://github.com/jenkinsci/ec2-cloud-axis-plugin",
+  "sha1": "BoUb6iDD9CBH2+u/WRNBn2bDpAM=",
+  "sha256": "U6mpXGiK+WNd3JZqc550G7JwKdUFnt6wgRKQS7SyJOc=",
+  "size": 262640,
+  "title": "ec2-cloud-axis",
+  "url": "https://updates.jenkins.io/download/plugins/ec2-cloud-axis/1.2/ec2-cloud-axis.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ec2-cloud-axis"
+}

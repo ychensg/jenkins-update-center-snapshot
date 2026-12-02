@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 17, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stackrox",
+      "name": "RedHat Advanced Cluster Security"
+    }
+  ],
+  "excerpt": "This plugin provides vulnerability scanning of container images for OS packages and language vulnerabilities using the StackRox Kubernetes Security Platform.",
+  "gav": "org.jenkins-ci.plugins:stackrox-container-image-scanner:1.4.5",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26724/stackrox-container-image-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26724"
+    }
+  ],
+  "labels": [],
+  "name": "stackrox-container-image-scanner",
+  "popularity": 63,
+  "previousTimestamp": "2025-09-12T13:23:11.00Z",
+  "previousVersion": "1.4.4",
+  "releaseTimestamp": "2025-12-17T16:29:16.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/stackrox-container-image-scanner-plugin",
+  "sha1": "+5pDJkJa/ZBU4fLLVWlTVv+RIE4=",
+  "sha256": "iFiQR3t4dXgOCWETTdXljVlCvhGK1/W2O+PBiFplV4w=",
+  "size": 19052086,
+  "title": "StackRox Container Image Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/stackrox-container-image-scanner/1.4.5/stackrox-container-image-scanner.hpi",
+  "version": "1.4.5",
+  "wiki": "https://plugins.jenkins.io/stackrox-container-image-scanner"
+}

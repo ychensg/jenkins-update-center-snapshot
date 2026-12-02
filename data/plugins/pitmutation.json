@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 27, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "edwardk",
+      "name": "Edward Kimber"
+    },
+    {
+      "developerId": "gigasproule",
+      "name": "Benjamin Sproule"
+    }
+  ],
+  "excerpt": "PIT mutation testing Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:pitmutation:1.0-18",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18121/pitmutation",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18121"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "pitmutation",
+  "popularity": 219,
+  "previousTimestamp": "2018-05-16T16:13:49.00Z",
+  "previousVersion": "1.0-17",
+  "releaseTimestamp": "2020-04-27T22:32:50.00Z",
+  "requiredCore": "2.199",
+  "scm": "https://github.com/jenkinsci/pitmutation-plugin",
+  "sha1": "dImIM6/9CLtPoGYl+IanX6P3pjg=",
+  "sha256": "afvfeqKZq0KdB2gR+CnB38NDAmZRxsEvmHDXEY2wwqE=",
+  "size": 1307694,
+  "title": "PIT Mutation",
+  "url": "https://updates.jenkins.io/download/plugins/pitmutation/1.0-18/pitmutation.hpi",
+  "version": "1.0-18",
+  "wiki": "https://plugins.jenkins.io/pitmutation"
+}

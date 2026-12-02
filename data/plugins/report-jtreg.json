@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "chartjs-api",
+      "optional": false,
+      "version": "4.2.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "JUnit/XUnit/jtreg/JCK compatible results publisher plugin targeting huge result bases",
+  "gav": "io.jenkins.plugins:report-jtreg:5.1.3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/report-jtreg-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/report-jtreg-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "report-jtreg",
+  "popularity": 71,
+  "previousTimestamp": "2026-06-04T08:46:47.00Z",
+  "previousVersion": "5.1.2",
+  "releaseTimestamp": "2026-11-26T16:55:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/report-jtreg-plugin",
+  "sha1": "510w2bg3Lz9neAVotO9NOh268Uo=",
+  "sha256": "E1bMjVPb7FX7btRLgn+Toz9XliE5Ej+Jyzmi9K03faA=",
+  "size": 3721970,
+  "title": "report-jtreg",
+  "url": "https://updates.jenkins.io/download/plugins/report-jtreg/5.1.3/report-jtreg.hpi",
+  "version": "5.1.3",
+  "wiki": "https://plugins.jenkins.io/report-jtreg"
+}

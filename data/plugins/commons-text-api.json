@@ -1,0 +1,44 @@
+{
+  "buildDate": "Feb 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sghill",
+      "name": "Steve Hill"
+    }
+  ],
+  "excerpt": "Jenkins Api Plugin that Bundles Apache Commons Text v1.x. <br /> Usage will slim downstream plugin. <br /> Provides org.apache.commons:commons-text:1.15.0.",
+  "gav": "io.jenkins.plugins:commons-text-api:1.15.0-218.va_61573470393",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/commons-text-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/commons-text-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "commons-text-api",
+  "popularity": 197696,
+  "previousTimestamp": "2026-02-26T03:02:12.00Z",
+  "previousVersion": "1.15.0-216.v00c9f92a_26a_5",
+  "releaseTimestamp": "2026-02-26T03:18:48.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/commons-text-api-plugin",
+  "sha1": "bQz95bZ63k3DzlhRCNw+951Xv6M=",
+  "sha256": "riq9+VdpT0qjm5ugtTntq8OE89ondVGHnjT/si+xN2Q=",
+  "size": 242039,
+  "title": "commons-text API",
+  "url": "https://updates.jenkins.io/download/plugins/commons-text-api/1.15.0-218.va_61573470393/commons-text-api.hpi",
+  "version": "1.15.0-218.va_61573470393",
+  "wiki": "https://plugins.jenkins.io/commons-text-api"
+}

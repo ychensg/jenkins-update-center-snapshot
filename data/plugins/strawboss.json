@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jan 08, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "morgandev",
+      "name": "Scott Morgan"
+    }
+  ],
+  "excerpt": "Strawboss supports the same features as Jenkins external job monitor with added support for sending email notifications or triggering other jobs.",
+  "gav": "org.jenkins-ci.plugins:strawboss:1.3",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17505/strawboss",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17505"
+    }
+  ],
+  "labels": [
+    "misc",
+    "notifier"
+  ],
+  "name": "strawboss",
+  "popularity": 94,
+  "previousTimestamp": "2011-11-03T06:01:11.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-01-08T04:47:03.00Z",
+  "requiredCore": "1.596",
+  "scm": "https://github.com/jenkinsci/strawboss-plugin",
+  "sha1": "W42QYagLCs66NTlgy7WvmtncD/I=",
+  "sha256": "WtW2sf8KCT7Bh4iWyk2BwnJfA0agiGUZBwWtDkKxO3c=",
+  "size": 12060,
+  "title": "Strawboss",
+  "url": "https://updates.jenkins.io/download/plugins/strawboss/1.3/strawboss.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/strawboss"
+}

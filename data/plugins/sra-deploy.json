@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jan 30, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tpayne",
+      "name": "tpayne"
+    }
+  ],
+  "excerpt": "This plugin can be used to upload project artifacts to an SerenaRA server.",
+  "gav": "com.urbancode.ds.jenkins.plugins:sra-deploy:1.4.2.4",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17634/sra-deploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17634"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/sra-deploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sra-deploy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "devops",
+    "post-build",
+    "upload"
+  ],
+  "name": "sra-deploy",
+  "popularity": 16,
+  "previousTimestamp": "2013-11-26T12:59:17.00Z",
+  "previousVersion": "1.4.2.3",
+  "releaseTimestamp": "2014-01-30T16:33:29.00Z",
+  "requiredCore": "1.540",
+  "scm": "https://github.com/jenkinsci/sra-deploy-plugin",
+  "sha1": "3TB8a090wx4oU+PzxF/HAKi7qHM=",
+  "sha256": "q+TWYkSbD+QjYdlp7jFNC2rha+ephPg1a0I5bTjgFyc=",
+  "size": 1973006,
+  "title": "Serena SRA Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/sra-deploy/1.4.2.4/sra-deploy.hpi",
+  "version": "1.4.2.4",
+  "wiki": "https://plugins.jenkins.io/sra-deploy"
+}

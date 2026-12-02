@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/cloudbees/openid4java-shaded\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">openid4java</a> library so that other plugins can co-operate when using this library.",
+  "gav": "org.jenkins-ci.plugins:openid4java:8.v97c390826b_59",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18824/openid4java",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18824"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "openid4java",
+  "popularity": 723,
+  "previousTimestamp": "2014-05-14T15:44:35.00Z",
+  "previousVersion": "0.9.8.0",
+  "releaseTimestamp": "2026-11-21T09:51:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/openid4java-plugin",
+  "sha1": "92DVGjBa2BXugOlRoMSjqbhBXHY=",
+  "sha256": "RjDD1YT2DU9zMldIybbfNDBWffpwsRllyVH2KRnQwFw=",
+  "size": 3798254,
+  "title": "OpenID4Java API",
+  "url": "https://updates.jenkins.io/download/plugins/openid4java/8.v97c390826b_59/openid4java.hpi",
+  "version": "8.v97c390826b_59",
+  "wiki": "https://plugins.jenkins.io/openid4java"
+}

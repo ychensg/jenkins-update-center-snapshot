@@ -1,0 +1,72 @@
+{
+  "buildDate": "Apr 05, 2024",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1126.ve05618c41e62"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "318.va_f3ccb_729b_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ankit_patil",
+      "name": "Ankit"
+    },
+    {
+      "developerId": "arunskurian",
+      "name": "Arun Saju"
+    },
+    {
+      "developerId": "n_mathison_delphix",
+      "name": "Nick Mathison"
+    },
+    {
+      "developerId": "elima_sugunan",
+      "name": "Elima"
+    }
+  ],
+  "excerpt": "The Delphix Plugin enables application teams to integrate the power of Delphix&#39;s DevOps Data Platform within their automated Jenkins Pipelines to enhance DevOps Test Data Management practices.",
+  "gav": "org.jenkins-ci.plugins:delphix:3.2.1",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/delphix-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/delphix-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21022/delphix",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21022"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "delphix",
+  "popularity": 32,
+  "previousTimestamp": "2024-03-20T07:44:57.00Z",
+  "previousVersion": "3.2.0",
+  "releaseTimestamp": "2024-04-05T17:02:31.00Z",
+  "requiredCore": "2.346.1",
+  "scm": "https://github.com/jenkinsci/delphix-plugin",
+  "sha1": "5xT+dpxhZfpeTExWkwr3LKPUr8I=",
+  "sha256": "5bGftZICD2vpeXnEsbmgHeXa1OCoRKzTW6MKk69hhlo=",
+  "size": 10064618,
+  "title": "Delphix",
+  "url": "https://updates.jenkins.io/download/plugins/delphix/3.2.1/delphix.hpi",
+  "version": "3.2.1",
+  "wiki": "https://plugins.jenkins.io/delphix"
+}

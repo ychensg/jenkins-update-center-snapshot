@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jul 26, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "m_adawi",
+      "name": "Mohamed Adawi"
+    }
+  ],
+  "excerpt": "Allows users to upload their apk/ipa files to diawi",
+  "gav": "org.jenkins-ci.plugins:diawi-upload:1.5",
+  "health": 33,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23035/diawi-upload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23035"
+    }
+  ],
+  "labels": [],
+  "name": "diawi-upload",
+  "popularity": 22,
+  "previousTimestamp": "2017-10-19T03:12:51.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2020-07-26T10:03:16.00Z",
+  "requiredCore": "2.235.2",
+  "scm": "https://github.com/jenkinsci/diawi-upload-plugin",
+  "sha1": "lBEj67lfIWNrIzGjXgjPShRShz4=",
+  "sha256": "BV8cZi8b3Z1YuXqA3KvNp0wS+IKtDiXjA5W/qV4tE9w=",
+  "size": 1931608,
+  "title": "Diawi Upload",
+  "url": "https://updates.jenkins.io/download/plugins/diawi-upload/1.5/diawi-upload.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/diawi-upload"
+}

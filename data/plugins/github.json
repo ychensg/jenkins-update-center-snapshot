@@ -1,0 +1,103 @@
+{
+  "buildDate": "Jun 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.8.1"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.330-492.v3941a_032db_2a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    },
+    {
+      "developerId": "lanwen",
+      "name": "Kirill Merkushev"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://github.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a> to Jenkins.",
+  "gav": "com.coravy.hudson.plugins.github:github:1.47.0",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external",
+    "github"
+  ],
+  "name": "github",
+  "popularity": 198332,
+  "previousTimestamp": "2026-04-22T14:37:43.00Z",
+  "previousVersion": "1.46.0.1",
+  "releaseTimestamp": "2026-06-10T20:10:33.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/github-plugin",
+  "sha1": "pXE8zzbKU6AOeQ/qfyUm7XbkfOE=",
+  "sha256": "ufBAoygJd/IBLABXtI23EpWcZl5oW3Tnn6HPQ4M4eNo=",
+  "size": 229545,
+  "title": "GitHub",
+  "url": "https://updates.jenkins.io/download/plugins/github/1.47.0/github.hpi",
+  "version": "1.47.0",
+  "wiki": "https://plugins.jenkins.io/github"
+}

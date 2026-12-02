@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 30, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Dispose resources asynchronously. Utility plugin for resources that require more retries or take a long time to delete",
+  "gav": "org.jenkins-ci.plugins:resource-disposer:0.25",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/resource-disposer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/resource-disposer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "resource-disposer",
+  "popularity": 203368,
+  "previousTimestamp": "2024-09-30T17:40:16.00Z",
+  "previousVersion": "0.24",
+  "releaseTimestamp": "2024-10-30T18:39:01.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/resource-disposer-plugin",
+  "sha1": "kREqoFbMMwY3aBDA7/A+LVQUlnk=",
+  "sha256": "J5TIccxHntN/0EqF/o1PSqf+4ceSnER8i4+iOVSOO/I=",
+  "size": 21381,
+  "title": "Resource Disposer",
+  "url": "https://updates.jenkins.io/download/plugins/resource-disposer/0.25/resource-disposer.hpi",
+  "version": "0.25",
+  "wiki": "https://plugins.jenkins.io/resource-disposer"
+}

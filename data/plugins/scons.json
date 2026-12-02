@@ -1,0 +1,34 @@
+{
+  "buildDate": "May 23, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides <a href=\"http://www.scons.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SCons</a> support in Jenkins.",
+  "gav": "com.thalesgroup.jenkins-ci.plugins:scons:0.4",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15721/scons",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15721"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "scons",
+  "popularity": 116,
+  "previousTimestamp": "2011-03-06T19:13:03.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2011-05-23T23:36:39.00Z",
+  "requiredCore": "1.413",
+  "scm": "https://github.com/jenkinsci/scons-plugin",
+  "sha1": "KobvAmnJkmEayv9IHUOY9PCqod8=",
+  "sha256": "imhow2FsP+ORaVOtBEioFBTxmbxfFAPifAsBU51hKLA=",
+  "size": 40724,
+  "title": "SCons",
+  "url": "https://updates.jenkins.io/download/plugins/scons/0.4/scons.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/scons"
+}

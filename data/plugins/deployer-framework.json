@@ -1,0 +1,108 @@
+{
+  "buildDate": "Sep 13, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.6"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "deployed-on-column",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "javadoc",
+      "optional": true,
+      "version": "1.6"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.18"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "3.4"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "jm_meessen",
+      "name": "Jean-Marc Meessen"
+    }
+  ],
+  "excerpt": "This plugin provides a framework for deploying applications.",
+  "gav": "org.jenkins-ci.plugins:deployer-framework:88.ve78a_92f39e8e",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19821/deployer-framework",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19821"
+    }
+  ],
+  "labels": [],
+  "name": "deployer-framework",
+  "popularity": 276,
+  "previousTimestamp": "2022-07-18T12:55:39.00Z",
+  "previousVersion": "86.v7b_a_4a_55b_f3ec",
+  "releaseTimestamp": "2022-09-13T14:46:54.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/deployer-framework-plugin",
+  "sha1": "vwCj9f6VAfR1tCaryHO9XA6QHk0=",
+  "sha256": "Nb8ql42adbFJ5Opf8OsoL886Uzyc6NJB5/5YegS5hW0=",
+  "size": 13236260,
+  "title": "Deployer Framework",
+  "url": "https://updates.jenkins.io/download/plugins/deployer-framework/88.ve78a_92f39e8e/deployer-framework.hpi",
+  "version": "88.ve78a_92f39e8e",
+  "wiki": "https://plugins.jenkins.io/deployer-framework"
+}

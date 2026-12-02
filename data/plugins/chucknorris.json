@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "darinpope",
+      "name": "Darin Pope"
+    },
+    {
+      "developerId": "ayyYoSam"
+    },
+    {
+      "developerId": "ambarox",
+      "name": "Lasitha"
+    }
+  ],
+  "excerpt": "ChuckNorris plugin displays a picture of Chuck Norris (instead of Jenkins the butler) and a random Chuck Norris &#39;The Programmer&#39; fact on each build page.",
+  "gav": "org.jvnet.hudson.plugins:chucknorris:275.v1a_4d2a_48dc4c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/chucknorris-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chucknorris-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "chucknorris",
+  "popularity": 1564,
+  "previousTimestamp": "2026-11-28T17:04:34.00Z",
+  "previousVersion": "274.v40f2024057d6",
+  "releaseTimestamp": "2026-11-28T18:48:10.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/chucknorris-plugin",
+  "sha1": "ZS2jr+61ylpNcimkevU4vhcYgjM=",
+  "sha256": "SMGZanyspgitDeYlCSXvTWiHWWpWXHhh2+IHzfvf/s8=",
+  "size": 240321,
+  "title": "ChuckNorris",
+  "url": "https://updates.jenkins.io/download/plugins/chucknorris/275.v1a_4d2a_48dc4c/chucknorris.hpi",
+  "version": "275.v1a_4d2a_48dc4c",
+  "wiki": "https://plugins.jenkins.io/chucknorris"
+}

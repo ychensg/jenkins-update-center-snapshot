@@ -1,0 +1,120 @@
+{
+  "buildDate": "Nov 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.28.0-1"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1549.vc8d7f497b_22f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "858.vb_b_eb_9a_7ea_99e"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "276.v97298f3a_cd51"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alexh_sauce",
+      "name": "Alex Harford"
+    },
+    {
+      "developerId": "moizjv",
+      "name": "moiz virani"
+    },
+    {
+      "developerId": "rossrowe",
+      "name": "Ross Rowe"
+    },
+    {
+      "developerId": "sauce_jenkins_bot",
+      "name": "Jenkins Bot"
+    },
+    {
+      "developerId": "yfangsl",
+      "name": "Yeh Fang"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to help create and teardown Sauce Labs tests and Sauce Connect sessions",
+  "gav": "org.jenkins-ci.plugins:sauce-ondemand:2.3.0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15751/sauce-ondemand",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15751"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "sauce-ondemand",
+  "popularity": 676,
+  "previousTimestamp": "2026-09-30T13:31:30.00Z",
+  "previousVersion": "2.2.1",
+  "releaseTimestamp": "2026-11-09T14:43:16.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/sauce-ondemand-plugin",
+  "sha1": "wAiJEJ60d+4wR3xuLCN4ERsmN/4=",
+  "sha256": "3Q9jZBI6SfeEeI6EahTXBFh8WqFJsY82hfgEDNl5FLE=",
+  "size": 92955819,
+  "title": "Sauce OnDemand",
+  "url": "https://updates.jenkins.io/download/plugins/sauce-ondemand/2.3.0/sauce-ondemand.hpi",
+  "version": "2.3.0",
+  "wiki": "https://plugins.jenkins.io/sauce-ondemand"
+}

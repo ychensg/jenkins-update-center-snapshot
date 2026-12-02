@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 20, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin triggers a build with a DOS script, it allows for the use of build parameters and build_number as environment variables.",
+  "gav": "org.jenkins-ci.plugins:dos-trigger:1.23",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15997/dos-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15997"
+    }
+  ],
+  "labels": [
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "dos-trigger",
+  "popularity": 206,
+  "previousTimestamp": "2011-06-02T07:41:35.00Z",
+  "previousVersion": "1.21",
+  "releaseTimestamp": "2011-08-20T17:45:59.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/dos-trigger-plugin",
+  "sha1": "snUuDMD0Djp+KIkiskFF5DK5qkY=",
+  "sha256": "R3jTN6TeQwXmgZucz2TqkQIf/s+Gw/VMy+gODrwH/Ys=",
+  "size": 13160,
+  "title": "DOS Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/dos-trigger/1.23/dos-trigger.hpi",
+  "version": "1.23",
+  "wiki": "https://plugins.jenkins.io/dos-trigger"
+}

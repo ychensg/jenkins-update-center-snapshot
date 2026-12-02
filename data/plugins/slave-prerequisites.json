@@ -1,0 +1,31 @@
+{
+  "buildDate": "Feb 29, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Run a script on slave node before starting job on it to check some prerequisites.",
+  "gav": "org.jenkins-ci.plugins:slave-prerequisites:1.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16521/slave-prerequisites",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16521"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "slave-prerequisites",
+  "popularity": 171,
+  "releaseTimestamp": "2012-02-29T13:16:12.00Z",
+  "requiredCore": "1.452",
+  "scm": "https://github.com/jenkinsci/slave-prerequisites-plugin",
+  "sha1": "IEhASdw3rTtil5vgK5z1TlRQMkc=",
+  "sha256": "2ic2WZ7F5LC2sKc4P7nCRU+SbAc0uLkOMLr1xdupGCM=",
+  "size": 16720,
+  "title": "Slave Prerequisites",
+  "url": "https://updates.jenkins.io/download/plugins/slave-prerequisites/1.0/slave-prerequisites.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/slave-prerequisites"
+}

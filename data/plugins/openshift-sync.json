@@ -1,0 +1,101 @@
+{
+  "buildDate": "Mar 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-rest",
+      "optional": false,
+      "version": "1.27.19"
+    },
+    {
+      "name": "kubernetes",
+      "optional": false,
+      "version": "4353.vb_47977da_9417"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "806.vb_b_688f609ee9"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "968.v8f17397e87b_8"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "apoorvaj4",
+      "name": "Apoorva"
+    },
+    {
+      "developerId": "ayushsatyam146",
+      "name": "Ayush "
+    },
+    {
+      "developerId": "coreydaley",
+      "name": "Corey Daley"
+    },
+    {
+      "developerId": "divyanshu42",
+      "name": "Divyanshu Agrawal"
+    },
+    {
+      "developerId": "jkhelil",
+      "name": "jawed khelil"
+    },
+    {
+      "developerId": "kevy",
+      "name": "Vinu"
+    },
+    {
+      "developerId": "prdhamdh",
+      "name": "Prashant"
+    },
+    {
+      "developerId": "sayan_biswas",
+      "name": "Sayan"
+    }
+  ],
+  "excerpt": "Sync your OpenShift BuildConfigs with Jenkins jobs.",
+  "gav": "io.fabric8.jenkins.plugins:openshift-sync:1.1.0.832.v96d61a_7e3647",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21623/openshift-sync",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21623"
+    }
+  ],
+  "labels": [
+    "builder",
+    "cluster",
+    "external",
+    "openshift",
+    "scm-related"
+  ],
+  "name": "openshift-sync",
+  "popularity": 850,
+  "previousTimestamp": "2025-07-10T14:01:48.00Z",
+  "previousVersion": "1.1.0.825.v30618768da_42",
+  "releaseTimestamp": "2026-03-24T08:05:00.00Z",
+  "requiredCore": "2.504.2",
+  "scm": "https://github.com/jenkinsci/openshift-sync-plugin",
+  "sha1": "2eCwKVRPaVHA/90PMRatmp08yps=",
+  "sha256": "NI3KGKtdttn/E5RzBEIVnknc/gPoKcGfa4aFOaZpiRE=",
+  "size": 707453,
+  "title": "OpenShift Sync",
+  "url": "https://updates.jenkins.io/download/plugins/openshift-sync/1.1.0.832.v96d61a_7e3647/openshift-sync.hpi",
+  "version": "1.1.0.832.v96d61a_7e3647",
+  "wiki": "https://plugins.jenkins.io/openshift-sync"
+}

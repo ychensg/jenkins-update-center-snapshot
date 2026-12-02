@@ -1,0 +1,37 @@
+{
+  "buildDate": "Dec 29, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "timols",
+      "name": "Timothy Olshansky"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with Gitlab to build Merge Requests",
+  "gav": "com.switchfly:gitlab-merge-request-jenkins:2.0.0",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17632/gitlab-merge-request-jenkins",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17632"
+    }
+  ],
+  "labels": [
+    "misc",
+    "scm"
+  ],
+  "name": "gitlab-merge-request-jenkins",
+  "popularity": 4819,
+  "previousTimestamp": "2015-10-13T17:14:40.00Z",
+  "previousVersion": "1.2.4",
+  "releaseTimestamp": "2015-12-29T00:54:47.00Z",
+  "requiredCore": "1.638",
+  "sha1": "c7Z4ikfUysJ3beplmRg/l2kKcWw=",
+  "sha256": "XCBTIuLZHpVsowMsBlP5D4GLez0PvePOff5Rwlubd9k=",
+  "size": 2963662,
+  "title": "Gitlab Merge Request Builder",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-merge-request-jenkins/2.0.0/gitlab-merge-request-jenkins.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/gitlab-merge-request-jenkins"
+}

@@ -1,0 +1,73 @@
+{
+  "buildDate": "Nov 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-717.vb_f8360844b_53"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "fqueiruga",
+      "name": "Félix Queiruga Balado"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Demonstration of UI controls available in Jenkins and guidance on how to use them.",
+  "gav": "io.jenkins.plugins:design-library:497.v273d9d8c28fe",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/design-library-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/design-library-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "design-library",
+  "popularity": 84,
+  "previousTimestamp": "2026-11-07T22:12:41.00Z",
+  "previousVersion": "496.v2b_52d8396f0c",
+  "releaseTimestamp": "2026-11-11T10:42:42.00Z",
+  "requiredCore": "2.577",
+  "scm": "https://github.com/jenkinsci/design-library-plugin",
+  "sha1": "N9NC+KHnW0ymRom54rZGf2sfgb0=",
+  "sha256": "mvI3mnlINtsD9Ccbbc3hXp7InrQNWdB4s21Zt2WdvaA=",
+  "size": 244116,
+  "title": "Design Library",
+  "url": "https://updates.jenkins.io/download/plugins/design-library/497.v273d9d8c28fe/design-library.hpi",
+  "version": "497.v273d9d8c28fe",
+  "wiki": "https://plugins.jenkins.io/design-library"
+}

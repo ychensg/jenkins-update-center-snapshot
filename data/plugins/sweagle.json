@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 30, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joe99000",
+      "name": "Joe Offenberg"
+    }
+  ],
+  "excerpt": "This plugin provides a quality gate for your configuration data. Sweagle will consolidate, secure, version, and validate your configuration files.",
+  "gav": "io.jenkins.plugins:sweagle:1.2.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sweagle-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sweagle-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "sweagle",
+  "popularity": 5,
+  "previousTimestamp": "2020-09-30T14:31:47.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2020-09-30T18:59:10.00Z",
+  "requiredCore": "2.89.4",
+  "scm": "https://github.com/jenkinsci/sweagle-plugin",
+  "sha1": "7V2fozHbXOUp22IHhi6HWpUScU0=",
+  "sha256": "0m2H8F6T04MufJ7kOVefh/iCLFmqggtozqtA10KQX6c=",
+  "size": 946069,
+  "title": "SWEAGLE",
+  "url": "https://updates.jenkins.io/download/plugins/sweagle/1.2.1/sweagle.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/sweagle"
+}

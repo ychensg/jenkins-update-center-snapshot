@@ -1,0 +1,69 @@
+{
+  "buildDate": "Oct 05, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.6-1"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2729.vea_17b_79ed57a_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1189.va_d37a_e9e4eda_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.447.vda_124dd35f11"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mixalturek",
+      "name": "Michal Turek"
+    },
+    {
+      "developerId": "imarinkov",
+      "name": "Ivaïlo Marinkov"
+    }
+  ],
+  "excerpt": "This plugin parses SLOCCount output files to produce project and build reports.",
+  "gav": "hudson.plugins.sloccount:sloccount:1.27",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15614/sloccount",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15614"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "sloccount",
+  "popularity": 1296,
+  "previousTimestamp": "2022-06-15T19:29:22.00Z",
+  "previousVersion": "1.26",
+  "releaseTimestamp": "2022-10-05T16:13:16.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/sloccount-plugin",
+  "sha1": "zbbhqJXruOfOHimr0S4PxxfNJEw=",
+  "sha256": "Yt4aJZKcSF4D7xfpSkHASnKNJiDqg0M7V2QT9G0lGNQ=",
+  "size": 123297,
+  "title": "SLOCCount",
+  "url": "https://updates.jenkins.io/download/plugins/sloccount/1.27/sloccount.hpi",
+  "version": "1.27",
+  "wiki": "https://plugins.jenkins.io/sloccount"
+}

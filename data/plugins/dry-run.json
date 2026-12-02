@@ -1,0 +1,39 @@
+{
+  "buildDate": "Sep 16, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.410"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plug-in makes it possible a execute a dry-run for the job.",
+  "gav": "org.jenkins-ci.plugins:dry-run:0.9",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16019/dry-run",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16019"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "dry-run",
+  "popularity": 277,
+  "previousTimestamp": "2012-02-06T16:17:43.00Z",
+  "previousVersion": "0.8",
+  "releaseTimestamp": "2012-09-16T20:41:47.00Z",
+  "requiredCore": "1.410",
+  "scm": "https://github.com/jenkinsci/dry-run-plugin",
+  "sha1": "4BuqvLI+ZnTPD/TKFZvglOTOcr8=",
+  "sha256": "6XP3yAqHDzHZWzVN3fwKk++1zLhlk/ZlMTDQNmTYxRM=",
+  "size": 553434,
+  "title": "Dry Run",
+  "url": "https://updates.jenkins.io/download/plugins/dry-run/0.9/dry-run.hpi",
+  "version": "0.9",
+  "wiki": "https://plugins.jenkins.io/dry-run"
+}

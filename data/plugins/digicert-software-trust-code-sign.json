@@ -1,0 +1,52 @@
+{
+  "buildDate": "Mar 24, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1224.vc23ca_a_9a_2cb_0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vmummadi",
+      "name": "vinay"
+    }
+  ],
+  "excerpt": "Code signing automation with private key protection and multi-factor authentication (MFA)",
+  "gav": "io.jenkins.plugins:digicert-software-trust-code-sign:18.v7ec4e7c19a_1b",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29130/digicert-software-trust-code-sign",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29130"
+    }
+  ],
+  "labels": [],
+  "name": "digicert-software-trust-code-sign",
+  "popularity": 148,
+  "previousTimestamp": "2024-12-16T09:10:14.00Z",
+  "previousVersion": "15.v57c7ff9398ea",
+  "releaseTimestamp": "2025-03-24T06:57:34.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/digicert-software-trust-code-sign-plugin",
+  "sha1": "FVasb3rLZCgjMhs0BaZxV5Y3ReM=",
+  "sha256": "qOwtvjD6GM3PnoLDrmldN7hv02LR2CTeRB+QpCSEFw0=",
+  "size": 24250,
+  "title": "Code signing with Software Trust Manager",
+  "url": "https://updates.jenkins.io/download/plugins/digicert-software-trust-code-sign/18.v7ec4e7c19a_1b/digicert-software-trust-code-sign.hpi",
+  "version": "18.v7ec4e7c19a_1b",
+  "wiki": "https://plugins.jenkins.io/digicert-software-trust-code-sign"
+}

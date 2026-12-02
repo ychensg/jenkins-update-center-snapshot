@@ -1,0 +1,74 @@
+{
+  "buildDate": "Feb 16, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mercurial",
+      "optional": true,
+      "version": "1.38"
+    },
+    {
+      "name": "cvs",
+      "optional": true,
+      "version": "2.0"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1.34"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.8"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "1.1.16"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sogabe",
+      "name": "sogabe"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.mantisbt.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Mantis Bug Tracker</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:mantis:0.26",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15517/mantis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15517"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "mantis",
+  "popularity": 90,
+  "previousTimestamp": "2013-06-01T07:21:36.00Z",
+  "previousVersion": "0.25",
+  "releaseTimestamp": "2015-02-16T14:29:46.00Z",
+  "requiredCore": "1.580.3",
+  "scm": "https://github.com/jenkinsci/mantis-plugin",
+  "sha1": "Wm19x1m5UrVqd+Bh5+gcZL9h8tU=",
+  "sha256": "qrmrQWvHndA2ZJ04j5xczsXec1Mb/ACkk0EYhqvmOBE=",
+  "size": 2069467,
+  "title": "Mantis",
+  "url": "https://updates.jenkins.io/download/plugins/mantis/0.26/mantis.hpi",
+  "version": "0.26",
+  "wiki": "https://plugins.jenkins.io/mantis"
+}

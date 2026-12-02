@@ -1,0 +1,106 @@
+{
+  "buildDate": "May 26, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "warden",
+      "name": "Radek Antoniuk "
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Jenkins Api Plugin that Bundles Apache Commons Collections v4.x. <br /> Usage will slim downstream plugin and not require dependency jar being provided by core Jenkins. <br /> Provides org.apache.commons:commons-collections4:4.5.0.",
+  "gav": "io.jenkins.plugins:commons-collections4-api:4.5.0-8.va_d5448ef9011",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/commons-collections4-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/commons-collections4-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "commons-collections4-api",
+  "popularity": 31354,
+  "releaseTimestamp": "2025-05-26T20:28:06.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/commons-collections4-api-plugin",
+  "sha1": "WzQCMd7yzHzMpLGmgMzXl1IhyM0=",
+  "sha256": "B+0VSKlsPBI13FhpjpOawCZHDATQwAuppTIKe5bTUDI=",
+  "size": 793624,
+  "title": "commons-collections4 v4.x API Wrapper",
+  "url": "https://updates.jenkins.io/download/plugins/commons-collections4-api/4.5.0-8.va_d5448ef9011/commons-collections4-api.hpi",
+  "version": "4.5.0-8.va_d5448ef9011",
+  "wiki": "https://plugins.jenkins.io/commons-collections4-api"
+}

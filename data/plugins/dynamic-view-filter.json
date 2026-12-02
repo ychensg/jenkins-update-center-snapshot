@@ -1,0 +1,47 @@
+{
+  "buildDate": "Apr 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "view-job-filters",
+      "optional": false,
+      "version": "406.va_0ec67147ee2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "adityajalkhare",
+      "name": "Aditya Jalkhare"
+    }
+  ],
+  "excerpt": "Dynamic view filters with auto-populated dropdown menus, build filter columns, and parameter-based run matching for Jenkins. Works with Pipeline, FreeStyle, Matrix, and any job type.",
+  "gav": "io.jenkins.plugins:dynamic-view-filter:30.vf8a_9602c52b_2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dynamic-view-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dynamic-view-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "dynamic-view-filter",
+  "popularity": 0,
+  "previousTimestamp": "2026-04-16T18:11:19.00Z",
+  "previousVersion": "26.v8e213c87338c",
+  "releaseTimestamp": "2026-04-24T15:47:57.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/dynamic-view-filter-plugin",
+  "sha1": "GhzWHMDp/UgQxqx0Yxic+HwELow=",
+  "sha256": "Pt296HV8VZAK1RFVpircoxn++4tKDdPWJwAOx/neu90=",
+  "size": 39375,
+  "title": "Dynamic View Filter",
+  "url": "https://updates.jenkins.io/download/plugins/dynamic-view-filter/30.vf8a_9602c52b_2/dynamic-view-filter.hpi",
+  "version": "30.vf8a_9602c52b_2",
+  "wiki": "https://plugins.jenkins.io/dynamic-view-filter"
+}

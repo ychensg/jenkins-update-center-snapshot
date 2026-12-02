@@ -1,0 +1,52 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mmchr",
+      "name": "Mads Mohr Christensen"
+    },
+    {
+      "developerId": "jonathanpdx",
+      "name": "Jonathan"
+    },
+    {
+      "developerId": "JustinLewisNR"
+    }
+  ],
+  "excerpt": "<a href=\"https://docs.newrelic.com/docs/apm/applications-menu/events/deployments-dashboard\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">New Relic</a> Deployment Notifier Plugin.",
+  "gav": "org.jenkins-ci.plugins:newrelic-deployment-notifier:1.13",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24624/newrelic-deployment-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24624"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "notifier"
+  ],
+  "name": "newrelic-deployment-notifier",
+  "popularity": 530,
+  "previousTimestamp": "2025-03-06T18:19:34.00Z",
+  "previousVersion": "1.12",
+  "releaseTimestamp": "2026-08-10T20:40:06.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/newrelic-deployment-notifier-plugin",
+  "sha1": "Rg8BGh5i7Sw9H3+J1WFiraoM2Xs=",
+  "sha256": "YgKGz39Rx/bRn7sEReiVl7to6PLD7ZbHGWUsVmn9tpA=",
+  "size": 1567227,
+  "title": "New Relic Deployment Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/newrelic-deployment-notifier/1.13/newrelic-deployment-notifier.hpi",
+  "version": "1.13",
+  "wiki": "https://plugins.jenkins.io/newrelic-deployment-notifier"
+}

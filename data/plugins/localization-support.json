@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 16, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    }
+  ],
+  "excerpt": "Supporting infrastructure for standalone localization plugins. On its own, this plugin doesn&#39;t do a lot, it requires other plugins to work.",
+  "gav": "io.jenkins.plugins:localization-support:1.41.v186a_c1569458",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/localization-support-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/localization-support-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "localization-support",
+  "popularity": 55252,
+  "previousTimestamp": "2025-05-20T07:57:43.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2025-08-16T22:50:18.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/localization-support-plugin",
+  "sha1": "R8w/o1gS7U+b0Tj5k9pg61BOGfo=",
+  "sha256": "+d20XLyGqCReXjBBu1yWw9/DXYrwAUdLxv19trFXtIU=",
+  "size": 17513,
+  "title": "Localization Support",
+  "url": "https://updates.jenkins.io/download/plugins/localization-support/1.41.v186a_c1569458/localization-support.hpi",
+  "version": "1.41.v186a_c1569458",
+  "wiki": "https://plugins.jenkins.io/localization-support"
+}

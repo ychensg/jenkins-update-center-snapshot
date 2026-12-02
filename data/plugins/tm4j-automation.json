@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 20, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vpelizza",
+      "name": "Vitor Pelizza"
+    }
+  ],
+  "excerpt": "Integration with Zephyr for automatic publishing of test results.",
+  "gav": "com.adaptavist:tm4j-automation:3.5.0",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24421/tm4j-automation",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24421"
+    }
+  ],
+  "labels": [
+    "jira"
+  ],
+  "name": "tm4j-automation",
+  "popularity": 461,
+  "previousTimestamp": "2025-09-10T10:59:00.00Z",
+  "previousVersion": "3.4.0",
+  "releaseTimestamp": "2026-10-20T18:15:30.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/tm4j-automation-plugin",
+  "sha1": "n/RzHPnUnLEqhxqN91RQQXMSxC4=",
+  "sha256": "JBiMSpKI96nHlVjndHNQ7cf6SoUIOdWSTrkUT+Uf5U8=",
+  "size": 7402938,
+  "title": "Zephyr",
+  "url": "https://updates.jenkins.io/download/plugins/tm4j-automation/3.5.0/tm4j-automation.hpi",
+  "version": "3.5.0",
+  "wiki": "https://plugins.jenkins.io/tm4j-automation"
+}

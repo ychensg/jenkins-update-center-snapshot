@@ -1,0 +1,62 @@
+{
+  "buildDate": "Feb 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "745.vdf6077913de0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Allows Pipeline Groovy libraries to be loaded on the fly from GitHub.",
+  "gav": "org.jenkins-ci.plugins:pipeline-github-lib:65.v203688e7727e",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-github-lib-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-github-lib-plugin/issues"
+    }
+  ],
+  "labels": [
+    "github",
+    "pipeline"
+  ],
+  "name": "pipeline-github-lib",
+  "popularity": 173564,
+  "previousTimestamp": "2024-05-24T00:28:56.00Z",
+  "previousVersion": "61.v629f2cc41d83",
+  "releaseTimestamp": "2025-02-22T18:46:50.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/pipeline-github-lib-plugin",
+  "sha1": "NIGalF0CKlV7js09HXWsXgZmbyA=",
+  "sha256": "xiF25hI79ORhGhlPwZGjw5/Vy2c9M4LMAi670tzN/i0=",
+  "size": 8977,
+  "title": "Pipeline: GitHub Groovy Libraries",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-github-lib/65.v203688e7727e/pipeline-github-lib.hpi",
+  "version": "65.v203688e7727e",
+  "wiki": "https://plugins.jenkins.io/pipeline-github-lib"
+}

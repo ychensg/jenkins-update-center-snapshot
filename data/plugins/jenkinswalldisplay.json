@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 04, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "pelle",
+      "name": "Christian Pelster"
+    }
+  ],
+  "excerpt": "This plugin provides a application that monitors jobs in a way suitable for public wall displays.",
+  "gav": "org.jenkins-ci.plugins:jenkinswalldisplay:0.6.34",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16045/jenkinswalldisplay",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16045"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "jenkinswalldisplay",
+  "popularity": 549,
+  "previousTimestamp": "2016-11-08T12:53:12.00Z",
+  "previousVersion": "0.6.33",
+  "releaseTimestamp": "2017-04-04T19:48:15.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/walldisplay-plugin",
+  "sha1": "7ZSEpGKpuFlQ1hJOYKp3ZeoeH68=",
+  "sha256": "0TyfsoNrKshUUD+1EwjJn6cj6QNOnhbCiE6df5YuaEQ=",
+  "size": 310064,
+  "title": "Wall Display Master Project",
+  "url": "https://updates.jenkins.io/download/plugins/jenkinswalldisplay/0.6.34/jenkinswalldisplay.hpi",
+  "version": "0.6.34",
+  "wiki": "https://plugins.jenkins.io/jenkinswalldisplay"
+}

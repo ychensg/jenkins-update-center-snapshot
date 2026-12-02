@@ -1,0 +1,49 @@
+{
+  "buildDate": "Mar 02, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jobcacher",
+      "optional": false,
+      "version": "640.v424a_7cc1087a_"
+    },
+    {
+      "name": "windows-azure-storage",
+      "optional": false,
+      "version": "419.v4046cd70d2e3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Extension of jobcacher plugin that add Azure Storage for item storage.",
+  "gav": "io.jenkins.plugins:jobcacher-azure-storage:33.vd1d60ffa_d4ee",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobcacher-azure-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobcacher-azure-storage-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure"
+  ],
+  "name": "jobcacher-azure-storage",
+  "popularity": 19,
+  "previousTimestamp": "2024-04-02T08:10:33.00Z",
+  "previousVersion": "2.vb_6c8d20770ce",
+  "releaseTimestamp": "2025-03-02T21:02:50.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jobcacher-azure-storage-plugin",
+  "sha1": "jEcP58LjPcXzE0dWMUar9YXWofA=",
+  "sha256": "1lp/14kTG2tvMWeTsYF5jEEy6qXn2T9kMI7zOX62f6k=",
+  "size": 20101,
+  "title": "Jobcacher Azure Storage Extension",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher-azure-storage/33.vd1d60ffa_d4ee/jobcacher-azure-storage.hpi",
+  "version": "33.vd1d60ffa_d4ee",
+  "wiki": "https://plugins.jenkins.io/jobcacher-azure-storage"
+}

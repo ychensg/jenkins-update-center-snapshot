@@ -1,0 +1,56 @@
+{
+  "buildDate": "Mar 14, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "3.14.9"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.12.4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tfennelly",
+      "name": "Tom FENNELLY"
+    },
+    {
+      "developerId": "agentgonzo",
+      "name": "Steve Arch"
+    }
+  ],
+  "excerpt": "Displays configuration of CloudBees Feature Flags at the time of build, and any differences from previous builds.",
+  "gav": "io.jenkins.plugins:cloudbees-feature-management:141.v77cb_218b_8813",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudbees-feature-management-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudbees-feature-management-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cloudbees-feature-management",
+  "popularity": 40,
+  "previousTimestamp": "2022-02-10T09:51:07.00Z",
+  "previousVersion": "119.v0b_84b_7a_d0f40",
+  "releaseTimestamp": "2023-03-14T15:50:47.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/cloudbees-feature-management-plugin",
+  "sha1": "6lSfXypnUu/ZnqfTogMvE+klbFU=",
+  "sha256": "iFwcnZhvLW4CdJBfsT31qKNltt5kl+sIBulHVpKDCCI=",
+  "size": 1205043,
+  "title": "CloudBees Feature Management",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-feature-management/141.v77cb_218b_8813/cloudbees-feature-management.hpi",
+  "version": "141.v77cb_218b_8813",
+  "wiki": "https://plugins.jenkins.io/cloudbees-feature-management"
+}

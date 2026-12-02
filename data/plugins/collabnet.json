@@ -1,0 +1,76 @@
+{
+  "buildDate": "Dec 02, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1226.v44f718dcfe1f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1166.va_436e268e972"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dharmsheta",
+      "name": "Dharmesh Sheta"
+    },
+    {
+      "developerId": "jmcnally",
+      "name": "John McNally"
+    },
+    {
+      "developerId": "boraaksoy",
+      "name": "Bora Aksoy"
+    },
+    {
+      "developerId": "arunpandurangan",
+      "name": "Arun"
+    }
+  ],
+  "excerpt": "This plugin includes integrations for CollabNet TeamForge, including tracker, file release, document uploader and authentication/authorization.",
+  "gav": "org.jenkins-ci.plugins:collabnet:2.0.10",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15723/collabnet",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15723"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "collabnet",
+  "popularity": 106,
+  "previousTimestamp": "2022-08-17T11:21:40.00Z",
+  "previousVersion": "2.0.9",
+  "releaseTimestamp": "2023-12-02T09:26:40.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/collabnet-plugin",
+  "sha1": "agla15Fh1XcptkeUb62JBK3rit0=",
+  "sha256": "UAIFBZq8IHs5eyhJlX5T+h1YhQwRiEIN7Fu6NIgCeaw=",
+  "size": 16085748,
+  "title": "CollabNet Plugins",
+  "url": "https://updates.jenkins.io/download/plugins/collabnet/2.0.10/collabnet.hpi",
+  "version": "2.0.10",
+  "wiki": "https://plugins.jenkins.io/collabnet"
+}

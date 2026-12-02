@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "appcircle",
+      "name": "appcircle"
+    }
+  ],
+  "excerpt": "Upload an application binary to an Appcircle Publish profile and/or trigger its publish flow (app store publishing) directly from your Jenkins pipeline.",
+  "gav": "io.jenkins.plugins:appcircle-publish:13.vd48d2ea_10805",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appcircle-publish-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appcircle-publish-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "appcircle-publish",
+  "popularity": 0,
+  "previousTimestamp": "2026-07-09T19:43:39.00Z",
+  "previousVersion": "9.vdc759013a_228",
+  "releaseTimestamp": "2026-07-27T15:47:03.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/appcircle-publish-plugin",
+  "sha1": "yYc2UODNLD+gaV++VNPxFb0YQnY=",
+  "sha256": "gbGURAOsMkaqA3yFSI+9ENHtl/t2Io5RkTM09tDa9RI=",
+  "size": 26096,
+  "title": "Appcircle Publish",
+  "url": "https://updates.jenkins.io/download/plugins/appcircle-publish/13.vd48d2ea_10805/appcircle-publish.hpi",
+  "version": "13.vd48d2ea_10805",
+  "wiki": "https://plugins.jenkins.io/appcircle-publish"
+}

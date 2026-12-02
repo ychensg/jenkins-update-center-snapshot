@@ -1,0 +1,61 @@
+{
+  "buildDate": "Jun 09, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.41"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dconneely",
+      "name": "David Conneely"
+    },
+    {
+      "developerId": "praymond",
+      "name": "Peter"
+    }
+  ],
+  "excerpt": "This plugin integrates the <a href=\"https://www.microfocus.com/products/dimensions-cm/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dimensions CM</a> SCM with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:dimensionsscm:0.9.3.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15971/dimensionsscm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15971"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build",
+    "scm",
+    "upload"
+  ],
+  "name": "dimensionsscm",
+  "popularity": 23,
+  "previousTimestamp": "2021-12-02T19:18:58.00Z",
+  "previousVersion": "0.9.3",
+  "releaseTimestamp": "2023-06-09T09:17:03.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/dimensionsscm-plugin",
+  "sha1": "0zTGvgG7oUNl2/JPtFWrzs5zTCI=",
+  "sha256": "ZsNy1Swjpc+dK0V4Ccl3FSB27o7YwSOFbmbvF/zHI2Q=",
+  "size": 919315,
+  "title": "Dimensions",
+  "url": "https://updates.jenkins.io/download/plugins/dimensionsscm/0.9.3.1/dimensionsscm.hpi",
+  "version": "0.9.3.1",
+  "wiki": "https://plugins.jenkins.io/dimensionsscm"
+}

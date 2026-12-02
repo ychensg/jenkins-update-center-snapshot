@@ -1,0 +1,50 @@
+{
+  "buildDate": "Sep 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "oras-java-api",
+      "optional": false,
+      "version": "0.8.4-218.v4cf3238cf515"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Checks out a repository packaged as an OCI artifact using the ORAS client.",
+  "gav": "io.jenkins.plugins:oras-scm:17.v0db_5d4998a_1d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oras-scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oras-scm-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "oras-scm",
+  "popularity": 0,
+  "releaseTimestamp": "2026-09-16T07:33:26.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/oras-scm-plugin",
+  "sha1": "b/lha+ZKKHygyIMNdVYvYgMkWKw=",
+  "sha256": "zIo+Q5AXSS1Uok4QeErchuaskCHKuxC1wh6N2uxJZC0=",
+  "size": 25630,
+  "title": "ORAS SCM",
+  "url": "https://updates.jenkins.io/download/plugins/oras-scm/17.v0db_5d4998a_1d/oras-scm.hpi",
+  "version": "17.v0db_5d4998a_1d",
+  "wiki": "https://plugins.jenkins.io/oras-scm"
+}

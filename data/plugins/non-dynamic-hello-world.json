@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jan 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:non-dynamic-hello-world:1.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23433/non-dynamic-hello-world",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23433"
+    }
+  ],
+  "labels": [],
+  "name": "non-dynamic-hello-world",
+  "popularity": 3,
+  "releaseTimestamp": "2018-01-19T16:18:17.00Z",
+  "requiredCore": "2.89.2",
+  "scm": "https://github.com/jenkinsci/non-dynamic-hello-world-plugin",
+  "sha1": "FsoXIgCW7YK1SUaDFiNLkg30C7w=",
+  "sha256": "sJJXIGzMN9NygpV2AqLOUbIeZtM6zqKNK59bGP//Wfg=",
+  "size": 13022,
+  "title": "Non Dynamic Hello World: TESTING",
+  "url": "https://updates.jenkins.io/download/plugins/non-dynamic-hello-world/1.0/non-dynamic-hello-world.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/non-dynamic-hello-world"
+}

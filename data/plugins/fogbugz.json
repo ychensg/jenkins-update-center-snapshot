@@ -1,0 +1,64 @@
+{
+  "buildDate": "Aug 24, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.92.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bubenkoff",
+      "name": "Anatoly Bubenkov"
+    },
+    {
+      "developerId": "maikelwever",
+      "name": "Maikel Wever"
+    },
+    {
+      "developerId": "pliljenberg",
+      "name": "Peter Liljenberg"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.fogcreek.com/fogbugz/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Fogbugz</a> into Jenkins.<br /> It is also able to trigger build from a Fogbugz URLtrigger, and add links to a case on the build page.",
+  "gav": "org.jenkins-ci.plugins:fogbugz:2.2.17",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17530/fogbugz",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17530"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/fogbugz-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fogbugz-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc",
+    "scm-related"
+  ],
+  "name": "fogbugz",
+  "popularity": 10,
+  "previousTimestamp": "2015-08-24T11:17:10.00Z",
+  "previousVersion": "2.2.16",
+  "releaseTimestamp": "2015-08-24T11:25:20.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/fogbugz-plugin",
+  "sha1": "yw5N6Myka3qb4tOE6g2hNZ78n4o=",
+  "sha256": "DN86UCepEPK7rKZk5eA9fvtijQfSd7wGbSAbYJmmJ+o=",
+  "size": 4682246,
+  "title": "Fogbugz",
+  "url": "https://updates.jenkins.io/download/plugins/fogbugz/2.2.17/fogbugz.hpi",
+  "version": "2.2.17",
+  "wiki": "https://plugins.jenkins.io/fogbugz"
+}

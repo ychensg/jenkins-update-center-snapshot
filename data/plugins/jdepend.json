@@ -1,0 +1,45 @@
+{
+  "buildDate": "Nov 18, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-138.v4e7d9a_7b_a_e61"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "This is a plugin that runs JDepend reports on builds.",
+  "gav": "org.jenkins-ci.plugins:jdepend:1.3.1",
+  "health": 52,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15967/jdepend",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15967"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "jdepend",
+  "popularity": 606,
+  "previousTimestamp": "2018-02-22T15:45:11.00Z",
+  "previousVersion": "1.3.0",
+  "releaseTimestamp": "2022-11-18T22:14:08.00Z",
+  "requiredCore": "2.319.1",
+  "scm": "https://github.com/jenkinsci/jdepend-plugin",
+  "sha1": "fuBZL6DhQweuVl2c5C28aTyWFPY=",
+  "sha256": "AJXWLHVZPqPOoDsAPm0Wd6N/owI59p2YM4Ft64XDn6g=",
+  "size": 3382740,
+  "title": "JDepend",
+  "url": "https://updates.jenkins.io/download/plugins/jdepend/1.3.1/jdepend.hpi",
+  "version": "1.3.1",
+  "wiki": "https://plugins.jenkins.io/jdepend"
+}

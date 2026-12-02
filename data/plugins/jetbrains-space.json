@@ -1,0 +1,72 @@
+{
+  "buildDate": "Jul 02, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1400.v7fd111b_ec82f"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "773.vc4fe1378f1d5"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1152.v6f101e97dd77"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1337.v60b_d7b_c7b_c9f"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "683.vb_16722fb_b_80b_"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "322.v124df57ed808"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kiryushin_andrey",
+      "name": "Andrey"
+    }
+  ],
+  "excerpt": "Provides integration with <a href=\"https://www.jetbrains.com/space/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JetBrains SpaceCode</a>",
+  "gav": "io.jenkins.plugins:jetbrains-space:1.53.vcd2e91eb_a_620",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jetbrains-space-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jetbrains-space-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jetbrains-space",
+  "popularity": 1,
+  "previousTimestamp": "2024-07-01T08:29:55.00Z",
+  "previousVersion": "1.52.v3e81688199ff",
+  "releaseTimestamp": "2024-07-02T09:10:47.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/jetbrains-space-plugin",
+  "sha1": "5ugyFGoxbwxftAsHIKobo894e/4=",
+  "sha256": "UpAl1LEPs0LjE0e2lzQp9HqgXuPh2mXud3lMkMehQZg=",
+  "size": 22987122,
+  "title": "JetBrains SpaceCode",
+  "url": "https://updates.jenkins.io/download/plugins/jetbrains-space/1.53.vcd2e91eb_a_620/jetbrains-space.hpi",
+  "version": "1.53.vcd2e91eb_a_620",
+  "wiki": "https://plugins.jenkins.io/jetbrains-space"
+}

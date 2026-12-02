@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 01, 2023",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tbaum",
+      "name": "Dimitri Tenenbaum"
+    }
+  ],
+  "excerpt": "This plugin performs a port scan, detects supported TLS ciphers and checks cipher strength via https://ciphersuite.info/.",
+  "gav": "io.jenkins.plugins:portscanner:1.7",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/portscanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/portscanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "portscanner",
+  "popularity": 17,
+  "previousTimestamp": "2023-02-28T23:26:51.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2023-03-01T20:23:35.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/portscanner-plugin",
+  "sha1": "uw0CDgrVW1SOp1yGYowMffpQT1w=",
+  "sha256": "QaLxLR1z0B9RroT/86lvxT7qonTYWuR+zu4HTZ7Wf9c=",
+  "size": 244596,
+  "title": "Port scanner",
+  "url": "https://updates.jenkins.io/download/plugins/portscanner/1.7/portscanner.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/portscanner"
+}

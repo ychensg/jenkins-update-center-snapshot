@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ant",
+      "optional": false,
+      "version": "520.vd082ecfb_16a_9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "svasek",
+      "name": "Milos Svasek"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to run Apache Ant code directly from Jenkins-CI",
+  "gav": "org.jenkins-ci.plugins:antexec:522.v09a_757d45a_53",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17580/antexec",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17580"
+    }
+  ],
+  "labels": [],
+  "name": "antexec",
+  "popularity": 585,
+  "previousTimestamp": "2026-04-20T15:26:13.00Z",
+  "previousVersion": "501.v631614a_19b_f9",
+  "releaseTimestamp": "2026-10-05T12:26:21.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/antexec-plugin",
+  "sha1": "huyK5uokXpwR5hRf6nBzjA8UiVQ=",
+  "sha256": "cbysHj6565hgTS56jPnynSAwy+WeQmIxKvVqqkXyJbg=",
+  "size": 227808,
+  "title": "AntExec",
+  "url": "https://updates.jenkins.io/download/plugins/antexec/522.v09a_757d45a_53/antexec.hpi",
+  "version": "522.v09a_757d45a_53",
+  "wiki": "https://plugins.jenkins.io/antexec"
+}

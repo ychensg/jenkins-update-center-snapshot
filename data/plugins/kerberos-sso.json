@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1963.v24e046127a_3f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "t_westling",
+      "name": "Tomas Westling"
+    },
+    {
+      "developerId": "kitos9112",
+      "name": "Marcos"
+    },
+    {
+      "developerId": "covilk",
+      "name": "Kim"
+    }
+  ],
+  "excerpt": "Single Sign-On authentication through Kerberos.",
+  "gav": "com.sonymobile.jenkins.plugins.kerberos-sso:kerberos-sso:270.v104b_8616107b_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21725/kerberos-sso",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21725"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "kerberos-sso",
+  "popularity": 450,
+  "previousTimestamp": "2026-08-31T22:23:22.00Z",
+  "previousVersion": "252.v832db_766f635",
+  "releaseTimestamp": "2026-09-10T15:39:44.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/kerberos-sso-plugin",
+  "sha1": "w8jFfl855m4XAA9CJX+dsFzrPwo=",
+  "sha256": "Y293lMVevWQuS4Xi7uY+UY8/pcW3cdDEmwIAILQUCPM=",
+  "size": 99064,
+  "title": "Kerberos SSO",
+  "url": "https://updates.jenkins.io/download/plugins/kerberos-sso/270.v104b_8616107b_/kerberos-sso.hpi",
+  "version": "270.v104b_8616107b_",
+  "wiki": "https://plugins.jenkins.io/kerberos-sso"
+}

@@ -1,0 +1,29 @@
+{
+  "buildDate": "Jan 29, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Deprecated: No longer does anything, you can uninstall this plugin",
+  "gav": "org.jenkins-ci.plugins.icon-shim:icon-shim:3.0.0",
+  "health": 45,
+  "labels": [
+    "api-plugin",
+    "deprecated",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "icon-shim",
+  "popularity": 11591,
+  "previousTimestamp": "2016-02-23T23:08:27.00Z",
+  "previousVersion": "2.0.3",
+  "releaseTimestamp": "2021-01-29T09:47:54.00Z",
+  "requiredCore": "2.269",
+  "scm": "https://github.com/jenkinsci/icon-shim-plugin",
+  "sha1": "lwAzerH9VlQ1+v/Ugjq1OkqCRwI=",
+  "sha256": "OjgH9MbRRYaslwwRlIJIqQHCPwsvbQq2wEnmQKOu9Os=",
+  "size": 8488,
+  "title": "Icon Shim",
+  "url": "https://updates.jenkins.io/download/plugins/icon-shim/3.0.0/icon-shim.hpi",
+  "version": "3.0.0",
+  "wiki": "https://plugins.jenkins.io/icon-shim"
+}

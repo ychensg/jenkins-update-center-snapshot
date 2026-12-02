@@ -1,0 +1,43 @@
+{
+  "buildDate": "Dec 16, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.509.3"
+    }
+  ],
+  "developers": [],
+  "excerpt": "",
+  "gav": "com.sonyericsson.hudson.plugins.metadata:metadata:1.1.0b",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17222/metadata",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17222"
+    }
+  ],
+  "labels": [
+    "cli",
+    "library",
+    "misc",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "metadata",
+  "popularity": 195,
+  "previousTimestamp": "2012-11-22T14:55:11.00Z",
+  "previousVersion": "1.0b",
+  "releaseTimestamp": "2013-12-16T16:09:50.00Z",
+  "requiredCore": "1.509.3",
+  "scm": "https://github.com/jenkinsci/metadata-plugin",
+  "sha1": "Yn9yRsDQMh2ulAheNtS9e51UhL0=",
+  "sha256": "77Ppzh0jy7aYezvV2PoH2d54gsat2eDteVamCgfqGI4=",
+  "size": 1334855,
+  "title": "Metadata",
+  "url": "https://updates.jenkins.io/download/plugins/metadata/1.1.0b/metadata.hpi",
+  "version": "1.1.0b",
+  "wiki": "https://plugins.jenkins.io/metadata"
+}

@@ -1,0 +1,23 @@
+{
+  "buildDate": "Apr 01, 2011",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin will check the status of other jobs before continuing<br /> The other jobs must exist, have been built, not building and the last build must be stable.",
+  "gav": "org.jvnet.hudson.plugins:prereq-buildstep:1.1",
+  "health": 25,
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "prereq-buildstep",
+  "popularity": 360,
+  "releaseTimestamp": "2011-04-01T13:37:18.00Z",
+  "requiredCore": "1.392",
+  "sha1": "lNPC2+55H0ogLNLYeqHjwKHJ2e4=",
+  "sha256": "bV1ETfamFKJ0cQAu/wHu4CNmrEeEN7cHV5d+0qH2Jwk=",
+  "size": 10416,
+  "title": "Prerequisite build step",
+  "url": "https://updates.jenkins.io/download/plugins/prereq-buildstep/1.1/prereq-buildstep.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/prereq-buildstep"
+}

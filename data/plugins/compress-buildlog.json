@@ -1,0 +1,45 @@
+{
+  "buildDate": "Aug 13, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Adds an option to projects to compress build logs.",
+  "gav": "org.jenkins-ci.plugins:compress-buildlog:1.2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20220/compress-buildlog",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20220"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "compress-buildlog",
+  "popularity": 779,
+  "previousTimestamp": "2014-10-13T19:00:42.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2017-08-13T22:33:02.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/compress-buildlog-plugin",
+  "sha1": "8wSqfrtLCW6Zc0M46o5yr/10rGc=",
+  "sha256": "bHgn3kEnznhIjtYPG9Tyy57CCYBgyiC+wOYebNgpuw8=",
+  "size": 9659,
+  "title": "Compress Build Log",
+  "url": "https://updates.jenkins.io/download/plugins/compress-buildlog/1.2/compress-buildlog.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/compress-buildlog"
+}

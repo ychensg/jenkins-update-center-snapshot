@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jul 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "Lets <code>build</code> and related REST build triggers be accessed even when anonymous users cannot see Jenkins.",
+  "gav": "org.jenkins-ci.plugins:build-token-root:365.v717f8685a_09e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-token-root-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-token-root-plugin/issues"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "build-token-root",
+  "popularity": 8657,
+  "previousTimestamp": "2022-07-01T17:38:11.00Z",
+  "previousVersion": "151.va_e52fe3215fc",
+  "releaseTimestamp": "2026-07-15T10:42:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/build-token-root-plugin",
+  "sha1": "PLNO8gCLOmw5GtWLYDq3h5qJ5YY=",
+  "sha256": "1hBnkq+6+GPElANs+Xta7ENWG59ufG/U+MN7AmqzQYk=",
+  "size": 11434,
+  "title": "Build Authorization Token Root",
+  "url": "https://updates.jenkins.io/download/plugins/build-token-root/365.v717f8685a_09e/build-token-root.hpi",
+  "version": "365.v717f8685a_09e",
+  "wiki": "https://plugins.jenkins.io/build-token-root"
+}

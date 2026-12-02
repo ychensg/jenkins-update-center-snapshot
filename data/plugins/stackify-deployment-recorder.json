@@ -1,0 +1,36 @@
+{
+  "buildDate": "Feb 12, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "emartin",
+      "name": "Eric Martin"
+    }
+  ],
+  "excerpt": "Record deployments in Stackify Retrace",
+  "gav": "org.jenkins-ci.plugins:stackify-deployment-recorder:1.1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23447/stackify-deployment-recorder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23447"
+    }
+  ],
+  "labels": [],
+  "name": "stackify-deployment-recorder",
+  "popularity": 9,
+  "previousTimestamp": "2018-02-07T21:31:41.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2018-02-12T17:31:43.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/stackify-deployment-recorder-plugin",
+  "sha1": "Kz9pR44CcRT3XfWpG+NMQtQ/p3M=",
+  "sha256": "XTCRvggO+Jwj6KaaVDumLm3jLNWcbDc6BvqwqNy05Go=",
+  "size": 2632746,
+  "title": "Stackify Deployment Recorder",
+  "url": "https://updates.jenkins.io/download/plugins/stackify-deployment-recorder/1.1.0/stackify-deployment-recorder.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/stackify-deployment-recorder"
+}

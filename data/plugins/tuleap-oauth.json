@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jul 31, 2023",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "tuleap-api",
+      "optional": false,
+      "version": "2.5.2"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.1-344.v6eb_55303dc3e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "erwyn",
+      "name": "Martin Goyot"
+    },
+    {
+      "developerId": "crobinson",
+      "name": "Clarck Robinson"
+    }
+  ],
+  "excerpt": "Authentication plugin using <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a> OAuth.",
+  "gav": "io.jenkins.plugins:tuleap-oauth:1.1.21",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27256/tuleap-oauth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27256"
+    }
+  ],
+  "labels": [],
+  "name": "tuleap-oauth",
+  "popularity": 33,
+  "previousTimestamp": "2023-03-02T11:09:10.00Z",
+  "previousVersion": "1.1.20",
+  "releaseTimestamp": "2023-07-31T10:42:25.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/tuleap-oauth-plugin",
+  "sha1": "FHQhb3C5y3d7ShCUAnhx9ZUxc8s=",
+  "sha256": "CT6CcwAFU0r6hP32OJ1X9zjMv7Abm9kydxd5oT+9NYQ=",
+  "size": 1158271,
+  "title": "Tuleap Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/tuleap-oauth/1.1.21/tuleap-oauth.hpi",
+  "version": "1.1.21",
+  "wiki": "https://plugins.jenkins.io/tuleap-oauth"
+}

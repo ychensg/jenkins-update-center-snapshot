@@ -1,0 +1,43 @@
+{
+  "buildDate": "Nov 11, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "mpokornyetm",
+      "name": "Martin Pokorny"
+    }
+  ],
+  "excerpt": "Send Jenkins CI logs to a Syslog Server.",
+  "gav": "org.jenkins-ci.plugins:syslog-logger:1.0.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18766/syslog-logger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18766"
+    }
+  ],
+  "labels": [
+    "logging",
+    "misc"
+  ],
+  "name": "syslog-logger",
+  "popularity": 333,
+  "previousTimestamp": "2015-04-16T08:12:19.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2015-11-11T22:35:52.00Z",
+  "requiredCore": "1.580.3",
+  "scm": "https://github.com/jenkinsci/syslog-logger-plugin",
+  "sha1": "BGk+SKnBwMCf+prHNLfMz0FHNTU=",
+  "sha256": "FPnXUN7Wottiafsya3BTJ6QOw6oD8RXX8h3Yqps9SaE=",
+  "size": 53984,
+  "title": "Syslog logger",
+  "url": "https://updates.jenkins.io/download/plugins/syslog-logger/1.0.5/syslog-logger.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/syslog-logger"
+}

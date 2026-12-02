@@ -1,0 +1,92 @@
+{
+  "buildDate": "Mar 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "alibabacloud-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.11"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.18.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "1.0.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kunlun",
+      "name": "kunlun yang"
+    },
+    {
+      "developerId": "xhpy2009",
+      "name": "zhong wandong"
+    },
+    {
+      "developerId": "xrf",
+      "name": "xie rufeng"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.aliyun.com/product/ecs\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Alibaba Cloud ECS</a> or anything implementing the ECS API&#39;s such as an CentOS.",
+  "gav": "com.alibabacloud.jenkins:alibabacloud-ecs:1.26",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/alibabacloud-ecs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/alibabacloud-ecs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cluster"
+  ],
+  "name": "alibabacloud-ecs",
+  "popularity": 85,
+  "previousTimestamp": "2025-03-04T02:16:36.00Z",
+  "previousVersion": "1.25",
+  "releaseTimestamp": "2025-03-26T02:41:31.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/alibabacloud-ecs-plugin",
+  "sha1": "FcjKH4TE5Yw2CY1SPWayJ0Ni8DE=",
+  "sha256": "6oQ45JaiP5GwPGeFS18OSmAFgio9LP7hTR8Nfkf+p94=",
+  "size": 13454023,
+  "title": "Alibaba Cloud ECS",
+  "url": "https://updates.jenkins.io/download/plugins/alibabacloud-ecs/1.26/alibabacloud-ecs.hpi",
+  "version": "1.26",
+  "wiki": "https://plugins.jenkins.io/alibabacloud-ecs"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Dec 09, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Centralized configuration to restart jobs when a pattern occurs in the job console output.",
+  "gav": "de.fspengler.hudson.plugin:logaction-plugin:1.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16051/logaction-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16051"
+    }
+  ],
+  "labels": [
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "logaction-plugin",
+  "popularity": 50,
+  "releaseTimestamp": "2011-12-09T20:11:07.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/logaction-plugin",
+  "sha1": "h5n7nAMn1cTIE76p72JCU8Sdn/I=",
+  "sha256": "R9rtX3c1Nt2l8Eqlj1tsdoYihL+RfwF1jm8BSOiiKxY=",
+  "size": 12843,
+  "title": "Centralized Job(Re)Action",
+  "url": "https://updates.jenkins.io/download/plugins/logaction-plugin/1.2/logaction-plugin.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/logaction-plugin"
+}

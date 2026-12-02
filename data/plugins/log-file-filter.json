@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "carlescapdevila",
+      "name": "Carles Capdevila"
+    },
+    {
+      "developerId": "andreasmandel",
+      "name": "Andreas Mandel"
+    }
+  ],
+  "excerpt": "Allows specifying patterns to mask console output.",
+  "gav": "com.tsystems.sbs:log-file-filter:127.v3fb_cf7a_3d5ce",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23549/log-file-filter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23549"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "logging",
+    "security"
+  ],
+  "name": "log-file-filter",
+  "popularity": 502,
+  "previousTimestamp": "2024-10-29T10:19:37.00Z",
+  "previousVersion": "119.vef6c84f663c7",
+  "releaseTimestamp": "2026-02-26T07:16:14.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/log-file-filter-plugin",
+  "sha1": "rdQrNuQyF+ZSl757AA9HtvyQFLQ=",
+  "sha256": "9mqgfwotw3/PZl2ZT06+HzcN2m5wTtLcBU2KV9WijjY=",
+  "size": 19219,
+  "title": "Log File Filter",
+  "url": "https://updates.jenkins.io/download/plugins/log-file-filter/127.v3fb_cf7a_3d5ce/log-file-filter.hpi",
+  "version": "127.v3fb_cf7a_3d5ce",
+  "wiki": "https://plugins.jenkins.io/log-file-filter"
+}

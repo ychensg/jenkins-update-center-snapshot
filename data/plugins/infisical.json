@@ -1,0 +1,67 @@
+{
+  "buildDate": "Mar 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.10.1-15.v0d99f670e0a_7"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-41.v94e11e6de726"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": false,
+      "version": "1775.v810dc950b_514"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.858.v898218f3609d"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "657.v2b_19db_7d6e6d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1337.v60b_d7b_c7b_c9f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielhougaard",
+      "name": "Daniel"
+    }
+  ],
+  "excerpt": "Jenkins plugin to populate environment variables from secrets stored in Infisical <a href=\"https://infisical.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Infisical</a>",
+  "gav": "io.jenkins.plugins:infisical:33.vd313b_55a_6568",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29423/infisical",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29423"
+    }
+  ],
+  "labels": [],
+  "name": "infisical",
+  "popularity": 75,
+  "previousTimestamp": "2026-03-03T02:27:27.00Z",
+  "previousVersion": "31.vdda_81e89a_a_a_c",
+  "releaseTimestamp": "2026-03-03T03:07:50.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/infisical-plugin",
+  "sha1": "pQb6RPFsg7nQyG5pcnTLmBTc+HY=",
+  "sha256": "UgBs5evE85aMxmIv6haxcokeTMNI07VP23esENv6kdI=",
+  "size": 48287,
+  "title": "Infisical",
+  "url": "https://updates.jenkins.io/download/plugins/infisical/33.vd313b_55a_6568/infisical.hpi",
+  "version": "33.vd313b_55a_6568",
+  "wiki": "https://plugins.jenkins.io/infisical"
+}

@@ -1,0 +1,125 @@
+{
+  "buildDate": "Aug 25, 2026",
+  "compatibleSinceVersion": "1.16",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "525.v2458b_d8a_1a_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Adds LDAP authentication to Jenkins",
+  "gav": "org.jenkins-ci.plugins:ldap:825.v2fca_37dd5b_cb_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ldap-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ldap-plugin/issues"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "ldap",
+  "popularity": 195480,
+  "previousTimestamp": "2026-05-20T11:06:25.00Z",
+  "previousVersion": "807.809.vd3a_4e5e4ec98",
+  "releaseTimestamp": "2026-08-25T12:13:57.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/ldap-plugin",
+  "sha1": "Ygiu0ERU1n7YhLsdF5Ba4L6NywQ=",
+  "sha256": "qYOZGmrulhj+dWLvr/8ufHgV62jjMJLfc07yZKbVm40=",
+  "size": 3158492,
+  "title": "LDAP",
+  "url": "https://updates.jenkins.io/download/plugins/ldap/825.v2fca_37dd5b_cb_/ldap.hpi",
+  "version": "825.v2fca_37dd5b_cb_",
+  "wiki": "https://plugins.jenkins.io/ldap"
+}

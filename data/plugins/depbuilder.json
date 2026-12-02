@@ -1,0 +1,46 @@
+{
+  "buildDate": "Mar 15, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsl",
+      "name": "Jan"
+    }
+  ],
+  "excerpt": "Build project dependencies in a specific order by combining existing Freestyle jobs and Pipelines together into a large build workflow.",
+  "gav": "io.jenkins.plugins:depbuilder:1.1.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/depbuilder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/depbuilder-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline",
+    "trigger"
+  ],
+  "name": "depbuilder",
+  "popularity": 49,
+  "previousTimestamp": "2021-02-10T15:30:33.00Z",
+  "previousVersion": "1.0.6",
+  "releaseTimestamp": "2021-03-15T21:16:28.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/depbuilder-plugin",
+  "sha1": "494BiwsEyKCGSr5id6RHmReNqJ4=",
+  "sha256": "tgK3u7Z86y5ZFQUOgOfQkjZdkX7uF0nAciB+9Ch/R+I=",
+  "size": 363146,
+  "title": "DepBuilder",
+  "url": "https://updates.jenkins.io/download/plugins/depbuilder/1.1.0/depbuilder.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/depbuilder"
+}

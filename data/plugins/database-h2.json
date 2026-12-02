@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "h2-api",
+      "optional": false,
+      "version": "11.1.4.199-30.v1c64e772f3a_c"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "273.vc4781cc27e67"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Adds H2 database connectivity to the database plugin",
+  "gav": "org.jenkins-ci.plugins:database-h2:1.4.116.vc979ffa_d29c7",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-h2-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-h2-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "library"
+  ],
+  "name": "database-h2",
+  "popularity": 104,
+  "previousTimestamp": "2023-12-19T07:23:29.00Z",
+  "previousVersion": "1.4.97.v8b_21e67e883a_",
+  "releaseTimestamp": "2025-02-25T20:58:27.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/database-h2-plugin",
+  "sha1": "Fq+rL2RV/XkJKlf6rdX2x5daJIY=",
+  "sha256": "wk8BsoDWQGacB6Bfl/ABRG2IH+qklEGc8HFrkuzZm/8=",
+  "size": 11324,
+  "title": "H2 Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-h2/1.4.116.vc979ffa_d29c7/database-h2.hpi",
+  "version": "1.4.116.vc979ffa_d29c7",
+  "wiki": "https://plugins.jenkins.io/database-h2"
+}

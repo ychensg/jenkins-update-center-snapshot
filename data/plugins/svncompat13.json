@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 19, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jvnet.hudson.plugins:svncompat13:1.2",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15580/svncompat13",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15580"
+    }
+  ],
+  "labels": [
+    "scm-related",
+    "adopt-this-plugin"
+  ],
+  "name": "svncompat13",
+  "popularity": 231,
+  "releaseTimestamp": "2011-11-19T15:27:33.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/svncompat13-plugin",
+  "sha1": "Bjq5bod/k2kbz9Q8GyWDzfkycZ0=",
+  "sha256": "NSOZchUEy/jtEprij3tfTgkLqZn+P/ta6zTtITGvTqU=",
+  "size": 7638,
+  "title": "SVN 1.3 Compatibility",
+  "url": "https://updates.jenkins.io/download/plugins/svncompat13/1.2/svncompat13.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/svncompat13"
+}

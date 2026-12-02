@@ -1,0 +1,45 @@
+{
+  "buildDate": "Mar 27, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "orekaria",
+      "name": "Rafa Alonso"
+    }
+  ],
+  "excerpt": "This plugins executes a groovy script at the begining of every build",
+  "gav": "io.jenkins.plugins:global-pre-script:20.02",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26921/global-pre-script",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26921"
+    }
+  ],
+  "labels": [],
+  "name": "global-pre-script",
+  "popularity": 366,
+  "releaseTimestamp": "2020-03-27T09:07:01.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/global-pre-script-plugin",
+  "sha1": "RSv6qAg4XNWa+3PlyPQ3nqpb+NM=",
+  "sha256": "VqycuuShVxr9wvs3oCemORYU3dH2wj6O9UAbNclFRLI=",
+  "size": 13755,
+  "title": "Global Pre Script",
+  "url": "https://updates.jenkins.io/download/plugins/global-pre-script/20.02/global-pre-script.hpi",
+  "version": "20.02",
+  "wiki": "https://plugins.jenkins.io/global-pre-script"
+}

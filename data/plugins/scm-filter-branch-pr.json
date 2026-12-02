@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jan 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sag47",
+      "name": "Sam Gleske"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides wildcard and regex filters for multibranch pipelines which include matching the destination branch of PRs with the filters.",
+  "gav": "org.jenkins-ci.plugins:scm-filter-branch-pr:264.v39ce4f34d572",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "scm-filter-branch-pr",
+  "popularity": 1115,
+  "previousTimestamp": "2025-02-05T04:32:12.00Z",
+  "previousVersion": "222.v72301ecb_a_ee7",
+  "releaseTimestamp": "2026-01-11T08:51:30.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-branch-pr-plugin",
+  "sha1": "C92bdwkWrvxHy9MfMHUeWXU2SNs=",
+  "sha256": "vadpU7auZXA1uW6YgOEQ9/3ViZIrzTOUpXoG3yf6jQE=",
+  "size": 27558,
+  "title": "SCM Filter Branch PR",
+  "url": "https://updates.jenkins.io/download/plugins/scm-filter-branch-pr/264.v39ce4f34d572/scm-filter-branch-pr.hpi",
+  "version": "264.v39ce4f34d572",
+  "wiki": "https://plugins.jenkins.io/scm-filter-branch-pr"
+}

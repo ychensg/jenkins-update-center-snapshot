@@ -1,0 +1,89 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "coverage",
+      "optional": true,
+      "version": "3.3305.vf8df16102f76"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-disk-usage-simple",
+      "optional": true,
+      "version": "275.v56e74c9dd0d3"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1421.v99cb_b_2577709"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.2.37-494.v06f9a_939d33a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "waschndolos",
+      "name": "Manuel Josch"
+    },
+    {
+      "developerId": "tzach_solomon",
+      "name": "Tzach Solomon"
+    }
+  ],
+  "excerpt": "Jenkins Prometheus Plugin expose an endpoint (default /prometheus) with metrics where a Prometheus Server can scrape.",
+  "gav": "org.jenkins-ci.plugins:prometheus:873.v054598e6e84d",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/prometheus-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/prometheus-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21450/prometheus",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21450"
+    }
+  ],
+  "labels": [
+    "misc",
+    "monitoring"
+  ],
+  "name": "prometheus",
+  "popularity": 17263,
+  "previousTimestamp": "2026-10-22T06:28:15.00Z",
+  "previousVersion": "868.v6d6068d136cc",
+  "releaseTimestamp": "2026-11-12T11:47:20.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/prometheus-plugin",
+  "sha1": "e7BAbnH6XN2n6E3BkQqy6qHffko=",
+  "sha256": "NC1LUv1L8qFmuZuydUON9I9YGJsbtWCjm1jiWENVVzA=",
+  "size": 302559,
+  "title": "Prometheus metrics",
+  "url": "https://updates.jenkins.io/download/plugins/prometheus/873.v054598e6e84d/prometheus.hpi",
+  "version": "873.v054598e6e84d",
+  "wiki": "https://plugins.jenkins.io/prometheus"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://bytebuddy.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Byte Buddy</a> APIs (v1.18.17) for other plugins.",
+  "gav": "io.jenkins.plugins:byte-buddy-api:1.18.17-268.v26c7391a_12b_2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/byte-buddy-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/byte-buddy-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "byte-buddy-api",
+  "popularity": 2660,
+  "previousTimestamp": "2026-10-24T06:15:45.00Z",
+  "previousVersion": "1.18.16-265.v1f5b_fc755319",
+  "releaseTimestamp": "2026-11-02T07:22:17.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/byte-buddy-api-plugin",
+  "sha1": "S8VXgqCLSANKka9Zh+nLKQ+v4U4=",
+  "sha256": "rENsqIKsq9lX5WWhaN/b8AAoyZ8xix6z5fNiRKQWqNI=",
+  "size": 4071542,
+  "title": "Byte Buddy API",
+  "url": "https://updates.jenkins.io/download/plugins/byte-buddy-api/1.18.17-268.v26c7391a_12b_2/byte-buddy-api.hpi",
+  "version": "1.18.17-268.v26c7391a_12b_2",
+  "wiki": "https://plugins.jenkins.io/byte-buddy-api"
+}

@@ -1,0 +1,71 @@
+{
+  "buildDate": "Jul 10, 2026",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "dtkit-api",
+      "optional": false,
+      "version": "3.0.3"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gbois",
+      "name": "Gregory Boissinot"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to record xUnit test reports.",
+  "gav": "org.jenkins-ci.plugins:xunit:3.1.7",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15636/xunit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15636"
+    }
+  ],
+  "labels": [],
+  "name": "xunit",
+  "popularity": 11755,
+  "previousTimestamp": "2025-11-14T17:00:14.00Z",
+  "previousVersion": "3.1.6",
+  "releaseTimestamp": "2026-07-10T20:02:42.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/xunit-plugin",
+  "sha1": "arzuvD+yPab6//kcr+anjQmfEPI=",
+  "sha256": "KU37lRY3bWoV2Mz1NXDyJFmHfzEQKfpI2u0JKMLPjFk=",
+  "size": 173477,
+  "title": "xUnit",
+  "url": "https://updates.jenkins.io/download/plugins/xunit/3.1.7/xunit.hpi",
+  "version": "3.1.7",
+  "wiki": "https://plugins.jenkins.io/xunit"
+}

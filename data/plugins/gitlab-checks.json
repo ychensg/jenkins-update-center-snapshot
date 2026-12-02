@@ -1,0 +1,45 @@
+{
+  "buildDate": "Feb 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "402.vca_263b_f200e3"
+    },
+    {
+      "name": "gitlab-branch-source",
+      "optional": false,
+      "version": "740.v04f287f9194d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "novakov",
+      "name": "Maciej Nowak"
+    }
+  ],
+  "excerpt": "This plugin implements <a href=\"https://plugins.jenkins.io/checks-api\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Checks API</a> for jobs that use <a href=\"https://plugins.jenkins.io/gitlab-branch-source/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitLab Branch source</a> plugin.",
+  "gav": "io.jenkins.plugins:gitlab-checks:2.v66f9d8d3b_258",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-checks-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-checks-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitlab-checks",
+  "popularity": 122,
+  "releaseTimestamp": "2026-02-09T11:21:32.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/gitlab-checks-plugin",
+  "sha1": "PS0sslnUMww2YkDWA2k87Xs3MJc=",
+  "sha256": "AW3J8mbOZqwAbycoUEEr1HPAygS2L5dPjs4b6NIn8mQ=",
+  "size": 12641,
+  "title": "GitLab Checks API",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-checks/2.v66f9d8d3b_258/gitlab-checks.hpi",
+  "version": "2.v66f9d8d3b_258",
+  "wiki": "https://plugins.jenkins.io/gitlab-checks"
+}

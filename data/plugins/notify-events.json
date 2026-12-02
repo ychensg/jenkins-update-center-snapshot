@@ -1,0 +1,45 @@
+{
+  "buildDate": "Sep 12, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mear",
+      "name": "Oleg Matrozov"
+    }
+  ],
+  "excerpt": "This plugin allows you to send messages from Jenkins jobs to Telegram, Viber, Skype, SMS, Voice Call and many others.",
+  "gav": "events.notify:notify-events:1.6.2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27234/notify-events",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27234"
+    }
+  ],
+  "labels": [
+    "notification",
+    "slack"
+  ],
+  "name": "notify-events",
+  "popularity": 617,
+  "previousTimestamp": "2021-06-02T18:37:43.00Z",
+  "previousVersion": "1.6.1",
+  "releaseTimestamp": "2021-09-12T09:56:40.00Z",
+  "requiredCore": "2.130",
+  "scm": "https://github.com/jenkinsci/notify-events-plugin",
+  "sha1": "0G7XYb2gluuQOzzVvGjL8s+GTvc=",
+  "sha256": "NK948KVy7hmSTCL4/rbbNrAwKMkR8ZiX0YjJm/yT4Ns=",
+  "size": 505472,
+  "title": "Notify.Events",
+  "url": "https://updates.jenkins.io/download/plugins/notify-events/1.6.2/notify-events.hpi",
+  "version": "1.6.2",
+  "wiki": "https://plugins.jenkins.io/notify-events"
+}

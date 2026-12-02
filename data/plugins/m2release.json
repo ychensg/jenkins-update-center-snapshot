@@ -1,0 +1,61 @@
+{
+  "buildDate": "Aug 03, 2026",
+  "compatibleSinceVersion": "0.15",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.27"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.537.v5132851f6ca_f"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "858.vb_b_eb_9a_7ea_99e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "imod",
+      "name": "Dominik Bartholdi"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "A plug-in that enables you to perform releases using the <a href=\"http://maven.apache.org/plugins/maven-release-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">maven-release-plugin</a> from Jenkins.",
+  "gav": "org.jenkins-ci.plugins.m2release:m2release:547.v78681a_45411a_",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15621/m2release",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15621"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper",
+    "maven"
+  ],
+  "name": "m2release",
+  "popularity": 6408,
+  "previousTimestamp": "2023-07-21T14:35:12.00Z",
+  "previousVersion": "0.16.4",
+  "releaseTimestamp": "2026-08-03T13:46:26.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/m2release-plugin",
+  "sha1": "0MyGS6wm6Zc4bckaE4egygkhyfk=",
+  "sha256": "2X6CV/v1oXkPhENjStRo5qbc4ke3mklzmRMcS5+pG5M=",
+  "size": 271411,
+  "title": "Maven Release Plug-in",
+  "url": "https://updates.jenkins.io/download/plugins/m2release/547.v78681a_45411a_/m2release.hpi",
+  "version": "547.v78681a_45411a_",
+  "wiki": "https://plugins.jenkins.io/m2release"
+}

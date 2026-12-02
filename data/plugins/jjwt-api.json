@@ -1,0 +1,46 @@
+{
+  "buildDate": "Apr 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    }
+  ],
+  "excerpt": "Bundles the Java JSON Web Token (JJWT) library.",
+  "gav": "io.jenkins.plugins:jjwt-api:0.13.0-141.vd58b_a_9592b_6c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jjwt-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jjwt-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jjwt-api",
+  "popularity": 186482,
+  "previousTimestamp": "2025-02-22T18:32:47.00Z",
+  "previousVersion": "0.11.5-120.v0268cf544b_89",
+  "releaseTimestamp": "2026-04-21T16:41:08.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jjwt-api-plugin",
+  "sha1": "pib1tRaiMSBxmho84TPh916JruA=",
+  "sha256": "iZ0oER32yTuTJhbeXG4s+UpRRNL99rXQzN3zAUo329M=",
+  "size": 563053,
+  "title": "Java JSON Web Token (JJWT)",
+  "url": "https://updates.jenkins.io/download/plugins/jjwt-api/0.13.0-141.vd58b_a_9592b_6c/jjwt-api.hpi",
+  "version": "0.13.0-141.vd58b_a_9592b_6c",
+  "wiki": "https://plugins.jenkins.io/jjwt-api"
+}

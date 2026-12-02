@@ -1,0 +1,88 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.26"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1434.v1b_595c29ddd7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "ci-game",
+      "optional": true,
+      "version": "1.26"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kutzi",
+      "name": "kutzi"
+    },
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "This plugin provides abstract support for build notification via instant-messaging.",
+  "gav": "org.jvnet.hudson.plugins:instant-messaging:2.898.v828a_b_5604a_82",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15637/instant-messaging",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15637"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "instant-messaging",
+  "popularity": 1190,
+  "previousTimestamp": "2026-03-11T07:56:07.00Z",
+  "previousVersion": "2.887.vccece34fa_615",
+  "releaseTimestamp": "2026-08-05T14:52:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/instant-messaging-plugin",
+  "sha1": "iEEx7ZxW4hpDIB+Y5KPv/vP1BTE=",
+  "sha256": "xLIoqrdzC+O2ZF5W91ZyhI9Dgxof/l7j66f/ob4QptE=",
+  "size": 126408,
+  "title": "instant-messaging",
+  "url": "https://updates.jenkins.io/download/plugins/instant-messaging/2.898.v828a_b_5604a_82/instant-messaging.hpi",
+  "version": "2.898.v828a_b_5604a_82",
+  "wiki": "https://plugins.jenkins.io/instant-messaging"
+}

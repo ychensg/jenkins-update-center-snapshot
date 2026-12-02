@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 10, 2023",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "accelq",
+      "name": "Integration"
+    }
+  ],
+  "excerpt": "ACCELQ Jenkins Plugin",
+  "gav": "com.aq:accelq-ci-connect:132.v4b_f3197e02c1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/accelq-ci-connect-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/accelq-ci-connect-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "accelq-ci-connect",
+  "popularity": 37,
+  "previousTimestamp": "2023-08-23T06:14:26.00Z",
+  "previousVersion": "118.v0b_f9075798c5",
+  "releaseTimestamp": "2023-09-10T06:19:15.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/accelq-ci-connect-plugin",
+  "sha1": "A2HYzp40RBzrT54Z5Lcb8hDCwYI=",
+  "sha256": "2mhyWGpvV11Yfu5LpmCvThuogI9zoLP7yjZANhEnhvo=",
+  "size": 1693332,
+  "title": "ACCELQ CI-Connect",
+  "url": "https://updates.jenkins.io/download/plugins/accelq-ci-connect/132.v4b_f3197e02c1/accelq-ci-connect.hpi",
+  "version": "132.v4b_f3197e02c1",
+  "wiki": "https://plugins.jenkins.io/accelq-ci-connect"
+}

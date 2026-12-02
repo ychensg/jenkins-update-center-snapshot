@@ -1,0 +1,121 @@
+{
+  "buildDate": "Jul 27, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "development",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "coverage",
+      "optional": true,
+      "version": "1.16.1"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1363.v03f731255494"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1505.vea_4b_20a_4a_495"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "cobertura",
+      "optional": true,
+      "version": "1.17"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1408.va_622a_b_f5b_1b_1"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.7.0"
+    },
+    {
+      "name": "jacoco",
+      "optional": true,
+      "version": "3.3.7"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1317.v5b_35d792b_06a_"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.2.21-464.vc9fa_a_0d6265d"
+    },
+    {
+      "name": "performance",
+      "optional": true,
+      "version": "951.v5600a_c6422ed"
+    },
+    {
+      "name": "perfpublisher",
+      "optional": true,
+      "version": "8.09"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "robot",
+      "optional": true,
+      "version": "6.0.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aleksisimell",
+      "name": "Aleksi Simell"
+    }
+  ],
+  "excerpt": "This plugin allows sending build results to InfluxDB. It was inspired by https://github.com/jrajala-eficode/jenkins-ci.influxdb-plugin",
+  "gav": "org.jenkins-ci.plugins:influxdb:6.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21671/influxdb",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21671"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "report"
+  ],
+  "name": "influxdb",
+  "popularity": 2893,
+  "previousTimestamp": "2025-12-21T19:06:07.00Z",
+  "previousVersion": "6.0.1",
+  "releaseTimestamp": "2026-07-27T07:40:01.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/influxdb-plugin",
+  "sha1": "5/L0Qz/h6QASazGPMITMIkivy8M=",
+  "sha256": "+u3v73woBqmm89GeS+Ayz9JQ4sdONvOL3dsjocfrrH4=",
+  "size": 22137588,
+  "title": "InfluxDB",
+  "url": "https://updates.jenkins.io/download/plugins/influxdb/6.1/influxdb.hpi",
+  "version": "6.1",
+  "wiki": "https://plugins.jenkins.io/influxdb"
+}

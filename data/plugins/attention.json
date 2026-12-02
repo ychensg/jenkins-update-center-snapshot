@@ -1,0 +1,33 @@
+{
+  "buildDate": "Oct 10, 2015",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hanabishi",
+      "name": "Marcus Jacobsson"
+    }
+  ],
+  "excerpt": "A plugin to handle red builds in Jenkins. The plugin allows users to volunteer to investigate/fix red builds. It also creates a report with all volunteers and a summary report of all the current red builds in a view. For develops it&#39;s possible to extend the attention plugin to create your own build failure detection to populete the issue list.",
+  "gav": "org.jenkins-ci.plugins:attention:1.1",
+  "health": 25,
+  "labels": [],
+  "name": "attention",
+  "popularity": 17,
+  "previousTimestamp": "2015-10-09T13:25:06.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-10-10T08:21:49.00Z",
+  "requiredCore": "1.609.1",
+  "sha1": "BuZiK7oTjcXtYqJ2vROxKjq5z6o=",
+  "sha256": "Wc7hbUOapY3eABKiaCN9ruWxalOStHOpU2pLd7cqTs4=",
+  "size": 60235,
+  "title": "Attention",
+  "url": "https://updates.jenkins.io/download/plugins/attention/1.1/attention.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/attention"
+}

@@ -1,0 +1,76 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "compatibleSinceVersion": "54",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "custom-folder-icon",
+      "optional": true,
+      "version": "2.969.v365a_90fb_5d3b_"
+    },
+    {
+      "name": "flatpickr-api",
+      "optional": false,
+      "version": "4.6.13-32.v60a_51029c136"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "favorite",
+      "optional": true,
+      "version": "2.263.v941d21defef7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "This plugin allows to customize the appearance of the header of Jenkins.<br />",
+  "gav": "io.jenkins.plugins:customizable-header:330.v8a_8d87511ea_1",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/customizable-header-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/customizable-header-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "customizable-header",
+  "popularity": 5192,
+  "previousTimestamp": "2026-03-25T20:36:20.00Z",
+  "previousVersion": "295.v2544b_ca_19b_97",
+  "releaseTimestamp": "2026-08-24T09:20:30.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/customizable-header-plugin",
+  "sha1": "2tBPWkjo27SRmP9n7GLoDJ4FD4I=",
+  "sha256": "0IOdMGWnKH1qyN/8zwL2PjH1fYmXHfs2zH72NzaMh4M=",
+  "size": 182066,
+  "title": "Customizable Header",
+  "url": "https://updates.jenkins.io/download/plugins/customizable-header/330.v8a_8d87511ea_1/customizable-header.hpi",
+  "version": "330.v8a_8d87511ea_1",
+  "wiki": "https://plugins.jenkins.io/customizable-header"
+}

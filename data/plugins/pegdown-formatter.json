@@ -1,0 +1,35 @@
+{
+  "buildDate": "Apr 09, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Format descriptions using PegDown Markdown syntax",
+  "gav": "org.jenkins-ci.plugins:pegdown-formatter:1.3",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15899/pegdown-formatter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15899"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "pegdown-formatter",
+  "popularity": 612,
+  "previousTimestamp": "2011-08-04T20:41:26.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2012-04-09T20:20:44.00Z",
+  "requiredCore": "1.396",
+  "scm": "https://github.com/jenkinsci/pegdown-formatter-plugin",
+  "sha1": "VPm/aCS7FsNgr0KAu1QeijD7B5U=",
+  "sha256": "7RvLqr8aIF34B/eZpx0CS+Ycf+jKS4zNyoLSnySGqI0=",
+  "size": 453572,
+  "title": "PegDown Formatter",
+  "url": "https://updates.jenkins.io/download/plugins/pegdown-formatter/1.3/pegdown-formatter.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/pegdown-formatter"
+}

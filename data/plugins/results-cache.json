@@ -1,0 +1,60 @@
+{
+  "buildDate": "Aug 04, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject",
+      "optional": true,
+      "version": "2.1.6"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.71"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1.36"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "franciscoord",
+      "name": "Francisco Javier García"
+    },
+    {
+      "developerId": "kargath",
+      "name": "David Campos"
+    },
+    {
+      "developerId": "fjgarciao",
+      "name": "Francisco Javier García Orduña"
+    }
+  ],
+  "excerpt": "This plugin enables a job results cache in order to avoid repeated executions",
+  "gav": "com.king.jenkins.plugins:results-cache:2.0.2",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25133/results-cache",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25133"
+    }
+  ],
+  "labels": [],
+  "name": "results-cache",
+  "popularity": 39,
+  "previousTimestamp": "2021-07-15T13:59:22.00Z",
+  "previousVersion": "2.0.1",
+  "releaseTimestamp": "2021-08-04T07:47:31.00Z",
+  "requiredCore": "2.190.3",
+  "scm": "https://github.com/jenkinsci/results-cache-plugin",
+  "sha1": "QuX7RsaModbLeZ+/035ZGzqKECE=",
+  "sha256": "8aS5S+IEY1GNHx6O3s/J9lQPnbv9q+g8itXaGTvEBUc=",
+  "size": 380701,
+  "title": "Results Cache",
+  "url": "https://updates.jenkins.io/download/plugins/results-cache/2.0.2/results-cache.hpi",
+  "version": "2.0.2",
+  "wiki": "https://plugins.jenkins.io/results-cache"
+}

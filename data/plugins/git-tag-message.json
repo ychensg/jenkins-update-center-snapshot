@@ -1,0 +1,45 @@
+{
+  "buildDate": "Apr 26, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.9.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "orrc",
+      "name": "Christopher Orr"
+    }
+  ],
+  "excerpt": "Exports the name and message for a Git tag as environment variables during a Freestyle build.",
+  "gav": "org.jenkins-ci.plugins:git-tag-message:1.7.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20027/git-tag-message",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20027"
+    }
+  ],
+  "labels": [
+    "misc",
+    "scm-related"
+  ],
+  "name": "git-tag-message",
+  "popularity": 1715,
+  "previousTimestamp": "2020-04-25T10:41:26.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2020-04-26T19:54:09.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/git-tag-message-plugin",
+  "sha1": "NmhDNaTactoNF4wDhpPjGivXN6o=",
+  "sha256": "D5j7mTz8DFZveqXz9UQ1ERGXO+EaiIrUem0nrYyl+Eo=",
+  "size": 12345,
+  "title": "Git Tag Message",
+  "url": "https://updates.jenkins.io/download/plugins/git-tag-message/1.7.1/git-tag-message.hpi",
+  "version": "1.7.1",
+  "wiki": "https://plugins.jenkins.io/git-tag-message"
+}

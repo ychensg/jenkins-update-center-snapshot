@@ -1,0 +1,37 @@
+{
+  "buildDate": "Dec 09, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "joonty",
+      "name": "Jon Cairns"
+    }
+  ],
+  "excerpt": "This plugin generates Meme images when a build fails (and returns to stable), and posts them on the project page.",
+  "gav": "hudson.plugins.memegen:memegen:0.5.1",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16526/memegen",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16526"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "memegen",
+  "popularity": 47,
+  "previousTimestamp": "2012-08-18T13:28:20.00Z",
+  "previousVersion": "0.4.3",
+  "releaseTimestamp": "2015-12-09T11:22:41.00Z",
+  "requiredCore": "1.428",
+  "scm": "https://github.com/jenkinsci/memegen",
+  "sha1": "FxnQ9BcrSbK+JOKkxFsFR0HzNzw=",
+  "sha256": "rrVSwB1W3EmSqpz6UMKRFrCnepnVU3uj2DUSmN77eZw=",
+  "size": 388392,
+  "title": "Meme Generator",
+  "url": "https://updates.jenkins.io/download/plugins/memegen/0.5.1/memegen.hpi",
+  "version": "0.5.1",
+  "wiki": "https://plugins.jenkins.io/memegen"
+}

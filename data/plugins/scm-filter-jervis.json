@@ -1,0 +1,67 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.3-125.v4d77857a_b_402"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1824.v046257273408"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sag47",
+      "name": "Sam Gleske"
+    }
+  ],
+  "excerpt": "A multibranch SCM filter which searches for Jervis YAML in a GitHub repository for filtering branches, tags, and pull requests.",
+  "gav": "io.jenkins.plugins:scm-filter-jervis:2.4-86.v56c6c79e6f81",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26332/scm-filter-jervis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26332"
+    }
+  ],
+  "labels": [],
+  "name": "scm-filter-jervis",
+  "popularity": 44,
+  "previousTimestamp": "2026-04-29T03:59:43.00Z",
+  "previousVersion": "2.4-83.vc8a_a_175de935",
+  "releaseTimestamp": "2026-08-07T21:05:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-jervis-plugin",
+  "sha1": "0jmOue48lHOk/NY+HjaW44aLA88=",
+  "sha256": "R6LD9vVtgW//jrm4/d7MRPSC+tLQ3GaDLiWZQxY8qMY=",
+  "size": 524817,
+  "title": "SCM Filter Jervis",
+  "url": "https://updates.jenkins.io/download/plugins/scm-filter-jervis/2.4-86.v56c6c79e6f81/scm-filter-jervis.hpi",
+  "version": "2.4-86.v56c6c79e6f81",
+  "wiki": "https://plugins.jenkins.io/scm-filter-jervis"
+}

@@ -1,0 +1,60 @@
+{
+  "buildDate": "Mar 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.2-260.v43d711474c77"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "afkab",
+      "name": "P Peters"
+    }
+  ],
+  "excerpt": "Talend",
+  "gav": "io.jenkins.plugins:talend:1.5",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28823/talend",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28823"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "deployment"
+  ],
+  "name": "talend",
+  "popularity": 22,
+  "previousTimestamp": "2021-12-17T12:22:31.00Z",
+  "previousVersion": "1.4-rc43.dbb2c0671f67",
+  "releaseTimestamp": "2022-03-21T15:22:52.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/talend-plugin",
+  "sha1": "W/6iWexAQt9jNqw1NBfk2vr2jQw=",
+  "sha256": "K4G7HirifLUhgVuHYsXVOi2KRkyfJ183qbcI3riW2PI=",
+  "size": 7788212,
+  "title": "Talend",
+  "url": "https://updates.jenkins.io/download/plugins/talend/1.5/talend.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/talend"
+}

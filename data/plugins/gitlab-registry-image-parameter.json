@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.1-443.vc91f592333c4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlinops",
+      "name": "Lina"
+    }
+  ],
+  "excerpt": "Build parameter that lists container image tags from a GitLab Container Registry project.",
+  "gav": "io.jenkins.plugins:gitlab-registry-image-parameter:15.v4d79140a_7dfd",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-registry-image-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-registry-image-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitlab-registry-image-parameter",
+  "popularity": 0,
+  "releaseTimestamp": "2026-08-24T09:05:38.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/gitlab-registry-image-parameter-plugin",
+  "sha1": "TtMPWJXDZdreYA+rLddip6ib1yw=",
+  "sha256": "MwNdRh5/A/OnQ2+A7u44CNZD30pezLSE/oPiqUbRDa8=",
+  "size": 44427,
+  "title": "GitLab Registry Image Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-registry-image-parameter/15.v4d79140a_7dfd/gitlab-registry-image-parameter.hpi",
+  "version": "15.v4d79140a_7dfd",
+  "wiki": "https://plugins.jenkins.io/gitlab-registry-image-parameter"
+}

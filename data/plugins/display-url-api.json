@@ -1,0 +1,79 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jamesdumay",
+      "name": "James Dumay"
+    },
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "imeredith",
+      "name": "Ivan Meredith"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    }
+  ],
+  "excerpt": "Provides the DisplayURLProvider extension point to provide alternate URLs for use in notifications.",
+  "gav": "org.jenkins-ci.plugins:display-url-api:2.226.vff1391f4a_9c4",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21721/display-url-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21721"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "ui"
+  ],
+  "name": "display-url-api",
+  "popularity": 231317,
+  "previousTimestamp": "2025-08-04T14:46:08.00Z",
+  "previousVersion": "2.217.va_6b_de84cc74b_",
+  "releaseTimestamp": "2026-11-28T17:22:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/display-url-api-plugin",
+  "sha1": "5Wkl6wrNRcEKQXr4y8SjyYhVIfE=",
+  "sha256": "6ev/bLiseu499MTF1HnLr3c3/Si3kbnQg0RYsFWGDrg=",
+  "size": 31939,
+  "title": "Display URL API",
+  "url": "https://updates.jenkins.io/download/plugins/display-url-api/2.226.vff1391f4a_9c4/display-url-api.hpi",
+  "version": "2.226.vff1391f4a_9c4",
+  "wiki": "https://plugins.jenkins.io/display-url-api"
+}

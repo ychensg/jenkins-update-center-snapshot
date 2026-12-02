@@ -1,0 +1,79 @@
+{
+  "buildDate": "Feb 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "349.vb_8b_6b_9709f5b_"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.147.vb_73cc728a_32e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zregvart",
+      "name": "zregvart"
+    },
+    {
+      "developerId": "ljader",
+      "name": "Łukasz Jąder"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Jenkins plugin that brings the JSch library as a plugin dependency, and provides an SSHAuthenticatorFactory for using JSch with the ssh-credentials plugin.",
+  "gav": "org.jenkins-ci.plugins:jsch:0.2.16-95.v3eecb_55fa_b_78",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21943/jsch",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21943"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "library",
+    "misc"
+  ],
+  "name": "jsch",
+  "popularity": 147348,
+  "previousTimestamp": "2024-01-03T15:07:41.00Z",
+  "previousVersion": "0.2.16-86.v42e010d9484b_",
+  "releaseTimestamp": "2025-02-25T17:29:09.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/jsch-plugin",
+  "sha1": "BV+8w0zduji+MsesTXzxEmlajp0=",
+  "sha256": "LGHSBO1NLA7jogi/w8aPUgMdSUK5aTzKHQhJ20zeBhY=",
+  "size": 510761,
+  "title": "JSch dependency",
+  "url": "https://updates.jenkins.io/download/plugins/jsch/0.2.16-95.v3eecb_55fa_b_78/jsch.hpi",
+  "version": "0.2.16-95.v3eecb_55fa_b_78",
+  "wiki": "https://plugins.jenkins.io/jsch"
+}

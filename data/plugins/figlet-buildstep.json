@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 30, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    }
+  ],
+  "excerpt": "This plugin will allow you to print out a banner as a build step.",
+  "gav": "org.jenkins-ci.plugins:figlet-buildstep:0.2",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/figlet-buildstep-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/figlet-buildstep-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "figlet-buildstep",
+  "popularity": 89,
+  "previousTimestamp": "2014-04-05T13:21:54.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2015-10-30T05:22:09.00Z",
+  "requiredCore": "1.625.1",
+  "scm": "https://github.com/jenkinsci/figlet-buildstep-plugin",
+  "sha1": "k4mii3ZWQ5ZqvOq9n5a2gUK+Wig=",
+  "sha256": "TO95rkPINfcMfcp826tKedFOiyHacsTIGD26lYuKXwc=",
+  "size": 24265,
+  "title": "Figlet Buildstep",
+  "url": "https://updates.jenkins.io/download/plugins/figlet-buildstep/0.2/figlet-buildstep.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/figlet-buildstep"
+}

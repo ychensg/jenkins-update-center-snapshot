@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "Help co-locate Jenkins build agents on resource-constrained hosts -- by only letting those agents activate one at a time, complete their part of a task, and yielding to let another start.",
+  "gav": "io.jenkins.plugins:conflict-aware-ondemand-strategy:2.206.v19dd78a_50271",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28838/conflict-aware-ondemand-strategy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28838"
+    }
+  ],
+  "labels": [],
+  "name": "conflict-aware-ondemand-strategy",
+  "popularity": 6,
+  "previousTimestamp": "2026-06-18T08:54:29.00Z",
+  "previousVersion": "2.202.v9c273da_feb_07",
+  "releaseTimestamp": "2026-08-05T13:55:31.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/conflict-aware-ondemand-strategy-plugin",
+  "sha1": "VUJC8TH70e/ta4dgP6lQBJjv9VU=",
+  "sha256": "0App90Yz4tZObEFEqoxwGbZ05UW75CjJeSoV7BZxu54=",
+  "size": 14027,
+  "title": "Conflict Aware On Demand Retention Strategy",
+  "url": "https://updates.jenkins.io/download/plugins/conflict-aware-ondemand-strategy/2.206.v19dd78a_50271/conflict-aware-ondemand-strategy.hpi",
+  "version": "2.206.v19dd78a_50271",
+  "wiki": "https://plugins.jenkins.io/conflict-aware-ondemand-strategy"
+}

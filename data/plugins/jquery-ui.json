@@ -1,0 +1,41 @@
+{
+  "buildDate": "Feb 27, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.0.2"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin allows you to use jQuery UI on view descriptions.",
+  "gav": "org.jenkins-ci.plugins:jquery-ui:1.0.2",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16093/jquery-ui",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16093"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "jquery-ui",
+  "popularity": 6546,
+  "previousTimestamp": "2011-02-22T12:37:44.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2011-02-27T17:16:35.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/jquery-ui-plugin",
+  "sha1": "ViCgK4dU7QhkDfxlrK5m2Bw89og=",
+  "sha256": "2Iv/beMcxF+jtSOqHZZ8pdpQNu0WpPB1QR6xoOBR4dE=",
+  "size": 91202,
+  "title": "jQuery UI",
+  "url": "https://updates.jenkins.io/download/plugins/jquery-ui/1.0.2/jquery-ui.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/jquery-ui"
+}

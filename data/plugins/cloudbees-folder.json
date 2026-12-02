@@ -1,0 +1,99 @@
+{
+  "buildDate": "Oct 29, 2026",
+  "compatibleSinceVersion": "5.2",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1447.v4cb_b_539b_5321"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin allows users to create &#34;folders&#34; to organize jobs. Users can define custom taxonomies (like by project type, organization type etc). Folders are nestable and you can define views within folders. Maintained by CloudBees, Inc.",
+  "gav": "org.jenkins-ci.plugins:cloudbees-folder:6.1107.v31f8955765c8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudbees-folder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudbees-folder-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "cloudbees-folder",
+  "popularity": 225939,
+  "previousTimestamp": "2026-08-03T16:09:52.00Z",
+  "previousVersion": "6.1106.v3a_d9a_6d2465e",
+  "releaseTimestamp": "2026-10-29T14:34:33.00Z",
+  "requiredCore": "2.528.1",
+  "scm": "https://github.com/jenkinsci/cloudbees-folder-plugin",
+  "sha1": "2GdlkJRF0ikLXaQhqwXnc9JkL90=",
+  "sha256": "5CCipvFeiy4W04x5pPL97KcM7C3/g16OozfzCFtyP0g=",
+  "size": 243090,
+  "title": "Folders",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-folder/6.1107.v31f8955765c8/cloudbees-folder.hpi",
+  "version": "6.1107.v31f8955765c8",
+  "wiki": "https://plugins.jenkins.io/cloudbees-folder"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Dec 12, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:list-command:0.2",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17469/list-command",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17469"
+    }
+  ],
+  "labels": [
+    "cli",
+    "adopt-this-plugin"
+  ],
+  "name": "list-command",
+  "popularity": 95,
+  "releaseTimestamp": "2011-12-12T16:39:51.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/list-command-plugin",
+  "sha1": "wsiA/aNli+2UOL7iYNN9pQqiFng=",
+  "sha256": "+loCsxV1Dvs4ytYzTw+QvfLSB0JPVjKPHbIEHKJqxh0=",
+  "size": 9202,
+  "title": "List Command",
+  "url": "https://updates.jenkins.io/download/plugins/list-command/0.2/list-command.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/list-command"
+}

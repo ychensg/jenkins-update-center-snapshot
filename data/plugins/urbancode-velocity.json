@@ -1,0 +1,88 @@
+{
+  "buildDate": "Jul 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.0.4"
+    },
+    {
+      "name": "unique-id",
+      "optional": false,
+      "version": "2.1.3"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.11.2"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "ibm-cloud-devops",
+      "optional": true,
+      "version": "1.1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aberkIBM"
+    },
+    {
+      "developerId": "urbancode_velocity",
+      "name": "UrbanCode Velocity"
+    },
+    {
+      "developerId": "crjenkins89",
+      "name": "Chris Jenkins"
+    },
+    {
+      "developerId": "anthill",
+      "name": "HCL Anthill"
+    }
+  ],
+  "excerpt": "IBM® Cloud DevOps aggregates and provides visualizations of the indications of a continuous delivery project’s health. Use its built-in dashboards and data reporting services to learn where you most need to improve your build, test, and delivery processes. You can also define test coverage policies to prevent bad code from being promoted to critical environments.",
+  "gav": "com.ibm.devops:urbancode-velocity:2.1.3",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23936/urbancode-velocity",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23936"
+    }
+  ],
+  "labels": [],
+  "name": "urbancode-velocity",
+  "popularity": 35,
+  "previousTimestamp": "2021-06-24T10:13:04.00Z",
+  "previousVersion": "2.1.2",
+  "releaseTimestamp": "2021-07-01T16:04:33.00Z",
+  "requiredCore": "2.7.1",
+  "scm": "https://github.com/jenkinsci/urbancode-velocity-plugin",
+  "sha1": "/ktR0bWWe3gXmugqJBGLy/HIO9w=",
+  "sha256": "JXusrhVNpYorxaq3o5vM/TJZP/J56S681j8BO/XwVaY=",
+  "size": 3362757,
+  "title": "UrbanCode Velocity",
+  "url": "https://updates.jenkins.io/download/plugins/urbancode-velocity/2.1.3/urbancode-velocity.hpi",
+  "version": "2.1.3",
+  "wiki": "https://plugins.jenkins.io/urbancode-velocity"
+}

@@ -1,0 +1,43 @@
+{
+  "buildDate": "Sep 24, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jeremym",
+      "name": "Jeremy Marshall"
+    }
+  ],
+  "excerpt": "Axis for current capabilities of a Selenium Server",
+  "gav": "org.jenkins-ci.plugins:selenium-axis:0.0.6",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18138/selenium-axis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18138"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/selenium-axis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/selenium-axis-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "selenium-axis",
+  "popularity": 171,
+  "previousTimestamp": "2014-09-23T12:06:08.00Z",
+  "previousVersion": "0.0.5",
+  "releaseTimestamp": "2014-09-24T11:36:58.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/selenium-axis-plugin",
+  "sha1": "HiGhB590q1C7+GRBywrCDM5Y4kg=",
+  "sha256": "V3+bVE3t0dp/R/+bp235dxpOtMIFzrb2r0yZfPriJ+A=",
+  "size": 452154,
+  "title": "Selenium Capability Axis",
+  "url": "https://updates.jenkins.io/download/plugins/selenium-axis/0.0.6/selenium-axis.hpi",
+  "version": "0.0.6",
+  "wiki": "https://plugins.jenkins.io/selenium-axis"
+}

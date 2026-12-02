@@ -1,0 +1,151 @@
+{
+  "buildDate": "Oct 23, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.2-1"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "2.0.2"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.10.0-78.v3e7b_ea_d5a_fe1"
+    },
+    {
+      "name": "coverage",
+      "optional": false,
+      "version": "1.1.0"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "1.13.6-4"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "5.4.0-6"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "6.4.2-1"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "56.v1b_1c8c49374e"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-1"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "3.4.0"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.29.0-8"
+    },
+    {
+      "name": "pull-request-monitoring",
+      "optional": true,
+      "version": "1.7.8"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "756.v891d88f2cd46"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.200.vb_9327d658781"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.2-350.v0c2f3f8fc595"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "384.vf35b_f26814ec"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cizezsy",
+      "name": "Shenyu Zheng"
+    },
+    {
+      "developerId": "asavanchuk",
+      "name": "Alaiksei Savanchuk"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "The Code Coverage API plug-in reached end-of-life. All functionality has been integrated into the <a href=\"https://github.com/jenkinsci/coverage-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Coverage Plugin</a>. Please migrate your steps to the new <code>recordCoverage</code> step provided by the Coverage Plugin.",
+  "gav": "io.jenkins.plugins:code-coverage-api:4.99.0",
+  "health": 60,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/code-coverage-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/code-coverage-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "code-coverage-api",
+  "popularity": 13648,
+  "previousTimestamp": "2023-10-18T13:24:55.00Z",
+  "previousVersion": "4.10.0",
+  "releaseTimestamp": "2023-10-23T22:23:47.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/code-coverage-api-plugin",
+  "sha1": "8ZFURbbLjDFC7Rg7IYta258q4YM=",
+  "sha256": "UVIuxH4EvtI1/eXCQtdv/P+qF7WvbKUrNVFztwzksyk=",
+  "size": 11237195,
+  "title": "Code Coverage",
+  "url": "https://updates.jenkins.io/download/plugins/code-coverage-api/4.99.0/code-coverage-api.hpi",
+  "version": "4.99.0",
+  "wiki": "https://plugins.jenkins.io/code-coverage-api"
+}

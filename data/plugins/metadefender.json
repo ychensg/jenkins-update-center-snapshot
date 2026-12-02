@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vlam",
+      "name": "Vinh Lam"
+    }
+  ],
+  "excerpt": "Scan files with MetaDefender",
+  "gav": "io.jenkins.plugins:metadefender:1.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/metadefender-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/metadefender-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "metadefender",
+  "popularity": 12,
+  "previousTimestamp": "2021-12-03T23:52:32.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2026-09-17T21:18:53.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/metadefender-plugin",
+  "sha1": "8KVCs0PMOKs46YgYprDryhX3Jmk=",
+  "sha256": "zTeyQEl/8wnKxvJiQ6ta24itwKI+HDr/M1pyxbNhPsI=",
+  "size": 1411916,
+  "title": "MetaDefender",
+  "url": "https://updates.jenkins.io/download/plugins/metadefender/1.1/metadefender.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/metadefender"
+}

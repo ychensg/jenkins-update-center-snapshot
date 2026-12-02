@@ -1,0 +1,31 @@
+{
+  "buildDate": "May 23, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Display Scala JUnit test names as they would appear in the source.",
+  "gav": "org.jenkins-ci.plugins:scala-junit-name-decoder:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17637/scala-junit-name-decoder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17637"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "scala-junit-name-decoder",
+  "popularity": 70,
+  "releaseTimestamp": "2013-05-23T18:11:47.00Z",
+  "requiredCore": "1.515",
+  "scm": "https://github.com/jenkinsci/scala-junit-name-decoder-plugin",
+  "sha1": "H5LNKu6HhMqPGZuA5bDH6CxvvP4=",
+  "sha256": "qTNw5b4IU9rARbN7436rQXRXYOlyC1KmPWh2nOPuGoU=",
+  "size": 10117,
+  "title": "Scala JUnit Name Decoder",
+  "url": "https://updates.jenkins.io/download/plugins/scala-junit-name-decoder/1.0/scala-junit-name-decoder.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/scala-junit-name-decoder"
+}

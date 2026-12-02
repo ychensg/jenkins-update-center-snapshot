@@ -1,0 +1,160 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "compatibleSinceVersion": "4.525",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.8-135.vb_2239d08ee90"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.9.0-148.v22a_7ffe323ce"
+    },
+    {
+      "name": "nimbus-jose-jwt-api",
+      "optional": false,
+      "version": "10.9.1-4.v58e0353801ec"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mbischoff",
+      "name": "Michael Bischoff"
+    },
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    },
+    {
+      "developerId": "mdoubez",
+      "name": "Michael Doubez"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Allows you to log in using an openid connect server.",
+  "gav": "org.jenkins-ci.plugins:oic-auth:4.737.vb_3d1a_0e7cf0b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oic-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oic-auth-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21661/oic-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21661"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "oic-auth",
+  "popularity": 6556,
+  "previousTimestamp": "2026-10-07T19:24:42.00Z",
+  "previousVersion": "4.731.v4932b_506e767",
+  "releaseTimestamp": "2026-11-16T16:57:22.00Z",
+  "requiredCore": "2.539",
+  "scm": "https://github.com/jenkinsci/oic-auth-plugin",
+  "sha1": "pZBaYfP71SRGqP55wLqOpDspd+o=",
+  "sha256": "2bjd94Gqb6ov5saBCZusKh+D5xDu2zAW1u+X7/rjr5s=",
+  "size": 6113882,
+  "title": "OpenId Connect Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/oic-auth/4.737.vb_3d1a_0e7cf0b_/oic-auth.hpi",
+  "version": "4.737.vb_3d1a_0e7cf0b_",
+  "wiki": "https://plugins.jenkins.io/oic-auth"
+}

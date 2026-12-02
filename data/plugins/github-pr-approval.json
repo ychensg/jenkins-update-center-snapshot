@@ -1,0 +1,77 @@
+{
+  "buildDate": "Oct 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "mcp-server",
+      "optional": true,
+      "version": "0.196.vf1b_3e3eb_005a_"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.330-492.v3941a_032db_2a_"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1983.vfa_27ed961853"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Adds an &#34;external approval required&#34; trust policy for GitHub fork pull requests: a fork PR is discovered as usual, but its job stays disabled until someone with Configure permission approves it. Builds on the GitHub Branch Source plugin.",
+  "gav": "io.jenkins.plugins:github-pr-approval:20.v553e0a_4c6fa_9",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-pr-approval-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-pr-approval-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "github-pr-approval",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-27T03:34:47.00Z",
+  "previousVersion": "19.v5fb_2124e5fe5",
+  "releaseTimestamp": "2026-10-27T04:57:53.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/github-pr-approval-plugin",
+  "sha1": "vdpGpHtwcZqxeVrqIG8FJD5DSZo=",
+  "sha256": "RiW7p+NpZXUBxCTMzwmziTRoIlLV4uw1hz4uSFZsvug=",
+  "size": 47529,
+  "title": "GitHub PR Approval",
+  "url": "https://updates.jenkins.io/download/plugins/github-pr-approval/20.v553e0a_4c6fa_9/github-pr-approval.hpi",
+  "version": "20.v553e0a_4c6fa_9",
+  "wiki": "https://plugins.jenkins.io/github-pr-approval"
+}

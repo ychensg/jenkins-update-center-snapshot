@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 19, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "johnlengeling",
+      "name": "John Lengeling"
+    }
+  ],
+  "excerpt": "This plugin allows you to take nodes offline immediately when a job reports FAILURE.",
+  "gav": "org.jenkins-ci.plugins:offlineonfailure-plugin:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16088/offlineonfailure-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16088"
+    }
+  ],
+  "labels": [
+    "post-build"
+  ],
+  "name": "offlineonfailure-plugin",
+  "popularity": 85,
+  "releaseTimestamp": "2011-06-19T13:29:05.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/offlineonfailure-plugin",
+  "sha1": "b24ZX21Mz61by7jVNmGVC+AFs+4=",
+  "sha256": "xmbhjLLAsD41szNz6wZ4T5gcjv3m1JfDv+ysAZVKtM4=",
+  "size": 9419,
+  "title": "OfflineOnFailure",
+  "url": "https://updates.jenkins.io/download/plugins/offlineonfailure-plugin/1.0/offlineonfailure-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/offlineonfailure-plugin"
+}

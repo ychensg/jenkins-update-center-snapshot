@@ -1,0 +1,46 @@
+{
+  "buildDate": "May 25, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bilal_split",
+      "name": "Bilal Al-Shahwany"
+    },
+    {
+      "developerId": "patricioe",
+      "name": "Patricio Echague"
+    }
+  ],
+  "excerpt": "This plugin uses Split Admin REST API to allow creating, updating and deleting feature flags as part of test automation and build workflow.",
+  "gav": "io.split.jenkins.plugins:split-admin:2.0",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27254/split-admin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27254"
+    }
+  ],
+  "labels": [],
+  "name": "split-admin",
+  "popularity": 13,
+  "previousTimestamp": "2022-03-31T18:18:39.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2023-05-25T19:30:01.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/split-admin-plugin",
+  "sha1": "XrkqbvgunVA1tWTigJN2beoe0aI=",
+  "sha256": "onB0GJsUMNV2BEntjbzj7e4mK8pnLdLnvZ6WqM35dhI=",
+  "size": 4282752,
+  "title": "Split Admin",
+  "url": "https://updates.jenkins.io/download/plugins/split-admin/2.0/split-admin.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/split-admin"
+}

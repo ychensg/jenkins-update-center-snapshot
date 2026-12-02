@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 27, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "deepy",
+      "name": "Alex Nordlund"
+    }
+  ],
+  "excerpt": "This plugin prevents the ProcessTreeKiller from reaping Gradle Daemons.",
+  "gav": "org.jenkins-ci.plugins:gradle-daemon:0.1.0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27227/gradle-daemon",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27227"
+    }
+  ],
+  "labels": [],
+  "name": "gradle-daemon",
+  "popularity": 392,
+  "releaseTimestamp": "2020-10-27T19:39:00.00Z",
+  "requiredCore": "2.11",
+  "scm": "https://github.com/jenkinsci/gradle-daemon-plugin",
+  "sha1": "mxzBaA1CfeQQtDx2H6A/9BpdVkM=",
+  "sha256": "aOXlNqghjzdG3dQMcw3kw7qfgre6bANmRm6uchfclDs=",
+  "size": 3217,
+  "title": "Gradle Daemon saver",
+  "url": "https://updates.jenkins.io/download/plugins/gradle-daemon/0.1.0/gradle-daemon.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/gradle-daemon"
+}

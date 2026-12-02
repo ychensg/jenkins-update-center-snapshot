@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 22, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dlindner",
+      "name": "dlindner"
+    }
+  ],
+  "excerpt": "This plugin collects the <a href=\"http://www.crap4j.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Crap4J</a> analysis results of the project modules and offers historical insights to their crap.",
+  "gav": "org.jenkins-ci.plugins:crap4j:0.9",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15533/crap4j",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15533"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "crap4j",
+  "popularity": 176,
+  "releaseTimestamp": "2014-10-22T20:35:34.00Z",
+  "requiredCore": "1.566",
+  "scm": "https://github.com/jenkinsci/crap4j-plugin",
+  "sha1": "Xsp41MjEbobD54/m3sxToZqOf30=",
+  "sha256": "HXftwB6CiXz0I1d3WicTUC8gGdJAkuz7kKwEIfWq//M=",
+  "size": 206359,
+  "title": "Crap4J",
+  "url": "https://updates.jenkins.io/download/plugins/crap4j/0.9/crap4j.hpi",
+  "version": "0.9",
+  "wiki": "https://plugins.jenkins.io/crap4j"
+}

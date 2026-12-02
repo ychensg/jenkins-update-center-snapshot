@@ -1,0 +1,70 @@
+{
+  "buildDate": "Jul 05, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1215.v2b_ee3e1b_dd39"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1308.v58d48a_763b_31"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "839.v35e2736cfd5c"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1224.vc23ca_a_9a_2cb_0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dagere",
+      "name": "David Georg Reichelt"
+    }
+  ],
+  "excerpt": "The Peass-CI plugin allows to compare the performance of unit tests in different commits and thereby spot regressions and improvements.",
+  "gav": "de.peass:peass-ci:2.3.9-1285.va_202a_66e21fa_",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/peass-ci-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/peass-ci-plugin/issues"
+    }
+  ],
+  "labels": [
+    "performance",
+    "test"
+  ],
+  "name": "peass-ci",
+  "popularity": 3,
+  "previousTimestamp": "2023-06-27T09:11:32.00Z",
+  "previousVersion": "2.3.8-1275.v98d5b1f591c0",
+  "releaseTimestamp": "2023-07-05T12:14:40.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/peass-ci-plugin",
+  "sha1": "gud4RCDEUc7ErrwqnY9ANeTsqU4=",
+  "sha256": "bV38R9kAQ3fLJAqIlnJDl9Qk06q/cxFrafKtcpLv6Us=",
+  "size": 36434165,
+  "title": "Peass-CI",
+  "url": "https://updates.jenkins.io/download/plugins/peass-ci/2.3.9-1285.va_202a_66e21fa_/peass-ci.hpi",
+  "version": "2.3.9-1285.va_202a_66e21fa_",
+  "wiki": "https://plugins.jenkins.io/peass-ci"
+}

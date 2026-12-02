@@ -1,0 +1,68 @@
+{
+  "buildDate": "Feb 21, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1232.v5a_4c994312f1"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.758.vfd75d09eea_a_1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1139.veb_9579fca_33b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "139.ved2b_9cf7587b"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "honglilai",
+      "name": "Hongli Lai"
+    },
+    {
+      "developerId": "arnold79",
+      "name": "arnold van wijnbergen"
+    }
+  ],
+  "excerpt": "This plugin enables code signing for JAR files, executables or PowerShell using the Venafi PKCS#11 Driver.",
+  "gav": "io.jenkins.plugins:venafi-codesigning:1.2.1",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/venafi-codesigning-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/venafi-codesigning-plugin/issues"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "venafi-codesigning",
+  "popularity": 57,
+  "previousTimestamp": "2023-02-18T15:57:53.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2023-02-21T20:20:39.00Z",
+  "requiredCore": "2.361.2",
+  "scm": "https://github.com/jenkinsci/venafi-codesigning-plugin",
+  "sha1": "zHm0BSt1M0xtsXDr+jaJ0/iaoT0=",
+  "sha256": "3ISn9UT9wzMECDC/dAfWjwsYokY1OYOykwOKhiypU0A=",
+  "size": 76437,
+  "title": "Venafi CodeSign Protect",
+  "url": "https://updates.jenkins.io/download/plugins/venafi-codesigning/1.2.1/venafi-codesigning.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/venafi-codesigning"
+}

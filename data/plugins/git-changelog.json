@@ -1,0 +1,91 @@
+{
+  "buildDate": "Mar 17, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1408.va_622a_b_f5b_1b_1"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.1.2"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-389.va_5c7e45cd806"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tomasbjerre",
+      "name": "Tomas Bjerre"
+    }
+  ],
+  "excerpt": "Creates a highly configurable changelog, or relasenotes, from Git. Supports conventional commits and semantic versioning.",
+  "gav": "de.wellnerbou.jenkins:git-changelog:3.45",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-changelog-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-changelog-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20855/git-changelog",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20855"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "report",
+    "scm-related"
+  ],
+  "name": "git-changelog",
+  "popularity": 5985,
+  "previousTimestamp": "2025-03-16T15:12:12.00Z",
+  "previousVersion": "3.44",
+  "releaseTimestamp": "2025-03-17T17:25:58.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/git-changelog-plugin",
+  "sha1": "EzU0Nd49juMEuIXG6CXYluqwX5k=",
+  "sha256": "MLBlYvY4pj/yFceMtpZ+ydQ6D3inf/ndI47x2OQlg18=",
+  "size": 4564355,
+  "title": "Git Changelog",
+  "url": "https://updates.jenkins.io/download/plugins/git-changelog/3.45/git-changelog.hpi",
+  "version": "3.45",
+  "wiki": "https://plugins.jenkins.io/git-changelog"
+}

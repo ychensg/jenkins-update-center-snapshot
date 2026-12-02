@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 30, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/progress-bar-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Progress Bar Column Plugin</a> provides a progress bar available for views.",
+  "gav": "org.jenkins-ci.plugins:progress-bar-column-plugin:11.vdef198c2d6c1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15905/progress-bar-column-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15905"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "listview-column"
+  ],
+  "name": "progress-bar-column-plugin",
+  "popularity": 1118,
+  "previousTimestamp": "2011-08-08T22:46:57.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2022-12-30T09:51:18.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/progress-bar-column-plugin",
+  "sha1": "fEwnVa2TAxIT4NtbelfdTq6NYu8=",
+  "sha256": "r0Y10TCmGVPVLjxyVqt1LCC/fmBokxRAi5K/ipABPY8=",
+  "size": 14729,
+  "title": "Progress Bar Column",
+  "url": "https://updates.jenkins.io/download/plugins/progress-bar-column-plugin/11.vdef198c2d6c1/progress-bar-column-plugin.hpi",
+  "version": "11.vdef198c2d6c1",
+  "wiki": "https://plugins.jenkins.io/progress-bar-column-plugin"
+}

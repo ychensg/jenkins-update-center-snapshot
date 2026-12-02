@@ -1,0 +1,76 @@
+{
+  "buildDate": "May 24, 2022",
+  "compatibleSinceVersion": "2.40",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1145.v7f2433caa07f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "625.vd896b_f445a_f8"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-1.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.11.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.2.20220328-281.v9ecc7a_5e834f"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "414.vcc4c33714601"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ikikko",
+      "name": "Tomonari Nakamura"
+    },
+    {
+      "developerId": "yasuyuki_baba",
+      "name": "Yasuyuki Baba"
+    }
+  ],
+  "excerpt": "This plugin notifies to Nulab&#39;s chat service &#39;<a href=\"https://typetalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Typetalk</a>&#39;.",
+  "gav": "org.jenkins-ci.plugins:typetalk:194.v3586feb_6e248",
+  "health": 58,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18421/typetalk",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18421"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "deprecated",
+    "notifier"
+  ],
+  "name": "typetalk",
+  "popularity": 7,
+  "previousTimestamp": "2022-05-12T06:12:43.00Z",
+  "previousVersion": "190.vf476f39cd1a_2",
+  "releaseTimestamp": "2022-05-24T01:26:25.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/typetalk-plugin",
+  "sha1": "iM4OpQVn645PHndIaGjxyK2Stmo=",
+  "sha256": "ZhvFZW55NMxQXugOg1Gap9Ov9AkBMqz75C1sAuH2ZAI=",
+  "size": 2884002,
+  "title": "Typetalk",
+  "url": "https://updates.jenkins.io/download/plugins/typetalk/194.v3586feb_6e248/typetalk.hpi",
+  "version": "194.v3586feb_6e248",
+  "wiki": "https://plugins.jenkins.io/typetalk"
+}

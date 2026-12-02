@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 04, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "denisscapinsensedia",
+      "name": "Denis Recalde"
+    }
+  ],
+  "excerpt": "Suite of functions to automate APIs versioning, validation and deploy",
+  "gav": "org.jenkins-ci.plugins:sensedia-api-platform:1.0",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23544/sensedia-api-platform",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23544"
+    }
+  ],
+  "labels": [],
+  "name": "sensedia-api-platform",
+  "popularity": 1,
+  "releaseTimestamp": "2018-04-04T20:01:37.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/sensedia-api-platform-plugin",
+  "sha1": "HFmEEE/mijkR3r1bw07WdZ03120=",
+  "sha256": "LiWoMTooPSxeLCLaCXgB0YxjkZMDXtVB4BHiZ9B3fAQ=",
+  "size": 242606,
+  "title": "Sensedia Api Platform tools",
+  "url": "https://updates.jenkins.io/download/plugins/sensedia-api-platform/1.0/sensedia-api-platform.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/sensedia-api-platform"
+}

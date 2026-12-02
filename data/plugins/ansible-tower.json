@@ -1,0 +1,75 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "envinject",
+      "optional": true,
+      "version": "2.926.v69c9b_3896a_96"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": true,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "johnwestcottiv",
+      "name": "John Westcott"
+    },
+    {
+      "developerId": "nupinto",
+      "name": "Nuno"
+    },
+    {
+      "developerId": "longhn0710",
+      "name": "Ho"
+    }
+  ],
+  "excerpt": "This plugin connects Jenkins with Ansible Tower",
+  "gav": "org.jenkins-ci.plugins:ansible-tower:285.v0b_41384edc40",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ansible-tower-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ansible-tower-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "ansible-tower",
+  "popularity": 2356,
+  "previousTimestamp": "2026-09-18T01:36:12.00Z",
+  "previousVersion": "245.v03f8918b_0a_d2",
+  "releaseTimestamp": "2026-11-29T14:44:37.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/ansible-tower-plugin",
+  "sha1": "aRyIVRg5yGlTbtHvXHdEnRSmaHk=",
+  "sha256": "GGFSiqv9gCLi4ASVW7DjxJ7KvV5GV7TLyp6CBBcWAMM=",
+  "size": 142000,
+  "title": "Ansible Tower",
+  "url": "https://updates.jenkins.io/download/plugins/ansible-tower/285.v0b_41384edc40/ansible-tower.hpi",
+  "version": "285.v0b_41384edc40",
+  "wiki": "https://plugins.jenkins.io/ansible-tower"
+}

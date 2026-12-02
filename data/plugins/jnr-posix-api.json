@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.8-163.vb_2a_96d3f9c3c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides <a href=\"https://github.com/jnr/jnr-posix\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jnr-posix</a> API (v3.2.9) for other plugins.",
+  "gav": "io.jenkins.plugins:jnr-posix-api:3.2.9-234.vb_cc6781d9b_04",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jnr-posix-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jnr-posix-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jnr-posix-api",
+  "popularity": 17941,
+  "previousTimestamp": "2026-11-08T19:56:47.00Z",
+  "previousVersion": "3.2.8-230.v137a_18d87c13",
+  "releaseTimestamp": "2026-11-30T05:44:45.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/jnr-posix-api-plugin",
+  "sha1": "rXw/nU+9CEzO4bqrIHuOqp4sCMM=",
+  "sha256": "xdsbl1rSwF1tO+PlwAYCGs/y/Jxvk6IuNsB1T1bbfc0=",
+  "size": 3929652,
+  "title": "jnr-posix API",
+  "url": "https://updates.jenkins.io/download/plugins/jnr-posix-api/3.2.9-234.vb_cc6781d9b_04/jnr-posix-api.hpi",
+  "version": "3.2.9-234.vb_cc6781d9b_04",
+  "wiki": "https://plugins.jenkins.io/jnr-posix-api"
+}

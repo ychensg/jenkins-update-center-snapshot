@@ -1,0 +1,33 @@
+{
+  "buildDate": "Sep 16, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:simpleupdatesite:1.1.2",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16021/simpleupdatesite",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16021"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "simpleupdatesite",
+  "popularity": 7,
+  "releaseTimestamp": "2011-09-16T16:28:30.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/simpleupdatesite-plugin",
+  "sha1": "v0mCSfELSnPdpf1433omqFqRs8s=",
+  "sha256": "P1fQB/RfGXa/KV5ZNaTq+pGoywU7aP078DOgvR4U3RA=",
+  "size": 885443,
+  "title": "SimpleUpdateSite",
+  "url": "https://updates.jenkins.io/download/plugins/simpleupdatesite/1.1.2/simpleupdatesite.hpi",
+  "version": "1.1.2",
+  "wiki": "https://plugins.jenkins.io/simpleupdatesite"
+}

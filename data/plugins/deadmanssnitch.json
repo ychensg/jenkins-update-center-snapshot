@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 11, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kamatama41",
+      "name": "Shinichi Ishimura"
+    }
+  ],
+  "excerpt": "This plugin allows to notify build succeeded to Dead Man&#39;s Snitch.",
+  "gav": "org.jenkins-ci.plugins:deadmanssnitch:0.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21521/deadmanssnitch",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21521"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "deadmanssnitch",
+  "popularity": 3,
+  "releaseTimestamp": "2016-06-11T04:22:45.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/deadmanssnitch-plugin",
+  "sha1": "IW1vFmIhPUGkE85UzG1mjXYaONM=",
+  "sha256": "x6s2QTrjtmjRNPUbcwgvkUonzf+Szy29Y293KxZaebs=",
+  "size": 1190974,
+  "title": "Dead Man's Snitch",
+  "url": "https://updates.jenkins.io/download/plugins/deadmanssnitch/0.1/deadmanssnitch.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/deadmanssnitch"
+}

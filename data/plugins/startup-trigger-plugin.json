@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 22, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1326.ve643e00e9220"
+    },
+    {
+      "name": "nodelabelparameter",
+      "optional": true,
+      "version": "1.12.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gbois",
+      "name": "Gregory Boissinot"
+    },
+    {
+      "developerId": "ejpenney",
+      "name": "Emory Penney"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "This plugin allows you to trigger a build when job nodes (controller/agent) start.",
+  "gav": "org.jenkins-ci.plugins:startup-trigger-plugin:2.9.4",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15661/startup-trigger-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15661"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "startup-trigger-plugin",
+  "popularity": 4877,
+  "previousTimestamp": "2018-04-13T22:39:24.00Z",
+  "previousVersion": "2.9.3",
+  "releaseTimestamp": "2023-09-22T16:08:42.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/startup-trigger-plugin",
+  "sha1": "SG+4eakBEdVwn7+kScMKtG2bIAU=",
+  "sha256": "A+WmSkgvjyanxP3WmfT8498rWzKapEzwjCaNJKuVEgg=",
+  "size": 14366,
+  "title": "Startup Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/startup-trigger-plugin/2.9.4/startup-trigger-plugin.hpi",
+  "version": "2.9.4",
+  "wiki": "https://plugins.jenkins.io/startup-trigger-plugin"
+}

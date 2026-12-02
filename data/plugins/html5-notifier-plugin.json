@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 06, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/HTML5&#43;Notifier&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HTML5 Notifier Plugin</a> provides <a href=\"http://dev.w3.org/2006/webapi/WebNotifications/publish/Notifications.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">W3C Web Notifications</a> support for builds.",
+  "gav": "org.jenkins-ci.plugins:html5-notifier-plugin:1.5",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15951/html5-notifier-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15951"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "notifier",
+    "page-decorator",
+    "adopt-this-plugin"
+  ],
+  "name": "html5-notifier-plugin",
+  "popularity": 468,
+  "previousTimestamp": "2014-08-02T05:39:40.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2015-03-06T07:49:53.00Z",
+  "requiredCore": "1.455",
+  "scm": "https://github.com/jenkinsci/html5-notifier-plugin",
+  "sha1": "Ip/RVzN3uevTRt1MX/dBH/iW8A0=",
+  "sha256": "H6lwesA5I8jcDyVO7I/pxGFXTf67NZjX4ZL1mA1qez8=",
+  "size": 36053,
+  "title": "HTML5 Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/html5-notifier-plugin/1.5/html5-notifier-plugin.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/html5-notifier-plugin"
+}

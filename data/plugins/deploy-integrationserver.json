@@ -1,0 +1,40 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kalpshekhar",
+      "name": "Kalpshekhar"
+    }
+  ],
+  "excerpt": "This plugin allows to upload and/ or install webMethods Integration Server/ Microservices Runtime package.",
+  "gav": "io.jenkins.plugins:deploy-integrationserver:1.0",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29123/deploy-integrationserver",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29123"
+    }
+  ],
+  "labels": [],
+  "name": "deploy-integrationserver",
+  "popularity": 15,
+  "releaseTimestamp": "2022-12-21T10:32:21.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/deploy-integrationserver-plugin",
+  "sha1": "iVlRzU9+ZhRSTt8eLfQLcyCDFYQ=",
+  "sha256": "G5sUZBdXo6h0UW92NRkFkF3XPQEkKFgzkCYLYmSEVu4=",
+  "size": 20885,
+  "title": "Deploy to webMethods Integration Server",
+  "url": "https://updates.jenkins.io/download/plugins/deploy-integrationserver/1.0/deploy-integrationserver.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/deploy-integrationserver"
+}

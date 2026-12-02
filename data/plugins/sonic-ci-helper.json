@@ -1,0 +1,41 @@
+{
+  "buildDate": "Jan 14, 2024",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "zhouyixun",
+      "name": "zhouyixun"
+    },
+    {
+      "developerId": "yaming116",
+      "name": "shanming sun"
+    }
+  ],
+  "excerpt": "This plugin help your CI/CD with Sonic Testing Platform.",
+  "gav": "io.jenkins.plugins:sonic-ci-helper:1.0.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sonic-ci-helper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sonic-ci-helper-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "sonic-ci-helper",
+  "popularity": 54,
+  "previousTimestamp": "2022-11-23T13:37:03.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2024-01-14T07:35:05.00Z",
+  "requiredCore": "2.289.3",
+  "scm": "https://github.com/jenkinsci/sonic-ci-helper-plugin",
+  "sha1": "7j+6mGRYl/ibiIzP8r8Exib8JxA=",
+  "sha256": "3YK0jvUyKSeN42vPv1WNIxGDJl//+/QxwF4BvLWpew8=",
+  "size": 3526413,
+  "title": "Sonic CI Helper",
+  "url": "https://updates.jenkins.io/download/plugins/sonic-ci-helper/1.0.5/sonic-ci-helper.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/sonic-ci-helper"
+}

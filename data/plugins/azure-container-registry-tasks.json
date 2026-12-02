@@ -1,0 +1,60 @@
+{
+  "buildDate": "Feb 20, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "1.0.5"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    }
+  ],
+  "excerpt": "Queue an Azure Container Registry quick task request for building image. Source code can be hosted on a Github repo or uploaded from local machine. User can choose whether pushing image to Azure Container Registry.",
+  "gav": "org.jenkins-ci.plugins:azure-container-registry-tasks:0.6.5",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24651/azure-container-registry-tasks",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24651"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "azure-container-registry-tasks",
+  "popularity": 221,
+  "previousTimestamp": "2020-12-09T10:50:10.00Z",
+  "previousVersion": "0.6.4",
+  "releaseTimestamp": "2021-02-20T09:00:26.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/azure-container-registry-tasks-plugin",
+  "sha1": "Oty55VWRasbYVXSq7eGG7iwkgDQ=",
+  "sha256": "0t+JuD4etVUt0jK8PRLMRbt6qBU3YZKFD03SzlHDIxQ=",
+  "size": 29757605,
+  "title": "Azure Container Registry Tasks",
+  "url": "https://updates.jenkins.io/download/plugins/azure-container-registry-tasks/0.6.5/azure-container-registry-tasks.hpi",
+  "version": "0.6.5",
+  "wiki": "https://plugins.jenkins.io/azure-container-registry-tasks"
+}

@@ -1,0 +1,68 @@
+{
+  "buildDate": "Aug 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Declarative Pipeline Migration Assistant API (this plugin contains APIs used to convert Freestyle Jobs into Declarative Pipelines).",
+  "gav": "org.jenkins-ci.plugins.to-declarative:declarative-pipeline-migration-assistant-api:1.6.8",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27120/declarative-pipeline-migration-assistant-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27120"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "declarative-pipeline-migration-assistant-api",
+  "popularity": 1637,
+  "previousTimestamp": "2026-07-30T07:07:58.00Z",
+  "previousVersion": "1.6.7",
+  "releaseTimestamp": "2026-08-18T02:17:52.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/declarative-pipeline-migration-assistant-plugin",
+  "sha1": "CHNvMlUiWX8VLk7zf/+1JT2EsKM=",
+  "sha256": "gp02tlV9sN7bVR4v2fkwaeOdn6U+kzIhX+1SS2ZmjIU=",
+  "size": 21076,
+  "title": "Declarative Pipeline Migration Assistant API",
+  "url": "https://updates.jenkins.io/download/plugins/declarative-pipeline-migration-assistant-api/1.6.8/declarative-pipeline-migration-assistant-api.hpi",
+  "version": "1.6.8",
+  "wiki": "https://plugins.jenkins.io/declarative-pipeline-migration-assistant-api"
+}

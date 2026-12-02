@@ -1,0 +1,50 @@
+{
+  "buildDate": "Jan 27, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.11.2"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.0.2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wawanawna",
+      "name": "Vladimir Tretyakov"
+    }
+  ],
+  "excerpt": "This plugin is used to forward metrics, events to your account at Sematext, automatically.",
+  "gav": "io.jenkins.plugins:sematext:1.0.6",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28021/sematext",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28021"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "performance"
+  ],
+  "name": "sematext",
+  "popularity": 14,
+  "previousTimestamp": "2020-10-07T08:08:23.00Z",
+  "previousVersion": "1.0.5",
+  "releaseTimestamp": "2021-01-27T14:14:24.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/sematext-plugin",
+  "sha1": "02JcHE0IRiO/pYDaUB2Y02e3YPc=",
+  "sha256": "jWyCIP769kwCNnBylj7/4++IjDPeQ/dd3YZXbF1K+10=",
+  "size": 161889,
+  "title": "Sematext",
+  "url": "https://updates.jenkins.io/download/plugins/sematext/1.0.6/sematext.hpi",
+  "version": "1.0.6",
+  "wiki": "https://plugins.jenkins.io/sematext"
+}

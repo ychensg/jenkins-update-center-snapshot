@@ -1,0 +1,63 @@
+{
+  "buildDate": "Apr 17, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "clearcase-ucm-api",
+      "optional": false,
+      "version": "1.0.0"
+    },
+    {
+      "name": "compatibility-action-storage",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.79"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "atombrella",
+      "name": "Mads Jensen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    }
+  ],
+  "excerpt": "Integrates Jenkins to ClearCase UCM",
+  "gav": "org.jenkins-ci.plugins:clearcase-ucm-plugin:1344.v9da_675e312f6",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16041/clearcase-ucm-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16041"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "clearcase-ucm-plugin",
+  "popularity": 85,
+  "previousTimestamp": "2018-06-18T11:13:48.00Z",
+  "previousVersion": "1.7.1",
+  "releaseTimestamp": "2022-04-17T15:25:56.00Z",
+  "requiredCore": "2.332.2",
+  "scm": "https://github.com/jenkinsci/clearcase-ucm-plugin",
+  "sha1": "efPhua4i1mdXEVu9yjmCOoCOBxA=",
+  "sha256": "KKbLxL5cE0io42AFJrIENnJDA5tNBPpzKjI/yIRimKQ=",
+  "size": 4085297,
+  "title": "ClearCase UCM",
+  "url": "https://updates.jenkins.io/download/plugins/clearcase-ucm-plugin/1344.v9da_675e312f6/clearcase-ucm-plugin.hpi",
+  "version": "1344.v9da_675e312f6",
+  "wiki": "https://plugins.jenkins.io/clearcase-ucm-plugin"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "May 20, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    }
+  ],
+  "excerpt": "This plugin is to manage update sites, where Jenkins accesses in order to retrieve plugins.",
+  "gav": "jp.ikedam.jenkins.plugins:update-sites-manager:91.v38ff0407cb_a_d",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/update-sites-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/update-sites-manager-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "update-sites-manager",
+  "popularity": 1168,
+  "previousTimestamp": "2025-05-20T13:18:40.00Z",
+  "previousVersion": "89.v8984b_17c66b_7",
+  "releaseTimestamp": "2025-05-20T21:48:34.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/update-sites-manager-plugin",
+  "sha1": "3csK7qJcGqFOFzKqFosF9oOH2d0=",
+  "sha256": "ZR4qNjFcKDxxQIWB3ai3nrdF9yNNT1Nn2jA5gargEeA=",
+  "size": 35584,
+  "title": "UpdateSites Manager",
+  "url": "https://updates.jenkins.io/download/plugins/update-sites-manager/91.v38ff0407cb_a_d/update-sites-manager.hpi",
+  "version": "91.v38ff0407cb_a_d",
+  "wiki": "https://plugins.jenkins.io/update-sites-manager"
+}

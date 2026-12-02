@@ -1,0 +1,57 @@
+{
+  "buildDate": "May 29, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "2.1"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "p4paul",
+      "name": "Paul Allen"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://helixteamhub.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Helix TeamHub</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:helix-teamhub:1.1.5",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23164/helix-teamhub",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23164"
+    }
+  ],
+  "labels": [],
+  "name": "helix-teamhub",
+  "popularity": 20,
+  "previousTimestamp": "2017-11-10T09:53:59.00Z",
+  "previousVersion": "1.1.4",
+  "releaseTimestamp": "2019-05-29T14:56:35.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/helix-teamhub-plugin",
+  "sha1": "lY1Hv/8iixMGz2x5xK8N5SV0kK0=",
+  "sha256": "/0ud9IYZopRGqTa3ydcK+bUXGZjHpnMQLV9Ot53FQTY=",
+  "size": 282915,
+  "title": "Helix TeamHub",
+  "url": "https://updates.jenkins.io/download/plugins/helix-teamhub/1.1.5/helix-teamhub.hpi",
+  "version": "1.1.5",
+  "wiki": "https://plugins.jenkins.io/helix-teamhub"
+}

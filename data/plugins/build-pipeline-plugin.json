@@ -1,0 +1,78 @@
+{
+  "buildDate": "Mar 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-594.vb_3864f326cf0"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.558.v96b_901978e47"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.2.9"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": false,
+      "version": "873.v8b_e37dd8418f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dalvizu",
+      "name": "Dan Alvizu"
+    },
+    {
+      "developerId": "geoffbullen",
+      "name": "Geoff Bullen"
+    },
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin renders upstream and downstream connected jobs that typically form a build pipeline. In addition, it offers the ability to define manual triggers for jobs that require intervention prior to execution, e.g. an approval process outside of Jenkins.",
+  "gav": "org.jenkins-ci.plugins:build-pipeline-plugin:2.2.0",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-pipeline-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "post-build",
+    "ui"
+  ],
+  "name": "build-pipeline-plugin",
+  "popularity": 13896,
+  "previousTimestamp": "2026-01-02T18:32:00.00Z",
+  "previousVersion": "2.1.0",
+  "releaseTimestamp": "2026-03-23T16:07:13.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/build-pipeline-plugin",
+  "sha1": "QSXp3g4Kpwxbj+OXbxPO0pp5qWc=",
+  "sha256": "V4XMnIebbLecucLP8+SoeeMcwEzfhanQUtEdkUYpGrs=",
+  "size": 286994,
+  "title": "Build Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/build-pipeline-plugin/2.2.0/build-pipeline-plugin.hpi",
+  "version": "2.2.0",
+  "wiki": "https://plugins.jenkins.io/build-pipeline-plugin"
+}

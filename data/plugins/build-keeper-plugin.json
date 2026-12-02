@@ -1,0 +1,40 @@
+{
+  "buildDate": "Dec 29, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Automatically keep every x builds to enable long term analysis trending when discarding old builds",
+  "gav": "org.jenkins-ci.plugins:build-keeper-plugin:19.va_df8a_2c65123",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15894/build-keeper-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15894"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "build-keeper-plugin",
+  "popularity": 1034,
+  "previousTimestamp": "2012-04-16T22:10:27.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2022-12-29T22:11:49.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/build-keeper-plugin",
+  "sha1": "OxQfAfDnOHsvTmVE+NhS4YOEEdY=",
+  "sha256": "OoLy5vRqxcafu3sY649egBaddwzz5NdLkAMVKHM+e3c=",
+  "size": 40471,
+  "title": "Build Keeper",
+  "url": "https://updates.jenkins.io/download/plugins/build-keeper-plugin/19.va_df8a_2c65123/build-keeper-plugin.hpi",
+  "version": "19.va_df8a_2c65123",
+  "wiki": "https://plugins.jenkins.io/build-keeper-plugin"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jan 27, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin exports Jenkins runtime job parameters into a properties file.",
+  "gav": "org.jenkins-ci.plugins:job-exporter:0.4",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16034/job-exporter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16034"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "job-exporter",
+  "popularity": 555,
+  "previousTimestamp": "2011-03-23T05:31:26.00Z",
+  "previousVersion": "0.3.1",
+  "releaseTimestamp": "2012-01-27T08:49:35.00Z",
+  "requiredCore": "1.433",
+  "scm": "https://github.com/jenkinsci/job-exporter-plugin",
+  "sha1": "2SC4lvJtUwtW5e6ImdSJafagjJk=",
+  "sha256": "K5B61YCVgpCMq9g2enPrY9Pk05eQUoNfbgNjNdYfQ6E=",
+  "size": 14624,
+  "title": "export dynamic job data",
+  "url": "https://updates.jenkins.io/download/plugins/job-exporter/0.4/job-exporter.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/job-exporter"
+}

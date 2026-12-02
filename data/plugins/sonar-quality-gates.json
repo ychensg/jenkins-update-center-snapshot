@@ -1,0 +1,65 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-150.veb_76e719855b_"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250517-153.vc8a_a_d87c0ce3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "arkanjoms",
+      "name": "Rafael Ramos"
+    },
+    {
+      "developerId": "kirk_fitz",
+      "name": "Kirk"
+    }
+  ],
+  "excerpt": "Fails the build whenever the Quality Gates criteria in the Sonar 5.6&#43; analysis aren&#39;t met (the project Quality Gates status is different than &#34;Passed&#34;)",
+  "gav": "org.jenkins-ci.plugins:sonar-quality-gates:365.v76b_3ef6cf9b_e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22523/sonar-quality-gates",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22523"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "api-plugin",
+    "post-build"
+  ],
+  "name": "sonar-quality-gates",
+  "popularity": 5645,
+  "previousTimestamp": "2025-12-17T10:29:20.00Z",
+  "previousVersion": "364.v67a_f255f340f",
+  "releaseTimestamp": "2026-08-10T21:53:07.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sonar-quality-gates-plugin",
+  "sha1": "3047X8k+FtIM9jz91ISglSzEpy4=",
+  "sha256": "mCY+H/DOv1sbjH5KHplvTdADARtoy3d9jsHMRxV7tsg=",
+  "size": 46337,
+  "title": "Sonar Quality Gates",
+  "url": "https://updates.jenkins.io/download/plugins/sonar-quality-gates/365.v76b_3ef6cf9b_e/sonar-quality-gates.hpi",
+  "version": "365.v76b_3ef6cf9b_e",
+  "wiki": "https://plugins.jenkins.io/sonar-quality-gates"
+}

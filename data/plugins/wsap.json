@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 15, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.1.55.2"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yvtq8k3n",
+      "name": "João Pedro"
+    }
+  ],
+  "excerpt": "WSAP for Jenkins pretends to identifying security vulnerabilities of Web Applications in CI/CD development The Web Security Application Project (WSAP) solution pretends to enhance the CI/CD development by identifying the security vulnerabilities during the early stage of software development. Currently, Web Security Application Project (WSAP) for Jenkins works as a forward, redirecting all intending actions to a dedicated machine with an active instance of WSAP (https://github.com/Yvtq8K3n/wsap). WSAP for Jenkins can be used either as a schedule standalone project or integrated directly into a pipeline.",
+  "gav": "io.jenkinsci.security:wsap:1.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/wsap-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wsap-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "wsap",
+  "popularity": 18,
+  "releaseTimestamp": "2021-10-15T19:54:05.00Z",
+  "requiredCore": "2.289",
+  "scm": "https://github.com/jenkinsci/wsap-plugin",
+  "sha1": "z32r4tumezSDakEcAcQQb6AMXS4=",
+  "sha256": "VUzyBRHvYDf1V9dd1APCsliNH/IuBNSy1uFjDY55OWE=",
+  "size": 37652,
+  "title": "Web Security Application Project (WSAP)",
+  "url": "https://updates.jenkins.io/download/plugins/wsap/1.0/wsap.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/wsap"
+}

@@ -1,0 +1,48 @@
+{
+  "buildDate": "Sep 05, 2018",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "1.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "irissmann",
+      "name": "Ingo Rissmann"
+    }
+  ],
+  "excerpt": "Runs security scans on an Arachni Rest Server.",
+  "gav": "org.jenkins-ci.plugins:arachni-scanner:1.0.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23443/arachni-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23443"
+    }
+  ],
+  "labels": [],
+  "name": "arachni-scanner",
+  "popularity": 26,
+  "previousTimestamp": "2018-06-10T06:38:35.00Z",
+  "previousVersion": "0.9.7",
+  "releaseTimestamp": "2018-09-05T08:32:58.00Z",
+  "requiredCore": "2.121.1",
+  "scm": "https://github.com/jenkinsci/arachni-scanner-plugin",
+  "sha1": "UQGyc+xKcDTzruhrGw4Jd6mLpqA=",
+  "sha256": "Y073foiOiVpSfrLyaFj6CVjKMyTTOyA/ndGXX/KUlPc=",
+  "size": 1622194,
+  "title": "Arachni Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/arachni-scanner/1.0.0/arachni-scanner.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/arachni-scanner"
+}

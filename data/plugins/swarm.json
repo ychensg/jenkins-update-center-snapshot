@@ -1,0 +1,125 @@
+{
+  "buildDate": "Aug 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "mindjiver",
+      "name": "Peter Jönsson"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "The Swarm plugin enables nodes to join a nearby Jenkins controller, thereby forming an ad-hoc cluster.",
+  "gav": "org.jenkins-ci.plugins:swarm:1258.vda_14ddda_0613",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/swarm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/swarm-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "slaves"
+  ],
+  "name": "swarm",
+  "popularity": 5599,
+  "previousTimestamp": "2026-04-08T18:09:15.00Z",
+  "previousVersion": "1254.vf26a_5e188f26",
+  "releaseTimestamp": "2026-08-11T14:46:44.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/swarm-plugin",
+  "sha1": "5tYOnEAagLNIFo1fTV0Zw77VkYI=",
+  "sha256": "A494tfqr8Wz/qe58tj2zZw3l7lZ5tE1FxH9QcDdiALk=",
+  "size": 5019163,
+  "title": "Swarm",
+  "url": "https://updates.jenkins.io/download/plugins/swarm/1258.vda_14ddda_0613/swarm.hpi",
+  "version": "1258.vda_14ddda_0613",
+  "wiki": "https://plugins.jenkins.io/swarm"
+}

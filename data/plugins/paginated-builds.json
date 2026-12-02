@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 09, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lineville",
+      "name": "Liam Neville"
+    }
+  ],
+  "excerpt": "Paginated Builds Plugin",
+  "gav": "io.jenkins.plugins:paginated-builds:1.083.v5f614a_e66715",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/paginated-builds-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/paginated-builds-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "paginated-builds",
+  "popularity": 46,
+  "releaseTimestamp": "2022-05-09T16:28:34.00Z",
+  "requiredCore": "2.277.4",
+  "scm": "https://github.com/jenkinsci/paginated-builds-plugin",
+  "sha1": "JzLT5d4jNJjo0nOZX72K5vk/eGY=",
+  "sha256": "u2XtbxuOGuU+indcNkbA/SOjxFjE/dIbCMoU9Sm3hmA=",
+  "size": 12483,
+  "title": "Paginated Builds",
+  "url": "https://updates.jenkins.io/download/plugins/paginated-builds/1.083.v5f614a_e66715/paginated-builds.hpi",
+  "version": "1.083.v5f614a_e66715",
+  "wiki": "https://plugins.jenkins.io/paginated-builds"
+}

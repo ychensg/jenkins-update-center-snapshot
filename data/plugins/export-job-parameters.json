@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "barelelbaz",
+      "name": "Barel"
+    }
+  ],
+  "excerpt": "Exports the parameters of a job as Declarative and Scripted Pipeline code, so that a job configured in the UI can be moved to a Jenkinsfile.",
+  "gav": "io.jenkins.plugins:export-job-parameters:25.v87c17ca_d1e65",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/export-job-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/export-job-parameters-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "export-job-parameters",
+  "popularity": 39,
+  "previousTimestamp": "2026-11-16T10:26:56.00Z",
+  "previousVersion": "23.v0848a_b_f223c0",
+  "releaseTimestamp": "2026-11-16T13:44:34.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/export-job-parameters-plugin",
+  "sha1": "BM0ee7X1wJqh8sVwq1QcNjpB79I=",
+  "sha256": "PE6PQmpY3vaRJ8ZdXhnFh/PgH8C/JXRlyVnfjelwN/U=",
+  "size": 18754,
+  "title": "Export Job Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/export-job-parameters/25.v87c17ca_d1e65/export-job-parameters.hpi",
+  "version": "25.v87c17ca_d1e65",
+  "wiki": "https://plugins.jenkins.io/export-job-parameters"
+}

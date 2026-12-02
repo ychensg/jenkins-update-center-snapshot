@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jul 01, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vochithanh",
+      "name": "Thanh Vo"
+    }
+  ],
+  "excerpt": "Run the auto actions from &#34;flat lines&#34; scripts based on Selenium WebDriver",
+  "gav": "io.jenkins.plugins:autoaction-step:1.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25524/autoaction-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25524"
+    }
+  ],
+  "labels": [],
+  "name": "autoaction-step",
+  "popularity": 85,
+  "releaseTimestamp": "2019-07-01T04:02:16.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/autoaction-step-plugin",
+  "sha1": "WAHnj2AScEk0q6oRTUJYl+6sU0Y=",
+  "sha256": "y4nrcmFtkt4HldDxGqdJ6C+P5D0TQcQjkJ08QIvVZEM=",
+  "size": 13954,
+  "title": "AutoAction",
+  "url": "https://updates.jenkins.io/download/plugins/autoaction-step/1.1/autoaction-step.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/autoaction-step"
+}

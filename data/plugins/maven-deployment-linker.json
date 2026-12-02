@@ -1,0 +1,48 @@
+{
+  "buildDate": "Mar 15, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.5.1"
+    },
+    {
+      "name": "async-http-client",
+      "optional": false,
+      "version": "1.7.4"
+    }
+  ],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jvnet.hudson.plugins:maven-deployment-linker:1.5.1",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15755/maven-deployment-linker",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15755"
+    }
+  ],
+  "labels": [
+    "maven",
+    "misc",
+    "post-build",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "maven-deployment-linker",
+  "popularity": 850,
+  "previousTimestamp": "2012-05-11T04:12:38.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2013-03-15T18:19:27.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/favorite-plugin",
+  "sha1": "VoEl8zYcyLFgUMbi3iVADV8ATw4=",
+  "sha256": "Ds/a4xIVCD7jmU2jEZyQGqLLv4M/cTrNQr3vFT2RE7Y=",
+  "size": 34008,
+  "title": "Maven Deployment Linker",
+  "url": "https://updates.jenkins.io/download/plugins/maven-deployment-linker/1.5.1/maven-deployment-linker.hpi",
+  "version": "1.5.1",
+  "wiki": "https://plugins.jenkins.io/maven-deployment-linker"
+}

@@ -1,0 +1,60 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "compatibleSinceVersion": "2.1.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4165.vf547819734da_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "restjohn",
+      "name": "Robert St. John"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Sign Android APK bundles with a private key Jenkins manages and provides.",
+  "gav": "org.jenkins-ci.plugins:android-signing:236.v257d2c770575",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21959/android-signing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21959"
+    }
+  ],
+  "labels": [
+    "android",
+    "builder"
+  ],
+  "name": "android-signing",
+  "popularity": 616,
+  "previousTimestamp": "2026-08-17T07:04:48.00Z",
+  "previousVersion": "234.vdca_828b_233ce",
+  "releaseTimestamp": "2026-08-24T20:44:32.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/android-signing-plugin",
+  "sha1": "KhUzgFKsCOnoVVbwUwep0qlTkac=",
+  "sha256": "/+jvrdR08GOFf06ussXSxiy8g4Rpe3qFeDpoBWpCUtg=",
+  "size": 535348,
+  "title": "Android Signing",
+  "url": "https://updates.jenkins.io/download/plugins/android-signing/236.v257d2c770575/android-signing.hpi",
+  "version": "236.v257d2c770575",
+  "wiki": "https://plugins.jenkins.io/android-signing"
+}

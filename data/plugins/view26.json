@@ -1,0 +1,46 @@
+{
+  "buildDate": "May 18, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ajayep",
+      "name": "Ajay Emmanuel"
+    },
+    {
+      "developerId": "aneeshiad",
+      "name": "Aneeshia Divakaran"
+    }
+  ],
+  "excerpt": "This plugin collects and reports unit test results to view26. It supports any testing frameworks which are capable of generating JUnit XML format test reports.",
+  "gav": "org.jenkins-ci.plugins:view26:1.0.7",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22720/view26",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22720"
+    }
+  ],
+  "labels": [],
+  "name": "view26",
+  "popularity": 23,
+  "previousTimestamp": "2017-05-24T06:43:07.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2018-05-18T17:01:45.00Z",
+  "requiredCore": "2.2",
+  "scm": "https://github.com/jenkinsci/view26-plugin",
+  "sha1": "l1hYqMRMIitZbqhPYs8QwIK4MzA=",
+  "sha256": "Liigoo+H/TOfBIVkPp8pDA54xKy1aS0EpVvEp9vOs/4=",
+  "size": 2726879,
+  "title": "View26 Test-Reporting",
+  "url": "https://updates.jenkins.io/download/plugins/view26/1.0.7/view26.hpi",
+  "version": "1.0.7",
+  "wiki": "https://plugins.jenkins.io/view26"
+}

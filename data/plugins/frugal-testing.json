@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jul 08, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "frugaltesting",
+      "name": "Bharti Garg"
+    },
+    {
+      "developerId": "jakshatdesai",
+      "name": "Jakshat Desai"
+    }
+  ],
+  "excerpt": "This plugin integrates Frugal Testing - a cloud based load testing solution to Jenkins",
+  "gav": "io.jenkins.plugins:frugal-testing:1.1",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25525/frugal-testing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25525"
+    }
+  ],
+  "labels": [],
+  "name": "frugal-testing",
+  "popularity": 0,
+  "previousTimestamp": "2019-06-22T05:17:19.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2019-07-08T11:07:11.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/frugal-testing-plugin",
+  "sha1": "3L0XqmMfOFWYLBoMWfj8zdVCAls=",
+  "sha256": "4SrK/pJ0TDlEORQnRzam0OjyHBYR/YZGu6lfphoFtlg=",
+  "size": 461375,
+  "title": "Frugal Testing",
+  "url": "https://updates.jenkins.io/download/plugins/frugal-testing/1.1/frugal-testing.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/frugal-testing"
+}

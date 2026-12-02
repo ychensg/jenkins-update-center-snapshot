@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 13, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Allows users to upload avatars.",
+  "gav": "net.hurstfrost.jenkins:avatar:28.v2e722a_1e67ea_",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/avatar-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/avatar-plugin/issues"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "avatar",
+  "popularity": 223,
+  "previousTimestamp": "2025-02-02T22:46:23.00Z",
+  "previousVersion": "25.v31771d9d0b_68",
+  "releaseTimestamp": "2025-02-13T16:06:06.00Z",
+  "requiredCore": "2.495",
+  "scm": "https://github.com/jenkinsci/avatar-plugin",
+  "sha1": "hThd+H3Eb270yHi6pQTjc5iwCSQ=",
+  "sha256": "89s3JAWYH/qEtkA/3OYQ1J65fkjrRRmijL5i+5TrdqE=",
+  "size": 12601,
+  "title": "Avatar",
+  "url": "https://updates.jenkins.io/download/plugins/avatar/28.v2e722a_1e67ea_/avatar.hpi",
+  "version": "28.v2e722a_1e67ea_",
+  "wiki": "https://plugins.jenkins.io/avatar"
+}

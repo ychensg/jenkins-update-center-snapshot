@@ -1,0 +1,128 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jjwt-api",
+      "optional": false,
+      "version": "0.13.0-141.vd58b_a_9592b_6c"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Allows Jenkins to act as an OpenID Connect provider and issue identity tokens to builds that can be used for keyless authentication with other services.",
+  "gav": "io.jenkins.plugins:oidc-provider:234.vca_b_26b_f4b_dda_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oidc-provider-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oidc-provider-plugin/issues"
+    }
+  ],
+  "labels": [
+    "aws",
+    "google-cloud",
+    "security"
+  ],
+  "name": "oidc-provider",
+  "popularity": 1252,
+  "previousTimestamp": "2026-09-16T19:08:02.00Z",
+  "previousVersion": "232.v87437460ff89",
+  "releaseTimestamp": "2026-09-18T20:26:15.00Z",
+  "requiredCore": "2.568.1",
+  "scm": "https://github.com/jenkinsci/oidc-provider-plugin",
+  "sha1": "45TrAb6F2X+WZ+iRDvyHo7+tjWY=",
+  "sha256": "HrLUakVNr74gSeYI2zrDtiXn7BrSkly9lu5s43ynXc0=",
+  "size": 45487,
+  "title": "OpenID Connect Provider",
+  "url": "https://updates.jenkins.io/download/plugins/oidc-provider/234.vca_b_26b_f4b_dda_/oidc-provider.hpi",
+  "version": "234.vca_b_26b_f4b_dda_",
+  "wiki": "https://plugins.jenkins.io/oidc-provider"
+}

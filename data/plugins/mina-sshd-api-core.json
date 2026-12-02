@@ -1,0 +1,119 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.20.1-199.v8ce76b_c93542"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": true,
+      "version": "355.v9b_e5b_cde5003"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "allan_burdajewicz",
+      "name": "Allan BURDAJEWICZ"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Provides the Core module of <a href=\"https://mina.apache.org/sshd-project/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache Mina SSHD</a> to plugins.",
+  "gav": "io.jenkins.plugins.mina-sshd-api:mina-sshd-api-core:2.20.1-199.v8ce76b_c93542",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mina-sshd-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mina-sshd-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "mina-sshd-api-core",
+  "popularity": 200424,
+  "previousTimestamp": "2026-08-04T11:45:22.00Z",
+  "previousVersion": "2.19.0-192.v2b_a_7b_2c1dc71",
+  "releaseTimestamp": "2026-11-06T01:02:17.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mina-sshd-api-plugin",
+  "sha1": "vO5T4QOAST5JfHmpw4ME0C9MSac=",
+  "sha256": "tHx578DUNXFqbfbF4b3v5z49jujqiEhC4gPuNqxB9TI=",
+  "size": 1572335,
+  "title": "Mina SSHD API :: Core",
+  "url": "https://updates.jenkins.io/download/plugins/mina-sshd-api-core/2.20.1-199.v8ce76b_c93542/mina-sshd-api-core.hpi",
+  "version": "2.20.1-199.v8ce76b_c93542",
+  "wiki": "https://plugins.jenkins.io/mina-sshd-api-core"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 03, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vbauer",
+      "name": "Vladislav Bauer"
+    }
+  ],
+  "excerpt": "Yandex Metrica plugin that decorates all pages with tracking code.",
+  "gav": "org.jenkins-ci.plugins:yandex-metrica:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20852/yandex-metrica",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20852"
+    }
+  ],
+  "labels": [
+    "page-decorator"
+  ],
+  "name": "yandex-metrica",
+  "popularity": 3,
+  "releaseTimestamp": "2015-10-03T00:09:18.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/yandex-metrica-plugin",
+  "sha1": "kw1tog/5AB6ffxc2n+g3X+b/iJY=",
+  "sha256": "48gqYXIzygvg+5UppWoF2t9ZnfsoozZFQPmA9nORZE0=",
+  "size": 7445,
+  "title": "Yandex Metrica",
+  "url": "https://updates.jenkins.io/download/plugins/yandex-metrica/1.0/yandex-metrica.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/yandex-metrica"
+}

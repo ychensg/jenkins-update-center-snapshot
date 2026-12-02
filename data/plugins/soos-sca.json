@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 25, 2024",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "soos_integrations",
+      "name": "soos integrations"
+    }
+  ],
+  "excerpt": "Scan your open source software for vulnerabilities and control the introduction of new dependencies.",
+  "gav": "io.soos:soos-sca:65.v9050fc6365a_2",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/soos-sca-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/soos-sca-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "soos-sca",
+  "popularity": 5,
+  "previousTimestamp": "2024-03-07T13:48:08.00Z",
+  "previousVersion": "63.v77b_2077f67d8",
+  "releaseTimestamp": "2024-04-25T14:34:35.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/soos-sca-plugin",
+  "sha1": "NG8rO52p3AyCwvBXEz5lrzK5tzw=",
+  "sha256": "vfwrGDO4ZOLbMr9OirI2aYUmUtn3FKAHZiZ6O7504/c=",
+  "size": 3936804,
+  "title": "SOOS SCA",
+  "url": "https://updates.jenkins.io/download/plugins/soos-sca/65.v9050fc6365a_2/soos-sca.hpi",
+  "version": "65.v9050fc6365a_2",
+  "wiki": "https://plugins.jenkins.io/soos-sca"
+}

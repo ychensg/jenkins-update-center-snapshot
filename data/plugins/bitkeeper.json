@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mdonohue",
+      "name": "mdonohue"
+    }
+  ],
+  "excerpt": "A BitKeeper SCM plugin for Jenkins. This plugin currently supports polling and checkout.",
+  "gav": "org.jenkins-ci.plugins:bitkeeper:1.8",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15527/bitkeeper",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15527"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "bitkeeper",
+  "popularity": 14,
+  "previousTimestamp": "2011-10-11T06:27:09.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2015-08-18T06:13:07.00Z",
+  "requiredCore": "1.613",
+  "scm": "https://github.com/jenkinsci/bitkeeper-plugin",
+  "sha1": "j9Wu3wVN4XKOrOJkVjbVfxFbdZM=",
+  "sha256": "ne/DsOsLTwXbwONbpwdx14FVrEUR9MmRqr416NC79u4=",
+  "size": 19669,
+  "title": "BitKeeeper",
+  "url": "https://updates.jenkins.io/download/plugins/bitkeeper/1.8/bitkeeper.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/bitkeeper"
+}

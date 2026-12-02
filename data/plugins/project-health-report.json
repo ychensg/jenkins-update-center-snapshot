@@ -1,0 +1,24 @@
+{
+  "buildDate": "May 23, 2011",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin will show an overview of project health<br /> It will show how many build failed, and which testcases are the top breakers",
+  "gav": "org.jvnet.hudson.plugins:project-health-report:1.2",
+  "health": 25,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "project-health-report",
+  "popularity": 211,
+  "previousTimestamp": "2011-04-18T12:37:30.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2011-05-23T16:50:14.00Z",
+  "requiredCore": "1.392",
+  "sha1": "za1n9Ck7O4G59psxfH9WF4ZSlU8=",
+  "sha256": "o9d0du/EgS9Lr0HUZucuIr2ha/O8D2B4eKKRws4YNY0=",
+  "size": 16136,
+  "title": "Project Health Report",
+  "url": "https://updates.jenkins.io/download/plugins/project-health-report/1.2/project-health-report.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/project-health-report"
+}

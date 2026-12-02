@@ -1,0 +1,27 @@
+{
+  "buildDate": "Dec 11, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mthakkar",
+      "name": "Manoj Thakkar"
+    }
+  ],
+  "excerpt": "This plugin is to check the disk usage of your node",
+  "gav": "com.cloudera.diskrecycler:drecycler:0.20",
+  "health": 56,
+  "labels": [],
+  "name": "drecycler",
+  "popularity": 41,
+  "releaseTimestamp": "2014-12-11T22:51:15.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/diskcheck-plugin",
+  "sha1": "ThQIqbRRFj7T4O7qo8fotcSBV+0=",
+  "sha256": "raMTo47C9cKpQAqIAvZJdVwkgj47WWp4287q8C+OsIE=",
+  "size": 11045,
+  "title": "drecycler",
+  "url": "https://updates.jenkins.io/download/plugins/drecycler/0.20/drecycler.hpi",
+  "version": "0.20",
+  "wiki": "https://plugins.jenkins.io/drecycler"
+}

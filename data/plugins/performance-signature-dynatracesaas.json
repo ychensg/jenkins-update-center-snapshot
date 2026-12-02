@@ -1,0 +1,74 @@
+{
+  "buildDate": "Jun 07, 2021",
+  "compatibleSinceVersion": "2.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "performance-signature-ui",
+      "optional": false,
+      "version": "3.2.2"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "3.14.9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rpionke",
+      "name": "Raphael Pionke"
+    },
+    {
+      "developerId": "robkuehn",
+      "name": "Robert Kühn"
+    }
+  ],
+  "excerpt": "This plugin collects Dynatrace Performance Signature Reports and stores them locally.",
+  "gav": "de.tsystems.mms.apm:performance-signature-dynatracesaas:3.2.2",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21420/performance-signature-dynatracesaas",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21420"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "performance-signature-dynatracesaas",
+  "popularity": 74,
+  "previousTimestamp": "2021-04-15T13:54:51.00Z",
+  "previousVersion": "3.2.1",
+  "releaseTimestamp": "2021-06-07T18:00:40.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/performance-signature-dynatrace-plugin",
+  "sha1": "O4/n8/mjgAl+uq6nAGnVB/dD9eM=",
+  "sha256": "2C32rKKDTyUUUk7+DD7QEa4zTlOxpAeZA56+MvXbDLI=",
+  "size": 605635,
+  "title": "Performance Signature: Dynatrace",
+  "url": "https://updates.jenkins.io/download/plugins/performance-signature-dynatracesaas/3.2.2/performance-signature-dynatracesaas.hpi",
+  "version": "3.2.2",
+  "wiki": "https://plugins.jenkins.io/performance-signature-dynatracesaas"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 04, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "diegoperini",
+      "name": "Diego Perini"
+    },
+    {
+      "developerId": "gilm",
+      "name": "Gil Megidish"
+    },
+    {
+      "developerId": "yan123",
+      "name": "yan pelov"
+    }
+  ],
+  "excerpt": "This plugin will upload .ipa or .apk file(s) to <a href=\"http://testfairy.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestFairy</a>.",
+  "gav": "org.jenkins-ci.plugins:TestFairy:6-325.vf39d32b268fe",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/testfairy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testfairy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "upload"
+  ],
+  "name": "TestFairy",
+  "popularity": 55,
+  "previousTimestamp": "2021-12-22T10:17:34.00Z",
+  "previousVersion": "6-315.v660181c1c01f",
+  "releaseTimestamp": "2022-01-04T11:42:42.00Z",
+  "requiredCore": "1.596",
+  "scm": "https://github.com/jenkinsci/testfairy-plugin",
+  "sha1": "Wtt6uSSDgepmJmXKklFiABWqCH4=",
+  "sha256": "zyuGsbQzhiT0ByOWeRiMPv5VmzMNuNVlOtzc6TFBpI8=",
+  "size": 2277975,
+  "title": "TestFairy",
+  "url": "https://updates.jenkins.io/download/plugins/TestFairy/6-325.vf39d32b268fe/TestFairy.hpi",
+  "version": "6-325.vf39d32b268fe",
+  "wiki": "https://plugins.jenkins.io/TestFairy"
+}

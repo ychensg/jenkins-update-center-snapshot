@@ -1,0 +1,68 @@
+{
+  "buildDate": "Sep 22, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-credentials",
+      "optional": false,
+      "version": "3.3"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.7"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.77"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "prospero238",
+      "name": "Keith Collison"
+    },
+    {
+      "developerId": "r2datical",
+      "name": "Robert Reeves"
+    }
+  ],
+  "excerpt": "Provides a Liquibase builder",
+  "gav": "org.jenkins-ci.plugins:liquibase-runner:1.4.10",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19023/liquibase-runner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19023"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/liquibase-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/liquibase-runner-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "liquibase-runner",
+  "popularity": 435,
+  "previousTimestamp": "2020-09-16T18:32:46.00Z",
+  "previousVersion": "1.4.9",
+  "releaseTimestamp": "2020-09-22T14:57:55.00Z",
+  "requiredCore": "2.252",
+  "scm": "https://github.com/jenkinsci/liquibase-runner-plugin",
+  "sha1": "UMWXubSVh4fYyH4U+LYBGp9K8Bg=",
+  "sha256": "B8CSLman9pEoP0KiJ4L0CqB1c6Uz1lyYqsAesR8kPR8=",
+  "size": 50941,
+  "title": "Liquibase Runner",
+  "url": "https://updates.jenkins.io/download/plugins/liquibase-runner/1.4.10/liquibase-runner.hpi",
+  "version": "1.4.10",
+  "wiki": "https://plugins.jenkins.io/liquibase-runner"
+}

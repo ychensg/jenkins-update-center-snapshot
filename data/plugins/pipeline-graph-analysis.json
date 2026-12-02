@@ -1,0 +1,107 @@
+{
+  "buildDate": "Feb 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1363.v03f731255494"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4018.vf02e01888da_f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1505.vea_4b_20a_4a_495"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "946.v2a_79d8a_4b_e14"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "508.v584c0e9a_2177"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "312.v8cd10304c27a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Provides a REST API to access pipeline and pipeline run data.",
+  "gav": "org.jenkins-ci.plugins:pipeline-graph-analysis:254.v0f63a_a_447dca_",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-graph-analysis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-graph-analysis-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "pipeline-graph-analysis",
+  "popularity": 175730,
+  "previousTimestamp": "2025-09-09T21:22:05.00Z",
+  "previousVersion": "245.v88f03631a_b_21",
+  "releaseTimestamp": "2026-02-04T22:59:22.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/pipeline-graph-analysis-plugin",
+  "sha1": "wFMCDc1pO/L0W7LG1/KM29KiZFo=",
+  "sha256": "jIk1HLE/aUucxiBQGnWu2L1KzcC5puaRi13LBUPwjn8=",
+  "size": 20797,
+  "title": "Pipeline Graph Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-graph-analysis/254.v0f63a_a_447dca_/pipeline-graph-analysis.hpi",
+  "version": "254.v0f63a_a_447dca_",
+  "wiki": "https://plugins.jenkins.io/pipeline-graph-analysis"
+}

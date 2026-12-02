@@ -1,0 +1,77 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "ant",
+      "optional": false,
+      "version": "497.v94e7d9fffa_b_9"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    },
+    {
+      "name": "jdk-tool",
+      "optional": false,
+      "version": "73.vddf737284550"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "822.v01b_8c85d16d2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "325.vcb_307d2a_2782"
+    },
+    {
+      "name": "xvfb",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mrdailey99",
+      "name": "Michael Dailey"
+    }
+  ],
+  "excerpt": "Adds Provar Automation CLI support to Jenkins",
+  "gav": "io.jenkins.plugins:provar-automation:99.vdea_f85e4077e",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/provar-automation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/provar-automation-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "cli",
+    "pipeline",
+    "test"
+  ],
+  "name": "provar-automation",
+  "popularity": 43,
+  "previousTimestamp": "2024-01-05T14:28:44.00Z",
+  "previousVersion": "68.v91b_13f4101e2",
+  "releaseTimestamp": "2026-08-07T21:04:02.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/provar-automation-plugin",
+  "sha1": "Sr91qb3E8Zi8UKn6LQNYEX01O00=",
+  "sha256": "YQDnkYvn1cJPHB6gZxXpm7URA1d2po4AXZLyjVJmHoM=",
+  "size": 39215,
+  "title": "Provar Automation CLI",
+  "url": "https://updates.jenkins.io/download/plugins/provar-automation/99.vdea_f85e4077e/provar-automation.hpi",
+  "version": "99.vdea_f85e4077e",
+  "wiki": "https://plugins.jenkins.io/provar-automation"
+}

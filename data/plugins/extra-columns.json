@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fredg",
+      "name": "Fred G"
+    }
+  ],
+  "excerpt": "This is a general listview-column plugin that contains columns like: Test Result, Configure Project button, Disable/Enable Project button, Project Description, Build Description, SCM Type &amp; Cron Trigger.",
+  "gav": "org.jenkins-ci.plugins:extra-columns:1.29",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15943/extra-columns",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15943"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "ui"
+  ],
+  "name": "extra-columns",
+  "popularity": 6003,
+  "previousTimestamp": "2025-11-30T21:18:50.00Z",
+  "previousVersion": "1.28",
+  "releaseTimestamp": "2026-08-06T22:24:52.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/extra-columns-plugin",
+  "sha1": "y8nOjXKlg2oK2Uzcp73TiBEmA/Y=",
+  "sha256": "agsssXsacTPsb7qPmlXRSIcEFp3yulzOh3K/8gJlD4w=",
+  "size": 140171,
+  "title": "Extra Columns",
+  "url": "https://updates.jenkins.io/download/plugins/extra-columns/1.29/extra-columns.hpi",
+  "version": "1.29",
+  "wiki": "https://plugins.jenkins.io/extra-columns"
+}

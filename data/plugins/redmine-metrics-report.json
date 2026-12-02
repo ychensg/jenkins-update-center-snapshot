@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 31, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bestoak",
+      "name": "Shepherd Lee"
+    }
+  ],
+  "excerpt": "This plugin aggregates redmine issues and creates html reports using google chart",
+  "gav": "io.jenkins.plugins:redmine-metrics-report:1.0.1",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/redmine-metrics-report-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redmine-metrics-report-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "redmine-metrics-report",
+  "popularity": 116,
+  "previousTimestamp": "2018-10-07T02:11:01.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2018-10-31T03:26:07.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/redmine-metrics-report-plugin",
+  "sha1": "Lma9b+i65XdIrMy177+AzNFxHJw=",
+  "sha256": "tRW0OFjIgMoGUpLQFJXHrMiLn2BYzJE/yuNS50i54ng=",
+  "size": 1172293,
+  "title": "Redmine Metrics Report",
+  "url": "https://updates.jenkins.io/download/plugins/redmine-metrics-report/1.0.1/redmine-metrics-report.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/redmine-metrics-report"
+}

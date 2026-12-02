@@ -1,0 +1,27 @@
+{
+  "buildDate": "Mar 17, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "d3clan",
+      "name": "Declan Newman"
+    }
+  ],
+  "excerpt": "A plugin that searches an S3 Yum repository and presents the results as a persistent dropdown parameter.",
+  "gav": "com.viviquity.jenkins:aws-yum-parameter:1.5",
+  "health": 25,
+  "labels": [],
+  "name": "aws-yum-parameter",
+  "popularity": 56,
+  "previousTimestamp": "2015-02-17T11:36:50.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2015-03-17T20:28:49.00Z",
+  "requiredCore": "1.580.1",
+  "sha1": "odiRn/bRWGrXutv4z3tt1S1jWv8=",
+  "sha256": "r/9HF/Qr/b66xD879nXBSi27kaMZOF1v8n7ZR7r4xjM=",
+  "size": 23140274,
+  "title": "S3 Yum repo parameter",
+  "url": "https://updates.jenkins.io/download/plugins/aws-yum-parameter/1.5/aws-yum-parameter.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/aws-yum-parameter"
+}

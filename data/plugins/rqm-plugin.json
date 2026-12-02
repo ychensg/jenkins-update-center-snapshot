@@ -1,0 +1,45 @@
+{
+  "buildDate": "Nov 20, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    }
+  ],
+  "excerpt": "This plugin integrates with Rational Quality Manager. It extracts automatic test cases from test suite execution records and reads input paramater information attached to the test cases test script as environment variables in your Jenkins jobs. This plugin requires RQM v4.X",
+  "gav": "net.praqma:rqm-plugin:2.8",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17330/rqm-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17330"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc"
+  ],
+  "name": "rqm-plugin",
+  "popularity": 23,
+  "previousTimestamp": "2014-09-11T14:22:09.00Z",
+  "previousVersion": "2.7",
+  "releaseTimestamp": "2014-11-20T07:37:18.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/rqm-plugin",
+  "sha1": "6wV3OPzXDOOP1tVH58uW4LuGM40=",
+  "sha256": "UIQcNO00yFqqeM1Yd7ybKIOR71yZfE55bZFhezDfR38=",
+  "size": 1918498,
+  "title": "RQM",
+  "url": "https://updates.jenkins.io/download/plugins/rqm-plugin/2.8/rqm-plugin.hpi",
+  "version": "2.8",
+  "wiki": "https://plugins.jenkins.io/rqm-plugin"
+}

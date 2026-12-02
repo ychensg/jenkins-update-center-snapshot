@@ -1,0 +1,29 @@
+{
+  "buildDate": "Apr 14, 2016",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "openstackjenkins",
+      "name": "Monty Taylor"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:zmq-event-publisher:0.0.5",
+  "health": 25,
+  "labels": [
+    "external"
+  ],
+  "name": "zmq-event-publisher",
+  "popularity": 34,
+  "previousTimestamp": "2016-02-18T01:10:26.00Z",
+  "previousVersion": "0.0.4",
+  "releaseTimestamp": "2016-04-14T22:15:34.00Z",
+  "requiredCore": "1.460",
+  "sha1": "P7twQcZbuP26TyQfH1kf2ehcn0g=",
+  "sha256": "EEw8Jkw50MJTVytBlR58DRgaaMEVNZcshG8pXGfEA+8=",
+  "size": 354410,
+  "title": "Event Publisher (via ZMQ PUB SUB)",
+  "url": "https://updates.jenkins.io/download/plugins/zmq-event-publisher/0.0.5/zmq-event-publisher.hpi",
+  "version": "0.0.5",
+  "wiki": "https://plugins.jenkins.io/zmq-event-publisher"
+}

@@ -1,0 +1,58 @@
+{
+  "buildDate": "Nov 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "1006.vc7366c201f57"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "This plugin provides integration with Pipeline, configures npm environment to use within a pipeline job by calling sh npm or bat npm. The select npmrc will be configured and placed in the workspace prior to the build in order to take precedence over any user or global npmrc.",
+  "gav": "org.jenkins-ci.plugins:pipeline-npm:515.v5de7b_e10cf39",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-npm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-npm-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "configuration-as-code",
+    "credentials",
+    "npm",
+    "pipeline"
+  ],
+  "name": "pipeline-npm",
+  "popularity": 5411,
+  "previousTimestamp": "2026-04-26T06:58:33.00Z",
+  "previousVersion": "503.vf29ef1b_913ce",
+  "releaseTimestamp": "2026-11-14T23:48:28.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/pipeline-npm-plugin",
+  "sha1": "uR5cuN7QDBDj1mS2Lw+oW7v90LI=",
+  "sha256": "SadtJ1x5/9Ys735afiergM/7KxvdVcS9ywsKsz3/jy4=",
+  "size": 19976,
+  "title": "Pipeline NPM Integration",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-npm/515.v5de7b_e10cf39/pipeline-npm.hpi",
+  "version": "515.v5de7b_e10cf39",
+  "wiki": "https://plugins.jenkins.io/pipeline-npm"
+}

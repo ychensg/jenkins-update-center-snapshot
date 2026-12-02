@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "ayyYoSam"
+    }
+  ],
+  "excerpt": "This plugin shows different information about the queue, slaves and jobs in jenkins.",
+  "gav": "org.jenkins-ci.plugins:jqs-monitoring:56.va_7e9f3308709",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17616/jqs-monitoring",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17616"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/jqs-monitoring-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jqs-monitoring-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "ui"
+  ],
+  "name": "jqs-monitoring",
+  "popularity": 929,
+  "previousTimestamp": "2026-11-02T22:25:55.00Z",
+  "previousVersion": "50.va_29de7e945a_a_",
+  "releaseTimestamp": "2026-11-12T19:51:12.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/jqs-monitoring-plugin",
+  "sha1": "xiMXeLw1u5Q4CM//IN6JIboXTmg=",
+  "sha256": "bIf//wGPV/0rxwD349c4IqpasN25rcl4+B7xi09VZ9M=",
+  "size": 75725,
+  "title": "Job/Queue/Agents Monitoring",
+  "url": "https://updates.jenkins.io/download/plugins/jqs-monitoring/56.va_7e9f3308709/jqs-monitoring.hpi",
+  "version": "56.va_7e9f3308709",
+  "wiki": "https://plugins.jenkins.io/jqs-monitoring"
+}

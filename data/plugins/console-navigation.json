@@ -1,0 +1,45 @@
+{
+  "buildDate": "Mar 19, 2019",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.12.4-0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bnova_stefan",
+      "name": "Stefan Welsch"
+    }
+  ],
+  "excerpt": "",
+  "gav": "io.jenkins.plugins:console-navigation:1.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25021/console-navigation",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25021"
+    }
+  ],
+  "labels": [],
+  "name": "console-navigation",
+  "popularity": 63,
+  "releaseTimestamp": "2019-03-19T15:03:25.00Z",
+  "requiredCore": "2.150.3",
+  "scm": "https://github.com/jenkinsci/console-navigation-plugin",
+  "sha1": "HFGVbseaM0HUNeIhcozP0GoYhMs=",
+  "sha256": "TuAdUI98N7TMbyNgooHaLVqJMRYdfi2TgDyGQ5ExIhU=",
+  "size": 7230,
+  "title": "Console Navigation",
+  "url": "https://updates.jenkins.io/download/plugins/console-navigation/1.0/console-navigation.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/console-navigation"
+}

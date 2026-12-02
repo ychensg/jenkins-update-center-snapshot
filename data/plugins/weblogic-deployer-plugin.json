@@ -1,0 +1,45 @@
+{
+  "buildDate": "Sep 03, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "raphc",
+      "name": "Raphael CHAUMIER"
+    }
+  ],
+  "excerpt": "This plugin allows you to deploy an artifact (JAR, EAR, WAR) to any WebLogic target (admin server, managed server, cluster...) after a successful build.",
+  "gav": "org.jenkins-ci.plugins:weblogic-deployer-plugin:4.1",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16542/weblogic-deployer-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16542"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "weblogic-deployer-plugin",
+  "popularity": 452,
+  "previousTimestamp": "2017-08-21T10:46:31.00Z",
+  "previousVersion": "4.0",
+  "releaseTimestamp": "2017-09-03T12:33:30.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/weblogic-deployer-plugin",
+  "sha1": "B0ngD/Ug/Jrww+3wu1OHsogS4cQ=",
+  "sha256": "J1V24LYc+RFYyOS0Zi9lm4BVIK8utQMqu78/4po5dzE=",
+  "size": 177816,
+  "title": "Deploy WebLogic",
+  "url": "https://updates.jenkins.io/download/plugins/weblogic-deployer-plugin/4.1/weblogic-deployer-plugin.hpi",
+  "version": "4.1",
+  "wiki": "https://plugins.jenkins.io/weblogic-deployer-plugin"
+}

@@ -1,0 +1,61 @@
+{
+  "buildDate": "Feb 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "Susenthiran"
+    }
+  ],
+  "excerpt": "Vigilnz Security Plugin integrates security scanning capabilities into Jenkins CI/CD pipelines. Features: Run CVE, SAST, SBOM, and other security scansSupport for both Freestyle and Pipeline jobsSecure credential managementDetailed scan results in build sidebarMulti-scan type support with flexible configuration For more information, visit <a href=\"https://github.com/$%7bproject.url%7d\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub</a>",
+  "gav": "io.jenkins.plugins:vigilnz-security:2.0.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/vigilnz-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vigilnz-security-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "vigilnz-security",
+  "popularity": 2,
+  "previousTimestamp": "2026-02-06T01:50:25.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2026-02-06T09:10:32.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/vigilnz-security-plugin",
+  "sha1": "Oj2R+XtgGYY3p0jl16tNVUhHlWs=",
+  "sha256": "b+wnxtInZvPE58fPqTDmym3ovDyc2OunzUQtZRczUhc=",
+  "size": 457961,
+  "title": "Vigilnz Security",
+  "url": "https://updates.jenkins.io/download/plugins/vigilnz-security/2.0.1/vigilnz-security.hpi",
+  "version": "2.0.1",
+  "wiki": "https://plugins.jenkins.io/vigilnz-security"
+}

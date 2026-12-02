@@ -1,0 +1,132 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "434.va_a_3dd79d7723"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "2.3.8-1647.vb_492e141cc87"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.1.0-1321.v86c4c5114494"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "4.1923.v445c56df9b_2e"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-830.v51e96b_cd8df4"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "842.v3a_b_59b_57b_e6e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.24.1-112.va_e71e68b_60f9"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
+  "gav": "io.jenkins.plugins:coverage:4.3648.v5e77ec1a_a_664",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/coverage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/coverage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "coverage",
+  "popularity": 16940,
+  "previousTimestamp": "2026-11-28T11:04:33.00Z",
+  "previousVersion": "4.3640.v57241c4d1a_6a_",
+  "releaseTimestamp": "2026-11-30T15:11:20.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/coverage-plugin",
+  "sha1": "yZjT+OWhRjVt87wM8EJ4gNkll7Y=",
+  "sha256": "dw/1ezqgN3kMLXGMuiTzOllKIRsIMZ0zqbZTJo1zHxo=",
+  "size": 624193,
+  "title": "Coverage",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3648.v5e77ec1a_a_664/coverage.hpi",
+  "version": "4.3648.v5e77ec1a_a_664",
+  "wiki": "https://plugins.jenkins.io/coverage"
+}

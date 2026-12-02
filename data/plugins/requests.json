@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.848.ve3b_fd7839a_81"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "trixmot",
+      "name": "John Flynn"
+    }
+  ],
+  "excerpt": "This plugin sets up a request center for non-admin users to be able to ask that their job to be deleted or renamed, or a build to be deleted or unlocked.",
+  "gav": "org.jenkins-ci.plugins:requests:3.6",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25422/requests",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25422"
+    }
+  ],
+  "labels": [],
+  "name": "requests",
+  "popularity": 52,
+  "previousTimestamp": "2025-03-04T15:09:46.00Z",
+  "previousVersion": "3.5",
+  "releaseTimestamp": "2026-08-14T14:33:50.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/requests-plugin",
+  "sha1": "0m80fT+zNpPRHQh8PB5sA+moI7U=",
+  "sha256": "wUNw8u8kr0HkVkBU7Rmrz29Nxa3ubzb37AArYntMsZc=",
+  "size": 2616098,
+  "title": "requests-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/requests/3.6/requests.hpi",
+  "version": "3.6",
+  "wiki": "https://plugins.jenkins.io/requests"
+}

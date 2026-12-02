@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "NoraTheNarwhal"
+    }
+  ],
+  "excerpt": "NowSecure provides purpose-built, fully automated mobile application security testing (static and dynamic) for your development pipeline. By testing your mobile application binary post-build from Jenkins, NowSecure ensures comprehensive coverage of newly developed code, third party components, and system dependencies. NowSecure quickly identifies and details real issues, provides remediation recommendations, and integrates with ticketing systems such as Azure DevOps and Jira. This integration requires a NowSecure platform license. See <a href=\"https://www.nowsecure.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://www.nowsecure.com</a> for more information.",
+  "gav": "io.jenkins.plugins:nowsecure-ci-assessments:0.1.1.60.v9f6422669ddb_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nowsecure-ci-assessments-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nowsecure-ci-assessments-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "nowsecure-ci-assessments",
+  "popularity": 5,
+  "previousTimestamp": "2026-06-03T17:29:47.00Z",
+  "previousVersion": "0.1.1.57.vf949987f2d00",
+  "releaseTimestamp": "2026-11-11T21:44:27.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/nowsecure-ci-assessments-plugin",
+  "sha1": "oMilIKjK4inFq9vp15jiSnJE/14=",
+  "sha256": "+NmzMeRCk894SNKgDdprQlMLqcjoofJlzuJ9dPrCiMw=",
+  "size": 9470706,
+  "title": "NowSecure CI Assessments",
+  "url": "https://updates.jenkins.io/download/plugins/nowsecure-ci-assessments/0.1.1.60.v9f6422669ddb_/nowsecure-ci-assessments.hpi",
+  "version": "0.1.1.60.v9f6422669ddb_",
+  "wiki": "https://plugins.jenkins.io/nowsecure-ci-assessments"
+}

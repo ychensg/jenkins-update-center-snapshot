@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 12, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ivy",
+      "optional": true,
+      "version": "1.19"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Allows managing of virtual machines through custom shell scripts.",
+  "gav": "org.jenkins-ci.plugins:scripted-cloud-plugin:0.12",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17453/scripted-cloud-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17453"
+    }
+  ],
+  "labels": [
+    "slaves",
+    "adopt-this-plugin"
+  ],
+  "name": "scripted-cloud-plugin",
+  "popularity": 73,
+  "previousTimestamp": "2012-10-05T16:02:03.00Z",
+  "previousVersion": "0.11",
+  "releaseTimestamp": "2012-10-12T12:16:56.00Z",
+  "requiredCore": "1.464",
+  "scm": "https://github.com/jenkinsci/scripted-cloud-plugin",
+  "sha1": "sy4QBfyjx6SJda+uayHVfK0gt0M=",
+  "sha256": "APxjXxqNHJbGczXqkVi+JLh+Gejh4VIzo088u4jiEuM=",
+  "size": 1164576,
+  "title": "scripted Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/scripted-cloud-plugin/0.12/scripted-cloud-plugin.hpi",
+  "version": "0.12",
+  "wiki": "https://plugins.jenkins.io/scripted-cloud-plugin"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Aug 17, 2015",
+  "compatibleSinceVersion": "1.20",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jira",
+      "optional": true,
+      "version": "1.39"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "webdizz",
+      "name": "Izzet Mustafaiev"
+    }
+  ],
+  "excerpt": "Jenkins plugin to provide bird's eye view for your deployments.",
+  "gav": "org.jenkins-ci.plugins:deployment-sphere:0.1.105",
+  "health": 63,
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "deployment-sphere",
+  "popularity": 37,
+  "previousTimestamp": "2015-05-14T09:07:29.00Z",
+  "previousVersion": "0.1.104",
+  "releaseTimestamp": "2015-08-17T12:38:18.00Z",
+  "requiredCore": "1.609",
+  "scm": "https://github.com/jenkinsci/deployment-sphere-plugin",
+  "sha1": "Ul1WzR7XN+BaeQ9YJfzjwtJhoUU=",
+  "sha256": "dgB7FoV511QShLaJIpC9M6/F5w4D3xEiAJhTcm58oU4=",
+  "size": 18992193,
+  "title": "Deployment Sphere",
+  "url": "https://updates.jenkins.io/download/plugins/deployment-sphere/0.1.105/deployment-sphere.hpi",
+  "version": "0.1.105",
+  "wiki": "https://plugins.jenkins.io/deployment-sphere"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hummerstudio",
+      "name": "Tang Ming"
+    }
+  ],
+  "excerpt": "This plugin provides keepRunning step to keep the process running even if the build has finished.",
+  "gav": "io.jenkins.plugins:pipeline-keep-running-step:43.v432948a_9503e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27231/pipeline-keep-running-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27231"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-keep-running-step",
+  "popularity": 116,
+  "previousTimestamp": "2025-01-09T07:43:51.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2026-10-15T07:10:57.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/pipeline-keep-running-step-plugin",
+  "sha1": "CXSaYCxUo37LngeNI3wovm5buV0=",
+  "sha256": "pGnWX97mOxyt4B2dthbxktWnuXRq9qjZF3pqobr113Q=",
+  "size": 9847,
+  "title": "Pipeline Keep Running Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-keep-running-step/43.v432948a_9503e/pipeline-keep-running-step.hpi",
+  "version": "43.v432948a_9503e",
+  "wiki": "https://plugins.jenkins.io/pipeline-keep-running-step"
+}

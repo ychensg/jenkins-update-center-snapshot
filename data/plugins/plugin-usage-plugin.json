@@ -1,0 +1,82 @@
+{
+  "buildDate": "Feb 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.26"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1036.vb_94fd035b_287"
+    },
+    {
+      "name": "conditional-buildstep",
+      "optional": true,
+      "version": "1.5.0"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "992.va_00888f21b_74"
+    },
+    {
+      "name": "scm-api",
+      "optional": true,
+      "version": "704.v3ce5c542825a_"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": true,
+      "version": "2.2255.v56a_15e805f12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "chrissy25",
+      "name": "Christian Meyer"
+    },
+    {
+      "developerId": "michallaskowski",
+      "name": "Michal Laskowski"
+    },
+    {
+      "developerId": "froque",
+      "name": "Filipe Roque"
+    }
+  ],
+  "excerpt": "This plugin provides the possibility to analyze how often a plugin is being used in your jobs.",
+  "gav": "org.jenkins-ci.plugins:plugin-usage-plugin:418.v308c3c863d25",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19227/plugin-usage-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19227"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "plugin-usage-plugin",
+  "popularity": 7103,
+  "previousTimestamp": "2025-03-10T14:25:54.00Z",
+  "previousVersion": "4.10",
+  "releaseTimestamp": "2026-02-13T00:27:02.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/plugin-usage-plugin",
+  "sha1": "RwqBoPSHFxhrBi4/j/JXMNX8IJw=",
+  "sha256": "hqudoyjZg7Xo2YLZunfIwnd+EeqqvftBZZL/0Pcw+Sw=",
+  "size": 36344,
+  "title": "Plugin Usage",
+  "url": "https://updates.jenkins.io/download/plugins/plugin-usage-plugin/418.v308c3c863d25/plugin-usage-plugin.hpi",
+  "version": "418.v308c3c863d25",
+  "wiki": "https://plugins.jenkins.io/plugin-usage-plugin"
+}

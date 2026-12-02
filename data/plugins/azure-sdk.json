@@ -1,0 +1,55 @@
+{
+  "buildDate": "Oct 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.9.0-148.v22a_7ffe323ce"
+    },
+    {
+      "name": "netty-api",
+      "optional": false,
+      "version": "4.1.118.Final-9.v776038d601a_7"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Exposes the Azure SDK for Java to other Jenkins plugins.",
+  "gav": "io.jenkins.plugins:azure-sdk:299.v3996878fe83a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-sdk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-sdk-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure",
+    "library"
+  ],
+  "name": "azure-sdk",
+  "popularity": 9442,
+  "previousTimestamp": "2026-10-05T06:41:45.00Z",
+  "previousVersion": "298.v2f93816d88a_2",
+  "releaseTimestamp": "2026-10-12T09:46:45.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/azure-sdk-plugin",
+  "sha1": "rbCq5ACz10hC9ZYmnRYL/GtHaJI=",
+  "sha256": "NG/u4YySRvhuuvTk28lNpQmdU/vhySRb3wx/ch213+k=",
+  "size": 31096483,
+  "title": "Azure SDK API",
+  "url": "https://updates.jenkins.io/download/plugins/azure-sdk/299.v3996878fe83a_/azure-sdk.hpi",
+  "version": "299.v3996878fe83a_",
+  "wiki": "https://plugins.jenkins.io/azure-sdk"
+}

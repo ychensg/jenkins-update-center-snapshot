@@ -1,0 +1,43 @@
+{
+  "buildDate": "Mar 01, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows system administrator to programmatically verify the label assignment correctness on agents",
+  "gav": "org.jenkins-ci.plugins:label-verifier:116.vb_845759df630",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/label-verifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/label-verifier-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "slaves"
+  ],
+  "name": "label-verifier",
+  "popularity": 136,
+  "previousTimestamp": "2024-06-29T13:56:34.00Z",
+  "previousVersion": "105.vf9d080687b_92",
+  "releaseTimestamp": "2025-03-01T03:18:54.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/label-verifier-plugin",
+  "sha1": "XK/Wo29Gt4F1yT/3WhFU57BZ4Tk=",
+  "sha256": "PvMH/sEcNdxokhY6+UozB7+QjKuSrHnl17Zc7HQPcr4=",
+  "size": 29755,
+  "title": "Label Verifier",
+  "url": "https://updates.jenkins.io/download/plugins/label-verifier/116.vb_845759df630/label-verifier.hpi",
+  "version": "116.vb_845759df630",
+  "wiki": "https://plugins.jenkins.io/label-verifier"
+}

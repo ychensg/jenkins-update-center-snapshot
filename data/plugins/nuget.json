@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "greybird",
+      "name": "Arnaud TAMAILLON"
+    }
+  ],
+  "excerpt": "This plugin allows to trigger a build when a NuGet dependency has an updated versionpublish NuGet packages to NuGet repositories using secured api keys",
+  "gav": "org.jenkins-ci.plugins:nuget:1.1",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17651/nuget",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17651"
+    }
+  ],
+  "labels": [],
+  "name": "nuget",
+  "popularity": 1735,
+  "previousTimestamp": "2019-11-13T15:28:45.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2021-05-25T11:17:28.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/nuget-plugin",
+  "sha1": "jbYIxpVMIADHWb+XDUKOMWGUzFI=",
+  "sha256": "KPE1kZ/Yqj8IF1jwJkoGpxtVqs8mcHK5wJe+Umg5A0k=",
+  "size": 85245,
+  "title": "Nuget",
+  "url": "https://updates.jenkins.io/download/plugins/nuget/1.1/nuget.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/nuget"
+}

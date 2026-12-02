@@ -1,0 +1,28 @@
+{
+  "buildDate": "Sep 16, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "Set labels to slave according to JENKINS_SLAVE_LABELS variable",
+  "gav": "org.jenkins-ci.plugins:environment-labels-setter:1.1",
+  "health": 51,
+  "labels": [],
+  "name": "environment-labels-setter",
+  "popularity": 144,
+  "previousTimestamp": "2014-08-09T07:06:57.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2014-09-16T19:23:12.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/environment-labels-setter",
+  "sha1": "HRCmK1YPbNvC5jamxJ/8oIbIN94=",
+  "sha256": "jqyJSmjFSo49Zj3XjOLBhO0gvvRdiVuXSNHa3/6Wns4=",
+  "size": 10928,
+  "title": "Environment labels setter",
+  "url": "https://updates.jenkins.io/download/plugins/environment-labels-setter/1.1/environment-labels-setter.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/environment-labels-setter"
+}

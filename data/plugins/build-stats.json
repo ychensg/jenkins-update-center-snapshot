@@ -1,0 +1,40 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xmulitech",
+      "name": "Tech"
+    }
+  ],
+  "excerpt": "Build counts, duration, queue time, success rate, triggers, and pipeline stage time.",
+  "gav": "io.jenkins.plugins:build-stats:31.v4c91985f1182",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-stats-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-stats-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "build-stats",
+  "popularity": 0,
+  "releaseTimestamp": "2026-12-01T08:43:50.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/build-stats-plugin",
+  "sha1": "uJN+ydAV6aKpGLA56vPRkLHul7Q=",
+  "sha256": "mH1hbl4KkhbVW5TpGZMuHzqchRyDjpO37y96qwr2j2U=",
+  "size": 2117715,
+  "title": "Build Stats",
+  "url": "https://updates.jenkins.io/download/plugins/build-stats/31.v4c91985f1182/build-stats.hpi",
+  "version": "31.v4c91985f1182",
+  "wiki": "https://plugins.jenkins.io/build-stats"
+}

@@ -1,0 +1,97 @@
+{
+  "buildDate": "Mar 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "warnings-ng",
+      "optional": true,
+      "version": "11.4.1"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4007.vd705fc76a_34e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.87"
+    },
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.12.4-3"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1312.v1a_235a_b_94a_31"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "840.v812f627cb_578"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tracetronic",
+      "name": "TraceTronic GmbH"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.tracetronic.com/products/ecu-test/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecu.test</a> and generates reports on automated test execution.",
+  "gav": "de.tracetronic.jenkins.plugins:ecutest:2.46",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ecutest-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ecutest-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20856/ecutest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20856"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "external",
+    "report"
+  ],
+  "name": "ecutest",
+  "popularity": 75,
+  "previousTimestamp": "2024-09-23T15:35:38.00Z",
+  "previousVersion": "2.45",
+  "releaseTimestamp": "2025-03-25T13:01:30.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ecutest-plugin",
+  "sha1": "4heYTf68ZV2D3hChW0e7lnxizEU=",
+  "sha256": "x4ERDYTtRz80CrfqMqF67IVNwKh82IMvXe5r3KqXTpo=",
+  "size": 14881412,
+  "title": "tracetronic ecu.test",
+  "url": "https://updates.jenkins.io/download/plugins/ecutest/2.46/ecutest.hpi",
+  "version": "2.46",
+  "wiki": "https://plugins.jenkins.io/ecutest"
+}

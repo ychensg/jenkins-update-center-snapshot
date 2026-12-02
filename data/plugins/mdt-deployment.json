@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 01, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rgroult",
+      "name": "Rémi Groult"
+    }
+  ],
+  "excerpt": "Deploy your mobile applications (Android, iOS) to &lt;a href=\"https://github.com/rgroult/MobDistTool\">Mobile App Distribution Tool server&lt;/a>",
+  "gav": "org.jenkins-ci.plugins:mdt-deployment:1.0.4",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21478/mdt-deployment",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21478"
+    }
+  ],
+  "labels": [],
+  "name": "mdt-deployment",
+  "popularity": 11,
+  "previousTimestamp": "2016-05-26T12:25:19.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2016-06-01T14:32:14.00Z",
+  "requiredCore": "1.596.1",
+  "scm": "https://github.com/jenkinsci/mdt-deployment-plugin",
+  "sha1": "RdA9v/p2bDaFtjnFv3/lgJVhXmc=",
+  "sha256": "eub9Kxggdmt+xbECQeTcwXFjVAJYCW2FjB16fCKnV64=",
+  "size": 627662,
+  "title": "MDT Deployment",
+  "url": "https://updates.jenkins.io/download/plugins/mdt-deployment/1.0.4/mdt-deployment.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/mdt-deployment"
+}

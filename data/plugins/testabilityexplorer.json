@@ -1,0 +1,43 @@
+{
+  "buildDate": "May 29, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.437"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Plugin for the Testability Explorer http://code.google.com/p/testability-explorer/",
+  "gav": "org.jenkins-ci.plugins:testabilityexplorer:0.4",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15613/testabilityexplorer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15613"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "testabilityexplorer",
+  "popularity": 22,
+  "releaseTimestamp": "2012-05-29T16:59:43.00Z",
+  "requiredCore": "1.437",
+  "scm": "https://github.com/jenkinsci/testabilityexplorer-plugin",
+  "sha1": "0PMfy3eqPw9Gu/HEs1VyBIF/7Ro=",
+  "sha256": "gAYUFkhd9UE01i2E+Bko+yOLZxxCgHU5OrK+fDUdhHg=",
+  "size": 212902,
+  "title": "Testability Explorer",
+  "url": "https://updates.jenkins.io/download/plugins/testabilityexplorer/0.4/testabilityexplorer.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/testabilityexplorer"
+}

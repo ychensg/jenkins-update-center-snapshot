@@ -1,0 +1,40 @@
+{
+  "buildDate": "Mar 17, 2023",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "_dkozubik",
+      "name": "Dominik Kozubik"
+    },
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "This plugin enables short jobs to overtake frozen queue during the shutdown time of long-running tasks.",
+  "gav": "io.jenkins.plugins:shutdown-queue:1.4",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28826/shutdown-queue",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28826"
+    }
+  ],
+  "labels": [],
+  "name": "shutdown-queue",
+  "popularity": 8,
+  "previousTimestamp": "2021-12-25T11:58:07.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2023-03-17T11:19:46.00Z",
+  "requiredCore": "2.341",
+  "scm": "https://github.com/jenkinsci/shutdown-queue-plugin",
+  "sha1": "bGiVSwC9k+wZ98tti3qcJiL4tak=",
+  "sha256": "KE2KkDZ9A+oUwmqT9aTCAZ+vjZFJX5ClrI784IWxNVE=",
+  "size": 21753,
+  "title": "Shutdown Queue",
+  "url": "https://updates.jenkins.io/download/plugins/shutdown-queue/1.4/shutdown-queue.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/shutdown-queue"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Feb 15, 2016",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "andrasnemes",
+      "name": "Andras Nemes"
+    }
+  ],
+  "excerpt": "This plugin integrates Apica Loadtests to Jenkins.",
+  "gav": "com.apica:ApicaLoadtest:1.10",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20327/ApicaLoadtest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20327"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "ApicaLoadtest",
+  "popularity": 11,
+  "previousTimestamp": "2016-01-18T14:21:23.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2016-02-15T14:55:26.00Z",
+  "requiredCore": "1.610",
+  "sha1": "nyD1O51FoMhXIN1fVhHvzlgiRAg=",
+  "sha256": "7exv16CW3KljYOdLbeoka6IHye+CT5Ern7ayvIfAF48=",
+  "size": 243710,
+  "title": "Apica Loadtest",
+  "url": "https://updates.jenkins.io/download/plugins/ApicaLoadtest/1.10/ApicaLoadtest.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/ApicaLoadtest"
+}

@@ -1,0 +1,127 @@
+{
+  "buildDate": "Apr 01, 2025",
+  "compatibleSinceVersion": "1.8.17",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.13"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.6-1"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.9.2"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.2"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "1.1.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin sends a BMC AMI DevX Code Pipeline REST API operation to a CES server with some parameters",
+  "gav": "com.compuware.jenkins:compuware-ispw-operations:2.4.1",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23423/compuware-ispw-operations",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23423"
+    }
+  ],
+  "labels": [
+    "devops",
+    "pipeline",
+    "scm"
+  ],
+  "name": "compuware-ispw-operations",
+  "popularity": 30,
+  "previousTimestamp": "2023-10-27T05:46:56.00Z",
+  "previousVersion": "2.3.1",
+  "releaseTimestamp": "2025-04-01T11:57:23.00Z",
+  "requiredCore": "2.277.4",
+  "scm": "https://github.com/jenkinsci/compuware-ispw-operations-plugin",
+  "sha1": "21pCIGLd/VGg8Q89DLL83fnHCiY=",
+  "sha256": "al7QZyGN52cAnTd08IiCFhrcAB7OZLbOR66PQ1IoYV8=",
+  "size": 6042188,
+  "title": "BMC AMI DevX Code Pipeline Operations",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-ispw-operations/2.4.1/compuware-ispw-operations.hpi",
+  "version": "2.4.1",
+  "wiki": "https://plugins.jenkins.io/compuware-ispw-operations"
+}

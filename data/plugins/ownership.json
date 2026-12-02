@@ -1,0 +1,116 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-restrictions",
+      "optional": true,
+      "version": "212.vc34d63a_6704b_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4018.vf02e01888da_f"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "authorize-project",
+      "optional": true,
+      "version": "2.0.0"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.982.vf165a_16c9507"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.2.4"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    },
+    {
+      "name": "role-strategy",
+      "optional": true,
+      "version": "756.v978cb_392eb_d3"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "security-inspector",
+      "optional": true,
+      "version": "0.4"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "atai",
+      "name": "Rustam"
+    }
+  ],
+  "excerpt": "Provides ownership management engine for Jobs, Nodes and Folders (UI, security integration, etc.)",
+  "gav": "com.synopsys.jenkinsci:ownership:373.vb_41d439617c2",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17721/ownership",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17721"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/ownership-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ownership-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "misc",
+    "security",
+    "slaves",
+    "ui",
+    "user"
+  ],
+  "name": "ownership",
+  "popularity": 1141,
+  "previousTimestamp": "2026-07-22T05:12:51.00Z",
+  "previousVersion": "371.v64dd490d5a_c4",
+  "releaseTimestamp": "2026-08-07T21:04:56.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ownership-plugin",
+  "sha1": "pPr2nog6KsEW09yW3kNDYOiGTtE=",
+  "sha256": "JkjBllLkaJ45H6atk89X2o6KMtJqP3s4KdXRgR4kNfY=",
+  "size": 222211,
+  "title": "Job and Node ownership",
+  "url": "https://updates.jenkins.io/download/plugins/ownership/373.vb_41d439617c2/ownership.hpi",
+  "version": "373.vb_41d439617c2",
+  "wiki": "https://plugins.jenkins.io/ownership"
+}

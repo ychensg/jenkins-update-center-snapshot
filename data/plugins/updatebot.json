@@ -1,0 +1,100 @@
+{
+  "buildDate": "Oct 25, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "ansicolor",
+      "optional": false,
+      "version": "0.5.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.14"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.2.3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.0"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.31"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jstrachan",
+      "name": "James Strachan"
+    },
+    {
+      "developerId": "jrawlings",
+      "name": "James Rawlings"
+    },
+    {
+      "developerId": "fabric8cd",
+      "name": "fabric8 cd"
+    }
+  ],
+  "excerpt": "Applies updatebot as part of a Jenkins pipeline",
+  "gav": "org.jenkins-ci.plugins:updatebot:1.0.10",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23161/updatebot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23161"
+    }
+  ],
+  "labels": [],
+  "name": "updatebot",
+  "popularity": 9,
+  "previousTimestamp": "2017-10-18T12:47:36.00Z",
+  "previousVersion": "1.0.9",
+  "releaseTimestamp": "2017-10-25T12:24:11.00Z",
+  "requiredCore": "2.69",
+  "scm": "https://github.com/jenkinsci/updatebot-plugin",
+  "sha1": "5gn+enP81CEsk7/VfjgKCtIfUhw=",
+  "sha256": "zYDPZlp6t8UEvm3P4rv5YUl2s2DQP0Og8zPPf8LmfIw=",
+  "size": 4227244,
+  "title": "Updatebot",
+  "url": "https://updates.jenkins.io/download/plugins/updatebot/1.0.10/updatebot.hpi",
+  "version": "1.0.10",
+  "wiki": "https://plugins.jenkins.io/updatebot"
+}

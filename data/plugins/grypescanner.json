@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 07, 2023",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tbaum",
+      "name": "Dimitri Tenenbaum"
+    }
+  ],
+  "excerpt": "This plugin integrates grype - vulnerability scanner for container images and filesystems, see https://github.com/anchore/grype.",
+  "gav": "io.jenkins.plugins:grypescanner:1.8",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/grypescanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/grypescanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "grypescanner",
+  "popularity": 227,
+  "previousTimestamp": "2023-08-02T13:10:38.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2023-08-07T21:14:31.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/grypescanner-plugin",
+  "sha1": "Zze8WlLlmRWEvQ2t2Ewjl8vlevI=",
+  "sha256": "X6WeqVJAIqHWuuh2XpQrwDZF29+iD0RF9Cz90Eyl348=",
+  "size": 15031,
+  "title": "GrypeScanner",
+  "url": "https://updates.jenkins.io/download/plugins/grypescanner/1.8/grypescanner.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/grypescanner"
+}

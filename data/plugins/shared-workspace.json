@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jun 26, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vestnik",
+      "name": "Sergey Vidyuk"
+    }
+  ],
+  "excerpt": "This plugin shares workspaces between projects.",
+  "gav": "org.jenkins-ci.plugins:shared-workspace:1.0.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18033/shared-workspace",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18033"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "shared-workspace",
+  "popularity": 1040,
+  "previousTimestamp": "2013-08-12T02:25:26.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2015-06-26T08:16:46.00Z",
+  "requiredCore": "1.576",
+  "scm": "https://github.com/jenkinsci/shared-workspace-plugin",
+  "sha1": "wwvo44jiGaKIaSfyAewQeIWJByA=",
+  "sha256": "FyujhIEVKsVeC2Xf/sN68OEUlLEIhcJaLM2bce9STew=",
+  "size": 13612,
+  "title": "Shared Workspace",
+  "url": "https://updates.jenkins.io/download/plugins/shared-workspace/1.0.2/shared-workspace.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/shared-workspace"
+}

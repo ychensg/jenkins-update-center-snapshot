@@ -1,0 +1,107 @@
+{
+  "buildDate": "Sep 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-netty-nio-client",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-s3",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    },
+    {
+      "name": "copyartifact",
+      "optional": false,
+      "version": "795.ve8e151429b_27"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "905.vcc6831e8760a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dmbeer",
+      "name": "David Beer"
+    },
+    {
+      "developerId": "jimilian",
+      "name": "Alexander A"
+    },
+    {
+      "developerId": "thoulen",
+      "name": "FABRIZIO MANFREDI"
+    },
+    {
+      "developerId": "jequals5",
+      "name": "Marky Jackson"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This is a plugin to upload files to Amazon S3 buckets.",
+  "gav": "org.jenkins-ci.plugins:s3:522.vc73d01440c29",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16620/s3",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16620"
+    }
+  ],
+  "labels": [
+    "aws",
+    "upload"
+  ],
+  "name": "s3",
+  "popularity": 6412,
+  "previousTimestamp": "2026-11-27T13:15:19.00Z",
+  "previousVersion": "521.524.v3ca_10ea_001d5",
+  "releaseTimestamp": "2026-09-30T16:49:03.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/s3-plugin",
+  "sha1": "j2p7ouZMaeVQZTGZf1/gwJGmJU4=",
+  "sha256": "x8bANGWQfXIRVgxfhrK6iqOVmZssagncm6Zmpw1lrMU=",
+  "size": 93855,
+  "title": "S3 publisher",
+  "url": "https://updates.jenkins.io/download/plugins/s3/522.vc73d01440c29/s3.hpi",
+  "version": "522.vc73d01440c29",
+  "wiki": "https://plugins.jenkins.io/s3"
+}

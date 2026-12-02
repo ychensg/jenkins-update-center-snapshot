@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jan 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tgr",
+      "name": "Tobias Gruetzmacher"
+    }
+  ],
+  "excerpt": "More compact columns for showing last success and failure. Easier to understand, and takes less room in your view.",
+  "gav": "org.jenkins-ci.plugins:compact-columns:1.222.vcd19e64d7ef5",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/compact-columns-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compact-columns-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "ui"
+  ],
+  "name": "compact-columns",
+  "popularity": 1466,
+  "previousTimestamp": "2024-06-27T11:05:19.00Z",
+  "previousVersion": "1.199.v61a_f51712072",
+  "releaseTimestamp": "2026-01-16T01:03:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/compact-columns-plugin",
+  "sha1": "RBU6AWVD4XqtDJGDz/Oia4Z0klY=",
+  "sha256": "v8Oz6x0fomEDkQQlwsTgWXTbyD6GZeyU0JsAqTq9lOI=",
+  "size": 40739,
+  "title": "Compact Columns",
+  "url": "https://updates.jenkins.io/download/plugins/compact-columns/1.222.vcd19e64d7ef5/compact-columns.hpi",
+  "version": "1.222.vcd19e64d7ef5",
+  "wiki": "https://plugins.jenkins.io/compact-columns"
+}

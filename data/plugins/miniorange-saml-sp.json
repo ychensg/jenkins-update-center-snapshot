@@ -1,0 +1,70 @@
+{
+  "buildDate": "Sep 17, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-httpclient3-api",
+      "optional": false,
+      "version": "3.1-3"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.81-264.v95c79c0e772c"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "miniorange",
+      "name": "info miniorange"
+    }
+  ],
+  "excerpt": "This plugin allow you to Perform SSO using SAML protocol.",
+  "gav": "io.jenkins.plugins:miniorange-saml-sp:2.6.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28426/miniorange-saml-sp",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28426"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "miniorange-saml-sp",
+  "popularity": 2619,
+  "previousTimestamp": "2026-08-07T10:16:23.00Z",
+  "previousVersion": "2.5.0",
+  "releaseTimestamp": "2026-09-17T09:07:21.00Z",
+  "requiredCore": "2.492.1",
+  "scm": "https://github.com/jenkinsci/miniorange-saml-sp-plugin",
+  "sha1": "2LijfEzyyt3rkHwte2MAXIlk8+g=",
+  "sha256": "oE9Foe059r8z/9z4/XeUE4lmgQIGXdyXV+d0lGbgUNs=",
+  "size": 8599189,
+  "title": "SAML Single Sign On(SSO)",
+  "url": "https://updates.jenkins.io/download/plugins/miniorange-saml-sp/2.6.0/miniorange-saml-sp.hpi",
+  "version": "2.6.0",
+  "wiki": "https://plugins.jenkins.io/miniorange-saml-sp"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 30, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.6-1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gcolin",
+      "name": "Gael Colin"
+    }
+  ],
+  "excerpt": "A view with some information from Surefire, PMD, Findbugs and Checkstyle reports.",
+  "gav": "org.jenkins-ci.plugins:report-info:1.2",
+  "health": 47,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21969/report-info",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21969"
+    }
+  ],
+  "labels": [],
+  "name": "report-info",
+  "popularity": 633,
+  "previousTimestamp": "2021-08-18T20:01:43.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2022-05-30T20:29:52.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/report-info-plugin",
+  "sha1": "BJTmeZdtHRUzPery0Zg2sht6V1M=",
+  "sha256": "9oWf3nHaSFpOzEIjyEibiYwDgRJacHyw6PMhicJQiKA=",
+  "size": 49002,
+  "title": "Report Info",
+  "url": "https://updates.jenkins.io/download/plugins/report-info/1.2/report-info.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/report-info"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Dec 11, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "email-ext",
+      "optional": true,
+      "version": "2.25"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.45"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "1.509.1"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "1.5.0"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin sets certain parameters of a project&#39;s configuration according to its pom.",
+  "gav": "org.jenkins-ci.plugins:pom2config:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18220/pom2config",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18220"
+    }
+  ],
+  "labels": [
+    "emailext",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "pom2config",
+  "popularity": 58,
+  "releaseTimestamp": "2013-12-11T17:22:11.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/pom2config-plugin",
+  "sha1": "RCa8WBVCa3jtcGLUArTquSVvTog=",
+  "sha256": "N2Bx0QKWIuOeQjRCWmGuJm7jUUEaJbM6Jf8Y3+Ftw0w=",
+  "size": 31720,
+  "title": "pom2config",
+  "url": "https://updates.jenkins.io/download/plugins/pom2config/1.2/pom2config.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/pom2config"
+}

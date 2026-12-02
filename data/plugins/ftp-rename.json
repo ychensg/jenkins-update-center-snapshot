@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 16, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bruno_cantisano",
+      "name": "Bruno Cantisano"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to rename a file in a ftp server.",
+  "gav": "org.jenkins-ci.plugins:ftp-rename:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22121/ftp-rename",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22121"
+    }
+  ],
+  "labels": [],
+  "name": "ftp-rename",
+  "popularity": 95,
+  "previousTimestamp": "2017-04-26T20:14:27.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2018-06-16T03:57:23.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/ftp-rename-plugin",
+  "sha1": "FNh/FSej83TuzdlO8ra766l4eow=",
+  "sha256": "wYpIw3qAiaHWf4FJLFrgBS64qqvjOrvzuDeI4BGYAQ0=",
+  "size": 971125,
+  "title": "FTP Rename",
+  "url": "https://updates.jenkins.io/download/plugins/ftp-rename/1.2/ftp-rename.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ftp-rename"
+}

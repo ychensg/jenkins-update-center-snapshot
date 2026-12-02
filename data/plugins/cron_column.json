@@ -1,0 +1,53 @@
+{
+  "buildDate": "May 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "extended-timer-trigger",
+      "optional": true,
+      "version": "58.vc0ea_9c8503c3"
+    },
+    {
+      "name": "parameterized-scheduler",
+      "optional": true,
+      "version": "379.v95c73f233a_df"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "Column showing the cron trigger expressions that can be configured on a job (Subversion, Scheduled Builds etc).",
+  "gav": "org.jenkins-ci.plugins:cron_column:109.v389a_6f44731b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cron_column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cron_column-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column"
+  ],
+  "name": "cron_column",
+  "popularity": 1761,
+  "previousTimestamp": "2026-01-18T16:46:00.00Z",
+  "previousVersion": "106.v492da_45b_051b_",
+  "releaseTimestamp": "2026-05-30T15:59:55.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/cron_column-plugin",
+  "sha1": "tcuVTEwYyrN3fSrq3eLmZxG57Ug=",
+  "sha256": "vEJKyFDujzYrMDcZFOcUvMej1199OPhQNufwRN1JYs8=",
+  "size": 10653,
+  "title": "Cron Column",
+  "url": "https://updates.jenkins.io/download/plugins/cron_column/109.v389a_6f44731b_/cron_column.hpi",
+  "version": "109.v389a_6f44731b_",
+  "wiki": "https://plugins.jenkins.io/cron_column"
+}

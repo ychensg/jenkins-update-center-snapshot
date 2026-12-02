@@ -1,0 +1,12 @@
+* text=auto
+
+# Snapshot data and tools: always LF, so Windows checkouts never create fake diffs.
+data/**/*.json text eol=lf
+tools/*.py text eol=lf
+
+# Repo text files: LF everywhere for consistency with CI.
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

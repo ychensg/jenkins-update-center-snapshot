@@ -1,0 +1,74 @@
+{
+  "buildDate": "May 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4209.v83c4e257f1e9"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1910.v4ca_b_2c639cb_0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.0-420.v8a_08b_d57ca_05"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aaronjwhiteside",
+      "name": "Aaron Whiteside"
+    },
+    {
+      "developerId": "aaronwalker",
+      "name": "Aaron Walker"
+    }
+  ],
+  "excerpt": "Allows programmatic access to GitHub via new global variables in pipeline builds.",
+  "gav": "org.jenkins-ci.plugins:pipeline-github:2.8-191.cb_1a_07f10b_a_f",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-github-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-github-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22522/pipeline-github",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22522"
+    }
+  ],
+  "labels": [
+    "github",
+    "pipeline"
+  ],
+  "name": "pipeline-github",
+  "popularity": 8667,
+  "previousTimestamp": "2025-03-11T07:07:53.00Z",
+  "previousVersion": "2.8-162.382498405fdc",
+  "releaseTimestamp": "2026-05-28T10:56:46.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-github-plugin",
+  "sha1": "N4mSNoz83Vtc4b2K16QHZEoUhAM=",
+  "sha256": "/Acm5dti0qbPoLzJYbo7e7ZWmOHp1OqAM1nJNCLIER0=",
+  "size": 307228,
+  "title": "Pipeline: GitHub",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-github/2.8-191.cb_1a_07f10b_a_f/pipeline-github.hpi",
+  "version": "2.8-191.cb_1a_07f10b_a_f",
+  "wiki": "https://plugins.jenkins.io/pipeline-github"
+}

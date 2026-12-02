@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "752.vdddedf804e72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rlenferink",
+      "name": "Roy Lenferink"
+    }
+  ],
+  "excerpt": "Shared libraries for Pipeline scripts via Nexus retrieval.",
+  "gav": "com.roylenferink.jenkins.plugins:pipeline-global-lib-nexus:0.4.0",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-global-lib-nexus-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-global-lib-nexus-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-global-lib-nexus",
+  "popularity": 849,
+  "previousTimestamp": "2026-09-26T18:48:40.00Z",
+  "previousVersion": "0.3.3",
+  "releaseTimestamp": "2026-09-23T20:23:53.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/pipeline-global-lib-nexus-plugin",
+  "sha1": "7HAn7lIXEW+BFgg5TU4HWoPcdT4=",
+  "sha256": "byX+mSzou4hDiZst+gOQzQbncwUpKmrdWJ25OIroKK4=",
+  "size": 14664,
+  "title": "Pipeline: Shared Groovy Libraries through Nexus retrieval",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-global-lib-nexus/0.4.0/pipeline-global-lib-nexus.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/pipeline-global-lib-nexus"
+}

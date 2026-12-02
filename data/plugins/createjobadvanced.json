@@ -1,0 +1,85 @@
+{
+  "buildDate": "Nov 13, 2025",
+  "compatibleSinceVersion": "3.60",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.25"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": true,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4050.v8b_a_69b_587c39"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1405.v1fcd4a_d00096"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1508.v9cb_c3a_a_89dfd"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "803.v08103b_87c280"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.999.v42253c105443"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.2.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "microscotch",
+      "name": "Microscotch"
+    }
+  ],
+  "excerpt": "This plugin extends creating job. When you create a job, it automatically adds permissions for the creator.",
+  "gav": "org.jenkins-ci.plugins:createjobadvanced:1.10.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15737/createjobadvanced",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15737"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "createjobadvanced",
+  "popularity": 354,
+  "previousTimestamp": "2021-03-12T14:53:31.00Z",
+  "previousVersion": "1.9.0",
+  "releaseTimestamp": "2025-11-13T04:45:31.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/createjobadvanced-plugin",
+  "sha1": "4TwPcm+XJQj5fe8fJ5VolBRQCgY=",
+  "sha256": "Ih99OcV++XXz8uiUSBfnEYQha07BASe4kUfc4vtNVQs=",
+  "size": 31432,
+  "title": "Create Job Advanced",
+  "url": "https://updates.jenkins.io/download/plugins/createjobadvanced/1.10.0/createjobadvanced.hpi",
+  "version": "1.10.0",
+  "wiki": "https://plugins.jenkins.io/createjobadvanced"
+}

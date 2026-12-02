@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jul 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1341.v039f146993d9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://fontawesome.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Font Awesome 6</a> for Jenkins Plugins. Font Awesome has vector icons and social logos. It is the web&#39;s most popular icon set and toolkit with more than 1700 free icons.",
+  "gav": "io.jenkins.plugins:font-awesome-api:7.3.1-1013.v0835a_879ec6d",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/font-awesome-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/font-awesome-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "font-awesome-api",
+  "popularity": 215963,
+  "previousTimestamp": "2026-05-05T11:19:51.00Z",
+  "previousVersion": "7.2.0-990.vf220b_2a_496f9",
+  "releaseTimestamp": "2026-07-20T12:06:25.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/font-awesome-api-plugin",
+  "sha1": "2X1sNF77UMa2g5vxuI3NtiWXbWw=",
+  "sha256": "fuOCxnhUX1/VsCLl27ddEpqX2ysBgPtC8X7c69/bv1o=",
+  "size": 1403089,
+  "title": "Font Awesome API",
+  "url": "https://updates.jenkins.io/download/plugins/font-awesome-api/7.3.1-1013.v0835a_879ec6d/font-awesome-api.hpi",
+  "version": "7.3.1-1013.v0835a_879ec6d",
+  "wiki": "https://plugins.jenkins.io/font-awesome-api"
+}

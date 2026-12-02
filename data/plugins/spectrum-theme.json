@@ -1,0 +1,44 @@
+{
+  "buildDate": "May 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "344.vd7b_e20e046dc"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "donhui",
+      "name": "donhui"
+    }
+  ],
+  "excerpt": "Spectrum Theme provides a family of colorful accent themes for Jenkins.",
+  "gav": "io.jenkins.plugins:spectrum-theme:12.v39b_0f1fd6b_f8",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/spectrum-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/spectrum-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme"
+  ],
+  "name": "spectrum-theme",
+  "popularity": 0,
+  "previousTimestamp": "2026-05-08T13:58:31.00Z",
+  "previousVersion": "11.v592d701a_22c1",
+  "releaseTimestamp": "2026-05-10T03:27:26.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/spectrum-theme-plugin",
+  "sha1": "P6/ZEhzYLTqEP9ihki2mkFpBSTs=",
+  "sha256": "27UeSpqP28Aivofh+IRjwhzmToxm6VXifuJYGqav7fM=",
+  "size": 21271,
+  "title": "Spectrum Theme",
+  "url": "https://updates.jenkins.io/download/plugins/spectrum-theme/12.v39b_0f1fd6b_f8/spectrum-theme.hpi",
+  "version": "12.v39b_0f1fd6b_f8",
+  "wiki": "https://plugins.jenkins.io/spectrum-theme"
+}

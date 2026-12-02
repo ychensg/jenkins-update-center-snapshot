@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 16, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "astroilov",
+      "name": "Andrey Stroilov"
+    }
+  ],
+  "excerpt": "This plugin provides simple health checks and extension points for additional health checks.",
+  "gav": "org.jenkins-ci.plugins:google-cloud-health-check:0.3",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20832/google-cloud-health-check",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20832"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "google-cloud-health-check",
+  "popularity": 30,
+  "previousTimestamp": "2015-09-02T22:42:03.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2015-10-16T03:07:16.00Z",
+  "requiredCore": "1.626",
+  "scm": "https://github.com/jenkinsci/google-cloud-health-check-plugin",
+  "sha1": "/BgHqbsImC6ldhvZvIO+MTnF/ls=",
+  "sha256": "v6fLiIy0PHOOkccvSQ4z8PtwFu44cz79Lmm9gJcgof8=",
+  "size": 1438887,
+  "title": "Google Health Check",
+  "url": "https://updates.jenkins.io/download/plugins/google-cloud-health-check/0.3/google-cloud-health-check.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/google-cloud-health-check"
+}

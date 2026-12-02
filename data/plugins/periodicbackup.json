@@ -1,0 +1,56 @@
+{
+  "buildDate": "Mar 09, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1.55.1"
+    },
+    {
+      "name": "aws-java-sdk-ec2",
+      "optional": false,
+      "version": "1.12.70"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.32"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "johno",
+      "name": "Johno Crawford"
+    }
+  ],
+  "excerpt": "Backup or restore your Jenkins configuration files",
+  "gav": "org.jenkins-ci.plugins:periodicbackup:2.0",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16092/periodicbackup",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16092"
+    }
+  ],
+  "labels": [],
+  "name": "periodicbackup",
+  "popularity": 2120,
+  "previousTimestamp": "2022-07-10T16:05:36.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2023-03-09T21:14:13.00Z",
+  "requiredCore": "2.249.1",
+  "scm": "https://github.com/jenkinsci/periodicbackup-plugin",
+  "sha1": "daHINu/eO0Po4KEnIhyy7w6jj8A=",
+  "sha256": "+jZ3++QfSs+dYv2a/DoOtvgE6+lPZvAQvKkBOeebn7Q=",
+  "size": 11684993,
+  "title": "Periodic Backup",
+  "url": "https://updates.jenkins.io/download/plugins/periodicbackup/2.0/periodicbackup.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/periodicbackup"
+}

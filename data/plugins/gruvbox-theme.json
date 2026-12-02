@@ -1,0 +1,45 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "346.v06cca_64c6a_37"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joke_vanoijen",
+      "name": "Joke"
+    }
+  ],
+  "excerpt": "The Gruvbox theme for Jenkins.",
+  "gav": "io.jenkins.plugins:gruvbox-theme:26.v8f76899816c3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gruvbox-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gruvbox-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "gruvbox-theme",
+  "popularity": 0,
+  "previousTimestamp": "2026-07-13T17:33:34.00Z",
+  "previousVersion": "18.v98fd80ed7e09",
+  "releaseTimestamp": "2026-11-30T20:39:42.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/gruvbox-theme-plugin",
+  "sha1": "hpHzocJc573BgflE6p7qpAqMwdU=",
+  "sha256": "I51mtQLOACHvtNQjcd0/Uwu3zpcjrU61h2fIjOyqKhk=",
+  "size": 18629,
+  "title": "Gruvbox Theme",
+  "url": "https://updates.jenkins.io/download/plugins/gruvbox-theme/26.v8f76899816c3/gruvbox-theme.hpi",
+  "version": "26.v8f76899816c3",
+  "wiki": "https://plugins.jenkins.io/gruvbox-theme"
+}

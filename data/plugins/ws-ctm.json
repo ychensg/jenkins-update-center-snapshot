@@ -1,0 +1,37 @@
+{
+  "buildDate": "Jan 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dtheobald",
+      "name": "Doug Theobald"
+    },
+    {
+      "developerId": "rrinehart",
+      "name": "Raleigh rinehart"
+    },
+    {
+      "developerId": "glenpgillman",
+      "name": "Glen Gillman"
+    }
+  ],
+  "excerpt": "Adds build step for interacting with Worksoft Continuous Test Manager.",
+  "gav": "org.jenkins-ci.plugins:ws-ctm:3.0.0.0",
+  "health": 90,
+  "labels": [],
+  "name": "ws-ctm",
+  "popularity": 4,
+  "previousTimestamp": "2023-05-30T17:51:30.00Z",
+  "previousVersion": "1.0.0.1",
+  "releaseTimestamp": "2025-01-03T21:48:06.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/ws-ctm-plugin",
+  "sha1": "2PHUHEPMAcOQzwdiEUp9RZZB3v8=",
+  "sha256": "rJhZJGv0gH0MWKcf/Q1Dd72gSyilzwcGFUiTm/ciOy8=",
+  "size": 9352790,
+  "title": "ws-ctm",
+  "url": "https://updates.jenkins.io/download/plugins/ws-ctm/3.0.0.0/ws-ctm.hpi",
+  "version": "3.0.0.0",
+  "wiki": "https://plugins.jenkins.io/ws-ctm"
+}

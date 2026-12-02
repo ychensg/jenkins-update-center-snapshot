@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 12, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joe99000",
+      "name": "Joe Offenberg"
+    }
+  ],
+  "excerpt": "Provides a mechanism for marking a build unstable based on the post build query of InfluxDB.",
+  "gav": "org.joeo.plugins:influxdb-query:1.2",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/influxdb-query-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/influxdb-query-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "influxdb-query",
+  "popularity": 233,
+  "previousTimestamp": "2018-11-28T21:21:19.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2018-12-12T13:22:48.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/influxdb-query-plugin",
+  "sha1": "ROwmEZ97l+jLNirJoe1FHCbAfJk=",
+  "sha256": "s+0fceuDzgEK9rQb8WNCTDhcN1Ucqf+DP9NpmdQ73vQ=",
+  "size": 2813249,
+  "title": "InfluxDB Query",
+  "url": "https://updates.jenkins.io/download/plugins/influxdb-query/1.2/influxdb-query.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/influxdb-query"
+}

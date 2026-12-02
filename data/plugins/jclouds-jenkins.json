@@ -1,0 +1,106 @@
+{
+  "buildDate": "Apr 18, 2026",
+  "compatibleSinceVersion": "2.9",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "eddsa-api",
+      "optional": false,
+      "version": "0.3.0.1-19.vc432d923e5ee"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.3-2"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.3-3"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.81-264.v95c79c0e772c"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "377.vd8a_6c953e98e"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1071.v0d059c7b_c555"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.209.v0e69b_c43c245"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mikefero",
+      "name": "Michael Fero"
+    },
+    {
+      "developerId": "felfert",
+      "name": "Fritz Elfert"
+    }
+  ],
+  "excerpt": "Allows Jenkins to build using Cloud Servers via JClouds.",
+  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.45",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16529/jclouds-jenkins",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16529"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "jclouds-jenkins",
+  "popularity": 398,
+  "previousTimestamp": "2026-03-05T22:58:23.00Z",
+  "previousVersion": "2.44",
+  "releaseTimestamp": "2026-04-18T08:10:21.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/jclouds-plugin",
+  "sha1": "KDbH7G3kkIFYcbsOMA2524Wn4fs=",
+  "sha256": "3h2Po2/PrxG/jcND1o7c2/JT2FszjNhY10R+pQe7rnI=",
+  "size": 13320527,
+  "title": "JClouds",
+  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.45/jclouds-jenkins.hpi",
+  "version": "2.45",
+  "wiki": "https://plugins.jenkins.io/jclouds-jenkins"
+}

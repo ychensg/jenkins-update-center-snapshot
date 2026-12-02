@@ -1,0 +1,54 @@
+{
+  "buildDate": "Sep 25, 2026",
+  "compatibleSinceVersion": "1.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1422.v06869826dd9b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kitos9112",
+      "name": "Marcos"
+    },
+    {
+      "developerId": "covilk",
+      "name": "Kim"
+    }
+  ],
+  "excerpt": "Provides &#34;Groovy script to restrict where this project can be run&#34; in job configuration pages.",
+  "gav": "jp.ikedam.jenkins.plugins:groovy-label-assignment:68.vc65385f51753",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17655/groovy-label-assignment",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17655"
+    }
+  ],
+  "labels": [
+    "slaves"
+  ],
+  "name": "groovy-label-assignment",
+  "popularity": 1227,
+  "previousTimestamp": "2016-05-08T02:18:20.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2026-09-25T19:37:14.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/groovy-label-assignment-plugin",
+  "sha1": "97bOhpKUFKG6yOouIlGarBfK3yM=",
+  "sha256": "05zceiQpGl5QH2r2kkfx8MJv89jkW1b7vj29JkYAkC8=",
+  "size": 22405,
+  "title": "Groovy Label Assignment",
+  "url": "https://updates.jenkins.io/download/plugins/groovy-label-assignment/68.vc65385f51753/groovy-label-assignment.hpi",
+  "version": "68.vc65385f51753",
+  "wiki": "https://plugins.jenkins.io/groovy-label-assignment"
+}

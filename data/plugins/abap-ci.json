@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-1.0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andau",
+      "name": "Andreas Gautsch"
+    },
+    {
+      "developerId": "wozjac",
+      "name": "Jacek Woźniczak"
+    }
+  ],
+  "excerpt": "Provides Continuous Integration capabilities for ABAP",
+  "gav": "io.jenkins.plugins:abap-ci:1.21",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27420/abap-ci",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27420"
+    }
+  ],
+  "labels": [],
+  "name": "abap-ci",
+  "popularity": 24,
+  "previousTimestamp": "2020-10-27T19:48:39.00Z",
+  "previousVersion": "1.18",
+  "releaseTimestamp": "2021-11-25T21:07:24.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/abap-ci-plugin",
+  "sha1": "xGSzw5hv+QHitBSN8BKSD/vJaG8=",
+  "sha256": "DtTkWrVOyLXTB+G6GaLVoG6u2ArF9AdkaeQ7LCKvFjU=",
+  "size": 347171,
+  "title": "Abap Continuous Integration",
+  "url": "https://updates.jenkins.io/download/plugins/abap-ci/1.21/abap-ci.hpi",
+  "version": "1.21",
+  "wiki": "https://plugins.jenkins.io/abap-ci"
+}

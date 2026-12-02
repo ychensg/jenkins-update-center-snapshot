@@ -1,0 +1,44 @@
+{
+  "buildDate": "Dec 17, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "2.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.11"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "KarlGong"
+    }
+  ],
+  "excerpt": "This is a general listview-column plugin that shows a custom link.",
+  "gav": "org.jenkins-ci.plugins:link-column:1.0",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24634/link-column",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24634"
+    }
+  ],
+  "labels": [],
+  "name": "link-column",
+  "popularity": 19,
+  "releaseTimestamp": "2018-12-17T09:44:29.00Z",
+  "requiredCore": "1.607",
+  "scm": "https://github.com/jenkinsci/link-column-plugin",
+  "sha1": "woAm+wEYkp1RCpobv3IvmH4cbYM=",
+  "sha256": "D/B25NnUGnResolAe551JI8xW5XMFeqrw71qTn31XUE=",
+  "size": 10843,
+  "title": "Link Column",
+  "url": "https://updates.jenkins.io/download/plugins/link-column/1.0/link-column.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/link-column"
+}

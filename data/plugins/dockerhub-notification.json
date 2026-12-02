@@ -1,0 +1,131 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.13.0-93.v9934da_29b_a_e9"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "445.v6b_646c962a_94"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with <a href=\"http://hub.docker.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">DockerHub</a> and Docker Registry",
+  "gav": "org.jenkins-ci.plugins:dockerhub-notification:227.v33331cef36a_c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20627/dockerhub-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20627"
+    }
+  ],
+  "labels": [
+    "docker"
+  ],
+  "name": "dockerhub-notification",
+  "popularity": 1204,
+  "previousTimestamp": "2026-07-20T13:58:16.00Z",
+  "previousVersion": "225.ve7d7c6a_4a_e35",
+  "releaseTimestamp": "2026-11-29T12:22:21.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/dockerhub-notification-plugin",
+  "sha1": "SNm4EPywj/qcax2scdK/KDtYSw0=",
+  "sha256": "SSkLAkiDEQH8DBt11bd6XfLgqHi9EEoSzIi/2AStDLo=",
+  "size": 124847,
+  "title": "CloudBees Docker Hub/Registry Notification",
+  "url": "https://updates.jenkins.io/download/plugins/dockerhub-notification/227.v33331cef36a_c/dockerhub-notification.hpi",
+  "version": "227.v33331cef36a_c",
+  "wiki": "https://plugins.jenkins.io/dockerhub-notification"
+}

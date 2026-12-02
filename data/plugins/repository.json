@@ -1,0 +1,63 @@
+{
+  "buildDate": "Jan 30, 2022",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.8"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.6.2"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.6.0"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "3.11"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "magnayn",
+      "name": "magnayn"
+    }
+  ],
+  "excerpt": "This plug-in exposes project builds as a maven repository so the artifacts can be picked up by downstream builds or other systems.",
+  "gav": "jenkins:repository:1.10",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15802/repository",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15802"
+    }
+  ],
+  "labels": [
+    "maven",
+    "misc"
+  ],
+  "name": "repository",
+  "popularity": 1110,
+  "previousTimestamp": "2021-12-22T16:47:41.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2022-01-30T20:23:02.00Z",
+  "requiredCore": "2.249.1",
+  "sha1": "Sri4WR0/vRKUHLptEKFatsuLVeU=",
+  "sha256": "Tlhmjt04wwVU0wkFlQBZStYIpR7PCyrsX/cm1wO99RE=",
+  "size": 149108,
+  "title": "Maven Repository Server",
+  "url": "https://updates.jenkins.io/download/plugins/repository/1.10/repository.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/repository"
+}

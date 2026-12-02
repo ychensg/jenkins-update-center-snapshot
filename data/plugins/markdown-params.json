@@ -1,0 +1,49 @@
+{
+  "buildDate": "Nov 06, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1362.v67dc1f0e1b_b_3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jesusnoseq",
+      "name": "Jesus"
+    }
+  ],
+  "excerpt": "This plugins adds Jenkins pipeline steps to interact markdown list and checkboxes",
+  "gav": "io.jenkins.plugins:markdown-params:71.v576911a_6e3b_c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/markdown-params-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/markdown-params-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "markdown-params",
+  "popularity": 23,
+  "previousTimestamp": "2024-11-03T07:10:55.00Z",
+  "previousVersion": "55.v0ce700544c87",
+  "releaseTimestamp": "2024-11-06T00:58:30.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/markdown-params-plugin",
+  "sha1": "7BKg5byK13VTx9WUklx0FsDz0tg=",
+  "sha256": "9DO+HGejwQ0hPvQtfCjLOzklo8tHA1UiJN0LBfHTMMc=",
+  "size": 12334,
+  "title": "MarkdownParams",
+  "url": "https://updates.jenkins.io/download/plugins/markdown-params/71.v576911a_6e3b_c/markdown-params.hpi",
+  "version": "71.v576911a_6e3b_c",
+  "wiki": "https://plugins.jenkins.io/markdown-params"
+}

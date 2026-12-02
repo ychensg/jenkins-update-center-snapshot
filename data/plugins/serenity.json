@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 10, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "michael_couck",
+      "name": "Michael Couck"
+    }
+  ],
+  "excerpt": "This plugin publishes Serenity reports which are code coverage, complexity and stability project metrics.",
+  "gav": "org.jenkins-ci.plugins:serenity:1.4",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16078/serenity",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16078"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "serenity",
+  "popularity": 281,
+  "previousTimestamp": "2016-09-03T15:12:57.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2020-03-10T09:30:50.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/serenity-plugin",
+  "sha1": "OUukw4pwMrdZwI5/+XvVvsm6YYo=",
+  "sha256": "havcwUFk5kihzG78Qtp1pSHdlpsyJJy8CSTOgbDSBRY=",
+  "size": 1176784,
+  "title": "Serenity",
+  "url": "https://updates.jenkins.io/download/plugins/serenity/1.4/serenity.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/serenity"
+}

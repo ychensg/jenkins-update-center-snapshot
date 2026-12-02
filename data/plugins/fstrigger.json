@@ -1,0 +1,59 @@
+{
+  "buildDate": "Feb 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    },
+    {
+      "name": "xtrigger-api",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "The plug-in makes it possible to monitor changes of a file or a set of files in a folder.",
+  "gav": "org.jenkins-ci.plugins:fstrigger:1.02",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15890/fstrigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15890"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/fstrigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fstrigger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "fstrigger",
+  "popularity": 1859,
+  "previousTimestamp": "2025-01-23T21:44:44.00Z",
+  "previousVersion": "1.01",
+  "releaseTimestamp": "2025-02-19T22:58:46.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/fstrigger-plugin",
+  "sha1": "f5hDFvnhHmEasmJdo7S7yl5X4tk=",
+  "sha256": "UBNN4WiwDIIboT2ScnhyvHNfdjAutZJ5T9iMP0wmGaw=",
+  "size": 80771,
+  "title": "Filesystem Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/fstrigger/1.02/fstrigger.hpi",
+  "version": "1.02",
+  "wiki": "https://plugins.jenkins.io/fstrigger"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Nov 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin publishes the job status to Google Calendar.",
+  "gav": "org.jvnet.hudson.plugins:gcal:0.4",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15542/gcal",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15542"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "gcal",
+  "popularity": 80,
+  "releaseTimestamp": "2011-11-04T16:29:49.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/gcal-plugin",
+  "sha1": "pV42CD4Q5IHFVcG6t7TbEmyTREE=",
+  "sha256": "ZtxvITg07nk9wi521RY3G63ZiPuu2knYyvZRnQ/S2NU=",
+  "size": 317902,
+  "title": "Google Calendar",
+  "url": "https://updates.jenkins.io/download/plugins/gcal/0.4/gcal.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/gcal"
+}

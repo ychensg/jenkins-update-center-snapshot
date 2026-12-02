@@ -1,0 +1,144 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "3.0.0-218.vcd4dd1355de2"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1609.v8926e7962024"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "477.v289085a_b_6896"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.23.2-106.v1161f282b_eb_f"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1442.vb_b_a_467df2767"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "scoheb",
+      "name": "Scott Hebert"
+    },
+    {
+      "developerId": "ggallen",
+      "name": "Greg Allen"
+    },
+    {
+      "developerId": "pajasoft",
+      "name": "Pavel Janoušek"
+    }
+  ],
+  "excerpt": "Plugin to listen and emit messages during the build process using a JMS Messaging Provider",
+  "gav": "org.jenkins-ci.plugins:jms-messaging:605.va_50f5fb_a_b_b_4e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jms-messaging-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jms-messaging-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21951/jms-messaging",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21951"
+    }
+  ],
+  "labels": [
+    "builder",
+    "post-build",
+    "trigger"
+  ],
+  "name": "jms-messaging",
+  "popularity": 84,
+  "previousTimestamp": "2026-08-12T21:40:26.00Z",
+  "previousVersion": "2.0.6",
+  "releaseTimestamp": "2026-11-26T02:00:09.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/jms-messaging-plugin",
+  "sha1": "hgtkyrzoKttnhAGa/qd93aGSxk8=",
+  "sha256": "+RnpG5v6J6pR8g+P5DznmLfL6+Klejvdk4Br86DbCvI=",
+  "size": 27263172,
+  "title": "JMS Messaging",
+  "url": "https://updates.jenkins.io/download/plugins/jms-messaging/605.va_50f5fb_a_b_b_4e/jms-messaging.hpi",
+  "version": "605.va_50f5fb_a_b_b_4e",
+  "wiki": "https://plugins.jenkins.io/jms-messaging"
+}

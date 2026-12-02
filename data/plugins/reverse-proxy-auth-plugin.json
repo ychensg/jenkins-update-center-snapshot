@@ -1,0 +1,53 @@
+{
+  "buildDate": "Aug 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wilder_rodrigues",
+      "name": "Wilder Rodrigues"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rdalton",
+      "name": "Richard Dalton"
+    }
+  ],
+  "excerpt": "This plugin provides easy and simple authentication and authorisation using SSO techniques.",
+  "gav": "org.jenkins-ci.plugins:reverse-proxy-auth-plugin:257.v7dc0e405b_624",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15999/reverse-proxy-auth-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15999"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "user"
+  ],
+  "name": "reverse-proxy-auth-plugin",
+  "popularity": 2324,
+  "previousTimestamp": "2025-07-31T13:31:21.00Z",
+  "previousVersion": "245.v93f25b_b_b_3102",
+  "releaseTimestamp": "2026-08-13T06:12:30.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/reverse-proxy-auth-plugin",
+  "sha1": "eQOGQaX3B6ZWb3ZM0Lh4ehaR31E=",
+  "sha256": "MqQonZ0Kohb/TCTNfgQCYWTeHibr4DR0uVBAtPq7zHM=",
+  "size": 768335,
+  "title": "Reverse Proxy Auth",
+  "url": "https://updates.jenkins.io/download/plugins/reverse-proxy-auth-plugin/257.v7dc0e405b_624/reverse-proxy-auth-plugin.hpi",
+  "version": "257.v7dc0e405b_624",
+  "wiki": "https://plugins.jenkins.io/reverse-proxy-auth-plugin"
+}

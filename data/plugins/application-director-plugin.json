@@ -1,0 +1,34 @@
+{
+  "buildDate": "Nov 25, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows application provisioning and release management through vFabric Application Director. <br /> This plugin has been tested against Application Director 5.0.",
+  "gav": "org.jenkins-ci.plugins:application-director-plugin:1.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17428/application-director-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17428"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "application-director-plugin",
+  "popularity": 1,
+  "previousTimestamp": "2012-11-25T00:48:46.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2012-11-25T23:15:29.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/application-director-plugin",
+  "sha1": "RnI/LBtk2Inxndos34t6fY4I+mE=",
+  "sha256": "uThAiS28R0BKBaCBSyPaoYIyVITB0cdUsWphDPoQF38=",
+  "size": 2381532,
+  "title": "vFabric Application Director",
+  "url": "https://updates.jenkins.io/download/plugins/application-director-plugin/1.3/application-director-plugin.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/application-director-plugin"
+}

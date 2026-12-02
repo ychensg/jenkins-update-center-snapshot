@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 31, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "752.vdddedf804e72"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.985.va_f1635030cc5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpottiers",
+      "name": "Cyril Pottiers"
+    }
+  ],
+  "excerpt": "Allows users to override the version of a Jenkins Shared Library in Folders.",
+  "gav": "io.jenkins.plugins:shared-library-version-override:33.vf8a_6f02f0d5c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29520/shared-library-version-override",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29520"
+    }
+  ],
+  "labels": [],
+  "name": "shared-library-version-override",
+  "popularity": 99,
+  "previousTimestamp": "2026-08-28T14:23:05.00Z",
+  "previousVersion": "31.v33f95963a_44b_",
+  "releaseTimestamp": "2026-08-31T09:11:01.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/shared-library-version-override-plugin",
+  "sha1": "j6Gu+U1ZSGetPkZrfgkAPLn5Ytg=",
+  "sha256": "BrU5XrpNwSkMJy9QdgobJQkRx3n3t9dnxk6PAWwJT3s=",
+  "size": 21437,
+  "title": "Shared Library Version Override",
+  "url": "https://updates.jenkins.io/download/plugins/shared-library-version-override/33.vf8a_6f02f0d5c/shared-library-version-override.hpi",
+  "version": "33.vf8a_6f02f0d5c",
+  "wiki": "https://plugins.jenkins.io/shared-library-version-override"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 06, 2022",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "alannix_lw",
+      "name": "Alan Nix"
+    }
+  ],
+  "excerpt": "Enables Lacework container image assurance scans.",
+  "gav": "io.jenkins.plugins:lacework-security-scanner:1.1.2",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/lacework-security-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lacework-security-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "lacework-security-scanner",
+  "popularity": 14,
+  "previousTimestamp": "2022-04-06T01:41:17.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2022-08-06T03:27:16.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/lacework-security-scanner-plugin",
+  "sha1": "1AFJIGlrmBHganfYRgvy05euu9g=",
+  "sha256": "FlOxEKT1RtxyPBMe2RyFjprWTEkaTM13et5kkNT1qiA=",
+  "size": 29735,
+  "title": "Lacework Security Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/lacework-security-scanner/1.1.2/lacework-security-scanner.hpi",
+  "version": "1.1.2",
+  "wiki": "https://plugins.jenkins.io/lacework-security-scanner"
+}

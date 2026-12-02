@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 07, 2021",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "neuro_support",
+      "name": "neuro"
+    }
+  ],
+  "excerpt": "Plugin to extract the results of Cucumber tests, developed by the Neuro team.",
+  "gav": "io.jenkins.plugins:neuro-cucumber:1.0.4",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/neuro-cucumber-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/neuro-cucumber-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "neuro-cucumber",
+  "popularity": 34,
+  "releaseTimestamp": "2021-10-07T09:04:23.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/neuro-cucumber-plugin",
+  "sha1": "5SE7HqAFMcKQtMTcvBZJC9ARmoA=",
+  "sha256": "OJ8Q896yldoZPb571+O19YRuON7njrvZy8wW6CxvYzQ=",
+  "size": 2669168,
+  "title": "Neuro Cucumber",
+  "url": "https://updates.jenkins.io/download/plugins/neuro-cucumber/1.0.4/neuro-cucumber.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/neuro-cucumber"
+}

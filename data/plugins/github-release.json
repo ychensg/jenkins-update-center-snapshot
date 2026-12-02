@@ -1,0 +1,71 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1042.ve7b_140c4a_e0c"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1307.v3757c78f17c3"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.321-468.v6a_9f5f2d5a_7e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1275.v23895f409fb_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jcustenborder",
+      "name": "Jeremy Custenborder"
+    },
+    {
+      "developerId": "brettnel",
+      "name": "Brett"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with Github Releases. Allows the listing and creation of Github Releases.",
+  "gav": "io.jenkins.plugins:github-release:43.v5d71c8b_d3406",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-release-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-release-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "github-release",
+  "popularity": 193,
+  "previousTimestamp": "2026-09-08T17:32:19.00Z",
+  "previousVersion": "35.vd5ea_2f0efb_f2",
+  "releaseTimestamp": "2026-10-14T14:23:45.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/github-release-plugin",
+  "sha1": "PF8/fbc3ekq5DIJbDnx7TDpreKc=",
+  "sha256": "lXMuhsdF8GYCV9hJFlZhDMEzJaS2IiZn5/z5u5X4g1Y=",
+  "size": 35250,
+  "title": "Github Release",
+  "url": "https://updates.jenkins.io/download/plugins/github-release/43.v5d71c8b_d3406/github-release.hpi",
+  "version": "43.v5d71c8b_d3406",
+  "wiki": "https://plugins.jenkins.io/github-release"
+}

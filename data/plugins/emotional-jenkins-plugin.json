@@ -1,0 +1,48 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kiy0taka",
+      "name": "kiy0taka"
+    },
+    {
+      "developerId": "ayyYoSam"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "ambarox",
+      "name": "Lasitha"
+    }
+  ],
+  "excerpt": "Mr. Jenkins reacts to your build results: happy when a build succeeds, worried when it is unstable, angry when it fails and disappointed when it is aborted.",
+  "gav": "org.jenkins-ci.plugins:emotional-jenkins-plugin:45.v9458c38b_b_b_16",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/emotional-jenkins-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/emotional-jenkins-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "emotional-jenkins-plugin",
+  "popularity": 486,
+  "previousTimestamp": "2026-11-28T17:20:23.00Z",
+  "previousVersion": "43.v5a_7507a_09c7a_",
+  "releaseTimestamp": "2026-12-01T13:29:50.00Z",
+  "requiredCore": "2.580.2",
+  "scm": "https://github.com/jenkinsci/emotional-jenkins-plugin",
+  "sha1": "Vbxr4sSWV1OooFozpHxSkU/qlUw=",
+  "sha256": "Wn1IqnAfKJX/KDWYhD2j8ego5xSQhscYsw5jY5rrOYQ=",
+  "size": 158425,
+  "title": "emotional-jenkins-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/emotional-jenkins-plugin/45.v9458c38b_b_b_16/emotional-jenkins-plugin.hpi",
+  "version": "45.v9458c38b_b_b_16",
+  "wiki": "https://plugins.jenkins.io/emotional-jenkins-plugin"
+}

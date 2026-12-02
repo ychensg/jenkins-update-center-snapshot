@@ -1,0 +1,42 @@
+{
+  "buildDate": "Mar 17, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20241224-119.va_dca_a_b_ea_7da_5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zohoqengine",
+      "name": "QEngine"
+    }
+  ],
+  "excerpt": "This Plugin is used to execute Zoho QEngine Test Plans.",
+  "gav": "io.jenkins.plugins:zohoqengine:1.0.31.v4a_b_1db_6d6a_f2",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29721/zohoqengine",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29721"
+    }
+  ],
+  "labels": [],
+  "name": "zohoqengine",
+  "popularity": 10,
+  "previousTimestamp": "2025-01-27T12:31:14.00Z",
+  "previousVersion": "1.0.29.vfa_cc23396502",
+  "releaseTimestamp": "2025-03-17T13:31:23.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/zohoqengine-plugin",
+  "sha1": "A2UoKu+0nPZ2+ctmJVOEcbzMtK4=",
+  "sha256": "RIRpm4wL3hHJStEyqFfEuomO3a5AHo4Um69bUDeuF6g=",
+  "size": 16483,
+  "title": "Zoho QEngine",
+  "url": "https://updates.jenkins.io/download/plugins/zohoqengine/1.0.31.v4a_b_1db_6d6a_f2/zohoqengine.hpi",
+  "version": "1.0.31.v4a_b_1db_6d6a_f2",
+  "wiki": "https://plugins.jenkins.io/zohoqengine"
+}

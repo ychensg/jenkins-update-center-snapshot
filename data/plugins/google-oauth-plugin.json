@@ -1,0 +1,164 @@
+{
+  "buildDate": "Jan 21, 2026",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "oauth-credentials",
+      "optional": false,
+      "version": "0.657.v7d8dd90b_0382"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "craigbarber",
+      "name": "Craig Barber"
+    },
+    {
+      "developerId": "evanbrown",
+      "name": "Evan Brown"
+    },
+    {
+      "developerId": "stephenshank",
+      "name": "Stephen Shank"
+    },
+    {
+      "developerId": "donmccasland",
+      "name": "Don McCasland"
+    },
+    {
+      "developerId": "tarahernandez",
+      "name": "Tara Hernandez"
+    },
+    {
+      "developerId": "vishalapatel",
+      "name": "Vishal Patel"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin implements the OAuth Credentials interfaces to surface Google Service Account credentials to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:google-oauth-plugin:1.346.v712b_a_e0d1e60",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-oauth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-oauth-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18743/google-oauth-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18743"
+    }
+  ],
+  "labels": [],
+  "name": "google-oauth-plugin",
+  "popularity": 9448,
+  "previousTimestamp": "2026-01-08T16:57:11.00Z",
+  "previousVersion": "1.343.vf0691e62f605",
+  "releaseTimestamp": "2026-01-21T10:47:46.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/google-oauth-plugin",
+  "sha1": "QS+WdZIVCvX4L4XuD/b2C52Lxuo=",
+  "sha256": "/FFMNIAuwmF6h0KrxuR5m43KCrYWGXzB/sMV48kOlBI=",
+  "size": 1078237,
+  "title": "Google OAuth Credentials",
+  "url": "https://updates.jenkins.io/download/plugins/google-oauth-plugin/1.346.v712b_a_e0d1e60/google-oauth-plugin.hpi",
+  "version": "1.346.v712b_a_e0d1e60",
+  "wiki": "https://plugins.jenkins.io/google-oauth-plugin"
+}

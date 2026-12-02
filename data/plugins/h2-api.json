@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin is a shared library. It provides the H2 jar so that other plugins can consume H2 without duplication and without classpath collisions.",
+  "gav": "io.jenkins.plugins:h2-api:11.1.4.199-36.vb_ee07e965744",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/h2-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/h2-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "h2-api",
+  "popularity": 12816,
+  "previousTimestamp": "2024-05-24T00:18:09.00Z",
+  "previousVersion": "11.1.4.199-30.v1c64e772f3a_c",
+  "releaseTimestamp": "2025-02-25T20:53:09.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/h2-api-plugin",
+  "sha1": "4GTFhgQHM4WeKFcwY0Swu7H9rXw=",
+  "sha256": "2p2DFDgHa1ysTZ3yefN+Lx9vq07JbPoiWM5h2MXUgMM=",
+  "size": 2086404,
+  "title": "H2 API",
+  "url": "https://updates.jenkins.io/download/plugins/h2-api/11.1.4.199-36.vb_ee07e965744/h2-api.hpi",
+  "version": "11.1.4.199-36.vb_ee07e965744",
+  "wiki": "https://plugins.jenkins.io/h2-api"
+}

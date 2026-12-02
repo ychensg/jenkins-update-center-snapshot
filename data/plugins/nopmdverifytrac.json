@@ -1,0 +1,29 @@
+{
+  "buildDate": "Oct 25, 2012",
+  "dependencies": [
+    {
+      "name": "nopmdcheck",
+      "optional": false,
+      "version": "0.9"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin checks the association of the Trac ticket and &#39;NOPMD&#39; keyword in your project.",
+  "gav": "org.jenkins-ci.plugins:nopmdverifytrac:0.9",
+  "health": 25,
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "nopmdverifytrac",
+  "popularity": 11,
+  "releaseTimestamp": "2012-10-25T15:56:50.00Z",
+  "requiredCore": "1.431",
+  "sha1": "FxaTSxaqdp9mIgxcrDnNDht+zqs=",
+  "sha256": "EgkGc6Wb4u8QB8NPHE2GURFsBTi9Ug4j57kSJSqrxD4=",
+  "size": 366680,
+  "title": "NOPMD verify Trac",
+  "url": "https://updates.jenkins.io/download/plugins/nopmdverifytrac/0.9/nopmdverifytrac.hpi",
+  "version": "0.9",
+  "wiki": "https://plugins.jenkins.io/nopmdverifytrac"
+}

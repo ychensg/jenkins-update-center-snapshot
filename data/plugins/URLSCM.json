@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 02, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "A URL SCM plugin for Hudson. This plugin supports polling and checkout. Polling is done by checking the last-modified header returned when connecting to a URL. Checkout is done by copying the URL data into the workspace.",
+  "gav": "org.jvnet.hudson.plugins:URLSCM:1.6",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15524/URLSCM",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15524"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "URLSCM",
+  "popularity": 350,
+  "releaseTimestamp": "2011-11-02T14:15:18.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/URLSCM-plugin",
+  "sha1": "aglxMDptHgY5Xk31EXgB8NafzKU=",
+  "sha256": "kYghIC5VJc4tIPLgY0A75tWUFXux7DWZ8AaowC0Bva8=",
+  "size": 16977,
+  "title": "URL SCM",
+  "url": "https://updates.jenkins.io/download/plugins/URLSCM/1.6/URLSCM.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/URLSCM"
+}

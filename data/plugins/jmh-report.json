@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 12, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.64"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oae",
+      "name": "Johannes Zillmann"
+    }
+  ],
+  "excerpt": "This plugin helps you to visually explore your JMH benchmark results.",
+  "gav": "io.morethan.jenkins:jmh-report:0.9.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jmh-report-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jmh-report-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jmh-report",
+  "popularity": 93,
+  "previousTimestamp": "2018-07-29T08:42:20.00Z",
+  "previousVersion": "0.8.0",
+  "releaseTimestamp": "2018-10-12T10:28:19.00Z",
+  "requiredCore": "2.4",
+  "scm": "https://github.com/jenkinsci/jmh-report-plugin",
+  "sha1": "xqz5iAI0J8t4rsm02dgiJkHp6KY=",
+  "sha256": "8D3cfsivCY8VbCjMQxtNpD024sOYlOBSiJ2QgruzANg=",
+  "size": 492403,
+  "title": "JMH Report",
+  "url": "https://updates.jenkins.io/download/plugins/jmh-report/0.9.0/jmh-report.hpi",
+  "version": "0.9.0",
+  "wiki": "https://plugins.jenkins.io/jmh-report"
+}

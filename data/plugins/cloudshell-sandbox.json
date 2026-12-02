@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jun 20, 2022",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.2"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1.15"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tomeradmon",
+      "name": "Tomer Admon"
+    }
+  ],
+  "excerpt": "Manage CloudShell Sandboxes using build steps",
+  "gav": "org.jenkins-ci.plugins:cloudshell-sandbox:1.8.6",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23143/cloudshell-sandbox",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23143"
+    }
+  ],
+  "labels": [],
+  "name": "cloudshell-sandbox",
+  "popularity": 35,
+  "previousTimestamp": "2019-08-27T11:54:04.00Z",
+  "previousVersion": "1.8.3",
+  "releaseTimestamp": "2022-06-20T13:00:24.00Z",
+  "requiredCore": "2.9",
+  "scm": "https://github.com/jenkinsci/cloudshell-sandbox-plugin",
+  "sha1": "xuKBqrjCOmdzjfaQ7eea0TNIYJY=",
+  "sha256": "zEPY2Tz/YwOUUF3kahSEp4EJVQwMjWpcphTr0b2XERE=",
+  "size": 4014966,
+  "title": "CloudShell Sandbox",
+  "url": "https://updates.jenkins.io/download/plugins/cloudshell-sandbox/1.8.6/cloudshell-sandbox.hpi",
+  "version": "1.8.6",
+  "wiki": "https://plugins.jenkins.io/cloudshell-sandbox"
+}

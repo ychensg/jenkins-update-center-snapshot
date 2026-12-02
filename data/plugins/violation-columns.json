@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 02, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "violations",
+      "optional": false,
+      "version": "0.7.11"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.420"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Enables you to create columns in a ListColumnView showing data from ViolationsPlugin.",
+  "gav": "org.jenkins-ci.plugins:violation-columns:1.6",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17574/violation-columns",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17574"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "violation-columns",
+  "popularity": 77,
+  "previousTimestamp": "2013-04-25T09:53:37.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2013-10-02T15:19:49.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/violation-columns-plugin",
+  "sha1": "9Ld6OEiF2nc2RILa3GhuBX/EZLc=",
+  "sha256": "sWA1iwwd76k90PsFnUsDtQoOaOY44iLKQWdCAz/P2YY=",
+  "size": 3212582,
+  "title": "Violation Columns(List View Columns)",
+  "url": "https://updates.jenkins.io/download/plugins/violation-columns/1.6/violation-columns.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/violation-columns"
+}

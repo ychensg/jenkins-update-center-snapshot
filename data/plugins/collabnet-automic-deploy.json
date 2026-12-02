@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jul 30, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "collabnet",
+      "optional": false,
+      "version": "1.1.6"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.363"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Plugin to do continuous deployment with Automic triggered by Collabnet Teamforge commits",
+  "gav": "org.jenkins-ci.plugins:collabnet-automic-deploy:1.0.1",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18025/collabnet-automic-deploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18025"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "collabnet-automic-deploy",
+  "popularity": 13,
+  "releaseTimestamp": "2013-07-30T06:29:27.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/collabnet-automic-deploy-plugin",
+  "sha1": "IYG5a4p4fqXlQsNCQN8SJNoXEBw=",
+  "sha256": "BNjbltAx0F00wcl0Jq9TNNcaH90TzflQP+p/fwKTmU0=",
+  "size": 5560822,
+  "title": "Collabnet Automic Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/collabnet-automic-deploy/1.0.1/collabnet-automic-deploy.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/collabnet-automic-deploy"
+}

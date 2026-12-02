@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 21, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkinsci.plugins.openjdk_native:openJDK-native-plugin:1.8",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17515/openJDK-native-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17515"
+    }
+  ],
+  "labels": [],
+  "name": "openJDK-native-plugin",
+  "popularity": 1871,
+  "previousTimestamp": "2023-06-23T08:19:43.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2023-11-21T09:33:52.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/openJDK-native-plugin",
+  "sha1": "a6p1CaqTI7ZmBVHCvJQQLTha2Vs=",
+  "sha256": "fouVVqq6FV04TOk5OUiUNR7IUa2a0S47r5w+WzhdBrs=",
+  "size": 12766,
+  "title": "openJDK-native-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/openJDK-native-plugin/1.8/openJDK-native-plugin.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/openJDK-native-plugin"
+}

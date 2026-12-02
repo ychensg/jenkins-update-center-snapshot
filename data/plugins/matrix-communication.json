@@ -1,0 +1,50 @@
+{
+  "buildDate": "Jul 07, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reda_alaoui",
+      "name": "Réda Housni Alaoui"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to communicate with a <a href=\"https://matrix.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Matrix</a> server.",
+  "gav": "io.jenkins.plugins:matrix-communication:13.vdcfb_b_44ce852",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/matrix-communication-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-communication-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build"
+  ],
+  "name": "matrix-communication",
+  "popularity": 75,
+  "previousTimestamp": "2023-07-06T16:41:52.00Z",
+  "previousVersion": "12.vf33a_dc74ed36",
+  "releaseTimestamp": "2023-07-07T10:09:48.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/matrix-communication-plugin",
+  "sha1": "QShRQRF+DEwsbFdkrw63QTd4zMM=",
+  "sha256": "Q2eftwjaKjCQ2jENPxr8L3rDWkMUh3c0tqIHovt5bBI=",
+  "size": 2170526,
+  "title": "Matrix Communication",
+  "url": "https://updates.jenkins.io/download/plugins/matrix-communication/13.vdcfb_b_44ce852/matrix-communication.hpi",
+  "version": "13.vdcfb_b_44ce852",
+  "wiki": "https://plugins.jenkins.io/matrix-communication"
+}

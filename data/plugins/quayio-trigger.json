@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 20, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "buildtriggerbadge",
+      "optional": true,
+      "version": "2.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sirot",
+      "name": "Jean-Christophe Sirot"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:quayio-trigger:0.1",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21141/quayio-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21141"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "quayio-trigger",
+  "popularity": 10,
+  "releaseTimestamp": "2016-01-20T09:36:32.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/quayio-trigger-plugin",
+  "sha1": "nMH6bxvZHqoeCjjj8QkvYFlgcFk=",
+  "sha256": "npAmcq51258Mq07dUicb9nEQvGsPoqIjC38fOCsZEOA=",
+  "size": 682486,
+  "title": "Quay.io trigger",
+  "url": "https://updates.jenkins.io/download/plugins/quayio-trigger/0.1/quayio-trigger.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/quayio-trigger"
+}

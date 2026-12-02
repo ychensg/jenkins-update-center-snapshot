@@ -1,0 +1,39 @@
+{
+  "buildDate": "Aug 28, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "abedwards",
+      "name": "Adam"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to retrieve files from a Harvest SCM.",
+  "gav": "org.jenkins-ci.plugins:harvest:0.5.1",
+  "health": 11,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15605/harvest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15605"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "harvest",
+  "popularity": 12,
+  "previousTimestamp": "2011-08-22T22:21:03.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2015-08-28T21:07:35.00Z",
+  "requiredCore": "1.609.2",
+  "scm": "https://github.com/jenkinsci/harvest-plugin",
+  "sha1": "Y3ExvSTn5hgqx0M1hz1NPpB7L18=",
+  "sha256": "sfk2M4to8iYRLMJ/5rU3INLWEr8LF4ViPLqQU72QH04=",
+  "size": 22311,
+  "title": "Harvest SCM",
+  "url": "https://updates.jenkins.io/download/plugins/harvest/0.5.1/harvest.hpi",
+  "version": "0.5.1",
+  "wiki": "https://plugins.jenkins.io/harvest"
+}

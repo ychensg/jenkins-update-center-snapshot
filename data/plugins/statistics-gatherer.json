@@ -1,0 +1,50 @@
+{
+  "buildDate": "May 11, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "logback-nats-appender",
+      "optional": true,
+      "version": "0.2.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "macha762",
+      "name": "Maxime Charron"
+    }
+  ],
+  "excerpt": "Captures Statistics related to Jenkins Builds, Build Step, SCM checkouts, Jobs and Queue and sends them where you want.",
+  "gav": "org.jenkins.plugins.statistics.gatherer:statistics-gatherer:2.0.3",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21680/statistics-gatherer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21680"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/statistics-gatherer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/statistics-gatherer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "report"
+  ],
+  "name": "statistics-gatherer",
+  "popularity": 409,
+  "previousTimestamp": "2018-05-08T09:52:03.00Z",
+  "previousVersion": "2.0.2",
+  "releaseTimestamp": "2018-05-11T14:00:51.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/statistics-gatherer-plugin",
+  "sha1": "A0390jmTrD1Spvji4d4PENTLbrY=",
+  "sha256": "qjK2Ts+oNqxD+EWGANqoCPWqM10OfFDY482vdmdra2g=",
+  "size": 4955190,
+  "title": "Statistics Gatherer",
+  "url": "https://updates.jenkins.io/download/plugins/statistics-gatherer/2.0.3/statistics-gatherer.hpi",
+  "version": "2.0.3",
+  "wiki": "https://plugins.jenkins.io/statistics-gatherer"
+}

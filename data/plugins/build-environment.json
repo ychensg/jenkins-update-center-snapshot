@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 10, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stefanbrausch",
+      "name": "Stefan Brausch"
+    }
+  ],
+  "excerpt": "This plugin shows information about the environment in which a project has been build and offers the option to comptare there environments.",
+  "gav": "org.jenkins-ci.plugins:build-environment:1.7",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17667/build-environment",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17667"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "report",
+    "ui"
+  ],
+  "name": "build-environment",
+  "popularity": 4090,
+  "previousTimestamp": "2015-09-01T11:17:29.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2019-09-10T09:09:49.00Z",
+  "requiredCore": "1.596",
+  "scm": "https://github.com/jenkinsci/build-environment-plugin",
+  "sha1": "ThgTAzbudJ6bxRS9Yf/zwOsKvGk=",
+  "sha256": "PtBzXt+WN7gfgSV4DPmN61sepv8bFajWQcWsynj94FM=",
+  "size": 7562557,
+  "title": "Build Environment",
+  "url": "https://updates.jenkins.io/download/plugins/build-environment/1.7/build-environment.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/build-environment"
+}

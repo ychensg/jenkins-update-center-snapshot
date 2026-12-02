@@ -1,0 +1,104 @@
+{
+  "buildDate": "Feb 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides all <a href=\"https://github.com/googleapis/google-auth-library-java/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Google Cloud Auth SDK for Java</a> modules not packaged as standalone plugins.",
+  "gav": "io.jenkins.plugins:gcp-java-sdk-auth:26.23.0-31.va_efec42c4f8c",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29222/gcp-java-sdk-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29222"
+    }
+  ],
+  "labels": [],
+  "name": "gcp-java-sdk-auth",
+  "popularity": 142,
+  "previousTimestamp": "2024-01-25T11:01:19.00Z",
+  "previousVersion": "26.23.0-28.vd30f921a_22a_8",
+  "releaseTimestamp": "2025-02-26T14:11:15.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/gcp-java-sdk-plugin",
+  "sha1": "2gq5Nii/BERg91B4Ps+Avmr+mUg=",
+  "sha256": "iFXzzYugdp2KHrvhK7TZFDBe7AiciuCMSppoDOa70g0=",
+  "size": 5042845,
+  "title": "Google Cloud Platform SDK :: Auth",
+  "url": "https://updates.jenkins.io/download/plugins/gcp-java-sdk-auth/26.23.0-31.va_efec42c4f8c/gcp-java-sdk-auth.hpi",
+  "version": "26.23.0-31.va_efec42c4f8c",
+  "wiki": "https://plugins.jenkins.io/gcp-java-sdk-auth"
+}

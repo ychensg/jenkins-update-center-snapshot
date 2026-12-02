@@ -1,0 +1,89 @@
+{
+  "buildDate": "Apr 10, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "756.v891d88f2cd46"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1251.vd4889a_b_0a_065"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1122.v09cb_8ea_8a_724"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "676.v886669a_199a_a_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1217.v4297208a_a_b_ce"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1251.vfe552ed55f8d"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2144.v077a_d1928a_40"
+    },
+    {
+      "name": "sshd",
+      "optional": false,
+      "version": "3.303.vefc7119b_ec23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sterrana",
+      "name": "Steven Terrana"
+    },
+    {
+      "developerId": "cokieffebah",
+      "name": "Carlos OKieffe"
+    }
+  ],
+  "excerpt": "Allows users to create tool-agnostic, templated pipelines to be shared by multiple teams",
+  "gav": "org.jenkins-ci.plugins:templating-engine:2.5.5",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/templating-engine-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/templating-engine-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24929/templating-engine",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24929"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "pipeline"
+  ],
+  "name": "templating-engine",
+  "popularity": 1375,
+  "previousTimestamp": "2025-03-29T14:42:55.00Z",
+  "previousVersion": "2.5.4",
+  "releaseTimestamp": "2025-04-10T03:32:40.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/templating-engine-plugin",
+  "sha1": "tDQM1zLhsusltKX7uY5omNLQUfY=",
+  "sha256": "8CsBSg4IqKtflzQ+iQaOWn6nHu0d4ZFRbiuLYTcEEfQ=",
+  "size": 1645173,
+  "title": "Templating Engine",
+  "url": "https://updates.jenkins.io/download/plugins/templating-engine/2.5.5/templating-engine.hpi",
+  "version": "2.5.5",
+  "wiki": "https://plugins.jenkins.io/templating-engine"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jul 27, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.3.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aesanch2",
+      "name": "Anthony Sanchez"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:salesforce-migration-assistant-plugin:2.2.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/salesforce-migration-assistant-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/salesforce-migration-assistant-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21422/salesforce-migration-assistant-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21422"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "salesforce-migration-assistant-plugin",
+  "popularity": 53,
+  "previousTimestamp": "2016-07-12T14:20:50.00Z",
+  "previousVersion": "2.2.1",
+  "releaseTimestamp": "2016-07-27T06:44:02.00Z",
+  "requiredCore": "1.642.4",
+  "scm": "https://github.com/jenkinsci/salesforce-migration-assistant-plugin",
+  "sha1": "Wwojpg+5r1mJV3E2Cz7GymhPK1g=",
+  "sha256": "f5VfZ6W3LYdza5+rDFgXRAhbNvc2noCfn02Pg0Y1LHw=",
+  "size": 10452794,
+  "title": "Salesforce Migration Assistant",
+  "url": "https://updates.jenkins.io/download/plugins/salesforce-migration-assistant-plugin/2.2.2/salesforce-migration-assistant-plugin.hpi",
+  "version": "2.2.2",
+  "wiki": "https://plugins.jenkins.io/salesforce-migration-assistant-plugin"
+}

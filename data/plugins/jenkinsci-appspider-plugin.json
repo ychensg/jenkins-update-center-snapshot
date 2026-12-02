@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rgrimley",
+      "name": "Roisin Grimley"
+    },
+    {
+      "developerId": "tmoreland",
+      "name": "Terry Moreland"
+    }
+  ],
+  "excerpt": "This plugin is used to scan the build using AppSpider.",
+  "gav": "com.rapid7:jenkinsci-appspider-plugin:1.0.18",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20850/jenkinsci-appspider-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20850"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "jenkinsci-appspider-plugin",
+  "popularity": 71,
+  "previousTimestamp": "2024-03-01T17:57:16.00Z",
+  "previousVersion": "1.0.17",
+  "releaseTimestamp": "2026-05-06T12:47:42.00Z",
+  "requiredCore": "2.375.1",
+  "scm": "https://github.com/jenkinsci/appspider-build-scanner-plugin",
+  "sha1": "JcMNFCBMQ0qwIflAlRVdv2c9d4w=",
+  "sha256": "Xh32a2HcaymQ7JgW1tIdSZYyHpIyyBknOXj8JCvwSIo=",
+  "size": 5878905,
+  "title": "AppSpider",
+  "url": "https://updates.jenkins.io/download/plugins/jenkinsci-appspider-plugin/1.0.18/jenkinsci-appspider-plugin.hpi",
+  "version": "1.0.18",
+  "wiki": "https://plugins.jenkins.io/jenkinsci-appspider-plugin"
+}

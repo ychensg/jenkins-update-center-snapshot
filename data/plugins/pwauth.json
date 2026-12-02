@@ -1,0 +1,32 @@
+{
+  "buildDate": "Dec 21, 2010",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plug-in adds authentication via <a href=\"http://code.google.com/p/pwauth/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">pwauth</a> and supports both *nix system users and groups through PAM.",
+  "gav": "org.jvnet.hudson.plugins:pwauth:0.4",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16043/pwauth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16043"
+    }
+  ],
+  "labels": [
+    "user",
+    "adopt-this-plugin"
+  ],
+  "name": "pwauth",
+  "popularity": 286,
+  "releaseTimestamp": "2010-12-21T08:18:32.00Z",
+  "requiredCore": "1.389",
+  "scm": "https://github.com/jenkinsci/pwauth-plugin",
+  "sha1": "A/xofYwc8Wz8W3aWAQHubV5qmi8=",
+  "sha256": "oOhqJXq+rjfSHjm9TsBZV6HykNjKJJ0PPOJpVD1wbhs=",
+  "size": 22455,
+  "title": "PWauth Security Realm",
+  "url": "https://updates.jenkins.io/download/plugins/pwauth/0.4/pwauth.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/pwauth"
+}

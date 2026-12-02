@@ -1,0 +1,57 @@
+{
+  "buildDate": "Jun 09, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jptejela",
+      "name": "Juan Pablo Tejela Alonso"
+    },
+    {
+      "developerId": "kwjsalado",
+      "name": "Javier Salado"
+    },
+    {
+      "developerId": "gsimmross",
+      "name": "Guillermo Simmross"
+    },
+    {
+      "developerId": "alexey_s_kwn",
+      "name": "Oleksiy"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.kiuwan.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Kiuwan</a> in Jenkins.",
+  "gav": "org.jenkins-ci.plugins:kiuwanJenkinsPlugin:1.6.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18030/kiuwanJenkinsPlugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18030"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build"
+  ],
+  "name": "kiuwanJenkinsPlugin",
+  "popularity": 125,
+  "previousTimestamp": "2020-09-15T11:09:57.00Z",
+  "previousVersion": "1.6.0",
+  "releaseTimestamp": "2021-06-09T19:49:19.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/kiuwan-plugin",
+  "sha1": "ImtuVxEwa6pQQRr/q1+/DVgnOMg=",
+  "sha256": "jAc/qojvAPOlzh5vC3iBhHSNNBM4pwQ99WijvrjIX8Q=",
+  "size": 2999548,
+  "title": "Kiuwan",
+  "url": "https://updates.jenkins.io/download/plugins/kiuwanJenkinsPlugin/1.6.1/kiuwanJenkinsPlugin.hpi",
+  "version": "1.6.1",
+  "wiki": "https://plugins.jenkins.io/kiuwanJenkinsPlugin"
+}

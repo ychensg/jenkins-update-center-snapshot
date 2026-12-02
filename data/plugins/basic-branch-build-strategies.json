@@ -1,0 +1,71 @@
+{
+  "buildDate": "Dec 29, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1268.v044a_87612da_8"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "jack_zhang",
+      "name": "Jack"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides some basic branch build strategies for use with Branch API based projects.",
+  "gav": "org.jenkins-ci.plugins:basic-branch-build-strategies:317.v85b_331d6cc42",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/basic-branch-build-strategies-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/basic-branch-build-strategies-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "basic-branch-build-strategies",
+  "popularity": 11363,
+  "previousTimestamp": "2025-08-11T11:08:03.00Z",
+  "previousVersion": "275.vde2351b_4a_58b_",
+  "releaseTimestamp": "2025-12-29T23:13:46.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/basic-branch-build-strategies-plugin",
+  "sha1": "yny/q6/gZ/tnDcHnCpWonQuEH5k=",
+  "sha256": "GLv9jq2VutEKWjBYuq2JRrCEFEjOb8azsHS6hVPp190=",
+  "size": 64730,
+  "title": "Basic Branch Build Strategies",
+  "url": "https://updates.jenkins.io/download/plugins/basic-branch-build-strategies/317.v85b_331d6cc42/basic-branch-build-strategies.hpi",
+  "version": "317.v85b_331d6cc42",
+  "wiki": "https://plugins.jenkins.io/basic-branch-build-strategies"
+}

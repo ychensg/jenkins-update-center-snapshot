@@ -1,0 +1,58 @@
+{
+  "buildDate": "Nov 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    },
+    {
+      "name": "configurationslicing",
+      "optional": true,
+      "version": "700.vd71e4a_3a_c0a_a_"
+    },
+    {
+      "name": "email-ext",
+      "optional": false,
+      "version": "1916.vc954a_f86ff21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "This plugin allows administrators to create global templates for the Extended Email Publisher.",
+  "gav": "org.jenkinsci.plugins:emailext-template:263.v2fe056038c08",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/emailext-template-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/emailext-template-plugin/issues"
+    }
+  ],
+  "labels": [
+    "email",
+    "emailext",
+    "notifier",
+    "post-build",
+    "ui"
+  ],
+  "name": "emailext-template",
+  "popularity": 17425,
+  "previousTimestamp": "2026-01-19T13:01:46.00Z",
+  "previousVersion": "249.v81d6ea_f33f2e",
+  "releaseTimestamp": "2026-11-22T21:49:32.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/emailext-template-plugin",
+  "sha1": "r7z4IluTxyIwVuVTPj/y0+Nsn80=",
+  "sha256": "yjzXk3CulNJiGouJecC8/bN1G4yU/JZa+y8y01ZN2EM=",
+  "size": 24762,
+  "title": "Email Extension Template",
+  "url": "https://updates.jenkins.io/download/plugins/emailext-template/263.v2fe056038c08/emailext-template.hpi",
+  "version": "263.v2fe056038c08",
+  "wiki": "https://plugins.jenkins.io/emailext-template"
+}

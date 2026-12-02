@@ -1,0 +1,78 @@
+{
+  "buildDate": "Sep 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2080.vd4d4535f0ec8"
+    },
+    {
+      "name": "support-core",
+      "optional": false,
+      "version": "1830.v95660efff726"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "owood",
+      "name": "Owen Wood"
+    },
+    {
+      "developerId": "kwhetstone",
+      "name": "Kristin Whetstone"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "pierrebtz",
+      "name": "Pierre Beitz"
+    }
+  ],
+  "excerpt": "Get daily reports on security, performance, and/or stability issues found in your Jenkins instance by using Jenkins Health Advisor by CloudBees.",
+  "gav": "org.jenkins-ci.plugins:cloudbees-jenkins-advisor:412.v9d1e9d6a_f428",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23162/cloudbees-jenkins-advisor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23162"
+    }
+  ],
+  "labels": [],
+  "name": "cloudbees-jenkins-advisor",
+  "popularity": 471,
+  "previousTimestamp": "2026-06-16T09:45:53.00Z",
+  "previousVersion": "410.v52855a_9ca_3f6",
+  "releaseTimestamp": "2026-09-23T12:09:16.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/cloudbees-jenkins-advisor-plugin",
+  "sha1": "HXe05uTyZ/l4RbALgiEvhEzpSw8=",
+  "sha256": "jOgCDWMTOZZJbybHKeaMIx1wuwp/NCBwk3kwgDFvcrc=",
+  "size": 60065,
+  "title": "Health Advisor by CloudBees",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-jenkins-advisor/412.v9d1e9d6a_f428/cloudbees-jenkins-advisor.hpi",
+  "version": "412.v9d1e9d6a_f428",
+  "wiki": "https://plugins.jenkins.io/cloudbees-jenkins-advisor"
+}

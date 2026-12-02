@@ -1,0 +1,67 @@
+{
+  "buildDate": "Jun 18, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.0.2.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kjoshi",
+      "name": "Kaiwalya Joshi"
+    },
+    {
+      "developerId": "jeschkies",
+      "name": "Karsten Jeschkies"
+    },
+    {
+      "developerId": "maselvaraj",
+      "name": "Manivannan Selvaraj"
+    },
+    {
+      "developerId": "vinodkone",
+      "name": "Vinod Kone"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "This plugin can be used to connect Jenkins to a Mesos cluster and dynamically launch Jenkins slaves based on the work load.",
+  "gav": "org.jenkins-ci.plugins:mesos:2.0",
+  "health": 48,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mesos-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mesos-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18122/mesos",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18122"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "mesos",
+  "popularity": 304,
+  "previousTimestamp": "2019-09-17T18:25:03.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2020-06-18T15:32:04.00Z",
+  "requiredCore": "2.164",
+  "scm": "https://github.com/jenkinsci/mesos-plugin",
+  "sha1": "xSPicTFPoaFYkd/01Cv6SDByuRQ=",
+  "sha256": "O6j5xGZnNp5X+2BkinBAVI4gXla/Uuaec5+oHqyO0YQ=",
+  "size": 49597454,
+  "title": "Mesos Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/mesos/2.0/mesos.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/mesos"
+}

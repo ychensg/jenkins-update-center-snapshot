@@ -1,0 +1,66 @@
+{
+  "buildDate": "Mar 13, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": true,
+      "version": "752.vdddedf804e72"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "This plugin executes Groovy code.",
+  "gav": "org.jenkins-ci.plugins:groovy:537.v741a_5a_f1b_581",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/groovy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/groovy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "groovy-related"
+  ],
+  "name": "groovy",
+  "popularity": 22991,
+  "previousTimestamp": "2025-02-10T19:39:40.00Z",
+  "previousVersion": "497.v7b_061a_a_de65d",
+  "releaseTimestamp": "2026-03-13T18:24:37.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/groovy-plugin",
+  "sha1": "e0d11Ik6WOiL/R31TnfRp4ylhvY=",
+  "sha256": "EXajVz6X4pIWKTk9csOhs8GfvTi/0nWxL43MChuUi0M=",
+  "size": 112212,
+  "title": "Groovy",
+  "url": "https://updates.jenkins.io/download/plugins/groovy/537.v741a_5a_f1b_581/groovy.hpi",
+  "version": "537.v741a_5a_f1b_581",
+  "wiki": "https://plugins.jenkins.io/groovy"
+}

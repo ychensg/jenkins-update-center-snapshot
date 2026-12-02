@@ -1,0 +1,44 @@
+{
+  "buildDate": "Mar 09, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "789.v57a_725b_63c79"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dawidmalina",
+      "name": "Dawid Malinowski"
+    }
+  ],
+  "excerpt": "Allows a script to be executed before a build, printing environment variables to be set.",
+  "gav": "com.lookout.jenkins:environment-script:100.v3a_f1a_6a_b_7549",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16821/environment-script",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16821"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "environment-script",
+  "popularity": 2166,
+  "previousTimestamp": "2021-12-03T20:54:03.00Z",
+  "previousVersion": "1.2.6",
+  "releaseTimestamp": "2024-03-09T20:10:08.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/environment-script-plugin",
+  "sha1": "4pQTAh8BcP7i+WVGMFEP/f6x13c=",
+  "sha256": "dbs1S6DJ4k3yWiTjGfHGGm88Pv7hL499uT5krJ0YuhY=",
+  "size": 20949,
+  "title": "Environment Script",
+  "url": "https://updates.jenkins.io/download/plugins/environment-script/100.v3a_f1a_6a_b_7549/environment-script.hpi",
+  "version": "100.v3a_f1a_6a_b_7549",
+  "wiki": "https://plugins.jenkins.io/environment-script"
+}

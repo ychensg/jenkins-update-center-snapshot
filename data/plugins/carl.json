@@ -1,0 +1,65 @@
+{
+  "buildDate": "Mar 31, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.26"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.19"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.9.3"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.12"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.6"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.47"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "castnightlybuild",
+      "name": "Cast Build Team"
+    }
+  ],
+  "excerpt": "CAST Echo plugin.",
+  "gav": "io.jenkins.plugins:carl:1.1.0",
+  "health": 76,
+  "labels": [],
+  "name": "carl",
+  "popularity": 2,
+  "previousTimestamp": "2020-03-28T11:46:49.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2020-03-31T06:54:03.00Z",
+  "requiredCore": "2.150.3",
+  "scm": "https://github.com/jenkinsci/carl-plugin",
+  "sha1": "xyzy8b8ckuUAvqWsXmNdofMNH0Q=",
+  "sha256": "kPZ9+Ay4A9DPiUsiDhm1XYAacU4ch+yYcFeZn2ROVCI=",
+  "size": 59412,
+  "title": "Carl",
+  "url": "https://updates.jenkins.io/download/plugins/carl/1.1.0/carl.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/carl"
+}

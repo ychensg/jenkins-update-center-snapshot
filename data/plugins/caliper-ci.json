@@ -1,0 +1,33 @@
+{
+  "buildDate": "Nov 09, 2012",
+  "defaultBranch": "svn",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin collects Caliper microbenchmark results.",
+  "gav": "com.brianfromoregon:caliper-ci:2.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/caliper-ci-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/caliper-ci-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "caliper-ci",
+  "popularity": 3,
+  "previousTimestamp": "2012-04-01T04:34:33.00Z",
+  "previousVersion": "2.2",
+  "releaseTimestamp": "2012-11-09T19:46:20.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/caliper-ci-plugin",
+  "sha1": "UEeRgDZYzJr3/UbkJSDyzKrP+kU=",
+  "sha256": "WM3NqYvb5gSEWRA1kWHzSVetGwY/MRQ2P5zECoRFxY0=",
+  "size": 3707834,
+  "title": "Caliper CI",
+  "url": "https://updates.jenkins.io/download/plugins/caliper-ci/2.3/caliper-ci.hpi",
+  "version": "2.3",
+  "wiki": "https://plugins.jenkins.io/caliper-ci"
+}

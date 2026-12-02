@@ -1,0 +1,57 @@
+{
+  "buildDate": "Mar 05, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.30"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abar",
+      "name": "Alexander Barbie"
+    }
+  ],
+  "excerpt": "This plugin is a sample plugin to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:radargun-reporting:1.0.3",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23445/radargun-reporting",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23445"
+    }
+  ],
+  "labels": [],
+  "name": "radargun-reporting",
+  "popularity": 1,
+  "previousTimestamp": "2018-02-15T12:04:56.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2018-03-05T13:29:00.00Z",
+  "requiredCore": "2.89.3",
+  "scm": "https://github.com/jenkinsci/radargun-reporting-plugin",
+  "sha1": "QeNBRwlHV2+YsxMUpsHemW/l5f0=",
+  "sha256": "I1UBdZdQ5+VVcXIsc7QFhKm3NEFLyF8XJQVZNSZu3dI=",
+  "size": 14846151,
+  "title": "RadarGun Reporting",
+  "url": "https://updates.jenkins.io/download/plugins/radargun-reporting/1.0.3/radargun-reporting.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/radargun-reporting"
+}

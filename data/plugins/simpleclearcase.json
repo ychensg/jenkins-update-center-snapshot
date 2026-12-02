@@ -1,0 +1,33 @@
+{
+  "buildDate": "Mar 14, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The Simple Clear Case Dynamic plugin",
+  "gav": "jenkins.plugins:simpleclearcase:1.2.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16047/simpleclearcase",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16047"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "simpleclearcase",
+  "popularity": 76,
+  "previousTimestamp": "2012-03-13T14:19:53.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2012-03-14T12:43:21.00Z",
+  "requiredCore": "1.452",
+  "scm": "https://github.com/jenkinsci/simpleclearcase-plugin",
+  "sha1": "DCOw3J21RcGMpwtYEeSNFkXW9Ng=",
+  "sha256": "uIOuIIBCsaKva9YtKw49AK+sk0+SBhSuKiaelauut6Y=",
+  "size": 50130,
+  "title": "Simple Dynamic ClearCase",
+  "url": "https://updates.jenkins.io/download/plugins/simpleclearcase/1.2.2/simpleclearcase.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/simpleclearcase"
+}

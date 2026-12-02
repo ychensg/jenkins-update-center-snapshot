@@ -1,0 +1,61 @@
+{
+  "buildDate": "Sep 23, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    },
+    {
+      "developerId": "danielfbm",
+      "name": "Daniel Morinigo"
+    },
+    {
+      "developerId": "chengjingtao",
+      "name": "cheng jingtao"
+    },
+    {
+      "developerId": "cizezsy",
+      "name": "Shenyu Zheng"
+    }
+  ],
+  "excerpt": "This plugin allows users to config kubernetes and share configuration to other plugins.",
+  "gav": "io.alauda.jenkins.plugins:alauda-kubernetes-support:2.3.0",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25521/alauda-kubernetes-support",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25521"
+    }
+  ],
+  "labels": [
+    "kubernetes"
+  ],
+  "name": "alauda-kubernetes-support",
+  "popularity": 42,
+  "previousTimestamp": "2019-08-20T11:13:13.00Z",
+  "previousVersion": "2.2.0",
+  "releaseTimestamp": "2019-09-23T11:07:15.00Z",
+  "requiredCore": "2.83",
+  "scm": "https://github.com/jenkinsci/alauda-kubernetes-support-plugin",
+  "sha1": "UuukdI0OcXE6jWvZN63y/zPF2oc=",
+  "sha256": "7847U7WXQlBBWUDEW7754tS70So86KlbVU7xlZWh+NI=",
+  "size": 34419920,
+  "title": "Alauda Kubernetes Suport",
+  "url": "https://updates.jenkins.io/download/plugins/alauda-kubernetes-support/2.3.0/alauda-kubernetes-support.hpi",
+  "version": "2.3.0",
+  "wiki": "https://plugins.jenkins.io/alauda-kubernetes-support"
+}

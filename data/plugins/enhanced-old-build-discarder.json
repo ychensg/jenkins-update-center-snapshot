@@ -1,0 +1,41 @@
+{
+  "buildDate": "Aug 01, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bbeggs",
+      "name": "Benjamin Beggs"
+    }
+  ],
+  "excerpt": "This plugin extends the functionality of the internal build discard plugin with an option to prevent discard of builds when the job is unstable, in addition to the ability to require both age and quantity conditions be met prior to build discard.",
+  "gav": "org.jenkins-ci.plugins:enhanced-old-build-discarder:1.4",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/enhanced-old-build-discarder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/enhanced-old-build-discarder-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17656/enhanced-old-build-discarder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17656"
+    }
+  ],
+  "labels": [],
+  "name": "enhanced-old-build-discarder",
+  "popularity": 545,
+  "previousTimestamp": "2013-06-07T20:52:00.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2019-08-01T06:37:11.00Z",
+  "requiredCore": "1.642",
+  "scm": "https://github.com/jenkinsci/enhanced-old-build-discarder-plugin",
+  "sha1": "kvAXTfCKxRiyQJcJYewL0tnWfMM=",
+  "sha256": "6szcAmfnjT5YwEmuDQE6hzk/Sv9/hozklbdds8SLXBQ=",
+  "size": 13568,
+  "title": "Enhanced Old Build Discarder",
+  "url": "https://updates.jenkins.io/download/plugins/enhanced-old-build-discarder/1.4/enhanced-old-build-discarder.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/enhanced-old-build-discarder"
+}

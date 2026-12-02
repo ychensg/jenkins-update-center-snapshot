@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 25, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "azurebatch",
+      "name": "Azure Batch"
+    }
+  ],
+  "excerpt": "Execute tests in parallel with Microsoft Azure Batch service.",
+  "gav": "com.microsoft.azurebatch:azure-batch-parallel:0.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-batch-parallel-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-batch-parallel-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure",
+    "post-build"
+  ],
+  "name": "azure-batch-parallel",
+  "popularity": 61,
+  "previousTimestamp": "2016-08-06T00:14:56.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2016-10-25T06:46:45.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/azure-batch-parallel-plugin",
+  "sha1": "aFt64GtEaSjEpWQFJLZ9HXb4FvA=",
+  "sha256": "Ji2ahQVe2NA3kLJj52/AcibzU+j3FSgRn2wXIuZjzVc=",
+  "size": 10257605,
+  "title": "Azure Batch Parallel Test Execution",
+  "url": "https://updates.jenkins.io/download/plugins/azure-batch-parallel/0.2/azure-batch-parallel.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/azure-batch-parallel"
+}

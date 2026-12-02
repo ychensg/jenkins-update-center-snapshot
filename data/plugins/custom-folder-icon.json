@@ -1,0 +1,64 @@
+{
+  "buildDate": "May 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "emoji-symbols-api",
+      "optional": false,
+      "version": "17.0-57.v8d44b_9a_b_d5ea_"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.2.0-983.v3f63c34eddb_9"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "442.v99039087229b_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "strangelookingnerd",
+      "name": "Daniel Krämer"
+    }
+  ],
+  "excerpt": "This plugin extends the <a href=\"https://github.com/jenkinsci/cloudbees-folder-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Folders Plugin</a> to provide custom icons for folders.<br /> You can upload your own images, use predefined icons and emojis or the combined build status of the jobs within a folder as icon.",
+  "gav": "io.jenkins.plugins:custom-folder-icon:2.969.v365a_90fb_5d3b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/custom-folder-icon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-folder-icon-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "custom-folder-icon",
+  "popularity": 2019,
+  "previousTimestamp": "2025-12-11T10:53:24.00Z",
+  "previousVersion": "2.938.vb_42c40c33ea_5",
+  "releaseTimestamp": "2026-05-05T17:16:09.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/custom-folder-icon-plugin",
+  "sha1": "hH1Q6SGDZLpnThAofJd7xzukr3c=",
+  "sha256": "P+cxA+nyZ12yF6XAJAQ0DDZ2F+JOcK5Ux9zkJyorxZI=",
+  "size": 61753,
+  "title": "Custom Folder Icon",
+  "url": "https://updates.jenkins.io/download/plugins/custom-folder-icon/2.969.v365a_90fb_5d3b_/custom-folder-icon.hpi",
+  "version": "2.969.v365a_90fb_5d3b_",
+  "wiki": "https://plugins.jenkins.io/custom-folder-icon"
+}

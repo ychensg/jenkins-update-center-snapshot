@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jun 02, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.hudson-ci.org/display/HUDSON/Persistent&#43;Build&#43;Queue&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Persistent Build Queue Plugin</a> preserves the build queue across Jenkins restart.",
+  "gav": "org.jenkins-ci.plugins:persistent-build-queue-plugin:0.1.1",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15860/persistent-build-queue-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15860"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "adopt-this-plugin"
+  ],
+  "name": "persistent-build-queue-plugin",
+  "popularity": 42,
+  "previousTimestamp": "2011-06-02T14:27:14.00Z",
+  "previousVersion": "0.1.0",
+  "releaseTimestamp": "2011-06-02T14:33:11.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/persistent-build-queue-plugin",
+  "sha1": "Eaj0JyWLvxa45lO9oxpJ8y8aziQ=",
+  "sha256": "uHKMVrTNVqC0+hRUqSN7EBUYXpnA8ZBfz1d/ijDBVT8=",
+  "size": 16920,
+  "title": "Persistent Build Queue",
+  "url": "https://updates.jenkins.io/download/plugins/persistent-build-queue-plugin/0.1.1/persistent-build-queue-plugin.hpi",
+  "version": "0.1.1",
+  "wiki": "https://plugins.jenkins.io/persistent-build-queue-plugin"
+}

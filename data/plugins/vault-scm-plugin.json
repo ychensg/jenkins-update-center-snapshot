@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 28, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates SourceGear Vault/Fortress SCM to Jenkins. (Only limited functionality is implemented)",
+  "gav": "org.jenkins-ci.plugins:vault-scm-plugin:1.1.1",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17333/vault-scm-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17333"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "vault-scm-plugin",
+  "popularity": 22,
+  "releaseTimestamp": "2013-02-28T19:41:19.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/vault-scm-plugin",
+  "sha1": "g2hl9EH4CnBpDxRCh4fFJco6PQs=",
+  "sha256": "uGV4v8Z3m8qBCbRts/Rp8lKPEPaqQDh9WfJAe/yuBCc=",
+  "size": 27369,
+  "title": "SourceGear Vault",
+  "url": "https://updates.jenkins.io/download/plugins/vault-scm-plugin/1.1.1/vault-scm-plugin.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/vault-scm-plugin"
+}

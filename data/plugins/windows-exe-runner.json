@@ -1,0 +1,46 @@
+{
+  "buildDate": "Dec 30, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "321.vd7cc1f2a_52c8"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plug-in is used to run Windows executables",
+  "gav": "org.jenkins-ci.plugins:windows-exe-runner:35.vea_7d292d39a_2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17518/windows-exe-runner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17518"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "windows"
+  ],
+  "name": "windows-exe-runner",
+  "popularity": 823,
+  "previousTimestamp": "2013-08-19T12:51:25.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2022-12-30T11:27:46.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/windows-exe-runner-plugin",
+  "sha1": "1QmvFBJogAGpY7S+j4Ip72yBpBY=",
+  "sha256": "lB4rXOkqp2wHehNW891KiqmsqJ+XsRK/1CVpD5ei+YU=",
+  "size": 18020,
+  "title": "Windows Exe Runner",
+  "url": "https://updates.jenkins.io/download/plugins/windows-exe-runner/35.vea_7d292d39a_2/windows-exe-runner.hpi",
+  "version": "35.vea_7d292d39a_2",
+  "wiki": "https://plugins.jenkins.io/windows-exe-runner"
+}

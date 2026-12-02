@@ -1,0 +1,41 @@
+{
+  "buildDate": "Nov 01, 2021",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "srikns",
+      "name": "Srikant Noorani"
+    },
+    {
+      "developerId": "pramodanarase",
+      "name": "pramod anarase"
+    }
+  ],
+  "excerpt": "This plug-in does performance comparison and exports outputs to various formats based upon the configuration",
+  "gav": "org.jenkins-ci.plugins:ca-apm:2.1.8",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21424/ca-apm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21424"
+    }
+  ],
+  "labels": [],
+  "name": "ca-apm",
+  "popularity": 31,
+  "previousTimestamp": "2021-08-23T07:13:04.00Z",
+  "previousVersion": "2.1.7",
+  "releaseTimestamp": "2021-11-01T07:39:12.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/ca-apm-plugin",
+  "sha1": "fbrTeNz7FDvBn8DxylskrPE4PvM=",
+  "sha256": "q5UmTWXnQqmnMOcC2aDTQSaE7zDvtLoZDG0ZLMXhWbY=",
+  "size": 11405472,
+  "title": "CA-APM",
+  "url": "https://updates.jenkins.io/download/plugins/ca-apm/2.1.8/ca-apm.hpi",
+  "version": "2.1.8",
+  "wiki": "https://plugins.jenkins.io/ca-apm"
+}

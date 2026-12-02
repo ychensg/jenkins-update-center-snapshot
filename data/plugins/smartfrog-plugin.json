@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 15, 2016",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lvotypkova",
+      "name": "Lucie Votypkova"
+    },
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    }
+  ],
+  "excerpt": "SmartFrog support plugin for Hudson developed by Dominik Pospisil, currently maintained by Radoslav Husar/Vojtech Juranek.",
+  "gav": "org.jenkins-ci.plugins:smartfrog-plugin:2.2.6",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18055/smartfrog-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18055"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "smartfrog-plugin",
+  "popularity": 9,
+  "previousTimestamp": "2016-04-14T14:20:12.00Z",
+  "previousVersion": "2.2.5",
+  "releaseTimestamp": "2016-04-15T10:28:32.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/smartfrog-plugin",
+  "sha1": "VXz3IzjLYeGWAo1UliC3XhQsJFY=",
+  "sha256": "BP4eXH8bcujQtQa2hTs2v0ivh6UJj7ort/7fApeieQI=",
+  "size": 58994,
+  "title": "SmartFrog Builder",
+  "url": "https://updates.jenkins.io/download/plugins/smartfrog-plugin/2.2.6/smartfrog-plugin.hpi",
+  "version": "2.2.6",
+  "wiki": "https://plugins.jenkins.io/smartfrog-plugin"
+}

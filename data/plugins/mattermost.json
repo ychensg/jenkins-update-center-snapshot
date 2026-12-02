@@ -1,0 +1,65 @@
+{
+  "buildDate": "Nov 13, 2026",
+  "compatibleSinceVersion": "2.4.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1458.v38661c0638e2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jovandeginste",
+      "name": "Jo Vandeginste"
+    }
+  ],
+  "excerpt": "This plugin is a Mattermost notifier that can publish build status to Mattermost channels.",
+  "gav": "org.jenkins-ci.plugins:mattermost:3.2.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21021/mattermost",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21021"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "mattermost",
+  "popularity": 1920,
+  "previousTimestamp": "2026-11-12T08:58:03.00Z",
+  "previousVersion": "3.2.0",
+  "releaseTimestamp": "2026-11-13T21:36:33.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/mattermost-plugin",
+  "sha1": "OkIUuX5ZBaXRVk3vMwfX8KJ97BI=",
+  "sha256": "IjbIwnVp2IJyHrDCQIirfOf//TUGN/8Esfy5Xf4GQyM=",
+  "size": 117182,
+  "title": "Mattermost Notification",
+  "url": "https://updates.jenkins.io/download/plugins/mattermost/3.2.2/mattermost.hpi",
+  "version": "3.2.2",
+  "wiki": "https://plugins.jenkins.io/mattermost"
+}

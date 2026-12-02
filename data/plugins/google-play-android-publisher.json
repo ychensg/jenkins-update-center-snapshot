@@ -1,0 +1,65 @@
+{
+  "buildDate": "Aug 21, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.10-2.0"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "1.0.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.12.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.22"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "orrc",
+      "name": "Christopher Orr"
+    }
+  ],
+  "excerpt": "Enables Jenkins to manage and upload Android app files (AAB or APK) to Google Play.",
+  "gav": "org.jenkins-ci.plugins:google-play-android-publisher:4.2",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19721/google-play-android-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19721"
+    }
+  ],
+  "labels": [
+    "android",
+    "upload"
+  ],
+  "name": "google-play-android-publisher",
+  "popularity": 1628,
+  "previousTimestamp": "2021-01-18T01:06:13.00Z",
+  "previousVersion": "4.1",
+  "releaseTimestamp": "2021-08-21T14:16:05.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/google-play-android-publisher-plugin",
+  "sha1": "ZB0Qt501vDmIADROls44acaN0VM=",
+  "sha256": "LLNOlLfy35wy/26C5REhPPuLqnuT9W4dYjGpPQGgmv0=",
+  "size": 3763831,
+  "title": "Google Play Android Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/google-play-android-publisher/4.2/google-play-android-publisher.hpi",
+  "version": "4.2",
+  "wiki": "https://plugins.jenkins.io/google-play-android-publisher"
+}

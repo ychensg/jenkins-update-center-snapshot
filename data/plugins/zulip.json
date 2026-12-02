@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 08, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1207.va_09d5100410f"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "butchyyyy",
+      "name": "Milan Konir"
+    }
+  ],
+  "excerpt": "This plugin is a Zulip bot that can publish build statuses and send messages to Zulip streams.",
+  "gav": "org.jenkins-ci.plugins:zulip:2.1.1",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zulip-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zulip-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "zulip",
+  "popularity": 127,
+  "previousTimestamp": "2023-09-04T19:27:48.00Z",
+  "previousVersion": "2.1.0",
+  "releaseTimestamp": "2023-09-08T13:16:55.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/zulip-plugin",
+  "sha1": "swlj8ZNB/dNumwjVEpH405aWSsY=",
+  "sha256": "/z6UWE68r9v69Gyp+ebhCw0cWlnlfiwybSYEeUtmIcI=",
+  "size": 35125,
+  "title": "Zulip",
+  "url": "https://updates.jenkins.io/download/plugins/zulip/2.1.1/zulip.hpi",
+  "version": "2.1.1",
+  "wiki": "https://plugins.jenkins.io/zulip"
+}

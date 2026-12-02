@@ -1,0 +1,46 @@
+{
+  "buildDate": "Mar 30, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "copyartifact",
+      "optional": true,
+      "version": "1.14"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "1.398"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Simpler version of Promoted Builds plugin, with only manual promotion of builds.",
+  "gav": "org.jenkins-ci.plugins:promoted-builds-simple:1.9",
+  "health": 6,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15702/promoted-builds-simple",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15702"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "promoted-builds-simple",
+  "popularity": 646,
+  "previousTimestamp": "2011-02-26T01:12:04.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2011-03-30T05:55:03.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/promoted-builds-simple-plugin",
+  "sha1": "Q710UWrUUlaLRkSqOclH5RB9xN8=",
+  "sha256": "A4BMUsirrtl+mvND4u5QHQIE0jzlODfAkGgI1kmtCys=",
+  "size": 3414900,
+  "title": "Promoted Builds (Simple)",
+  "url": "https://updates.jenkins.io/download/plugins/promoted-builds-simple/1.9/promoted-builds-simple.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/promoted-builds-simple"
+}

@@ -1,0 +1,27 @@
+{
+  "buildDate": "Oct 03, 2016",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bsideup",
+      "name": "Sergei Egorov"
+    }
+  ],
+  "excerpt": "Adds Jucies Update Center that provides plugins distributed in more flexible way.",
+  "gav": "org.jenkins-ci.plugins:jucies:0.2.1",
+  "health": 25,
+  "labels": [],
+  "name": "jucies",
+  "popularity": 29,
+  "previousTimestamp": "2016-05-26T06:13:02.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2016-10-03T12:23:28.00Z",
+  "requiredCore": "1.609.3",
+  "sha1": "82fhRnWdkr9qNb2UnUZqZVFab5s=",
+  "sha256": "mIRVGb24zAlp2Ez1q5CWrZYKOcAmen2/hoVzYYHvk9M=",
+  "size": 6061,
+  "title": "Jucies Update Center",
+  "url": "https://updates.jenkins.io/download/plugins/jucies/0.2.1/jucies.hpi",
+  "version": "0.2.1",
+  "wiki": "https://plugins.jenkins.io/jucies"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jan 25, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "A plugin used to record build information to database.",
+  "gav": "org.jenkins-ci.plugins:audit2db:0.5",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/audit2db-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/audit2db-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17533/audit2db",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17533"
+    }
+  ],
+  "labels": [
+    "user",
+    "adopt-this-plugin"
+  ],
+  "name": "audit2db",
+  "popularity": 194,
+  "previousTimestamp": "2013-01-21T06:06:23.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2013-01-25T00:37:14.00Z",
+  "requiredCore": "1.460",
+  "scm": "https://github.com/jenkinsci/audit2db-plugin",
+  "sha1": "I3DKjt+ClTYItaKHWoInLoCa/2Y=",
+  "sha256": "KhUwpl3tUGuHlowM41NUkyF8YWTC4SKmIBfPCl7tp4M=",
+  "size": 8335967,
+  "title": "Audit to Database",
+  "url": "https://updates.jenkins.io/download/plugins/audit2db/0.5/audit2db.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/audit2db"
+}

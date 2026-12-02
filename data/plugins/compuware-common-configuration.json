@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin provides access to BMC global configurations.",
+  "gav": "com.compuware.jenkins:compuware-common-configuration:1.0.17",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23140/compuware-common-configuration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23140"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-common-configuration",
+  "popularity": 81,
+  "previousTimestamp": "2023-04-06T14:51:41.00Z",
+  "previousVersion": "1.0.16",
+  "releaseTimestamp": "2026-09-25T04:00:33.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/compuware-common-configuration-plugin",
+  "sha1": "rsnc0hrtZi7AXbm0zCFALVEg36k=",
+  "sha256": "UYDxCNbGYtW7goAS9GSH08+AQZJEZ/SABjDQwaKS1gQ=",
+  "size": 498272,
+  "title": "BMC AMI Common Configuration",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-common-configuration/1.0.17/compuware-common-configuration.hpi",
+  "version": "1.0.17",
+  "wiki": "https://plugins.jenkins.io/compuware-common-configuration"
+}

@@ -1,0 +1,51 @@
+{
+  "buildDate": "Sep 20, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "antweiss",
+      "name": "Anton Weiss"
+    }
+  ],
+  "excerpt": "This plugin enables integrating Codefresh pipleines with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:codefresh:1.8",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21678/codefresh",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21678"
+    }
+  ],
+  "labels": [
+    "builder",
+    "docker",
+    "external"
+  ],
+  "name": "codefresh",
+  "popularity": 38,
+  "previousTimestamp": "2018-05-06T18:13:32.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2018-09-20T09:57:02.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/codefresh-plugin",
+  "sha1": "Sdu/yEtTbUqUhQ2KXqw2EFZKyj4=",
+  "sha256": "uDUbmFHuy6z7mlRQHlzfuE0WuKxHPXi1IKan7EBkF/U=",
+  "size": 5232236,
+  "title": "Codefresh Integration",
+  "url": "https://updates.jenkins.io/download/plugins/codefresh/1.8/codefresh.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/codefresh"
+}

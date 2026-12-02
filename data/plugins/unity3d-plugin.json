@@ -1,0 +1,43 @@
+{
+  "buildDate": "Sep 11, 2015",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bobdu",
+      "name": "Bob"
+    }
+  ],
+  "excerpt": "This plugin can run <a href=\"http://unity3d.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Unity 3d</a> Editor builds.",
+  "gav": "org.jenkins-ci.plugins:unity3d-plugin:1.3",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16422/unity3d-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16422"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/unity3d-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/unity3d-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "unity3d-plugin",
+  "popularity": 1527,
+  "previousTimestamp": "2015-09-10T21:37:14.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2015-09-11T14:16:27.00Z",
+  "requiredCore": "1.436",
+  "scm": "https://github.com/jenkinsci/unity3d-plugin",
+  "sha1": "O2i3/m57MQFZ0WTkiq+Vs+nY6CI=",
+  "sha256": "7rM9pIeGkFACEAOTSiRbidcgaVbnfUguxHLB9qUmYgE=",
+  "size": 76997,
+  "title": "Unity3d",
+  "url": "https://updates.jenkins.io/download/plugins/unity3d-plugin/1.3/unity3d-plugin.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/unity3d-plugin"
+}

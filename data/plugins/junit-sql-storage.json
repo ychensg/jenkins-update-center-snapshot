@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 02, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "flyway-api",
+      "optional": false,
+      "version": "13.11.1-494.v52b_5b_550d473"
+    },
+    {
+      "name": "opentelemetry-api",
+      "optional": false,
+      "version": "1.54.1.102.v276c93ee966d"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "343.v7fdd4652e742"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1437.v12280a_c49b_50"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Provides a pluggable storage extension for the junit plugin with a SQL database.",
+  "gav": "io.jenkins.plugins:junit-sql-storage:447.va_3758dd32a_a_e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/junit-sql-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/junit-sql-storage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "junit-sql-storage",
+  "popularity": 210,
+  "previousTimestamp": "2026-10-13T20:30:09.00Z",
+  "previousVersion": "440.v2569a_53c1739",
+  "releaseTimestamp": "2026-11-02T23:13:24.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/junit-sql-storage-plugin",
+  "sha1": "GYIZCHk71OUd6FEZhNEwKTCYla4=",
+  "sha256": "ZORs4Zr1YUzOiRXItJdizOwXhnXlPHW/WzOfFxddbDw=",
+  "size": 79058,
+  "title": "Junit SQL Storage",
+  "url": "https://updates.jenkins.io/download/plugins/junit-sql-storage/447.va_3758dd32a_a_e/junit-sql-storage.hpi",
+  "version": "447.va_3758dd32a_a_e",
+  "wiki": "https://plugins.jenkins.io/junit-sql-storage"
+}

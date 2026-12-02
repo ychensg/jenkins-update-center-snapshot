@@ -1,0 +1,32 @@
+{
+  "buildDate": "Mar 01, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows you to create Selenium server instance for each project build.",
+  "gav": "org.jvnet.hudson.plugins:seleniumrc-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16084/seleniumrc-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16084"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "seleniumrc-plugin",
+  "popularity": 230,
+  "releaseTimestamp": "2011-03-01T18:27:44.00Z",
+  "requiredCore": "1.366",
+  "scm": "https://github.com/jenkinsci/seleniumrc-plugin",
+  "sha1": "ULZBFhnLxv1sGK6Rnojt6mQzXAs=",
+  "sha256": "Enl8PP3Aq58qMbm8Xm9bnVXmkcNbkv6mzjsxVPioQC0=",
+  "size": 12089,
+  "title": "SeleniumRC",
+  "url": "https://updates.jenkins.io/download/plugins/seleniumrc-plugin/1.0/seleniumrc-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/seleniumrc-plugin"
+}

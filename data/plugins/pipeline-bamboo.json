@@ -1,0 +1,62 @@
+{
+  "buildDate": "Oct 24, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.68"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.25"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.21"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kflavin",
+      "name": "Kyle Flavin"
+    }
+  ],
+  "excerpt": "A Bamboo step plugin for pipeline",
+  "gav": "com.logmein:pipeline-bamboo:0.0.2",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23171/pipeline-bamboo",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23171"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-bamboo",
+  "popularity": 128,
+  "previousTimestamp": "2017-10-24T16:21:52.00Z",
+  "previousVersion": "0.0.1",
+  "releaseTimestamp": "2017-10-24T16:43:47.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/pipeline-bamboo-plugin",
+  "sha1": "r7gYXnpWin2iXAqAKLxgL/PR+2k=",
+  "sha256": "sdLB3BdJaBJRido2dnEV6CV33ysjnXGxUgm3TRhICgc=",
+  "size": 3385792,
+  "title": "Pipeline: Bamboo Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-bamboo/0.0.2/pipeline-bamboo.hpi",
+  "version": "0.0.2",
+  "wiki": "https://plugins.jenkins.io/pipeline-bamboo"
+}

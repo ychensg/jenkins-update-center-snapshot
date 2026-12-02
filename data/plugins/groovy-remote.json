@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 12, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Groovy Remote Control Plugin",
+  "gav": "org.jenkinsci.plugins:groovy-remote:0.2",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17604/groovy-remote",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17604"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "groovy-related",
+    "adopt-this-plugin"
+  ],
+  "name": "groovy-remote",
+  "popularity": 565,
+  "previousTimestamp": "2012-08-09T12:40:18.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2012-09-12T11:30:54.00Z",
+  "requiredCore": "1.475",
+  "scm": "https://github.com/jenkinsci/groovy-remote-control-plugin",
+  "sha1": "0rhRQWmdaOqU8FN2UZCM2htpB/M=",
+  "sha256": "Bwq2nzD5C5nY8GYTFwfRRVWMsvURtVvRoq6ft18GPnQ=",
+  "size": 162879,
+  "title": "Groovy Remote Control",
+  "url": "https://updates.jenkins.io/download/plugins/groovy-remote/0.2/groovy-remote.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/groovy-remote"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 16, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    }
+  ],
+  "excerpt": "Provides the &#34;People&#34; view and API that were part of Jenkins up to version 2.451.",
+  "gav": "io.jenkins.plugins:people-view:1.16.v774d3b_4b_3a_f3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29420/people-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29420"
+    }
+  ],
+  "labels": [],
+  "name": "people-view",
+  "popularity": 2513,
+  "previousTimestamp": "2024-05-21T11:31:39.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2025-08-16T13:17:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/people-view-plugin",
+  "sha1": "uMbdJmTWEVYv0uXaROU0Oc3n0i4=",
+  "sha256": "GkSQWMcW/YQSpaYNoKIx24hr+tOU8R0lsv9y7DOqIZg=",
+  "size": 48582,
+  "title": "People View",
+  "url": "https://updates.jenkins.io/download/plugins/people-view/1.16.v774d3b_4b_3a_f3/people-view.hpi",
+  "version": "1.16.v774d3b_4b_3a_f3",
+  "wiki": "https://plugins.jenkins.io/people-view"
+}

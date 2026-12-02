@@ -1,0 +1,57 @@
+{
+  "buildDate": "Jan 04, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "1.30.1"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.28.1"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.341"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aws_sae_jenkinsio",
+      "name": "AWS SAE Jenkins User AWS SAE Jenkins User"
+    }
+  ],
+  "excerpt": "Simplify automated deployments of serverless applications by using AWS SAM Templates.",
+  "gav": "io.jenkins.plugins:aws-sam:1.2.13",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-sam-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-sam-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24422/aws-sam",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24422"
+    }
+  ],
+  "labels": [],
+  "name": "aws-sam",
+  "popularity": 244,
+  "previousTimestamp": "2024-01-04T22:56:43.00Z",
+  "previousVersion": "1.2.12",
+  "releaseTimestamp": "2024-01-04T23:44:13.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/aws-sam-plugin",
+  "sha1": "sQOTmSBr3w98lfFHo3KAm+gNt2I=",
+  "sha256": "Bh+0XNii1LlNOHLh5p9h17gZy2X/U9eKqr3xnndO6lU=",
+  "size": 114115,
+  "title": "AWS SAM",
+  "url": "https://updates.jenkins.io/download/plugins/aws-sam/1.2.13/aws-sam.hpi",
+  "version": "1.2.13",
+  "wiki": "https://plugins.jenkins.io/aws-sam"
+}

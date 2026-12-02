@@ -1,0 +1,60 @@
+{
+  "buildDate": "Jun 13, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "elitecoder",
+      "name": "Mukul Sharma"
+    },
+    {
+      "developerId": "ltyler",
+      "name": "Lance Tyler"
+    },
+    {
+      "developerId": "msolnit",
+      "name": "msolnit"
+    }
+  ],
+  "excerpt": "Integrates <a href=\"http://www.soasta.com/products/cloudtest/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SOASTA CloudTest</a> and <a href=\"http://www.soasta.com/products/touchtest/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SOASTA TouchTest</a> features into Jenkins.",
+  "gav": "com.soasta.jenkins:cloudtest:2.25",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17527/cloudtest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17527"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudtest-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudtest-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "external",
+    "ios",
+    "report"
+  ],
+  "name": "cloudtest",
+  "popularity": 78,
+  "previousTimestamp": "2016-06-02T23:07:53.00Z",
+  "previousVersion": "2.24",
+  "releaseTimestamp": "2016-06-13T17:42:34.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/cloudtest-plugin",
+  "sha1": "4IbxJ/6m7jgI0mAmzsz2XDNc9qY=",
+  "sha256": "v+NSJM1tt9Pv/cM5HICUWoQTqEAtzrUpaKp2NLB0U0g=",
+  "size": 1646425,
+  "title": "SOASTA CloudTest",
+  "url": "https://updates.jenkins.io/download/plugins/cloudtest/2.25/cloudtest.hpi",
+  "version": "2.25",
+  "wiki": "https://plugins.jenkins.io/cloudtest"
+}

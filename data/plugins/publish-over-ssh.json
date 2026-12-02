@@ -1,0 +1,74 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "publish-over",
+      "optional": false,
+      "version": "242.vf56f6892cb_b_a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gmcdonald",
+      "name": "Gavin McDonald"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Send build artifacts over SSH",
+  "gav": "org.jenkins-ci.plugins:publish-over-ssh:409.v73ca_23a_5b_48e",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/publish-over-ssh-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/publish-over-ssh-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "upload"
+  ],
+  "name": "publish-over-ssh",
+  "popularity": 50852,
+  "previousTimestamp": "2026-08-08T18:24:16.00Z",
+  "previousVersion": "406.v3a_d4c0a_5f233",
+  "releaseTimestamp": "2026-08-15T09:26:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/publish-over-ssh-plugin",
+  "sha1": "8AUsLEdT60NJ3FMdBfXBWjWsCFY=",
+  "sha256": "F4xDXzQljakt3RUyk4CZtsV1RLSmBFSKKaqhfvcp8ec=",
+  "size": 740825,
+  "title": "Publish Over SSH",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-ssh/409.v73ca_23a_5b_48e/publish-over-ssh.hpi",
+  "version": "409.v73ca_23a_5b_48e",
+  "wiki": "https://plugins.jenkins.io/publish-over-ssh"
+}

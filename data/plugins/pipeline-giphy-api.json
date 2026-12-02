@@ -1,0 +1,57 @@
+{
+  "buildDate": "Nov 21, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.7"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "1.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aviadlevy",
+      "name": "Aviad Levy"
+    }
+  ],
+  "excerpt": "Giphy API Plugin",
+  "gav": "org.jenkins-ci.plugins:pipeline-giphy-api:2.0.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24125/pipeline-giphy-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24125"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-giphy-api",
+  "popularity": 35,
+  "previousTimestamp": "2018-09-28T14:05:16.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2019-11-21T20:22:53.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/pipeline-giphy-api-plugin",
+  "sha1": "MTfhSQ9i6MUX7es2OrTRNsYWK+Y=",
+  "sha256": "B4x5Livbl/u+Ri16mJL8wRCTANH08Dj8BhHdUbk/cAU=",
+  "size": 1272981,
+  "title": "Giphy API",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-giphy-api/2.0.1/pipeline-giphy-api.hpi",
+  "version": "2.0.1",
+  "wiki": "https://plugins.jenkins.io/pipeline-giphy-api"
+}

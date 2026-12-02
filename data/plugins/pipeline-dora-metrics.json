@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bisman",
+      "name": "Bisman"
+    }
+  ],
+  "excerpt": "DORA metrics and pipeline metrics for Jenkins, worked out from the builds you already run. Tracks deployment frequency, lead time, time to restore and change failure rate, ranks failing and slow pipelines and stages, and keeps everything in an embedded database with a REST API and CSV export.",
+  "gav": "io.jenkins.plugins:pipeline-dora-metrics:63.v2b_dedf13447d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-dora-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-dora-metrics-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devops",
+    "pipeline",
+    "report"
+  ],
+  "name": "pipeline-dora-metrics",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-27T19:43:52.00Z",
+  "previousVersion": "60.v25057ef00d00",
+  "releaseTimestamp": "2026-11-30T19:54:29.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/pipeline-dora-metrics-plugin",
+  "sha1": "jOUtpnoVMVZTmCidIPguOc1P4WA=",
+  "sha256": "sOMFZuFI4JTWu574ICSQA9OfV8H3xP1ODLVC8ANVBCE=",
+  "size": 12312557,
+  "title": "Pipeline DORA Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-dora-metrics/63.v2b_dedf13447d/pipeline-dora-metrics.hpi",
+  "version": "63.v2b_dedf13447d",
+  "wiki": "https://plugins.jenkins.io/pipeline-dora-metrics"
+}

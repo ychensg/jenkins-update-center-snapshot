@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 08, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.5.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.5.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "arty13",
+      "name": "Art V"
+    }
+  ],
+  "excerpt": "Adds PreBuildMerge Trait to Git Plugin",
+  "gav": "org.jenkins-ci.plugins:git-prebuildmerge-trait:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23049/git-prebuildmerge-trait",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23049"
+    }
+  ],
+  "labels": [],
+  "name": "git-prebuildmerge-trait",
+  "popularity": 260,
+  "releaseTimestamp": "2017-08-08T08:02:47.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/git-prebuildmerge-trait-plugin",
+  "sha1": "fibFOrpBTV1AKCDrPFzlzkcuncM=",
+  "sha256": "lU17m9BAPpvOsDzWqXAezPrn9an5nWV9Y0IL5w30hug=",
+  "size": 7402,
+  "title": "Git PreBuildMerge Trait",
+  "url": "https://updates.jenkins.io/download/plugins/git-prebuildmerge-trait/1.0/git-prebuildmerge-trait.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/git-prebuildmerge-trait"
+}

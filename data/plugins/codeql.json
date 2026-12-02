@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 26, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "issc29",
+      "name": "Isaac Cohen"
+    }
+  ],
+  "excerpt": "This plugin installs <a href=\"https://codeql.github.com/docs/codeql-cli/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CodeQL CLI</a> and allows users to invoke CodeQL CLI commands in a pipeline.",
+  "gav": "io.jenkins.plugins:codeql:1.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/codeql-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codeql-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cli",
+    "devsecops",
+    "github",
+    "security"
+  ],
+  "name": "codeql",
+  "popularity": 116,
+  "releaseTimestamp": "2021-07-26T15:22:19.00Z",
+  "requiredCore": "2.190.3",
+  "scm": "https://github.com/jenkinsci/codeql-plugin",
+  "sha1": "ZeKdR97s3/Y/KKZDhZ2d4m5C1Q0=",
+  "sha256": "cNjWfEwUxZPl85ybbYUpRT0JlYahZxDZoDFvfU/lWcY=",
+  "size": 2192654,
+  "title": "CodeQL",
+  "url": "https://updates.jenkins.io/download/plugins/codeql/1.0/codeql.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/codeql"
+}

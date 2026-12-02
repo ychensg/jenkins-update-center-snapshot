@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 14, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git-server",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "This plugin manages JENKINS_HOME/userContent under Git",
+  "gav": "org.jenkins-ci.plugins:git-userContent:1.4",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17593/git-userContent",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17593"
+    }
+  ],
+  "labels": [],
+  "name": "git-userContent",
+  "popularity": 306,
+  "previousTimestamp": "2012-08-30T00:59:57.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2014-10-14T23:40:39.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/git-userContent-plugin",
+  "sha1": "Gb4jrVfsYJ3kfDjJ6pokQEd9fbs=",
+  "sha256": "/3ZrlK8gKBpi+WA5sefBNN07uP4vgjUIoqBn4TI3GBI=",
+  "size": 210772,
+  "title": "/userContent in Git",
+  "url": "https://updates.jenkins.io/download/plugins/git-userContent/1.4/git-userContent.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/git-userContent"
+}

@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 29, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.3"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.33"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bkmeneguello",
+      "name": "Bruno Meneguello"
+    },
+    {
+      "developerId": "danielburgmann",
+      "name": "Daniel Burgmann"
+    }
+  ],
+  "excerpt": "This plugin can notify some endpoints about events that occur in Jenkins",
+  "gav": "org.jenkins-ci.plugins:extreme-notification:1.6",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18428/extreme-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18428"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "extreme-notification",
+  "popularity": 289,
+  "previousTimestamp": "2017-10-20T17:57:48.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2019-10-29T19:04:02.00Z",
+  "requiredCore": "1.653",
+  "scm": "https://github.com/jenkinsci/extreme-notification-plugin",
+  "sha1": "cHr2rd7j72AMUQtLCJazAKra7Tk=",
+  "sha256": "fROs8RX1k4AwwT2HgFOCpe2gNXTxFNd7PRALU61/oUc=",
+  "size": 829523,
+  "title": "Extreme Notification",
+  "url": "https://updates.jenkins.io/download/plugins/extreme-notification/1.6/extreme-notification.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/extreme-notification"
+}

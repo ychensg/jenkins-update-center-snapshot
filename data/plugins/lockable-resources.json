@@ -1,0 +1,106 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1028.vc22910142650"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "mpokornyetm",
+      "name": "Martin Pokorny"
+    },
+    {
+      "developerId": "haithir",
+      "name": "Heiko Bennewitz"
+    },
+    {
+      "developerId": "g3n35i5",
+      "name": "Jan-Frederik Schmidt"
+    }
+  ],
+  "excerpt": "This plugin allows to define external resources (such as printers, phones, computers) that can be locked by builds. If a build requires an external resource which is already locked, it will wait for the resource to be free.",
+  "gav": "org.6wind.jenkins:lockable-resources:1612.ve6a_40d240718",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/lockable-resources-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lockable-resources-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "pipeline",
+    "slaves"
+  ],
+  "name": "lockable-resources",
+  "popularity": 73217,
+  "previousTimestamp": "2026-11-24T17:32:28.00Z",
+  "previousVersion": "1611.vd91dca_329d61",
+  "releaseTimestamp": "2026-11-30T13:21:11.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/lockable-resources-plugin",
+  "sha1": "RQrUYZb1k1ZZnvywKbAOY4W8gYQ=",
+  "sha256": "8iYF3p61OBY1+fgBXiZo+Smdc2aSGstLo0fTsO5jw9A=",
+  "size": 386139,
+  "title": "Lockable Resources",
+  "url": "https://updates.jenkins.io/download/plugins/lockable-resources/1612.ve6a_40d240718/lockable-resources.hpi",
+  "version": "1612.ve6a_40d240718",
+  "wiki": "https://plugins.jenkins.io/lockable-resources"
+}

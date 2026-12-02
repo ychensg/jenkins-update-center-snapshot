@@ -1,0 +1,68 @@
+{
+  "buildDate": "Sep 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "leduchieu_101",
+      "name": "Hieu"
+    }
+  ],
+  "excerpt": "Discord Notifier allows you to send Discord embeds about your builds via Discord&#39;s webhooks.",
+  "gav": "nz.co.jammehcow:discord-notifier:281.v41a_01a_c2e7dc",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/discord-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/discord-notifier-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "discord-notifier",
+  "popularity": 1454,
+  "previousTimestamp": "2026-08-28T18:06:04.00Z",
+  "previousVersion": "279.v0129a_7341fa_7",
+  "releaseTimestamp": "2026-09-07T22:17:11.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/discord-notifier-plugin",
+  "sha1": "e2g1AwvJRKK1aE5VIKZKBJ+s2hw=",
+  "sha256": "jyIOshfm+uGRUzkaTSxhZ5dnsPysVUIzJqCr9YRKp8I=",
+  "size": 223534,
+  "title": "Discord Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/discord-notifier/281.v41a_01a_c2e7dc/discord-notifier.hpi",
+  "version": "281.v41a_01a_c2e7dc",
+  "wiki": "https://plugins.jenkins.io/discord-notifier"
+}

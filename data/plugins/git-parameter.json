@@ -1,0 +1,74 @@
+{
+  "buildDate": "Jun 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-3"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "968.v8f17397e87b_8"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "klimas7",
+      "name": "Boguslaw Klimas"
+    },
+    {
+      "developerId": "ngiger",
+      "name": "ngiger"
+    }
+  ],
+  "excerpt": "Adds ability to choose branches, tags or revisions from git repositories configured in project.",
+  "gav": "org.jenkins-ci.tools:git-parameter:462.463.v496a_59f698e5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-parameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git",
+    "parameter",
+    "scm-related"
+  ],
+  "name": "git-parameter",
+  "popularity": 51389,
+  "previousTimestamp": "2026-01-15T15:45:42.00Z",
+  "previousVersion": "462.vdcf3df2ed2ca_",
+  "releaseTimestamp": "2026-06-19T13:05:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/git-parameter-plugin",
+  "sha1": "I/rYHuL2CgXcsEwwDtSbNWo7poE=",
+  "sha256": "UaF5OSVHxdSzAi+SY0LwVW51RooR6Lrqw3cQZSqoGhc=",
+  "size": 76317,
+  "title": "Git Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/git-parameter/462.463.v496a_59f698e5/git-parameter.hpi",
+  "version": "462.463.v496a_59f698e5",
+  "wiki": "https://plugins.jenkins.io/git-parameter"
+}

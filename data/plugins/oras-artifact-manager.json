@@ -1,0 +1,67 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "oras-java-api",
+      "optional": false,
+      "version": "0.8.1-211.v1c439df970b_b_"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "465.v25d9fdc88c26"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Stores archived build artifacts and stashes in an OCI registry using <a href=\"https://oras.land/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ORAS</a>. Each Jenkins job is mapped to an OCI repository (its full name, sanitized), and each build&#39;s artifacts are anchored by a small &#34;root&#34; artifact tagged with the build number. Every archived file is pushed as its own single-layer artifact that refers back to the build&#39;s root artifact using the OCI 1.1 referrers mechanism, so the set of files archived for a build can be discovered with a single referrers API call.",
+  "gav": "io.jenkins.plugins:oras-artifact-manager:15.vf6b_b_89da_9103",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oras-artifact-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oras-artifact-manager-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "oras-artifact-manager",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-08T12:16:47.00Z",
+  "previousVersion": "12.v2c37b_1065f90",
+  "releaseTimestamp": "2026-08-10T13:46:23.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/oras-artifact-manager-plugin",
+  "sha1": "r6CeiJQvtLETWqhjELY+SEXG32Q=",
+  "sha256": "Bls0PUOtMA6dGWzKrOTLgfjUUXisHm7Sb8r/j0ixCH8=",
+  "size": 47137,
+  "title": "ORAS Artifact Manager",
+  "url": "https://updates.jenkins.io/download/plugins/oras-artifact-manager/15.vf6b_b_89da_9103/oras-artifact-manager.hpi",
+  "version": "15.vf6b_b_89da_9103",
+  "wiki": "https://plugins.jenkins.io/oras-artifact-manager"
+}

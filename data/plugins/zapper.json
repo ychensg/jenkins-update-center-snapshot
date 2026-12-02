@@ -1,0 +1,31 @@
+{
+  "buildDate": "May 07, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "adedayo",
+      "name": "Adedayo Adetoye"
+    }
+  ],
+  "excerpt": "Runs, after optionally building, OWASP ZAP for your automated security assessment",
+  "gav": "org.jenkins-ci.plugins:zapper:1.0.7",
+  "health": 25,
+  "labels": [
+    "post-build"
+  ],
+  "name": "zapper",
+  "popularity": 600,
+  "previousTimestamp": "2014-08-10T21:58:17.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2015-05-07T12:37:43.00Z",
+  "requiredCore": "1.580.3",
+  "scm": "https://github.com/jenkinsci/zapper-plugin",
+  "sha1": "34UIvZ0vshwvRhzAxmT8PT25PQc=",
+  "sha256": "kkC2SrxppTiKQ3yiRAtpEso3nh3enJIe10gEWOqZX6M=",
+  "size": 7572616,
+  "title": "OWASP ZAP",
+  "url": "https://updates.jenkins.io/download/plugins/zapper/1.0.7/zapper.hpi",
+  "version": "1.0.7",
+  "wiki": "https://plugins.jenkins.io/zapper"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Mar 01, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This is a plugin that makes JVM bypass all HTTPS certificate checks. Convenient if you deal with self-signed certificates and so on. Use with caution.",
+  "gav": "org.jenkins-ci.plugins:skip-certificate-check:50.vcfa_cdb_b_27312",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/skip-certificate-check-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skip-certificate-check-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "skip-certificate-check",
+  "popularity": 5218,
+  "previousTimestamp": "2022-12-14T17:59:48.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2025-03-01T17:41:39.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/skip-certificate-check-plugin",
+  "sha1": "+zruBW3jFUQ5XIi96Gk+ZPds1ao=",
+  "sha256": "GihOlCGulWNoYGpavw8wRr9daAmNTUew2/I55PKViwo=",
+  "size": 7221,
+  "title": "skip-certificate-check",
+  "url": "https://updates.jenkins.io/download/plugins/skip-certificate-check/50.vcfa_cdb_b_27312/skip-certificate-check.hpi",
+  "version": "50.vcfa_cdb_b_27312",
+  "wiki": "https://plugins.jenkins.io/skip-certificate-check"
+}

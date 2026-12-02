@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 08, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "xgleich1",
+      "name": "Daniel Gronau"
+    }
+  ],
+  "excerpt": "Watch over the changing size of your .apk file and fail your build once the change exceeds your specified threshold.",
+  "gav": "org.jenkins-ci.plugins:android-apk-size-watcher:1.0.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23120/android-apk-size-watcher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23120"
+    }
+  ],
+  "labels": [],
+  "name": "android-apk-size-watcher",
+  "popularity": 65,
+  "previousTimestamp": "2017-08-30T18:29:59.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2017-09-08T20:27:19.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/android-apk-size-watcher-plugin",
+  "sha1": "2eNVEaRva0RkCX5nIdR9lm65DOA=",
+  "sha256": "McP+Dy/5kgw9yZtVuOaF7BX3+NvYBFKfv8h/zt+IDus=",
+  "size": 6220178,
+  "title": "Android Apk Size Watcher",
+  "url": "https://updates.jenkins.io/download/plugins/android-apk-size-watcher/1.0.1/android-apk-size-watcher.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/android-apk-size-watcher"
+}

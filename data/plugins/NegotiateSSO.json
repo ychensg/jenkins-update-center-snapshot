@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 28, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.1.8-133.v17b_1ff2e0599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "farmgeek4life",
+      "name": "Bryson Gibbons"
+    }
+  ],
+  "excerpt": "Enables Single Sign-On with NTLM or Kerberos using Waffle (https://github.com/dblock/waffle).<br /> It uses a negotiate filter, and will fall back to a basic filter if negotiate fails.<br /> It is designed to work in conjunction with the Active Directory plugin, since it ties into the security realm currently set up.",
+  "gav": "org.jenkins-ci.plugins:NegotiateSSO:153.v85355f1cb_26d",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20822/NegotiateSSO",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20822"
+    }
+  ],
+  "labels": [],
+  "name": "NegotiateSSO",
+  "popularity": 255,
+  "previousTimestamp": "2024-09-14T06:52:51.00Z",
+  "previousVersion": "139.v4a_fed9695b_83",
+  "releaseTimestamp": "2025-01-28T17:46:55.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/negotiatesso-plugin",
+  "sha1": "Xt4+I+a8psjJssEvwsmYKYyxqRY=",
+  "sha256": "RtuyT6bHgNjG+ga/DuczEqFJYZx227DIeQBjPVG3/t8=",
+  "size": 1252902,
+  "title": "Windows Negotiate SSO",
+  "url": "https://updates.jenkins.io/download/plugins/NegotiateSSO/153.v85355f1cb_26d/NegotiateSSO.hpi",
+  "version": "153.v85355f1cb_26d",
+  "wiki": "https://plugins.jenkins.io/NegotiateSSO"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 15, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "spanyushkin",
+      "name": "Stanislav Panyushkin"
+    }
+  ],
+  "excerpt": "This plugin enables user authentication via WWPass.",
+  "gav": "org.jenkins-ci.plugins:wwpass-plugin:2.0",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18722/wwpass-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18722"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "wwpass-plugin",
+  "popularity": 0,
+  "previousTimestamp": "2014-02-06T11:52:05.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-12-15T12:00:59.00Z",
+  "requiredCore": "1.641",
+  "scm": "https://github.com/jenkinsci/wwpass-plugin",
+  "sha1": "HFaPt6IuntKrUzwqEFRSqTwQRtE=",
+  "sha256": "+BupIYrTQ4sk3+DKpfNPa80DkPj652qoBi7uv1SbuC4=",
+  "size": 287660,
+  "title": "WWPass Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/wwpass-plugin/2.0/wwpass-plugin.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/wwpass-plugin"
+}

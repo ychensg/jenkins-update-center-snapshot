@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 25, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "anttipitkanen",
+      "name": "Antti Pitkänen"
+    },
+    {
+      "developerId": "arcivanov",
+      "name": "Arcadiy Ivanov"
+    }
+  ],
+  "excerpt": "This plugin posts build notifications to your flow at <a href=\"https://www.flowdock.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flowdock</a>.",
+  "gav": "com.flowdock.jenkins:jenkins-flowdock-plugin:1.1.8",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/flowdock-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flowdock-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17564/jenkins-flowdock-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17564"
+    }
+  ],
+  "labels": [],
+  "name": "jenkins-flowdock-plugin",
+  "popularity": 201,
+  "previousTimestamp": "2015-01-09T08:46:28.00Z",
+  "previousVersion": "1.1.7",
+  "releaseTimestamp": "2015-10-25T21:38:59.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/flowdock-plugin",
+  "sha1": "6edczkHxwu1RSn1onoxxVpeI5VQ=",
+  "sha256": "1yW1CqPofkb09QP49savEccB+m8v7n3Yzl4sHdym4Z4=",
+  "size": 22698,
+  "title": "Flowdock",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-flowdock-plugin/1.1.8/jenkins-flowdock-plugin.hpi",
+  "version": "1.1.8",
+  "wiki": "https://plugins.jenkins.io/jenkins-flowdock-plugin"
+}

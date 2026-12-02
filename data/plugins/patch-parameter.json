@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jul 08, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "Defines a new parameter type that allows users to submit a patch, to be applied before a build.",
+  "gav": "org.jenkins-ci.plugins:patch-parameter:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17503/patch-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17503"
+    }
+  ],
+  "labels": [],
+  "name": "patch-parameter",
+  "popularity": 325,
+  "previousTimestamp": "2013-08-16T12:23:02.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-07-08T16:02:32.00Z",
+  "requiredCore": "1.509",
+  "scm": "https://github.com/jenkinsci/patch-parameter-plugin",
+  "sha1": "2EL0xcTtNM2wmO1cXa8Uj+tLNCE=",
+  "sha256": "uAoY9ZLiXyU+fu5XMbdYyiOx71byGatilScyQOV0FGY=",
+  "size": 167963,
+  "title": "patch-parameter",
+  "url": "https://updates.jenkins.io/download/plugins/patch-parameter/1.2/patch-parameter.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/patch-parameter"
+}

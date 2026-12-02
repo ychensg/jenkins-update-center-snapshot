@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 14, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "neethapai",
+      "name": "Neetha Pai"
+    }
+  ],
+  "excerpt": "This plugin integrates with Catalogic copy data management platform and facilitates the deployment of an virtual machine, application or storage volume as an optional step of a build or pipeline.",
+  "gav": "com.catalogic.ecxjenkins:catalogic-ecx:1.9",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21822/catalogic-ecx",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21822"
+    }
+  ],
+  "labels": [],
+  "name": "catalogic-ecx",
+  "popularity": 4,
+  "releaseTimestamp": "2016-10-14T16:38:08.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/catalogic-ecx-plugin",
+  "sha1": "KvTBwzf+3oOtEgTU0TPVhOpJFHI=",
+  "sha256": "O7mYHrtURyPdDzfgI3rcqhdC3LKNenuM4UzQfnzSTcs=",
+  "size": 1204685,
+  "title": "ECX Copy Data Management",
+  "url": "https://updates.jenkins.io/download/plugins/catalogic-ecx/1.9/catalogic-ecx.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/catalogic-ecx"
+}

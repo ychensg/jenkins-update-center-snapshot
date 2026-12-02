@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "3.0.0-218.vcd4dd1355de2"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "1013.v73c323e52b_1f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cyanbaz",
+      "name": "Caner Yanbaz"
+    }
+  ],
+  "excerpt": "A Jenkins plugin that allows parameters to be populated dynamically using JSON data from configurable sources.",
+  "gav": "io.jenkins.plugins:json-parameter:134.v1b_7a_1b_718a_dc",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/json-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/json-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "json-parameter",
+  "popularity": 41,
+  "previousTimestamp": "2026-06-29T12:08:53.00Z",
+  "previousVersion": "120.v3e5546f06794",
+  "releaseTimestamp": "2026-09-14T11:40:21.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/json-parameter-plugin",
+  "sha1": "xCTwJ11NFGV93oQmaZp5O4Fdd58=",
+  "sha256": "kFt4UzefP2A3KCvlzdlKkq8ThxgahhpS3M5ZrajBlhk=",
+  "size": 29188,
+  "title": "JSON Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/json-parameter/134.v1b_7a_1b_718a_dc/json-parameter.hpi",
+  "version": "134.v1b_7a_1b_718a_dc",
+  "wiki": "https://plugins.jenkins.io/json-parameter"
+}

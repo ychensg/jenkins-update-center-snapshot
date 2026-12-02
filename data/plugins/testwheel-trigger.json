@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 07, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-170.v023de017ccd7"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250517-173.v596efb_962a_31"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "prakashp1987",
+      "name": "Prakash"
+    }
+  ],
+  "excerpt": "Automate TestWheel framework tests in CI/CD pipelines with seamless integration and continuous validation.",
+  "gav": "io.jenkins.plugins:testwheel-trigger:75.vb_5b_9d217a_7de",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/testwheel-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testwheel-trigger-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "testwheel-trigger",
+  "popularity": 1,
+  "previousTimestamp": "2025-10-01T08:55:45.00Z",
+  "previousVersion": "73.v99ce33738a_86",
+  "releaseTimestamp": "2025-10-07T07:46:08.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/testwheel-trigger-plugin",
+  "sha1": "JuhZZXoJaK20ByYKlwldz8OBoVE=",
+  "sha256": "Xkp/Mnuy+1CckaQnb0acD4cg48YBxCd5GsXoRolMX8Y=",
+  "size": 13639,
+  "title": "TestWheel Automation",
+  "url": "https://updates.jenkins.io/download/plugins/testwheel-trigger/75.vb_5b_9d217a_7de/testwheel-trigger.hpi",
+  "version": "75.vb_5b_9d217a_7de",
+  "wiki": "https://plugins.jenkins.io/testwheel-trigger"
+}

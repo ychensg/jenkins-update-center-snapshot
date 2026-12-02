@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 23, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dvaske",
+      "name": "dvaske"
+    }
+  ],
+  "excerpt": "Manage the <a href=\"http://www.gitgear.com/xfd\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">gitgear.com</a> Extreme Feedback Lamps.",
+  "gav": "org.jenkins-ci.plugins:extreme-feedback:1.7",
+  "health": 6,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17623/extreme-feedback",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17623"
+    }
+  ],
+  "labels": [],
+  "name": "extreme-feedback",
+  "popularity": 24,
+  "previousTimestamp": "2013-10-01T09:10:20.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2015-09-23T07:32:51.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/extreme-feedback-plugin",
+  "sha1": "3WuFbL5+dxm/eM3GVp7HnrFgIJU=",
+  "sha256": "QU7encLgwC8XVlW6oXGkbgK5pmAohwZRUln7oTsR5VI=",
+  "size": 3076976,
+  "title": "extreme-feedback",
+  "url": "https://updates.jenkins.io/download/plugins/extreme-feedback/1.7/extreme-feedback.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/extreme-feedback"
+}

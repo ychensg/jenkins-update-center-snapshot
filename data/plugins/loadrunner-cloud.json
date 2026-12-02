@@ -1,0 +1,50 @@
+{
+  "buildDate": "Jun 28, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.9.2-20211102"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "318.va_f3ccb_729b_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "loadrunnercloud_pe",
+      "name": "LoadRunner"
+    }
+  ],
+  "excerpt": "This plugin lets you run a test in LoadRunner Cloud and collect results.",
+  "gav": "io.jenkins.plugins:loadrunner-cloud:5.1.0-444.vdcb_78cf6a_1c1",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/loadrunner-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/loadrunner-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "report"
+  ],
+  "name": "loadrunner-cloud",
+  "popularity": 45,
+  "previousTimestamp": "2024-02-22T02:12:03.00Z",
+  "previousVersion": "5.0.5-419.v6d9b_e0320ec3",
+  "releaseTimestamp": "2024-06-28T05:41:47.00Z",
+  "requiredCore": "2.289.3",
+  "scm": "https://github.com/jenkinsci/loadrunner-cloud-plugin",
+  "sha1": "sj0qhqU+g0HYk22JJ6Je9lUzYQA=",
+  "sha256": "CtM7z9Ci/FUN1FGxC+SG2euoC9ZCczqZoiB4hXlmG4Q=",
+  "size": 2771691,
+  "title": "LoadRunner Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/loadrunner-cloud/5.1.0-444.vdcb_78cf6a_1c1/loadrunner-cloud.hpi",
+  "version": "5.1.0-444.vdcb_78cf6a_1c1",
+  "wiki": "https://plugins.jenkins.io/loadrunner-cloud"
+}

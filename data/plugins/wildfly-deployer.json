@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 14, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ddilling",
+      "name": "Dan Dillingham"
+    }
+  ],
+  "excerpt": "This plugin deploys applications built with Jenkins to a WildFly server or server group.",
+  "gav": "org.jenkins-ci.plugins:wildfly-deployer:1.0.2",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20857/wildfly-deployer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20857"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "wildfly-deployer",
+  "popularity": 224,
+  "previousTimestamp": "2015-11-06T21:29:28.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2016-04-14T18:51:23.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/wildfly-deployer-plugin",
+  "sha1": "4XoLLK28SfCRcwd9YuTy/U9YIhM=",
+  "sha256": "F0aPB42hbSgNljy3EWHXcN3kHI/htJ3AKGRUO6XJj4k=",
+  "size": 4017496,
+  "title": "WildFly Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/wildfly-deployer/1.0.2/wildfly-deployer.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/wildfly-deployer"
+}

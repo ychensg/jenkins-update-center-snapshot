@@ -1,0 +1,40 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dillense",
+      "name": "Bruno Dillenseger"
+    }
+  ],
+  "excerpt": "This plugin adds Clif support to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:clif-performance-testing:83.vfeb_59a_e6cf72",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21966/clif-performance-testing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21966"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "report"
+  ],
+  "name": "clif-performance-testing",
+  "popularity": 13,
+  "previousTimestamp": "2022-09-01T13:04:37.00Z",
+  "previousVersion": "71.v0741865e206f",
+  "releaseTimestamp": "2026-08-24T15:04:58.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/clif-performance-testing-plugin",
+  "sha1": "fBkv4gckybJtLfhp/tYyOTliR4I=",
+  "sha256": "epzyjMQUmCoEybZ6tq4QlzaJthmO5Jxrk+mMUbatEGc=",
+  "size": 33097181,
+  "title": "CLIF Performance Testing",
+  "url": "https://updates.jenkins.io/download/plugins/clif-performance-testing/83.vfeb_59a_e6cf72/clif-performance-testing.hpi",
+  "version": "83.vfeb_59a_e6cf72",
+  "wiki": "https://plugins.jenkins.io/clif-performance-testing"
+}

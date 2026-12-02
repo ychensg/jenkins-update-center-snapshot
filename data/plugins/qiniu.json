@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 02, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bachue",
+      "name": "Rong Zhou"
+    }
+  ],
+  "excerpt": "This plugin upload is to archive build artifacts to Qiniu.",
+  "gav": "io.jenkins.plugins:qiniu:1.2.0",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26723/qiniu",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26723"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "qiniu",
+  "popularity": 46,
+  "previousTimestamp": "2023-01-04T12:25:30.00Z",
+  "previousVersion": "1.1.2",
+  "releaseTimestamp": "2024-04-02T08:12:00.00Z",
+  "requiredCore": "2.217",
+  "scm": "https://github.com/jenkinsci/qiniu-plugin",
+  "sha1": "+Is0aQUcT/Q2RyaaA59ISpTgehI=",
+  "sha256": "Z0DbnzsuKjoO2RSFufIGtDxEI7rvC6K7GhNDzH552Mw=",
+  "size": 3522140,
+  "title": "Qiniu",
+  "url": "https://updates.jenkins.io/download/plugins/qiniu/1.2.0/qiniu.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/qiniu"
+}

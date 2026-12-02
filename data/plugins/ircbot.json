@@ -1,0 +1,64 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "instant-messaging",
+      "optional": false,
+      "version": "2.887.vccece34fa_615"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kutzi",
+      "name": "kutzi"
+    },
+    {
+      "developerId": "sircmpwn",
+      "name": "Drew DeVault"
+    },
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "This plugin is an IRC bot that can publish build results to IRC channels. Note that the <b>instant-messaging plugin</b> is required for this plugin. <em>Please make sure that it is installed, too!</em>",
+  "gav": "org.jvnet.hudson.plugins:ircbot:3.1046.v32dc926299e6",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15550/ircbot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15550"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "trigger"
+  ],
+  "name": "ircbot",
+  "popularity": 154,
+  "previousTimestamp": "2026-01-30T13:54:47.00Z",
+  "previousVersion": "3.1035.v6fe2e38dc762",
+  "releaseTimestamp": "2026-08-05T15:01:07.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ircbot-plugin",
+  "sha1": "0b3JYhNM1/dzAL32IRH0q7LLxeU=",
+  "sha256": "Wx61EL1k72qj92cn36mfgJFcxml3fnuuTcFJ4/arwU4=",
+  "size": 642028,
+  "title": "IRC",
+  "url": "https://updates.jenkins.io/download/plugins/ircbot/3.1046.v32dc926299e6/ircbot.hpi",
+  "version": "3.1046.v32dc926299e6",
+  "wiki": "https://plugins.jenkins.io/ircbot"
+}

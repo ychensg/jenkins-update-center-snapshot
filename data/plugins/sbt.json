@@ -1,0 +1,49 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "froque",
+      "name": "Filipe Roque"
+    }
+  ],
+  "excerpt": "This plugin allows running SBT empowered scala projects in Hudson.",
+  "gav": "org.jenkins-ci.plugins:sbt:136.v0b_7a_232a_6908",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15775/sbt",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15775"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "sbt",
+  "popularity": 1441,
+  "previousTimestamp": "2026-02-22T19:17:28.00Z",
+  "previousVersion": "126.v4472785f4752",
+  "releaseTimestamp": "2026-08-04T10:27:52.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/sbt-plugin",
+  "sha1": "ruUxufFPnjzJFB5kB6Jshbt4U1Y=",
+  "sha256": "DtlDSdiQX8P2/mo2Zplbl/eKY4EcZMw4P2V0u0kKzG4=",
+  "size": 18914,
+  "title": "sbt",
+  "url": "https://updates.jenkins.io/download/plugins/sbt/136.v0b_7a_232a_6908/sbt.hpi",
+  "version": "136.v0b_7a_232a_6908",
+  "wiki": "https://plugins.jenkins.io/sbt"
+}

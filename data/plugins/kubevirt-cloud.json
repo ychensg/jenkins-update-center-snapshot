@@ -1,0 +1,82 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "1013.v73c323e52b_1f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1521.v1e4763284417"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "kubernetes-client-api",
+      "optional": false,
+      "version": "7.3.1-256.v788a_0b_787114"
+    },
+    {
+      "name": "resource-disposer",
+      "optional": false,
+      "version": "0.25"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pajasoft",
+      "name": "Pavel Janoušek"
+    },
+    {
+      "developerId": "github_hareldev",
+      "name": "Harel"
+    }
+  ],
+  "excerpt": "This plugin provides cloud integration for KubeVirt (and OpenShift Virtualization), allowing Jenkins to dynamically provision build agents as virtual machines running on Kubernetes clusters with KubeVirt installed.",
+  "gav": "io.jenkins.plugins:kubevirt-cloud:43.v51c476a_8489f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/kubevirt-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kubevirt-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "cluster",
+    "kubernetes",
+    "openshift"
+  ],
+  "name": "kubevirt-cloud",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-26T16:41:00.00Z",
+  "previousVersion": "39.v83d971b_4a_b_40",
+  "releaseTimestamp": "2026-11-26T18:04:32.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/kubevirt-cloud-plugin",
+  "sha1": "1Pwr0dTLU/ppCwJXJlM6Kgm/Lzs=",
+  "sha256": "sSHPXqwrwOQGonmmM7L6RxItUT1Y7bcNt5GeDlur5Ug=",
+  "size": 201030,
+  "title": "KubeVirt Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/kubevirt-cloud/43.v51c476a_8489f/kubevirt-cloud.hpi",
+  "version": "43.v51c476a_8489f",
+  "wiki": "https://plugins.jenkins.io/kubevirt-cloud"
+}

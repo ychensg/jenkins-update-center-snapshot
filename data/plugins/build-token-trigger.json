@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1499.va_f0e811253a_6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zerlinpi",
+      "name": "zerlin"
+    }
+  ],
+  "excerpt": "This plugin provides a pipeline step to trigger a build using the <a href=\"https://plugins.jenkins.io/build-token-root\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Build Authorization Token Root</a> plugin",
+  "gav": "org.jenkins-ci.plugins:build-token-trigger:11.v5e2ee5cdb_32a_",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23535/build-token-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23535"
+    }
+  ],
+  "labels": [],
+  "name": "build-token-trigger",
+  "popularity": 1970,
+  "previousTimestamp": "2018-04-03T22:21:08.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2026-07-15T16:17:53.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/build-token-trigger-plugin",
+  "sha1": "VnUswF2JWVP/2oHb4uUO7/XEZbw=",
+  "sha256": "xeP5P2L2nlGApY3mvAJpxGlnZwKa+P+ryXZcgiIak9o=",
+  "size": 31536,
+  "title": "Build Token Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/build-token-trigger/11.v5e2ee5cdb_32a_/build-token-trigger.hpi",
+  "version": "11.v5e2ee5cdb_32a_",
+  "wiki": "https://plugins.jenkins.io/build-token-trigger"
+}

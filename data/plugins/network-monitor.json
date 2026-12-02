@@ -1,0 +1,34 @@
+{
+  "buildDate": "Nov 02, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin checks that slaves can resolve host names.",
+  "gav": "org.jvnet.hudson.plugins:network-monitor:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16125/network-monitor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16125"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "adopt-this-plugin"
+  ],
+  "name": "network-monitor",
+  "popularity": 196,
+  "previousTimestamp": "2011-11-02T21:21:53.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2011-11-02T21:23:56.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/network-monitor-plugin",
+  "sha1": "LLmUM0bZA8aUt7UDRDJehDbm4Pc=",
+  "sha256": "xd6G6F4bVIRt2XrOIMrkT2WQmChBimrSworhXeGAheY=",
+  "size": 10438,
+  "title": "Slave Monitor for network connectivity",
+  "url": "https://updates.jenkins.io/download/plugins/network-monitor/1.1/network-monitor.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/network-monitor"
+}

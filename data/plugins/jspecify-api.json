@@ -1,0 +1,34 @@
+{
+  "buildDate": "May 18, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sghill",
+      "name": "Steve Hill"
+    }
+  ],
+  "excerpt": "Jenkins Api Plugin that Bundles JSpecify v1.x. <br /> Usage will slim downstream plugins. <br /> Provides org.jspecify:jspecify:1.0.0.",
+  "gav": "io.jenkins.plugins:jspecify-api:1.0.0-1.ve7231e6d0d15",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jspecify-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jspecify-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jspecify-api",
+  "popularity": 55,
+  "releaseTimestamp": "2025-05-18T01:54:34.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jspecify-api-plugin",
+  "sha1": "tVTPDA4LXb0kZ1mrJavfMkSlh+0=",
+  "sha256": "IrV8j5ivK4PzR5m9WykuYcq3vl8qPYX4UH6LP0bciro=",
+  "size": 7252,
+  "title": "jspecify API",
+  "url": "https://updates.jenkins.io/download/plugins/jspecify-api/1.0.0-1.ve7231e6d0d15/jspecify-api.hpi",
+  "version": "1.0.0-1.ve7231e6d0d15",
+  "wiki": "https://plugins.jenkins.io/jspecify-api"
+}

@@ -1,0 +1,134 @@
+{
+  "buildDate": "Sep 24, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "629.vb_5627b_ee2104"
+    },
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "596.v8c21c963d92d"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1200.v8005c684b_a_c6"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3583.v4f58de0d78d5"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1254.v3f64639b_11dd"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "716.vc692a_e52371b_"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "400.v6b_89a_1317c9a_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "839.v35e2736cfd5c"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-138.v4e7d9a_7b_a_e61"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.758.vfd75d09eea_a_1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "4.0.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.0.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "438.v02c7f0a_12fa_4"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "631.v9143df5b_e4a_a"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1228.vd93135a_2fb_25"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    }
+  ],
+  "excerpt": "Enables to define external Jenkinsfile from another repository for Multibranch Pipeline Projects.",
+  "gav": "io.jenkins.plugins:remote-file:1.24",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/remote-file-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remote-file-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25622/remote-file",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25622"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "remote-file",
+  "popularity": 2946,
+  "previousTimestamp": "2022-06-07T07:19:59.00Z",
+  "previousVersion": "1.23",
+  "releaseTimestamp": "2023-09-24T14:46:46.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/remote-file-plugin",
+  "sha1": "/fxXVg4A7kQWCk6DZ8LSr1bd2ek=",
+  "sha256": "T3YW30F+a+5zKoA4VQl5TJz6v5w5HgnucfsXQ1bI7DA=",
+  "size": 1119992,
+  "title": "Remote Jenkinsfile Provider",
+  "url": "https://updates.jenkins.io/download/plugins/remote-file/1.24/remote-file.hpi",
+  "version": "1.24",
+  "wiki": "https://plugins.jenkins.io/remote-file"
+}

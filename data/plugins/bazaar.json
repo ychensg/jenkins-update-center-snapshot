@@ -1,0 +1,34 @@
+{
+  "buildDate": "Feb 19, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates the <a href=\"http://bazaar-vcs.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bazaar</a> Version Control System with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:bazaar:1.22",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15632/bazaar",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15632"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "bazaar",
+  "popularity": 30,
+  "previousTimestamp": "2012-10-12T07:34:43.00Z",
+  "previousVersion": "1.21",
+  "releaseTimestamp": "2013-02-19T09:09:34.00Z",
+  "requiredCore": "1.413",
+  "scm": "https://github.com/jenkinsci/bazaar-plugin",
+  "sha1": "47k7P8pwU/kCfEIrEqWjSN7ZivA=",
+  "sha256": "1/8Jh8luKmlCV+z4l87uN2kIxflKv9HV78MkguTVQUE=",
+  "size": 49839,
+  "title": "Bazaar",
+  "url": "https://updates.jenkins.io/download/plugins/bazaar/1.22/bazaar.hpi",
+  "version": "1.22",
+  "wiki": "https://plugins.jenkins.io/bazaar"
+}

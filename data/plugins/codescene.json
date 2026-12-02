@@ -1,0 +1,59 @@
+{
+  "buildDate": "Aug 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "empear_jenkins",
+      "name": "Empear Analytics"
+    }
+  ],
+  "excerpt": "CodeScene identifies and prioritizes technical debt, uncovers and measures social factors of system.",
+  "gav": "org.jenkins-ci.plugins:codescene:1.5.8",
+  "health": 57,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/codescene-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codescene-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "codescene",
+  "popularity": 23,
+  "previousTimestamp": "2022-05-30T10:23:21.00Z",
+  "previousVersion": "1.5.7",
+  "releaseTimestamp": "2025-08-26T10:09:18.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/codescene-plugin",
+  "sha1": "8Hl9jYM0j1J2s5wG5xFUQ/+5Iyk=",
+  "sha256": "jKhSLQyq9ZQp1mut8wJHpisjvMXpxSz6W6BWn3frnA8=",
+  "size": 1132900,
+  "title": "CodeScene",
+  "url": "https://updates.jenkins.io/download/plugins/codescene/1.5.8/codescene.hpi",
+  "version": "1.5.8",
+  "wiki": "https://plugins.jenkins.io/codescene"
+}

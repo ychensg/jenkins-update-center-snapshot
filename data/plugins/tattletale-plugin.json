@@ -1,0 +1,32 @@
+{
+  "buildDate": "May 29, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Integration plugin for Tattletale analysis tool.",
+  "gav": "org.jenkins-ci.plugins:tattletale-plugin:0.3",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16543/tattletale-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16543"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "tattletale-plugin",
+  "popularity": 14,
+  "releaseTimestamp": "2012-05-29T20:55:14.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/tattletale-plugin",
+  "sha1": "1EpOcO03OEAzSZzAh/dnV8of5e4=",
+  "sha256": "damSeXCbdy7Lbx11WXaNI169DZCrweO7ZOD9ceDOgGY=",
+  "size": 25642,
+  "title": "Tattletale",
+  "url": "https://updates.jenkins.io/download/plugins/tattletale-plugin/0.3/tattletale-plugin.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/tattletale-plugin"
+}

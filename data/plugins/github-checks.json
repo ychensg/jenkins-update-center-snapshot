@@ -1,0 +1,75 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "434.va_a_3dd79d7723"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.330-492.v3941a_032db_2a_"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1986.v801e40614d00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xiongkezhi",
+      "name": "Kezhi Xiong"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Allows users to publish GitHub checks.",
+  "gav": "io.jenkins.plugins:github-checks:717.v107022b_fe5fb_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-checks-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-checks-plugin/issues"
+    }
+  ],
+  "labels": [
+    "github",
+    "notifier",
+    "post-build",
+    "report"
+  ],
+  "name": "github-checks",
+  "popularity": 3534,
+  "previousTimestamp": "2026-11-10T22:22:58.00Z",
+  "previousVersion": "716.v4e342cf2a_03c",
+  "releaseTimestamp": "2026-11-21T08:49:35.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/github-checks-plugin",
+  "sha1": "DCs2nE15wmB9niWh32XoQPM13Sk=",
+  "sha256": "rrxDLZ8Bldlibbv4p8L4fSpOIaA8rIUHjagYmCPZXbM=",
+  "size": 51927,
+  "title": "GitHub Checks",
+  "url": "https://updates.jenkins.io/download/plugins/github-checks/717.v107022b_fe5fb_/github-checks.hpi",
+  "version": "717.v107022b_fe5fb_",
+  "wiki": "https://plugins.jenkins.io/github-checks"
+}

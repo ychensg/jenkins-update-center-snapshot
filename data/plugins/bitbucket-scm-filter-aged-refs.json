@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 13, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "866.vdea_7dcd3008e"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tgr",
+      "name": "Tobias Gruetzmacher"
+    }
+  ],
+  "excerpt": "Adds a filtering trait according to a ref date to an existing Bitbucket Branch Source Plugin configuration.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-scm-filter-aged-refs:59.vc6b_39c26988c",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "github",
+    "pipeline"
+  ],
+  "name": "bitbucket-scm-filter-aged-refs",
+  "popularity": 419,
+  "previousTimestamp": "2024-10-24T14:49:37.00Z",
+  "previousVersion": "58.v2ca_09cc16938",
+  "releaseTimestamp": "2024-11-13T23:58:24.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin",
+  "sha1": "nDN/6B+uBMBH4BAxJadUTJxPUOw=",
+  "sha256": "R9NF1SLdb8fwSTMYOmn264fI3LNC/kZ9mYxxEcpATbY=",
+  "size": 26738,
+  "title": "Bitbucket Aged References SCM Filter",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-scm-filter-aged-refs/59.vc6b_39c26988c/bitbucket-scm-filter-aged-refs.hpi",
+  "version": "59.vc6b_39c26988c",
+  "wiki": "https://plugins.jenkins.io/bitbucket-scm-filter-aged-refs"
+}

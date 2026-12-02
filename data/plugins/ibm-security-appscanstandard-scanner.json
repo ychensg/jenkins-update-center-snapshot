@@ -1,0 +1,39 @@
+{
+  "buildDate": "Aug 11, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tlopespt",
+      "name": "Tiago Lopes"
+    }
+  ],
+  "excerpt": "This plugin allows you to launch IBM Security AppScan Standard via Jenkins.",
+  "gav": "appscanstandard-integration:ibm-security-appscanstandard-scanner:2.8",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21689/ibm-security-appscanstandard-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21689"
+    }
+  ],
+  "labels": [
+    "misc",
+    "post-build"
+  ],
+  "name": "ibm-security-appscanstandard-scanner",
+  "popularity": 142,
+  "previousTimestamp": "2017-07-21T16:22:01.00Z",
+  "previousVersion": "2.7",
+  "releaseTimestamp": "2017-08-11T08:33:43.00Z",
+  "requiredCore": "2.0",
+  "scm": "https://github.com/jenkinsci/ibm-security-appscanstandard-scanner-plugin",
+  "sha1": "OlrLuHJGNvpdLgq1NG7/miOoOCw=",
+  "sha256": "0XeRs/8KfLeeZmG7xq6R+IXhK4Ch2YeO5IOGxkIiho8=",
+  "size": 30337,
+  "title": "IBM Security AppScan Standard Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/ibm-security-appscanstandard-scanner/2.8/ibm-security-appscanstandard-scanner.hpi",
+  "version": "2.8",
+  "wiki": "https://plugins.jenkins.io/ibm-security-appscanstandard-scanner"
+}

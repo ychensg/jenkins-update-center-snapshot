@@ -1,0 +1,126 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.1.0-1321.v86c4c5114494"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "4.1923.v445c56df9b_2e"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20260814-226.v20f9685d642c"
+    },
+    {
+      "name": "muuri-api",
+      "optional": false,
+      "version": "0.9.5-3"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    },
+    {
+      "name": "select2-api",
+      "optional": false,
+      "version": "4.0.13-8"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1609.v8926e7962024"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "842.v3a_b_59b_57b_e6e"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.3-447.v6a_93ce7d2c82"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "simonsymhoven",
+      "name": "Simon Symhoven"
+    },
+    {
+      "developerId": "ayyYoSam"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    },
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin offers a possibility to display and aggregate the results (in the form of individual views) of a pull request in a configurable dashboard. Views can only be accessed or displayed if the corresponding plugin fulfils certain requirements and already provides a view.",
+  "gav": "io.jenkins.plugins:pull-request-monitoring:371.v77a_9cde20a_93",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29720/pull-request-monitoring",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29720"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "ui",
+    "view"
+  ],
+  "name": "pull-request-monitoring",
+  "popularity": 229,
+  "previousTimestamp": "2024-03-03T15:01:59.00Z",
+  "previousVersion": "335.v525cd64ec76b_",
+  "releaseTimestamp": "2026-11-15T18:49:50.00Z",
+  "requiredCore": "2.580.2",
+  "scm": "https://github.com/jenkinsci/pull-request-monitoring-plugin",
+  "sha1": "vK5XekCCa1oORDBr3FvTk6oHBrU=",
+  "sha256": "skjFd22SwfM3jI/3TBIZpvrxbYUCB8JNHcO0YoxM/UE=",
+  "size": 3428874,
+  "title": "Pull Request Monitoring",
+  "url": "https://updates.jenkins.io/download/plugins/pull-request-monitoring/371.v77a_9cde20a_93/pull-request-monitoring.hpi",
+  "version": "371.v77a_9cde20a_93",
+  "wiki": "https://plugins.jenkins.io/pull-request-monitoring"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lgcastellucci",
+      "name": "LGCastellucci"
+    }
+  ],
+  "excerpt": "Compresses the executable produced by the build (Delphi 7, Delphi/RAD Studio, .NET, etc.) using <a href=\"https://upx.github.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">UPX</a>. UPX is downloaded on demand from the official releases and verified by SHA-256, matching the OS/architecture of the node the build runs on.",
+  "gav": "io.jenkins.plugins:upx-compress:34.v8ccf83d3c786",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/upx-compress-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/upx-compress-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "upx-compress",
+  "popularity": 0,
+  "releaseTimestamp": "2026-09-16T11:56:33.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/upx-compress-plugin",
+  "sha1": "iw7y0HWfmWTSHj90hmeqCTvHUqY=",
+  "sha256": "IoIEaoH6+VQtKlDWHJQGN9LAUUyLR0tK7U+PzbP7pXQ=",
+  "size": 24601,
+  "title": "UPX Compress",
+  "url": "https://updates.jenkins.io/download/plugins/upx-compress/34.v8ccf83d3c786/upx-compress.hpi",
+  "version": "34.v8ccf83d3c786",
+  "wiki": "https://plugins.jenkins.io/upx-compress"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Apr 21, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.14"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ivanmar",
+      "name": "Ivan"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:cloudguard-shiftleft:1.0.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudguard-shiftleft-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudguard-shiftleft-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cloudguard-shiftleft",
+  "popularity": 28,
+  "releaseTimestamp": "2021-04-21T14:40:04.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/cloudguard-shiftleft-plugin",
+  "sha1": "PxgMPwmuTdUx8RjaqPWMRHwBr2E=",
+  "sha256": "b0w7NJJZTIMlsqxOVOtgb234kImPfDaBXQQnATpOvCA=",
+  "size": 320389,
+  "title": "CheckPoint CloudGuard Shiftleft",
+  "url": "https://updates.jenkins.io/download/plugins/cloudguard-shiftleft/1.0.0/cloudguard-shiftleft.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/cloudguard-shiftleft"
+}

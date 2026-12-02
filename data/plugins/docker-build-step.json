@@ -1,0 +1,70 @@
+{
+  "buildDate": "Apr 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.27"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "457.v0f62a_94f11a_3"
+    },
+    {
+      "name": "docker-java-api",
+      "optional": false,
+      "version": "3.7.0-133.v93b_8fb_c17a_77"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    }
+  ],
+  "excerpt": "This plugin allows to add various docker commands to your job as build steps.",
+  "gav": "org.jenkins-ci.plugins:docker-build-step:2.14",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18721/docker-build-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18721"
+    }
+  ],
+  "labels": [
+    "builder",
+    "docker"
+  ],
+  "name": "docker-build-step",
+  "popularity": 8992,
+  "previousTimestamp": "2026-03-23T11:47:58.00Z",
+  "previousVersion": "2.13",
+  "releaseTimestamp": "2026-04-24T08:50:11.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/docker-build-step-plugin",
+  "sha1": "e8IpygPDtaFYmN7jxMGWvKeOYMU=",
+  "sha256": "Jc1lWk4itdsAaP0GeAFFtnU3NDNUiKJffZkQEHp9zTI=",
+  "size": 149253,
+  "title": "docker-build-step",
+  "url": "https://updates.jenkins.io/download/plugins/docker-build-step/2.14/docker-build-step.hpi",
+  "version": "2.14",
+  "wiki": "https://plugins.jenkins.io/docker-build-step"
+}

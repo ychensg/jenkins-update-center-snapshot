@@ -1,0 +1,80 @@
+{
+  "buildDate": "Aug 08, 2023",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "tuleap-api",
+      "optional": false,
+      "version": "2.5.2"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "839.v35e2736cfd5c"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1092.vda_3c2a_a_f0c11"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.0.2"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "672.v64378a_b_20c60"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vaceletm",
+      "name": "Manuel Vacelet"
+    },
+    {
+      "developerId": "crobinson",
+      "name": "Clarck Robinson"
+    },
+    {
+      "developerId": "tgerbet_enalean",
+      "name": "Thomas Gerbet"
+    },
+    {
+      "developerId": "erwyn",
+      "name": "Martin Goyot"
+    }
+  ],
+  "excerpt": "Integration with <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a> git repositories and Jenkins for auto discovery of repositories, branches and tags.",
+  "gav": "org.jenkins-ci.plugins:tuleap-git-branch-source:3.2.8",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24628/tuleap-git-branch-source",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24628"
+    }
+  ],
+  "labels": [],
+  "name": "tuleap-git-branch-source",
+  "popularity": 84,
+  "previousTimestamp": "2023-05-26T13:54:59.00Z",
+  "previousVersion": "3.2.7",
+  "releaseTimestamp": "2023-08-08T09:45:43.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/tuleap-git-branch-source-plugin",
+  "sha1": "5Wm6oLEWBBxzgyjNA/jYanwzE0M=",
+  "sha256": "UTviHAqjPMK0VkiVPIy2x7DlO5V07XZK6CcjEh3dxqA=",
+  "size": 4159475,
+  "title": "Tuleap Git Branch Source",
+  "url": "https://updates.jenkins.io/download/plugins/tuleap-git-branch-source/3.2.8/tuleap-git-branch-source.hpi",
+  "version": "3.2.8",
+  "wiki": "https://plugins.jenkins.io/tuleap-git-branch-source"
+}

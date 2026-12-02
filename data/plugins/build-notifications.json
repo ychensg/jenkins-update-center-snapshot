@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 13, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ataxexe",
+      "name": "Marcelo \"Ataxexe\" Guimarães"
+    }
+  ],
+  "excerpt": "Send build notifications through Telegram, Pushover, Boteco or Slack.",
+  "gav": "tools.devnull:build-notifications:1.5.0",
+  "health": 43,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22524/build-notifications",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22524"
+    }
+  ],
+  "labels": [],
+  "name": "build-notifications",
+  "popularity": 1466,
+  "previousTimestamp": "2017-05-11T19:58:28.00Z",
+  "previousVersion": "1.4.3",
+  "releaseTimestamp": "2017-09-13T01:15:49.00Z",
+  "requiredCore": "2.46.2",
+  "scm": "https://github.com/jenkinsci/build-notifications-plugin",
+  "sha1": "911ak/7UX3aJVntUVaGwRK9kx/c=",
+  "sha256": "qG+jgjkjvMITLbVy7yFUnby3ctEFfgjjgURglHYVwB8=",
+  "size": 29972,
+  "title": "Build Notifications",
+  "url": "https://updates.jenkins.io/download/plugins/build-notifications/1.5.0/build-notifications.hpi",
+  "version": "1.5.0",
+  "wiki": "https://plugins.jenkins.io/build-notifications"
+}

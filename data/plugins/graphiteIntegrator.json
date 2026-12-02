@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jan 23, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.2-beta-4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "patelm5",
+      "name": "Michael Patel"
+    }
+  ],
+  "excerpt": "This plugin allows you to send these metrics : number of tests, tests skipped, tests failed, build duration, cobertura total line coverage and cobertura total branch coverage to one or more graphite servers. If you don&#39;t have a graphite server you can use : https://www.hostedgraphite.com to test. For cobertura metrics you need to install cobertura plugin and run cobertura:cobertura in goals section. Be sure to run jenkins in a Jdk 7, because the plugin only works with this version of jdk.",
+  "gav": "org.jenkins-ci.plugins:graphiteIntegrator:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18041/graphiteIntegrator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18041"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "graphiteIntegrator",
+  "popularity": 150,
+  "previousTimestamp": "2013-09-15T16:48:32.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-01-23T15:13:22.00Z",
+  "requiredCore": "1.596",
+  "scm": "https://github.com/jenkinsci/graphite-plugin",
+  "sha1": "zqd558YR4kZxdK2Z6VjribYuq3w=",
+  "sha256": "eN2xbO08oqUIgbQ9tiu5f29iRxWYbzOIhBzGY9aGVf8=",
+  "size": 10950917,
+  "title": "graphiteIntegrator",
+  "url": "https://updates.jenkins.io/download/plugins/graphiteIntegrator/1.2/graphiteIntegrator.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/graphiteIntegrator"
+}

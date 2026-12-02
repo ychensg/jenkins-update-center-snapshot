@@ -1,0 +1,51 @@
+{
+  "buildDate": "Oct 22, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.447"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.3"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin allows users to set a custom icon for the jobs.",
+  "gav": "org.jenkins-ci.plugins:custom-job-icon:0.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17323/custom-job-icon",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17323"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "custom-job-icon",
+  "popularity": 471,
+  "previousTimestamp": "2012-08-09T21:25:15.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2012-10-22T09:01:29.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/custom-job-icon-plugin",
+  "sha1": "zLYzRNQZmAwAkHgRyQ5GccxmVUA=",
+  "sha256": "jBqVfed5t3PrdMYSAq7a6CV0qLd12y48s4hmy3pVTTo=",
+  "size": 1297956,
+  "title": "Custom Job Icon",
+  "url": "https://updates.jenkins.io/download/plugins/custom-job-icon/0.2/custom-job-icon.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/custom-job-icon"
+}

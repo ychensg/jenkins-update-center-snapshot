@@ -1,0 +1,52 @@
+{
+  "buildDate": "Dec 02, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1400.v7fd111b_ec82f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1087.1089.v2f1b_9a_b_040e4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rvansa",
+      "name": "Radim Vansa"
+    }
+  ],
+  "excerpt": "This plugin handles communication with Horreum.",
+  "gav": "io.jenkins.plugins:horreum:0.16.162.v33b_4a_a_b_5f828",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/horreum-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/horreum-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "horreum",
+  "popularity": 1,
+  "previousTimestamp": "2024-09-27T10:53:44.00Z",
+  "previousVersion": "0.1.552.v3c9793d4e515",
+  "releaseTimestamp": "2024-12-02T18:38:44.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/horreum-plugin",
+  "sha1": "WBCA01lIbzsgM9XgqyPG+c5cuOM=",
+  "sha256": "yTs/QQ2NhJeoWI1xW0sk/vCmcRwRL1woHJm0rPRIk1k=",
+  "size": 12867072,
+  "title": "Horreum",
+  "url": "https://updates.jenkins.io/download/plugins/horreum/0.16.162.v33b_4a_a_b_5f828/horreum.hpi",
+  "version": "0.16.162.v33b_4a_a_b_5f828",
+  "wiki": "https://plugins.jenkins.io/horreum"
+}

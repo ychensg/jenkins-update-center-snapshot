@@ -1,0 +1,90 @@
+{
+  "buildDate": "Mar 05, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-256.vf98926042a_9b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "raihaan",
+      "name": "Raihaan Shouhell"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "Maintains an RSA key pair that can serve as a foundation of authentication when communicating with Jenkins",
+  "gav": "org.jenkins-ci.modules:instance-identity:203.v15e81a_1b_7a_38",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/instance-identity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/instance-identity-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "instance-identity",
+  "popularity": 197817,
+  "previousTimestamp": "2024-09-30T17:43:32.00Z",
+  "previousVersion": "201.vd2a_b_5a_468a_a_6",
+  "releaseTimestamp": "2025-03-05T21:39:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/instance-identity-plugin",
+  "sha1": "RaxOR2vAYytvB5aDJMJWuSh+qBM=",
+  "sha256": "3ysyBaYXckjxKylGUKYEBfZbos1QPKlZmy3LcsHeUBg=",
+  "size": 18485,
+  "title": "Instance Identity",
+  "url": "https://updates.jenkins.io/download/plugins/instance-identity/203.v15e81a_1b_7a_38/instance-identity.hpi",
+  "version": "203.v15e81a_1b_7a_38",
+  "wiki": "https://plugins.jenkins.io/instance-identity"
+}

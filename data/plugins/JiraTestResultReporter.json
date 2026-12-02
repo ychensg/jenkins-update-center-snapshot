@@ -1,0 +1,94 @@
+{
+  "buildDate": "Sep 29, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "jersey3-api",
+      "optional": false,
+      "version": "3.1.11-4.v77818819c2e1"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.3-200.v65623733c99f"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "junit-attachments",
+      "optional": false,
+      "version": "378.vc1dc9200b_6b_a_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1425.v9c7318dca_96d"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andreituicu",
+      "name": "Andrei Tuicu"
+    },
+    {
+      "developerId": "zaikinpv",
+      "name": "Pavel Zaikin"
+    },
+    {
+      "developerId": "imontero",
+      "name": "Ildefonso Montero"
+    },
+    {
+      "developerId": "chcg",
+      "name": "Christian"
+    }
+  ],
+  "excerpt": "Plugin for creating JIRA issues directly from Jenkins and linking them to JUnit tests.",
+  "gav": "org.jenkins-ci.plugins:JiraTestResultReporter:419.v21b_cb_d2da_51c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17491/JiraTestResultReporter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17491"
+    }
+  ],
+  "labels": [
+    "devops",
+    "external",
+    "jira"
+  ],
+  "name": "JiraTestResultReporter",
+  "popularity": 999,
+  "previousTimestamp": "2026-09-25T11:19:08.00Z",
+  "previousVersion": "417.v9a_5060dcb_080",
+  "releaseTimestamp": "2026-09-29T09:07:05.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/JiraTestResultReporter-plugin",
+  "sha1": "H84Ciwr3AcKWqYLTJluiPcshr38=",
+  "sha256": "rZUHQkCBky1snwGc0P0w1L9bI3g4r0ngVFCaxxDrVKI=",
+  "size": 959963,
+  "title": "JiraTestResultReporter",
+  "url": "https://updates.jenkins.io/download/plugins/JiraTestResultReporter/419.v21b_cb_d2da_51c/JiraTestResultReporter.hpi",
+  "version": "419.v21b_cb_d2da_51c",
+  "wiki": "https://plugins.jenkins.io/JiraTestResultReporter"
+}

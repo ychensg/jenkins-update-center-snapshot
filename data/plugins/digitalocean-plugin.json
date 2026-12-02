@@ -1,0 +1,77 @@
+{
+  "buildDate": "Apr 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "377.vd8a_6c953e98e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.209.v0e69b_c43c245"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "speedythesnail",
+      "name": "Steven"
+    },
+    {
+      "developerId": "halkeye",
+      "name": "Gavin Mogan"
+    },
+    {
+      "developerId": "khayyamsaleem",
+      "name": "Khayyam"
+    }
+  ],
+  "excerpt": "This plugin enables Jenkins to provision agents on DigitalOcean on demand.",
+  "gav": "com.dubture.jenkins:digitalocean-plugin:237.vb_2c7dde5e4b_4",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/digitalocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/digitalocean-plugin/issues"
+    },
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18831"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud"
+  ],
+  "name": "digitalocean-plugin",
+  "popularity": 207,
+  "previousTimestamp": "2026-02-15T19:59:32.00Z",
+  "previousVersion": "235.vca_2b_4e3d34db_",
+  "releaseTimestamp": "2026-04-07T04:27:19.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/digitalocean-plugin",
+  "sha1": "9uPRNrIh2bfnGXtPMOX6ytNAs/w=",
+  "sha256": "/6icncWJPN+8JrdJxwrxnOlceGMryxpqB+MGj+ovcQs=",
+  "size": 2499698,
+  "title": "DigitalOcean",
+  "url": "https://updates.jenkins.io/download/plugins/digitalocean-plugin/237.vb_2c7dde5e4b_4/digitalocean-plugin.hpi",
+  "version": "237.vb_2c7dde5e4b_4",
+  "wiki": "https://plugins.jenkins.io/digitalocean-plugin"
+}

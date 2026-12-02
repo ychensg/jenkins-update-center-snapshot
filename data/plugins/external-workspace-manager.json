@@ -1,0 +1,68 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-restrictions",
+      "optional": false,
+      "version": "0.8"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0-36.vd97de6465d5b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1234.v019404b_3832a"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "839.v35e2736cfd5c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alexsomai",
+      "name": "Alexandru Somai"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Provides workspace share and reuse across multiple Jenkins jobs",
+  "gav": "org.jenkins-ci.plugins:external-workspace-manager:1.4.3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21473/external-workspace-manager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21473"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "external-workspace-manager",
+  "popularity": 1101,
+  "previousTimestamp": "2026-08-01T10:28:44.00Z",
+  "previousVersion": "1.4.2",
+  "releaseTimestamp": "2026-08-04T07:00:43.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/external-workspace-manager-plugin",
+  "sha1": "A0xDa9Qizr3metJEnjVK8Zi+SUw=",
+  "sha256": "O6CtsUJwfd5K5FBoSqWojYhZRlSmTnYYgrIy3boqhS4=",
+  "size": 68860,
+  "title": "External Workspace Manager",
+  "url": "https://updates.jenkins.io/download/plugins/external-workspace-manager/1.4.3/external-workspace-manager.hpi",
+  "version": "1.4.3",
+  "wiki": "https://plugins.jenkins.io/external-workspace-manager"
+}

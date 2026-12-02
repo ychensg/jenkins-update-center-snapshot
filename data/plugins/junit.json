@@ -1,0 +1,139 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "434.va_a_3dd79d7723"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.1.0-1321.v86c4c5114494"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-741.v034eb_0b_0a_a_fa_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "173.v680e3a_b_69ff3"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Allows JUnit-format test results to be published.",
+  "gav": "org.jenkins-ci.plugins:junit:1467.v1b_59deb_c0280",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/junit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/junit-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "junit",
+  "popularity": 226476,
+  "previousTimestamp": "2026-11-22T23:04:47.00Z",
+  "previousVersion": "1466.v0643b_53583d2",
+  "releaseTimestamp": "2026-12-01T00:27:23.00Z",
+  "requiredCore": "2.589",
+  "scm": "https://github.com/jenkinsci/junit-plugin",
+  "sha1": "/MfN9BHQBnxqvgzn344Nid9Bxa4=",
+  "sha256": "eBT23Ff3KludQjQO8bkVdaSSvyMMpPdlXX0D21dXid8=",
+  "size": 626395,
+  "title": "JUnit",
+  "url": "https://updates.jenkins.io/download/plugins/junit/1467.v1b_59deb_c0280/junit.hpi",
+  "version": "1467.v1b_59deb_c0280",
+  "wiki": "https://plugins.jenkins.io/junit"
+}

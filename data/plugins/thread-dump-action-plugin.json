@@ -1,0 +1,32 @@
+{
+  "buildDate": "Mar 04, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Thread&#43;Dump&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Thread Dump Action Plugin</a> provides an easy mechanism to obtain a thread dump.",
+  "gav": "org.jenkins-ci.plugins:thread-dump-action-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16524/thread-dump-action-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16524"
+    }
+  ],
+  "labels": [
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "thread-dump-action-plugin",
+  "popularity": 18,
+  "releaseTimestamp": "2012-03-04T02:13:47.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/thread-dump-action-plugin",
+  "sha1": "Y9bzNdNigix2G0qnQCepFNRqkjk=",
+  "sha256": "MWWpE3AF91PO1JM9yoC5DBy0Y/nwjvIjBXSgXaxXhZE=",
+  "size": 9717,
+  "title": "Thread Dump Action",
+  "url": "https://updates.jenkins.io/download/plugins/thread-dump-action-plugin/1.0/thread-dump-action-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/thread-dump-action-plugin"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Nov 25, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Simple notifier that plays audio notifications directly in the browser when builds fail.",
+  "gav": "jenkins.plugins.htmlaudio:html-audio-notifier:0.4",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16068/html-audio-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16068"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "html-audio-notifier",
+  "popularity": 89,
+  "previousTimestamp": "2011-10-15T12:12:28.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2011-11-25T18:52:38.00Z",
+  "requiredCore": "1.425",
+  "scm": "https://github.com/jenkinsci/html-audio-notifier-plugin",
+  "sha1": "1lWpujRmmhKwomBKQAM3XpBacK4=",
+  "sha256": "rcq8vd6ziidkki12APVoC7pTExJo+WCwg7oz2IHH998=",
+  "size": 91706,
+  "title": "HTML Audio Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/html-audio-notifier/0.4/html-audio-notifier.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/html-audio-notifier"
+}

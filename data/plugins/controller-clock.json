@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 01, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rj_anish_choudhary",
+      "name": "Anish"
+    }
+  ],
+  "excerpt": "Controller Clock shows the Jenkins controller time in the global header. The display is synced from Jenkins, so it reflects controller time rather than the browser clock. Features Displays controller time in the Jenkins headerUpdates from Jenkins on a refresh intervalUses controller time, not browser timeShows the active Jenkins timezone in the tooltipNo plugin-specific configurationNo telemetry or outbound requests Requirements Jenkins 2.541.3 or newer Usage Once installed, the clock is visible in the Jenkins header. Hover over it to see the full time and the timezone Jenkins is using. Privacy and Network Behavior Controller Clock is a local Jenkins feature. It does not send telemetry, analytics, or other outbound Internet traffic. The browser only calls the Jenkins controller on the same origin to sync clock state.",
+  "gav": "io.jenkins.plugins:controller-clock:0.1.17.v069e43fc2d63",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/controller-clock-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/controller-clock-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "controller-clock",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-01T04:03:00.00Z",
+  "previousVersion": "0.1.13.v111481e533a_7",
+  "releaseTimestamp": "2026-09-01T08:28:28.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/controller-clock-plugin",
+  "sha1": "4uYntpMx8JbgHFiPech4fmjflBM=",
+  "sha256": "kIleOh8ktl7HQY2qsWtOYrFcQGV5X/W7In4G7QY4ARA=",
+  "size": 12600,
+  "title": "Controller Clock",
+  "url": "https://updates.jenkins.io/download/plugins/controller-clock/0.1.17.v069e43fc2d63/controller-clock.hpi",
+  "version": "0.1.17.v069e43fc2d63",
+  "wiki": "https://plugins.jenkins.io/controller-clock"
+}

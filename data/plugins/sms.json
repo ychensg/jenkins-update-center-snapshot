@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 20, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This is a plugin to send SMS notification for failed build.",
+  "gav": "com.hoiio.jenkins:sms:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17513/sms",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17513"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "sms",
+  "popularity": 89,
+  "previousTimestamp": "2013-04-16T02:52:01.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2013-09-20T10:41:21.00Z",
+  "requiredCore": "1.480.3",
+  "scm": "https://github.com/jenkinsci/sms-plugin",
+  "sha1": "d56RaZb61FR832lNr68zuPXRZ0c=",
+  "sha256": "BLVo9oP6boSSDhfRLQ2Vk6VMsHVrniiS0VMBEV5Dj5Y=",
+  "size": 4065532,
+  "title": "SMS Notification",
+  "url": "https://updates.jenkins.io/download/plugins/sms/1.2/sms.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/sms"
+}

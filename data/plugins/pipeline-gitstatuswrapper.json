@@ -1,0 +1,45 @@
+{
+  "buildDate": "May 02, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.2.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hello_woof",
+      "name": "Zachary Sherwin"
+    }
+  ],
+  "excerpt": "Plugin that provides wrappers for github statuses",
+  "gav": "org.jenkins-ci.plugins:pipeline-gitstatuswrapper:1.2.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25031/pipeline-gitstatuswrapper",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25031"
+    }
+  ],
+  "labels": [
+    "github",
+    "pipeline"
+  ],
+  "name": "pipeline-gitstatuswrapper",
+  "popularity": 227,
+  "previousTimestamp": "2019-05-02T04:03:29.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2019-05-02T04:25:28.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/pipeline-gitstatuswrapper-plugin",
+  "sha1": "jrzrkHohN+BafoD28oN1vB1xaB0=",
+  "sha256": "ARGYzqNjL/SlsMyT+w/8j92dQTZoYIl3WNh7BLd8gFw=",
+  "size": 167469,
+  "title": "GitHub Status Wrapper",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-gitstatuswrapper/1.2.0/pipeline-gitstatuswrapper.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/pipeline-gitstatuswrapper"
+}

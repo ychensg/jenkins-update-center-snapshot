@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jul 26, 2017",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "liozn",
+      "name": "lioz nudel"
+    }
+  ],
+  "excerpt": "Consul plugin for service discovery and K/V store usages",
+  "gav": "com.inneractive.jenkins.plugins:consul:2.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22127/consul",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22127"
+    }
+  ],
+  "labels": [],
+  "name": "consul",
+  "popularity": 121,
+  "previousTimestamp": "2017-06-05T11:08:02.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2017-07-26T11:46:52.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/consul-plugin",
+  "sha1": "ZoRhMUAsTqJJq5oliPfZPwMjTQM=",
+  "sha256": "v4j3O2gWWebMMgitAYR55NlT5YD/IXnv1eNuNVAco2I=",
+  "size": 1296362,
+  "title": "Consul",
+  "url": "https://updates.jenkins.io/download/plugins/consul/2.1/consul.hpi",
+  "version": "2.1",
+  "wiki": "https://plugins.jenkins.io/consul"
+}

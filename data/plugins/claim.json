@@ -1,0 +1,103 @@
+{
+  "buildDate": "Nov 27, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "build-failure-analyzer",
+      "optional": true,
+      "version": "3.889.vda_d3b_30435fc"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "438.v9fcc0f0e2013"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1458.v38661c0638e2"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ki82",
+      "name": "Christian Bremer"
+    },
+    {
+      "developerId": "greybird",
+      "name": "Arnaud TAMAILLON"
+    }
+  ],
+  "excerpt": "Allow users to claim or be assigned failed builds.",
+  "gav": "org.jenkins-ci.plugins:claim:634.v08a_854950898",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15531/claim",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15531"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "claim",
+  "popularity": 3307,
+  "previousTimestamp": "2026-11-12T14:08:53.00Z",
+  "previousVersion": "632.vb_89766b_5b_ec4",
+  "releaseTimestamp": "2026-11-27T07:59:48.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/claim-plugin",
+  "sha1": "GqB8WiBfOv4JgXDPJt7OuejqK88=",
+  "sha256": "qEzL7RsLNzI75KA3dmfrBBiRFXWH9C5quzzFJAKEC3k=",
+  "size": 107852,
+  "title": "Claim",
+  "url": "https://updates.jenkins.io/download/plugins/claim/634.v08a_854950898/claim.hpi",
+  "version": "634.v08a_854950898",
+  "wiki": "https://plugins.jenkins.io/claim"
+}

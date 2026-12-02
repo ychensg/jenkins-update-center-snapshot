@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 09, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reffum",
+      "name": "Oleg Gavrilchenko"
+    }
+  ],
+  "excerpt": "This plugin allow any Pipeline Jobs store and read values common for all jobs. It add 2 steps in pipeline: - gpRead(name, value) - gpWrite(name)",
+  "gav": "io.jenkins.plugins:global-pipeline-parameters:72.vd21105d8900f",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29723/global-pipeline-parameters",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29723"
+    }
+  ],
+  "labels": [],
+  "name": "global-pipeline-parameters",
+  "popularity": 11,
+  "previousTimestamp": "2025-04-02T18:56:41.00Z",
+  "previousVersion": "64.v0422ef148e18",
+  "releaseTimestamp": "2025-11-09T12:43:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/global-pipeline-parameters-plugin",
+  "sha1": "yC94lw0jkDRXj9ODUKOR07P3V9U=",
+  "sha256": "eiKeixBioxXGn1XzGoPPq5WjadF7l6yFbpEOR67sDCY=",
+  "size": 14884,
+  "title": "GParams",
+  "url": "https://updates.jenkins.io/download/plugins/global-pipeline-parameters/72.vd21105d8900f/global-pipeline-parameters.hpi",
+  "version": "72.vd21105d8900f",
+  "wiki": "https://plugins.jenkins.io/global-pipeline-parameters"
+}

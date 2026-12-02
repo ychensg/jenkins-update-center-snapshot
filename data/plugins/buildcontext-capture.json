@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 15, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin makes it possible to capture the job build context.",
+  "gav": "org.jenkins-ci.plugins:buildcontext-capture:0.6",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16534/buildcontext-capture",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16534"
+    }
+  ],
+  "labels": [
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "buildcontext-capture",
+  "popularity": 97,
+  "previousTimestamp": "2012-04-30T21:07:13.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2012-08-15T10:34:20.00Z",
+  "requiredCore": "1.410",
+  "scm": "https://github.com/jenkinsci/buildcontext-capture-plugin",
+  "sha1": "WyAqcNQbOPchin307zamdFGjx48=",
+  "sha256": "P/8u8xfpejC/uQlbGUtXAcXOVKjWnauSoXb6mxxlUj0=",
+  "size": 892699,
+  "title": "BuildContext Capture",
+  "url": "https://updates.jenkins.io/download/plugins/buildcontext-capture/0.6/buildcontext-capture.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/buildcontext-capture"
+}

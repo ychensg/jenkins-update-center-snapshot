@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nikos445",
+      "name": "Nikolaos"
+    }
+  ],
+  "excerpt": "This plugin provides an emergency stop button to immediately halt all running Jenkins builds.",
+  "gav": "io.jenkins.plugins:emergency-stop-pipelines:71.vc855036efa_4c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/emergency-stop-pipelines-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/emergency-stop-pipelines-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "emergency-stop-pipelines",
+  "popularity": 8,
+  "previousTimestamp": "2026-05-31T18:54:11.00Z",
+  "previousVersion": "64.v193b_1fb_8b_31a_",
+  "releaseTimestamp": "2026-08-02T19:43:23.00Z",
+  "requiredCore": "2.568.1",
+  "scm": "https://github.com/jenkinsci/emergency-stop-pipelines-plugin",
+  "sha1": "uVKrXXTrfFAMqw7cFXrEQC8HdM8=",
+  "sha256": "29UDNOgwvTWXhuJ4YW/13qfmLkfAxUga7b1fNlLt/+0=",
+  "size": 17500,
+  "title": "Emergency Stop Pipelines",
+  "url": "https://updates.jenkins.io/download/plugins/emergency-stop-pipelines/71.vc855036efa_4c/emergency-stop-pipelines.hpi",
+  "version": "71.vc855036efa_4c",
+  "wiki": "https://plugins.jenkins.io/emergency-stop-pipelines"
+}

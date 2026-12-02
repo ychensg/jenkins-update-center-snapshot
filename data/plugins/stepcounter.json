@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jan 06, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "takuma0214",
+      "name": "Takuma Ishibashi"
+    }
+  ],
+  "excerpt": "This plugin is Step Counter plugin.",
+  "gav": "org.jenkins-ci.plugins:stepcounter:2.0.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17608/stepcounter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17608"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "stepcounter",
+  "popularity": 228,
+  "previousTimestamp": "2016-09-06T05:15:16.00Z",
+  "previousVersion": "1.4.6",
+  "releaseTimestamp": "2017-01-06T04:44:02.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/stepcounter-plugin",
+  "sha1": "wtxiFViqxSfw8r2ulzMWRtzps/4=",
+  "sha256": "NyfwL047EBHNbDRUxdQgAkpfZY8hfHMg/+fnso2xTO4=",
+  "size": 3391923,
+  "title": "StepCounter",
+  "url": "https://updates.jenkins.io/download/plugins/stepcounter/2.0.0/stepcounter.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/stepcounter"
+}

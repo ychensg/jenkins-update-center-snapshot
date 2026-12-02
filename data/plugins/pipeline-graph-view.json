@@ -1,0 +1,109 @@
+{
+  "buildDate": "Nov 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.3.0-106.v7fce5d2b_e547"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.11.0"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1988.v87ea_66346560"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1458.v38661c0638e2"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "605.v00486e8f4b_3e"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "568.v0c9db_2652741"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Provides &#34;Pipeline Graph&#34; visualization of a pipeline job run.",
+  "gav": "io.jenkins.plugins:pipeline-graph-view:1152.ve452d3d08f98",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-graph-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-graph-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "ui"
+  ],
+  "name": "pipeline-graph-view",
+  "popularity": 94594,
+  "previousTimestamp": "2026-11-27T22:16:06.00Z",
+  "previousVersion": "1151.vd8b_60c3e1742",
+  "releaseTimestamp": "2026-11-27T23:28:30.00Z",
+  "requiredCore": "2.589",
+  "scm": "https://github.com/jenkinsci/pipeline-graph-view-plugin",
+  "sha1": "g/JeMpYMYe6r6g+PZR20I+K+7Us=",
+  "sha256": "Cn+iAQl2IcOLABBiwugbMS0jLHnbESb0l2a1dvhIL1Y=",
+  "size": 1098812,
+  "title": "Pipeline Graph View",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-graph-view/1152.ve452d3d08f98/pipeline-graph-view.hpi",
+  "version": "1152.ve452d3d08f98",
+  "wiki": "https://plugins.jenkins.io/pipeline-graph-view"
+}

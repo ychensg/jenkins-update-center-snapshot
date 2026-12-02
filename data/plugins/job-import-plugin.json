@@ -1,0 +1,69 @@
+{
+  "buildDate": "May 22, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1026.ve06dfa_cf31c3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Import&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Import Plugin</a> lets you import jobs from another Jenkins instance.",
+  "gav": "org.jenkins-ci.plugins:job-import-plugin:143.145.v48f9a_a_6ff384",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/job-import-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-import-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "job-import-plugin",
+  "popularity": 12802,
+  "previousTimestamp": "2026-01-19T14:13:58.00Z",
+  "previousVersion": "143.v044a_2e819b_27",
+  "releaseTimestamp": "2026-05-22T11:46:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/job-import-plugin",
+  "sha1": "LXvtKgGRUusX0r8vF70g42a6nKw=",
+  "sha256": "EjLXBcnUqo3YjhxVg/sLPYnibPPlgeFkss5D6G5wY/o=",
+  "size": 38407,
+  "title": "Job Import",
+  "url": "https://updates.jenkins.io/download/plugins/job-import-plugin/143.145.v48f9a_a_6ff384/job-import-plugin.hpi",
+  "version": "143.145.v48f9a_a_6ff384",
+  "wiki": "https://plugins.jenkins.io/job-import-plugin"
+}

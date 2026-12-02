@@ -1,0 +1,64 @@
+{
+  "buildDate": "Jul 07, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1413.va_51c53703df1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "343.vdcf37b_a_c81d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sleepy",
+      "name": "Ronald Kamphuis"
+    },
+    {
+      "developerId": "yijiangw",
+      "name": "Yijiang"
+    }
+  ],
+  "excerpt": "Plugin to upload and download artifacts to and from Minio",
+  "gav": "io.jenkins.plugins:minio:1.3.499.v9d1eeeee3a_68",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/minio-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/minio-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27525/minio",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27525"
+    }
+  ],
+  "labels": [
+    "aws",
+    "upload"
+  ],
+  "name": "minio",
+  "popularity": 422,
+  "previousTimestamp": "2022-02-09T13:59:30.00Z",
+  "previousVersion": "1.3.3-rc93.9e92f846d4cf",
+  "releaseTimestamp": "2025-07-07T20:28:53.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/minio-plugin",
+  "sha1": "22wP8QV87Dq54fIEZPSf9Z7NrcU=",
+  "sha256": "5itOElazDiPDZoiYM6Bs5+QYIAZIY9pFPtu9cCzSBLo=",
+  "size": 20557271,
+  "title": "Minio",
+  "url": "https://updates.jenkins.io/download/plugins/minio/1.3.499.v9d1eeeee3a_68/minio.hpi",
+  "version": "1.3.499.v9d1eeeee3a_68",
+  "wiki": "https://plugins.jenkins.io/minio"
+}

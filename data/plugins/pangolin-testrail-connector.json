@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jan 18, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "agiletestware",
+      "name": "Ali Raza"
+    },
+    {
+      "developerId": "sergey_oplavin",
+      "name": "Sergey Oplavin"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with TestRail by automatically publishing test results from Jenkins to TestRail using Pangolin server (http://www.agiletestware.com)",
+  "gav": "org.jenkins-ci.plugins:pangolin-testrail-connector:3.1",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23736/pangolin-testrail-connector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23736"
+    }
+  ],
+  "labels": [],
+  "name": "pangolin-testrail-connector",
+  "popularity": 18,
+  "previousTimestamp": "2022-01-17T11:39:39.00Z",
+  "previousVersion": "3.0",
+  "releaseTimestamp": "2022-01-18T09:33:39.00Z",
+  "requiredCore": "2.32.1",
+  "scm": "https://github.com/jenkinsci/pangolin-testrail-connector-plugin",
+  "sha1": "k1UPrNbhXtwYVR3rNQsuy1gGntM=",
+  "sha256": "hW+AkffYiS3ipICBTbufWoApcRZq3kR767/DHbbeosU=",
+  "size": 2362908,
+  "title": "Agiletestware Pangolin Connector for TestRail",
+  "url": "https://updates.jenkins.io/download/plugins/pangolin-testrail-connector/3.1/pangolin-testrail-connector.hpi",
+  "version": "3.1",
+  "wiki": "https://plugins.jenkins.io/pangolin-testrail-connector"
+}

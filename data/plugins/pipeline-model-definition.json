@@ -1,0 +1,177 @@
+{
+  "buildDate": "Aug 12, 2026",
+  "compatibleSinceVersion": "1.6.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "752.vdddedf804e72"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1458.va_2e10a_a_b_7c4d"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "811.vcd33d074c2a_0"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "437.v05a_f66b_e5ef8"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "976.vb_d9493c2eb_09"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "702.vfe613e537e88"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1442.v292d4234d1b_f"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "522.va_995fa_cfb_8b_d"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "534.v352f0a_e98918"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "707.v749f968369d4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    },
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    },
+    {
+      "name": "pipeline-stage-tags-metadata",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    }
+  ],
+  "excerpt": "An opinionated, declarative Pipeline.",
+  "gav": "org.jenkinsci.plugins:pipeline-model-definition:2.2293.v6e7193cec599",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-model-definition",
+  "popularity": 217301,
+  "previousTimestamp": "2026-06-06T23:25:07.00Z",
+  "previousVersion": "2.2291.v2934911987b_6",
+  "releaseTimestamp": "2026-08-12T20:37:54.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
+  "sha1": "0qBLsRBiToL4CNPvUlmuA0RsOkw=",
+  "sha256": "n09i4KE/78nFc2ogrVEkryoyQ1cpT9jqjY+Ei3xJf5I=",
+  "size": 985672,
+  "title": "Pipeline: Declarative",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-definition/2.2293.v6e7193cec599/pipeline-model-definition.hpi",
+  "version": "2.2293.v6e7193cec599",
+  "wiki": "https://plugins.jenkins.io/pipeline-model-definition"
+}

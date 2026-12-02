@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 05, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.264"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rikturnbull",
+      "name": "Rik Turnbull"
+    }
+  ],
+  "excerpt": "Add AWS Parameter Store values to the environment",
+  "gav": "org.jenkins-ci.plugins:aws-parameter-store:1.2.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23534/aws-parameter-store",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23534"
+    }
+  ],
+  "labels": [],
+  "name": "aws-parameter-store",
+  "popularity": 1324,
+  "previousTimestamp": "2018-11-04T15:44:03.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2020-01-05T17:33:09.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/aws-parameter-store-plugin",
+  "sha1": "gji1IMZ5hS8A5+YXywl6jB0BOtA=",
+  "sha256": "bUDzx5vvdyQ4QYkW3C2UtO46UVR5v0yCWWUNrWFh71w=",
+  "size": 45286,
+  "title": "AWS Parameter Store Build Wrapper",
+  "url": "https://updates.jenkins.io/download/plugins/aws-parameter-store/1.2.2/aws-parameter-store.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/aws-parameter-store"
+}

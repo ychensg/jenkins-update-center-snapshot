@@ -1,0 +1,53 @@
+{
+  "buildDate": "Feb 01, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.12"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    }
+  ],
+  "excerpt": "This plugin provides a column to hold build actions reflecting deployment of build artifacts to remote servers as well as an extension point to allow other plugins to contribute such actions.",
+  "gav": "org.jenkins-ci.plugins:deployed-on-column:1.9",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17436/deployed-on-column",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17436"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "deployed-on-column",
+  "popularity": 347,
+  "previousTimestamp": "2017-06-12T07:29:55.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2022-02-01T17:02:47.00Z",
+  "requiredCore": "2.289.3",
+  "scm": "https://github.com/jenkinsci/deployed-on-column-plugin",
+  "sha1": "JVoaJtxeZ59hkKaxJagthKDrYPk=",
+  "sha256": "k7CHuHdlgwKzWpNM6nCnnYCOhVpDqxDcE/lFpprYTWk=",
+  "size": 13508,
+  "title": "Deployed On Column",
+  "url": "https://updates.jenkins.io/download/plugins/deployed-on-column/1.9/deployed-on-column.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/deployed-on-column"
+}

@@ -1,0 +1,90 @@
+{
+  "buildDate": "Jul 10, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4106.v7a_8a_8176d450"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "apoorvaj4",
+      "name": "Apoorva"
+    },
+    {
+      "developerId": "ayushsatyam146",
+      "name": "Ayush "
+    },
+    {
+      "developerId": "coreydaley",
+      "name": "Corey Daley"
+    },
+    {
+      "developerId": "divyanshu42",
+      "name": "Divyanshu Agrawal"
+    },
+    {
+      "developerId": "jkhelil",
+      "name": "jawed khelil"
+    },
+    {
+      "developerId": "kevy",
+      "name": "Vinu"
+    },
+    {
+      "developerId": "prdhamdh",
+      "name": "Prashant"
+    },
+    {
+      "developerId": "sayan_biswas",
+      "name": "Sayan"
+    }
+  ],
+  "excerpt": "This plugin provides Jenkins pipeline DSL interactions for OpenShift.",
+  "gav": "com.openshift.jenkins.plugins:openshift-client:1.1.0.437.v08c5053d5fe2",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21961/openshift-client",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21961"
+    }
+  ],
+  "labels": [
+    "devops",
+    "misc",
+    "openshift",
+    "pipeline"
+  ],
+  "name": "openshift-client",
+  "popularity": 1843,
+  "previousTimestamp": "2024-01-18T16:21:58.00Z",
+  "previousVersion": "1.1.0.424.v829cb_ccf8798",
+  "releaseTimestamp": "2025-07-10T13:57:17.00Z",
+  "requiredCore": "2.504.2",
+  "scm": "https://github.com/jenkinsci/openshift-client-plugin",
+  "sha1": "alhBTTUN53jjLsstx5evbz2aH5c=",
+  "sha256": "ipO/LY7zF/Ee99LF8/kqPx5D5AJMVa3UbVAlD3gX5ZY=",
+  "size": 115558,
+  "title": "OpenShift Client",
+  "url": "https://updates.jenkins.io/download/plugins/openshift-client/1.1.0.437.v08c5053d5fe2/openshift-client.hpi",
+  "version": "1.1.0.437.v08c5053d5fe2",
+  "wiki": "https://plugins.jenkins.io/openshift-client"
+}

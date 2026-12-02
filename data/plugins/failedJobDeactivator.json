@@ -1,0 +1,54 @@
+{
+  "buildDate": "Sep 08, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jobConfigHistory",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "build-failure-analyzer",
+      "optional": false,
+      "version": "1.13.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jochenafuerbacher",
+      "name": "Jochen A. Fürbacher"
+    }
+  ],
+  "excerpt": "This plugin deactivates or deletes jobs when they are unsed for a longer time.",
+  "gav": "de.einsundeins.jenkins.plugins.failedjobdeactivator:failedJobDeactivator:1.2.1",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18136/failedJobDeactivator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18136"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "failedJobDeactivator",
+  "popularity": 8,
+  "previousTimestamp": "2015-08-27T07:57:40.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2015-09-08T06:44:34.00Z",
+  "requiredCore": "1.607",
+  "scm": "https://github.com/jenkinsci/failedjobdeactivator-plugin",
+  "sha1": "3/nwhphM8M7i6YiAJGR2os33jr0=",
+  "sha256": "iimeu7GwN8IRihdSTaoeuE0+C6NPWhstwwT8qvo9HK8=",
+  "size": 43662,
+  "title": "Failed Job Deactivator",
+  "url": "https://updates.jenkins.io/download/plugins/failedJobDeactivator/1.2.1/failedJobDeactivator.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/failedJobDeactivator"
+}

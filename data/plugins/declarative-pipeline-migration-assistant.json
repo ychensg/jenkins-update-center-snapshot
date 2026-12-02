@@ -1,0 +1,252 @@
+{
+  "buildDate": "Aug 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": true,
+      "version": "1.47.0"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-717.vb_f8360844b_53"
+    },
+    {
+      "name": "lockable-resources",
+      "optional": true,
+      "version": "1539.v4db_b_fc1cc115"
+    },
+    {
+      "name": "declarative-pipeline-migration-assistant-api",
+      "optional": false,
+      "version": "1.6.8"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4362.v9b_991749898e"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "ansicolor",
+      "optional": true,
+      "version": "542.v03d235fee02d"
+    },
+    {
+      "name": "build-blocker-plugin",
+      "optional": true,
+      "version": "166.vc82fc20b_a_ed6"
+    },
+    {
+      "name": "build-timeout",
+      "optional": true,
+      "version": "1.41"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": true,
+      "version": "1006.vc7366c201f57"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "728.v902a_273b_8947"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.10.1"
+    },
+    {
+      "name": "htmlpublisher",
+      "optional": true,
+      "version": "429"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1418.v67a_81935603c"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": true,
+      "version": "372.va_250881b_08cd"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1303.vcfd9679fb_c12"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    },
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Declarative Pipeline Migration Assistant Plugin.",
+  "gav": "org.jenkins-ci.plugins.to-declarative:declarative-pipeline-migration-assistant:1.6.8",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27120/declarative-pipeline-migration-assistant",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27120"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "declarative-pipeline-migration-assistant",
+  "popularity": 1197,
+  "previousTimestamp": "2026-07-30T07:08:00.00Z",
+  "previousVersion": "1.6.7",
+  "releaseTimestamp": "2026-08-18T02:17:54.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/declarative-pipeline-migration-assistant-plugin",
+  "sha1": "j5Xhu5s6ZUofMSKCW/XfqZ6OOKQ=",
+  "sha256": "bkjXBykHyTm++XH0GRuqzxkxjklcFMxcGhwwAW+stQg=",
+  "size": 76139,
+  "title": "Declarative Pipeline Migration Assistant",
+  "url": "https://updates.jenkins.io/download/plugins/declarative-pipeline-migration-assistant/1.6.8/declarative-pipeline-migration-assistant.hpi",
+  "version": "1.6.8",
+  "wiki": "https://plugins.jenkins.io/declarative-pipeline-migration-assistant"
+}

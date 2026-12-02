@@ -1,0 +1,31 @@
+{
+  "buildDate": "May 27, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Monitor slave to check tmp file system isn&#39;t mounted read-only.",
+  "gav": "org.jenkins-ci.plugins:writable-filesystem-monitor:0.1",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17641/writable-filesystem-monitor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17641"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "writable-filesystem-monitor",
+  "popularity": 4,
+  "releaseTimestamp": "2013-05-27T14:07:20.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/writable-filesystem-monitor",
+  "sha1": "S/ZbxtOnnE4dMXhQVAq637mHM+U=",
+  "sha256": "jchUArkthDB1S2RWmfX0EKMhr7X0mhBX1X1KjaPA/5g=",
+  "size": 8930,
+  "title": "writable-filesystem-monitor",
+  "url": "https://updates.jenkins.io/download/plugins/writable-filesystem-monitor/0.1/writable-filesystem-monitor.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/writable-filesystem-monitor"
+}

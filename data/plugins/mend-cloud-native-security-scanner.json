@@ -1,0 +1,36 @@
+{
+  "buildDate": "Apr 27, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "yuval_nahari_mend",
+      "name": "Yuval"
+    }
+  ],
+  "excerpt": "Mend Cloud Native Security Scanning Plugin",
+  "gav": "io.jenkins.plugins:mend-cloud-native-security-scanner:39.vdce6e5d3b_ca_a_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29127/mend-cloud-native-security-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29127"
+    }
+  ],
+  "labels": [],
+  "name": "mend-cloud-native-security-scanner",
+  "popularity": 31,
+  "previousTimestamp": "2023-04-27T17:57:08.00Z",
+  "previousVersion": "32.v49deeb_4b_e7b_2",
+  "releaseTimestamp": "2023-04-27T19:45:58.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/mend-cloud-native-security-scanner-plugin",
+  "sha1": "rLxfngmUgJ8Xfp7GYytxd4SfHsA=",
+  "sha256": "1D3WzDShNnoCSmM/kt6zidCZSF9giCeZ+SuTKhTCTEI=",
+  "size": 10439,
+  "title": "Mend Cloud Native",
+  "url": "https://updates.jenkins.io/download/plugins/mend-cloud-native-security-scanner/39.vdce6e5d3b_ca_a_/mend-cloud-native-security-scanner.hpi",
+  "version": "39.vdce6e5d3b_ca_a_",
+  "wiki": "https://plugins.jenkins.io/mend-cloud-native-security-scanner"
+}

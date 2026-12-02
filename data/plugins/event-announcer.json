@@ -1,0 +1,25 @@
+{
+  "buildDate": "Jan 07, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "toumorokoshi",
+      "name": "Yusuke Tsutsumi"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:event-announcer:1.0.4",
+  "health": 25,
+  "labels": [],
+  "name": "event-announcer",
+  "popularity": 3,
+  "releaseTimestamp": "2015-01-07T06:32:09.00Z",
+  "requiredCore": "1.595",
+  "sha1": "fprfWDlejhtaspkcGGi+QAb4lbA=",
+  "sha256": "PXCWWb9z3AfqsNtf0qp+vpTOh6XOIgYWh19/1CpYqzc=",
+  "size": 897180,
+  "title": "event-announcer",
+  "url": "https://updates.jenkins.io/download/plugins/event-announcer/1.0.4/event-announcer.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/event-announcer"
+}

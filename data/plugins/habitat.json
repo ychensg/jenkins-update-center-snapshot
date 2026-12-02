@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 04, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "skylerto",
+      "name": "Skyler Layne"
+    }
+  ],
+  "excerpt": "Executes Habitat",
+  "gav": "com.indellient:habitat:0.6.5",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/habitat-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/habitat-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "habitat",
+  "popularity": 3,
+  "previousTimestamp": "2019-01-04T14:23:42.00Z",
+  "previousVersion": "0.6.2",
+  "releaseTimestamp": "2019-03-04T16:59:12.00Z",
+  "requiredCore": "2.130",
+  "scm": "https://github.com/jenkinsci/habitat-plugin",
+  "sha1": "p5vMjE+oK6U6w+WQCwo+OH8s22Q=",
+  "sha256": "JnUmKteA1/SWrjih0t+kuxe/eym3bmznZFaJz+JDSBw=",
+  "size": 21299,
+  "title": "Habitat Executor",
+  "url": "https://updates.jenkins.io/download/plugins/habitat/0.6.5/habitat.hpi",
+  "version": "0.6.5",
+  "wiki": "https://plugins.jenkins.io/habitat"
+}

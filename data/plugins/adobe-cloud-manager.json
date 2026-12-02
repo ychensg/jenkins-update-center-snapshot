@@ -1,0 +1,83 @@
+{
+  "buildDate": "Jun 16, 2021",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.41"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-1.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "3.7.2"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.6.0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ahmedmusallam",
+      "name": "Ahmed Musallam"
+    },
+    {
+      "developerId": "stopp",
+      "name": "Bryan Stopp"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.adobe.io/apis/experiencecloud/cloud-manager/docs.html#!AdobeDocs/cloudmanager-api-docs/master/README.md\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Adobe Cloud Manager</a> with Jenkins.",
+  "gav": "io.jenkins.plugins:adobe-cloud-manager:43.v4560e7fa191c",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27248/adobe-cloud-manager",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27248"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "deployment",
+    "devops",
+    "trigger",
+    "webhook"
+  ],
+  "name": "adobe-cloud-manager",
+  "popularity": 55,
+  "previousTimestamp": "2021-06-10T17:07:47.00Z",
+  "previousVersion": "42.v781cd86d656f",
+  "releaseTimestamp": "2021-06-16T18:58:58.00Z",
+  "requiredCore": "2.277.3",
+  "scm": "https://github.com/jenkinsci/adobe-cloud-manager-plugin",
+  "sha1": "kCvLZiCTxm7c9sShxc/n6/nHNRU=",
+  "sha256": "azD8SQHP5d8dhzqbCFoYg6ic4Zy7bfh1R/dlF6HStW8=",
+  "size": 4706052,
+  "title": "Adobe Cloud Manager",
+  "url": "https://updates.jenkins.io/download/plugins/adobe-cloud-manager/43.v4560e7fa191c/adobe-cloud-manager.hpi",
+  "version": "43.v4560e7fa191c",
+  "wiki": "https://plugins.jenkins.io/adobe-cloud-manager"
+}

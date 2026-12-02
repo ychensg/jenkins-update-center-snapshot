@@ -1,0 +1,62 @@
+{
+  "buildDate": "Jul 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4165.vf547819734da_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": true,
+      "version": "437.v05a_f66b_e5ef8"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "704.ve4f0967e98fa_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "chadiem",
+      "name": "Chadi El Masri"
+    }
+  ],
+  "excerpt": "Provides additional metrics for List Views: Success/Failure/Unstable Rates, Min/Max/Avg run and checkout durations, Success/Failure Time Rates.",
+  "gav": "org.jenkins-ci.plugins:additional-metrics:234.va_fe69fc776ed",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23752/additional-metrics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23752"
+    }
+  ],
+  "labels": [],
+  "name": "additional-metrics",
+  "popularity": 576,
+  "previousTimestamp": "2025-11-19T22:42:53.00Z",
+  "previousVersion": "207.v0407e7fe201b_",
+  "releaseTimestamp": "2026-07-06T16:18:51.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/additional-metrics-plugin",
+  "sha1": "H/xBeZ4A+bbkOYqvoAKXc5eM7dw=",
+  "sha256": "3m1+89Ng3L2NhVzSwCCXuzc1ZHk8ZI8vsZmkoYbAcJs=",
+  "size": 61894,
+  "title": "Additional Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/additional-metrics/234.va_fe69fc776ed/additional-metrics.hpi",
+  "version": "234.va_fe69fc776ed",
+  "wiki": "https://plugins.jenkins.io/additional-metrics"
+}

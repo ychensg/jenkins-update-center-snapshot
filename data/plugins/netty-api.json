@@ -1,0 +1,108 @@
+{
+  "buildDate": "Sep 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Netty NIO Http Client API",
+  "gav": "io.jenkins.plugins:netty-api:4.2.18.Final-34.v861b_21a_78c0f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29724/netty-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29724"
+    }
+  ],
+  "labels": [],
+  "name": "netty-api",
+  "popularity": 8551,
+  "previousTimestamp": "2026-07-31T13:13:10.00Z",
+  "previousVersion": "4.2.16.Final-31.va_c87232a_b_67b_",
+  "releaseTimestamp": "2026-09-10T12:20:39.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/netty-api-plugin",
+  "sha1": "ciDbSQv1oV8UgU5VCHm7TL9ntUI=",
+  "sha256": "gNlxJFtVUCiPL8clDbPnKJbl6Q7md5Fnzi9tpG/V/yc=",
+  "size": 17617191,
+  "title": "Netty API",
+  "url": "https://updates.jenkins.io/download/plugins/netty-api/4.2.18.Final-34.v861b_21a_78c0f/netty-api.hpi",
+  "version": "4.2.18.Final-34.v861b_21a_78c0f",
+  "wiki": "https://plugins.jenkins.io/netty-api"
+}

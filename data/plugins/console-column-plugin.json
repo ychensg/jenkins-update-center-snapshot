@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 11, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    }
+  ],
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/console-column-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Console Column Plugin</a> provides a fast-path console link available for views.",
+  "gav": "org.jenkins-ci.plugins:console-column-plugin:270.vda_2472462073",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/console-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/console-column-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "ui",
+    "view"
+  ],
+  "name": "console-column-plugin",
+  "popularity": 1708,
+  "previousTimestamp": "2024-08-11T15:15:00.00Z",
+  "previousVersion": "261.vd7e35335049b_",
+  "releaseTimestamp": "2025-09-11T16:51:53.00Z",
+  "requiredCore": "2.479",
+  "scm": "https://github.com/jenkinsci/console-column-plugin",
+  "sha1": "b2IrmloR/OtF+eCuANLjdxUKzc8=",
+  "sha256": "CaaiXSF7rSFsnQ0Xorzcr2Lo/QfiiZutitVgjZQShd0=",
+  "size": 79772,
+  "title": "Console Column",
+  "url": "https://updates.jenkins.io/download/plugins/console-column-plugin/270.vda_2472462073/console-column-plugin.hpi",
+  "version": "270.vda_2472462073",
+  "wiki": "https://plugins.jenkins.io/console-column-plugin"
+}

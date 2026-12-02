@@ -1,0 +1,92 @@
+{
+  "buildDate": "Oct 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.0-153.v91dcd89e2a_22"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.12.1-113.v347686d6729f"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-189.v976fa_d3379d6"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.999.v42253c105443"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "687.v619cb_15e923f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1413.va_51c53703df1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-389.va_5c7e45cd806"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "195.vb_906e9073dee"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "355.v9b_e5b_cde5003"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "343.vdcf37b_a_c81d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alikdolg",
+      "name": "Alexey"
+    }
+  ],
+  "excerpt": "Fetch secrets and certificates from <a href=\"https://www.akeyless.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Akeyless</a>. Supports classic job binding (<code>withAkeyless</code> / Build Wrapper) and optional Credentials Provider sync for native <code>credentials(&#39;id&#39;)</code> usage.",
+  "gav": "io.jenkins.plugins:akeyless:78.v75f529a_30b_de",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29727/akeyless",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29727"
+    }
+  ],
+  "labels": [],
+  "name": "akeyless",
+  "popularity": 14,
+  "previousTimestamp": "2026-08-11T08:14:46.00Z",
+  "previousVersion": "76.vfb_c2e8a_114a_c",
+  "releaseTimestamp": "2026-10-04T11:54:07.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/akeyless-plugin",
+  "sha1": "oy+TeEPOrbhi6qXYgPx2WJcz6tI=",
+  "sha256": "Sw7jLRHzc47x1R7grt6XaTuxXU+7KfWNxXLZyrNU3KM=",
+  "size": 9552159,
+  "title": "Akeyless",
+  "url": "https://updates.jenkins.io/download/plugins/akeyless/78.v75f529a_30b_de/akeyless.hpi",
+  "version": "78.v75f529a_30b_de",
+  "wiki": "https://plugins.jenkins.io/akeyless"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Feb 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "michael1010",
+      "name": "Michael R"
+    }
+  ],
+  "excerpt": "This plugin sets the description for each build, based upon a <a href=\"http://java.sun.com/j2se/1.5.0/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">RegEx</a> test of the build log file.",
+  "gav": "org.jenkins-ci.plugins:description-setter:264.v1957f215dcd5",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/description-setter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/description-setter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build"
+  ],
+  "name": "description-setter",
+  "popularity": 7968,
+  "previousTimestamp": "2024-11-23T03:01:18.00Z",
+  "previousVersion": "258.vcd25251271a_a_",
+  "releaseTimestamp": "2025-02-03T17:34:22.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/description-setter-plugin",
+  "sha1": "oiO+MJQ4O0Y92bi1hJSMPYRD4gg=",
+  "sha256": "JYrjwdiMddxL2wk3adKE1Tbru/yi/ZQfMb0UInFzAwc=",
+  "size": 22612,
+  "title": "Description Setter",
+  "url": "https://updates.jenkins.io/download/plugins/description-setter/264.v1957f215dcd5/description-setter.hpi",
+  "version": "264.v1957f215dcd5",
+  "wiki": "https://plugins.jenkins.io/description-setter"
+}

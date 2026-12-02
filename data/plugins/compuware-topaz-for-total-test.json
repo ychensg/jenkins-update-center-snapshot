@@ -1,0 +1,52 @@
+{
+  "buildDate": "Feb 06, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.16"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin adds support for BMC AMI DevX Total Test.",
+  "gav": "com.compuware.jenkins:compuware-topaz-for-total-test:2.4.16",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23034/compuware-topaz-for-total-test",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23034"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-topaz-for-total-test",
+  "popularity": 32,
+  "previousTimestamp": "2025-02-05T07:35:44.00Z",
+  "previousVersion": "2.4.15",
+  "releaseTimestamp": "2025-02-06T14:44:29.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/compuware-topaz-for-total-test-plugin",
+  "sha1": "at0OOupW68otRyHNcNxIbzDaOpQ=",
+  "sha256": "LI0aDMuKTeHiQgvqkQFF7ouvrgwrmRTR1fuGgcZfIUo=",
+  "size": 67300,
+  "title": "BMC AMI DevX Total Test",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-topaz-for-total-test/2.4.16/compuware-topaz-for-total-test.hpi",
+  "version": "2.4.16",
+  "wiki": "https://plugins.jenkins.io/compuware-topaz-for-total-test"
+}

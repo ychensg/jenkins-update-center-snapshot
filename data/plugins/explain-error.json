@@ -1,0 +1,104 @@
+{
+  "buildDate": "Nov 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": true,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "pipeline-graph-view",
+      "optional": true,
+      "version": "661.v6003f4542123"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.10.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.2-436.v29efdb_7418ff"
+    },
+    {
+      "name": "metrics",
+      "optional": true,
+      "version": "4.2.37-494.v06f9a_939d33a_"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": true,
+      "version": "584.vdb_a_2cc3a_d07a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xianpeng",
+      "name": "Xinapeng Shen"
+    }
+  ],
+  "excerpt": "AI-powered Jenkins plugin that explains pipeline and job failures with human-readable insights.",
+  "gav": "io.jenkins.plugins:explain-error:246.v55e69e0c641d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/explain-error-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/explain-error-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ai"
+  ],
+  "name": "explain-error",
+  "popularity": 189,
+  "previousTimestamp": "2026-11-27T10:30:10.00Z",
+  "previousVersion": "245.v94882f2d4d5a_",
+  "releaseTimestamp": "2026-11-27T21:39:58.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/explain-error-plugin",
+  "sha1": "t0xclHaQwZ0RJQMmoIfLrbp2bqw=",
+  "sha256": "rn4WGVeQ4dSLC3qFfYh1IL8jVPWmK7Datwh9fRE9XbM=",
+  "size": 8246768,
+  "title": "Explain Error",
+  "url": "https://updates.jenkins.io/download/plugins/explain-error/246.v55e69e0c641d/explain-error.hpi",
+  "version": "246.v55e69e0c641d",
+  "wiki": "https://plugins.jenkins.io/explain-error"
+}

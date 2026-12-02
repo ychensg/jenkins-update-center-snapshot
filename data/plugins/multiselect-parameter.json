@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 16, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "swesteme",
+      "name": "Sebastian Westemeyer"
+    }
+  ],
+  "excerpt": "Get parameter values from a variable number of dependent dropdown boxes.",
+  "gav": "io.jenkins.plugins:multiselect-parameter:1.8",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28126/multiselect-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28126"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "multiselect-parameter",
+  "popularity": 1452,
+  "previousTimestamp": "2023-10-07T19:08:28.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2025-03-16T19:40:33.00Z",
+  "requiredCore": "2.375.4",
+  "scm": "https://github.com/jenkinsci/multiselect-parameter-plugin",
+  "sha1": "YnwVFgP6DUxHaQKSkGc+t6f9Vp0=",
+  "sha256": "yLpB+wa/r7xxCux2WjBWJCa6AD6b3r/F7IP4xQm89cI=",
+  "size": 1909532,
+  "title": "Multiselect parameter",
+  "url": "https://updates.jenkins.io/download/plugins/multiselect-parameter/1.8/multiselect-parameter.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/multiselect-parameter"
+}

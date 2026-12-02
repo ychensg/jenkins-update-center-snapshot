@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "otradovec",
+      "name": "Jaroslav Otradovec"
+    },
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "This plugin enables to change queue by simple arrow buttons. UI Queue Sorter.",
+  "gav": "io.jenkins.plugins:simple-queue:1.4.15",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27232/simple-queue",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27232"
+    }
+  ],
+  "labels": [],
+  "name": "simple-queue",
+  "popularity": 540,
+  "previousTimestamp": "2026-11-18T12:58:35.00Z",
+  "previousVersion": "1.4.14",
+  "releaseTimestamp": "2026-11-29T15:30:21.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/simple-queue-plugin",
+  "sha1": "0rKqQ+x/OEWvbDwMnU8OS8HNLwo=",
+  "sha256": "i+C1XFp4TWnSHXkyrRLgHszs85//iv09z8vaNDR0Zhs=",
+  "size": 51061,
+  "title": "Simple Queue",
+  "url": "https://updates.jenkins.io/download/plugins/simple-queue/1.4.15/simple-queue.hpi",
+  "version": "1.4.15",
+  "wiki": "https://plugins.jenkins.io/simple-queue"
+}

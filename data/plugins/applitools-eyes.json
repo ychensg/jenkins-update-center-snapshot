@@ -1,0 +1,59 @@
+{
+  "buildDate": "Jul 09, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1295.v395eb_7400005"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-150.v7a_b_9d17134a_5"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "applitools",
+      "name": "Applitools Team"
+    }
+  ],
+  "excerpt": "This plugin adds Applitools Eyes test results to your Jenkins build report.",
+  "gav": "org.jenkins-ci.plugins:applitools-eyes:1.16.6",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21728/applitools-eyes",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21728"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "applitools-eyes",
+  "popularity": 62,
+  "previousTimestamp": "2024-11-03T11:54:37.00Z",
+  "previousVersion": "1.16.5",
+  "releaseTimestamp": "2025-07-09T06:43:46.00Z",
+  "requiredCore": "2.440.2",
+  "scm": "https://github.com/jenkinsci/applitools-eyes-plugin",
+  "sha1": "mpGOELB/PqZ4GM7JPlEjip/7mRI=",
+  "sha256": "z9yuuLVIfua8iwOqOTGJAIFRrKwhpWktjQq5RKl3vQM=",
+  "size": 75666,
+  "title": "Applitools Eyes",
+  "url": "https://updates.jenkins.io/download/plugins/applitools-eyes/1.16.6/applitools-eyes.hpi",
+  "version": "1.16.6",
+  "wiki": "https://plugins.jenkins.io/applitools-eyes"
+}

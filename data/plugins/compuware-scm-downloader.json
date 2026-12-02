@@ -1,0 +1,54 @@
+{
+  "buildDate": "Aug 20, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.15"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin allow users to download Endevor, PDS, or Code Pipeline members from the mainframe to the PC",
+  "gav": "com.compuware.jenkins:compuware-scm-downloader:2.2.0",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21125/compuware-scm-downloader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21125"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "compuware-scm-downloader",
+  "popularity": 29,
+  "previousTimestamp": "2023-05-17T05:31:06.00Z",
+  "previousVersion": "2.1.0",
+  "releaseTimestamp": "2025-08-20T10:58:43.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/compuware-scm-downloader-plugin",
+  "sha1": "+mWzMGUWtEFsl+Vsi6hiC1Eno7E=",
+  "sha256": "KkgLT/9JwyoS/HOVeBYc8u84gSOr6DcKlCUnxWswiMw=",
+  "size": 527563,
+  "title": "BMC AMI DevX Source Code Download for Endevor, PDS, and Code Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-scm-downloader/2.2.0/compuware-scm-downloader.hpi",
+  "version": "2.2.0",
+  "wiki": "https://plugins.jenkins.io/compuware-scm-downloader"
+}

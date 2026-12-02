@@ -1,0 +1,53 @@
+{
+  "buildDate": "Aug 23, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tofuatjava",
+      "name": "Thomas Fürer"
+    },
+    {
+      "developerId": "jeffpearce",
+      "name": "Jeff Pearce"
+    },
+    {
+      "developerId": "stefan_spieker",
+      "name": "Stefan Spieker"
+    }
+  ],
+  "excerpt": "Backups the most important global and job specific configuration files.",
+  "gav": "org.jvnet.hudson.plugins:thinBackup:2.1.5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15780/thinBackup",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15780"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "thinBackup",
+  "popularity": 25180,
+  "previousTimestamp": "2026-04-11T12:35:18.00Z",
+  "previousVersion": "2.1.4",
+  "releaseTimestamp": "2026-08-23T13:31:03.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/thin-backup-plugin",
+  "sha1": "0oCsCWP60m958jPTACNUMqpTq4I=",
+  "sha256": "yNVOZd3VOKfxD/703XWGBNCf1r6abmyoUMF/CNoUIug=",
+  "size": 109516,
+  "title": "ThinBackup",
+  "url": "https://updates.jenkins.io/download/plugins/thinBackup/2.1.5/thinBackup.hpi",
+  "version": "2.1.5",
+  "wiki": "https://plugins.jenkins.io/thinBackup"
+}

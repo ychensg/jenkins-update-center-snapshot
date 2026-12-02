@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 29, 2021",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "slorenz",
+      "name": "Stefan Lorenz"
+    }
+  ],
+  "excerpt": "This is an jenkins plugin to visualize the results of selenium tests",
+  "gav": "org.jenkins-ci.plugins:seleniumhtmlreport:1.1",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15781/seleniumhtmlreport",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15781"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/seleniumhtmlreport-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/seleniumhtmlreport-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "seleniumhtmlreport",
+  "popularity": 1623,
+  "previousTimestamp": "2015-10-11T12:29:49.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2021-06-29T09:36:09.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/seleniumhtmlreport",
+  "sha1": "SYcaWs1+iztyHYfkgqEROmiGe8g=",
+  "sha256": "cKdWLKoM8erA+WyyBZseZE8y4GLmpD+0r/ZDwT+bULc=",
+  "size": 28080,
+  "title": "Selenium HTML report",
+  "url": "https://updates.jenkins.io/download/plugins/seleniumhtmlreport/1.1/seleniumhtmlreport.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/seleniumhtmlreport"
+}

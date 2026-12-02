@@ -1,0 +1,62 @@
+{
+  "buildDate": "Apr 07, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials-binding",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yushao",
+      "name": "Yu Shao"
+    },
+    {
+      "developerId": "huangp",
+      "name": "Patrick Huang"
+    },
+    {
+      "developerId": "seanf",
+      "name": "Sean Flanigan"
+    }
+  ],
+  "excerpt": "This plugin adds support for Zanata localization service.",
+  "gav": "org.jenkins-ci.plugins:zanata:0.6",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21963/zanata",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21963"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "zanata",
+  "popularity": 19,
+  "previousTimestamp": "2017-03-15T06:26:18.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2017-04-07T05:08:44.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/zanata-plugin",
+  "sha1": "QWyKP5ET+E2YorBI7BNtOQlQs/0=",
+  "sha256": "Rd+UjNtPZKOcsB/4Fr7qZejmQ7rXp8DqEq7za5pSjj4=",
+  "size": 13687114,
+  "title": "Zanata",
+  "url": "https://updates.jenkins.io/download/plugins/zanata/0.6/zanata.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/zanata"
+}

@@ -1,0 +1,28 @@
+{
+  "buildDate": "Oct 31, 2013",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds integration to FLOW - http://startflowing.net",
+  "gav": "org.jenkins-ci.plugins:flow:1.3",
+  "health": 25,
+  "labels": [
+    "builder",
+    "post-build",
+    "trigger",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "flow",
+  "popularity": 238,
+  "previousTimestamp": "2013-07-18T09:14:54.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2013-10-31T09:13:42.00Z",
+  "requiredCore": "1.450",
+  "sha1": "4k8LqsLYWaOV4sQE07UHj3JkcAA=",
+  "sha256": "OeLAoW6EHPpt52ofG2Sq3KkfvXIBfFDXrlsmc8PadR8=",
+  "size": 24440,
+  "title": "FLOW",
+  "url": "https://updates.jenkins.io/download/plugins/flow/1.3/flow.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/flow"
+}

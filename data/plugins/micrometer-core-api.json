@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "jspecify-api",
+      "optional": false,
+      "version": "1.0.0-1.ve7231e6d0d15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides <a href=\"https://github.com/micrometer-metrics/micrometer\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Micrometer Core </a> (v1.18.0) for other plugins.",
+  "gav": "io.jenkins.plugins:micrometer-core-api:1.18.0-28.v5a_8c70e0fb_03",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/micrometer-core-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/micrometer-core-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "micrometer-core-api",
+  "popularity": 9,
+  "previousTimestamp": "2026-10-24T06:52:27.00Z",
+  "previousVersion": "1.17.2-25.v362379760813",
+  "releaseTimestamp": "2026-11-24T07:09:59.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/micrometer-core-api-plugin",
+  "sha1": "W3Yy9atWjE8/NaWGc/3ksaOpqLg=",
+  "sha256": "4NdmdPdeo27bTP/RDAseUlXyusj/x5IhHSk94yn0Vak=",
+  "size": 1119921,
+  "title": "Micrometer Core API",
+  "url": "https://updates.jenkins.io/download/plugins/micrometer-core-api/1.18.0-28.v5a_8c70e0fb_03/micrometer-core-api.hpi",
+  "version": "1.18.0-28.v5a_8c70e0fb_03",
+  "wiki": "https://plugins.jenkins.io/micrometer-core-api"
+}

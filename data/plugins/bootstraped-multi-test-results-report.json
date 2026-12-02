@@ -1,0 +1,41 @@
+{
+  "buildDate": "Dec 21, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bogdanlivadariu",
+      "name": "Bogdan Livadariu"
+    }
+  ],
+  "excerpt": "This plugin generates HTML reports using handlebars templates with bootstrap components. <a href=\"https://gitter.im/BogdanLivadariu/bootstraped-multi-test-results-report\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Join chat</a> if you have questions/suggestions",
+  "gav": "com.github.bogdanlivadariu:bootstraped-multi-test-results-report:2.2.1",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bootstraped-multi-test-results-report-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bootstraped-multi-test-results-report-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build",
+    "report",
+    "test"
+  ],
+  "name": "bootstraped-multi-test-results-report",
+  "popularity": 610,
+  "previousTimestamp": "2018-08-21T18:13:51.00Z",
+  "previousVersion": "2.1.3",
+  "releaseTimestamp": "2021-12-21T10:00:36.00Z",
+  "requiredCore": "2.164",
+  "scm": "https://github.com/jenkinsci/bootstraped-multi-test-results-report-plugin",
+  "sha1": "UxoFESK7QLBiG0gJufhjpWlBqCg=",
+  "sha256": "nW1ZA5bkqmR0yRVGhSfTetQjtEybQUpQbTznpB2UMgc=",
+  "size": 7647588,
+  "title": "bootstraped-multi-test-results-report",
+  "url": "https://updates.jenkins.io/download/plugins/bootstraped-multi-test-results-report/2.2.1/bootstraped-multi-test-results-report.hpi",
+  "version": "2.2.1",
+  "wiki": "https://plugins.jenkins.io/bootstraped-multi-test-results-report"
+}

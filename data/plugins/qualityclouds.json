@@ -1,0 +1,57 @@
+{
+  "buildDate": "Oct 11, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.3-2.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.9"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "spring-initalzr",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "saleig",
+      "name": "Ignacio Sales"
+    }
+  ],
+  "excerpt": "Run Quality Clouds Scans against your ServiceNow and Salesforce instances.",
+  "gav": "io.jenkins.plugins:qualityclouds:1.0.1",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24521/qualityclouds",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24521"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "qualityclouds",
+  "popularity": 9,
+  "releaseTimestamp": "2018-10-11T11:56:15.00Z",
+  "requiredCore": "2.138.1",
+  "scm": "https://github.com/jenkinsci/qualityclouds-plugin",
+  "sha1": "355EsqJb2SnfIZqdbCAJCShlJsE=",
+  "sha256": "1SFmwt1ID+snQssMfg0Uf7yadD5HZxl8rqMaLvaMilI=",
+  "size": 5824559,
+  "title": "Quality Clouds Scan",
+  "url": "https://updates.jenkins.io/download/plugins/qualityclouds/1.0.1/qualityclouds.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/qualityclouds"
+}

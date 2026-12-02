@@ -1,0 +1,143 @@
+{
+  "buildDate": "Nov 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.8.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "avenderov",
+      "name": "Alexey Venderov"
+    },
+    {
+      "developerId": "facewindu",
+      "name": "François Guillot"
+    },
+    {
+      "developerId": "guylabs",
+      "name": "Guy Brand"
+    },
+    {
+      "developerId": "sflorea",
+      "name": "Sorin Florea"
+    },
+    {
+      "developerId": "welandaz",
+      "name": "Iurii Ignatko"
+    },
+    {
+      "developerId": "jprinet",
+      "name": "Jerome Prinet"
+    },
+    {
+      "developerId": "gkojek",
+      "name": "Gasper"
+    },
+    {
+      "developerId": "erichaagdev",
+      "name": "Eric"
+    },
+    {
+      "developerId": "clayburn",
+      "name": "Clay Johnson"
+    },
+    {
+      "developerId": "gfeo",
+      "name": "Gabriel"
+    },
+    {
+      "developerId": "cdsap",
+      "name": "Inaki"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to invoke <a href=\"http://www.gradle.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gradle</a> build scripts directly.",
+  "gav": "org.jenkins-ci.plugins:gradle:2.22.1283.v53b_41fe4cb_d9",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gradle-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gradle-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "gradle",
+  "popularity": 180241,
+  "previousTimestamp": "2026-11-12T19:16:14.00Z",
+  "previousVersion": "2.21.1282.v024680ce00a_b_",
+  "releaseTimestamp": "2026-11-19T22:36:01.00Z",
+  "requiredCore": "2.528.1",
+  "scm": "https://github.com/jenkinsci/gradle-plugin",
+  "sha1": "bIlCbnuZiIAz+Km3C1ugGvQqfdw=",
+  "sha256": "Z5zSE3XpEQY9m7k+ZskluycRXOZ2ONLseK2uIMDmyWc=",
+  "size": 1313286,
+  "title": "Gradle",
+  "url": "https://updates.jenkins.io/download/plugins/gradle/2.22.1283.v53b_41fe4cb_d9/gradle.hpi",
+  "version": "2.22.1283.v53b_41fe4cb_d9",
+  "wiki": "https://plugins.jenkins.io/gradle"
+}

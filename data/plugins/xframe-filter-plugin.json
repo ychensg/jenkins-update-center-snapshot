@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jun 30, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/XFrame&#43;Filter&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XFrame Filter Plugin</a> provides a very simple filter which optionally adds an X-Frame-Options response header. The <a href=\"https://developer.mozilla.org/en/The_X-FRAME-OPTIONS_response_header\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">X-Frame-Options HTTP response header</a> can be used to indicate whether or not a browser should be allowed to render a page in a frame or iframe. Sites can use this to avoid clickjacking attacks, by ensuring that their content is not embedded into other sites. Jenkins core by default sets this to <code>SAMEORIGIN</code> but using this plugin you can select other options.",
+  "gav": "org.jenkins-ci.plugins:xframe-filter-plugin:1.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15945/xframe-filter-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15945"
+    }
+  ],
+  "labels": [
+    "misc",
+    "page-decorator",
+    "adopt-this-plugin"
+  ],
+  "name": "xframe-filter-plugin",
+  "popularity": 758,
+  "previousTimestamp": "2014-02-21T18:00:37.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-06-30T18:03:20.00Z",
+  "requiredCore": "1.532.2",
+  "scm": "https://github.com/jenkinsci/xframe-filter-plugin",
+  "sha1": "zH5a9QKGNbsCK8bAV3M1VOG/7jA=",
+  "sha256": "/+qL/+mi1VTV5LlaCpQZ0lqH9MuQ2oJjcUMIpIReQcw=",
+  "size": 16647,
+  "title": "XFrame Filter",
+  "url": "https://updates.jenkins.io/download/plugins/xframe-filter-plugin/1.2/xframe-filter-plugin.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/xframe-filter-plugin"
+}

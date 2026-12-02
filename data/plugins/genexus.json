@@ -1,0 +1,59 @@
+{
+  "buildDate": "Mar 02, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "400.v6b_89a_1317c9a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "msbuild",
+      "optional": false,
+      "version": "1.29"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jlr",
+      "name": "José Lamas"
+    }
+  ],
+  "excerpt": "Adds support for GeneXus Knowledge Bases (SCM, build, etc.)",
+  "gav": "org.jenkins-ci.plugins:genexus:314.v3f04b4c93171",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23446/genexus",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23446"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/genexus-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/genexus-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "genexus",
+  "popularity": 163,
+  "previousTimestamp": "2024-02-27T14:57:33.00Z",
+  "previousVersion": "313.v710a06861732",
+  "releaseTimestamp": "2024-03-02T19:38:59.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/genexus-plugin",
+  "sha1": "k1IKg6LWhn/bQlmWcVrnODeZsv0=",
+  "sha256": "wagqmYVpJhAjhYS20cyVoDCr/B+IX7U9Y6i0BqxtwMY=",
+  "size": 11648296,
+  "title": "GeneXus",
+  "url": "https://updates.jenkins.io/download/plugins/genexus/314.v3f04b4c93171/genexus.hpi",
+  "version": "314.v3f04b4c93171",
+  "wiki": "https://plugins.jenkins.io/genexus"
+}

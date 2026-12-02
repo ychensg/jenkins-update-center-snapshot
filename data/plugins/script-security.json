@@ -1,0 +1,73 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.1.8-133.v17b_1ff2e0599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    }
+  ],
+  "excerpt": "Allows Jenkins administrators to control what in-process scripts can be run by less-privileged users.",
+  "gav": "org.jenkins-ci.plugins:script-security:1436.1438.v3dc5ef7d16f2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/script-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/script-security-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "security"
+  ],
+  "name": "script-security",
+  "popularity": 231841,
+  "previousTimestamp": "2026-10-14T18:01:44.00Z",
+  "previousVersion": "1436.v1082791135e4",
+  "releaseTimestamp": "2026-11-18T09:34:39.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/script-security-plugin",
+  "sha1": "zUSiDjtnPcE7mah/QOpF3frP704=",
+  "sha256": "Fvg3ZC8rB/TZbF0AjTx7tBQbvHqblC4wbxTcyi7qEjM=",
+  "size": 221574,
+  "title": "Script Security",
+  "url": "https://updates.jenkins.io/download/plugins/script-security/1436.1438.v3dc5ef7d16f2/script-security.hpi",
+  "version": "1436.1438.v3dc5ef7d16f2",
+  "wiki": "https://plugins.jenkins.io/script-security"
+}

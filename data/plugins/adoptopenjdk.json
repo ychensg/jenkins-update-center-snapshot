@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Provides an installer for the JDK tool that downloads the Eclipse Temurin™ build based upon OpenJDK from the <a href=\"https://adoptium.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Adoptium Working Group</a>.",
+  "gav": "io.jenkins.plugins:adoptopenjdk:167.vf71ff2140e23",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/adoptopenjdk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/adoptopenjdk-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "adoptopenjdk",
+  "popularity": 3344,
+  "previousTimestamp": "2026-06-17T14:30:39.00Z",
+  "previousVersion": "166.v7b_215d91b_68f",
+  "releaseTimestamp": "2026-06-25T18:43:22.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/adoptopenjdk-plugin",
+  "sha1": "yaw8PTalxvC2BrRX8YwvTAJAVhs=",
+  "sha256": "+m1PGyFdQJSay+U01OLZ2erzLXWBh7r05BwKJRlOukU=",
+  "size": 29343,
+  "title": "Eclipse Temurin installer",
+  "url": "https://updates.jenkins.io/download/plugins/adoptopenjdk/167.vf71ff2140e23/adoptopenjdk.hpi",
+  "version": "167.vf71ff2140e23",
+  "wiki": "https://plugins.jenkins.io/adoptopenjdk"
+}

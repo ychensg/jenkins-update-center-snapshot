@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 14, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vickychijwani",
+      "name": "Vicky Chijwani"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "me.vickychijwani.jenkins:labelled-steps:1.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24020/labelled-steps",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24020"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "labelled-steps",
+  "popularity": 342,
+  "releaseTimestamp": "2018-08-14T01:39:01.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/labelled-steps-plugin",
+  "sha1": "IwQI6iRSnbQPXEVflV9RhrVUglI=",
+  "sha256": "R8Sa0+jg/9QNTyuHV/V1TwvsUPsc7abSMen8xi71KD8=",
+  "size": 7378,
+  "title": "Labelled Pipeline Steps",
+  "url": "https://updates.jenkins.io/download/plugins/labelled-steps/1.0/labelled-steps.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/labelled-steps"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://www.bugzilla.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bugzilla</a> into Hudson.",
+  "gav": "org.jvnet.hudson.plugins:bugzilla:1.5",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15528/bugzilla",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15528"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "bugzilla",
+  "popularity": 61,
+  "releaseTimestamp": "2011-11-04T15:27:12.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/bugzilla-plugin",
+  "sha1": "I4ZhiTbY4Qm0Vfxb3I23I7ZVHyM=",
+  "sha256": "PrztTrxtPGNA4qgJ90RKIgiTzqk1Ca+3vzKhK/qoLf0=",
+  "size": 915549,
+  "title": "Bugzilla",
+  "url": "https://updates.jenkins.io/download/plugins/bugzilla/1.5/bugzilla.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/bugzilla"
+}

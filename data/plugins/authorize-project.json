@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 11, 2026",
+  "compatibleSinceVersion": "1.3.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "andreahlert",
+      "name": "André Ahlert Junior"
+    }
+  ],
+  "excerpt": "Configure projects to run with specified authorization.",
+  "gav": "org.jenkins-ci.plugins:authorize-project:534.v2f208c45e11c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/authorize-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/authorize-project-plugin/issues"
+    }
+  ],
+  "labels": [
+    "security",
+    "user"
+  ],
+  "name": "authorize-project",
+  "popularity": 18308,
+  "previousTimestamp": "2026-05-11T11:53:19.00Z",
+  "previousVersion": "531.vf8761dfd75d2",
+  "releaseTimestamp": "2026-09-11T14:26:12.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/authorize-project-plugin",
+  "sha1": "r2UoaMMXq2T/H8Mf3uGHzrwFlFY=",
+  "sha256": "g1m9p6Se+eIARt8QBMyrH0WfyfQ0DmEOo4g4JcPVm+c=",
+  "size": 74560,
+  "title": "Authorize Project",
+  "url": "https://updates.jenkins.io/download/plugins/authorize-project/534.v2f208c45e11c/authorize-project.hpi",
+  "version": "534.v2f208c45e11c",
+  "wiki": "https://plugins.jenkins.io/authorize-project"
+}

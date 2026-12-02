@@ -1,0 +1,58 @@
+{
+  "buildDate": "Feb 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rafal_mroczkowski_smartbear",
+      "name": "Rafał"
+    },
+    {
+      "developerId": "jakubpkochanski",
+      "name": "Jakub"
+    },
+    {
+      "developerId": "przemyslawniedorozow",
+      "name": "Przemysław"
+    },
+    {
+      "developerId": "lukaszm_sb",
+      "name": "Łukasz"
+    },
+    {
+      "developerId": "michal_lemanski",
+      "name": "Michał"
+    }
+  ],
+  "excerpt": "Execute API tests designed in ReadyAPI Test.",
+  "gav": "org.jenkins-ci.plugins:soapui-pro-functional-testing:1.14",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23734/soapui-pro-functional-testing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23734"
+    }
+  ],
+  "labels": [],
+  "name": "soapui-pro-functional-testing",
+  "popularity": 424,
+  "previousTimestamp": "2025-12-15T11:59:28.00Z",
+  "previousVersion": "1.13",
+  "releaseTimestamp": "2026-02-19T11:11:41.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/soapui-pro-functional-testing-plugin",
+  "sha1": "FaewWp4nHY2F1iXBVbiy8Pi/qAQ=",
+  "sha256": "RViiRYs+4fgwGGmN9hgYvw0qXd6pctnI9twQL6ZtJKU=",
+  "size": 36855,
+  "title": "ReadyAPI Functional Testing",
+  "url": "https://updates.jenkins.io/download/plugins/soapui-pro-functional-testing/1.14/soapui-pro-functional-testing.hpi",
+  "version": "1.14",
+  "wiki": "https://plugins.jenkins.io/soapui-pro-functional-testing"
+}

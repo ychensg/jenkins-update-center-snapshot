@@ -1,0 +1,86 @@
+{
+  "buildDate": "May 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.28.0-2"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.0.4-55.v5dcc25165f20"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-143.v93b_c004f89de"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4254.v0c8e228524ea_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Utility steps for pipeline jobs.",
+  "gav": "org.jenkins-ci.plugins:pipeline-utility-steps:3.810.va_7672d206740",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-utility-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-utility-steps-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-utility-steps",
+  "popularity": 57942,
+  "previousTimestamp": "2025-09-24T14:10:11.00Z",
+  "previousVersion": "2.20.0",
+  "releaseTimestamp": "2026-05-10T19:05:56.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-utility-steps-plugin",
+  "sha1": "6B0gRV6iJfLnQOPwjMUAEvCybzg=",
+  "sha256": "4YizJy3W37AlDHlhsBag44UnoKIjb14l/IxQZSWCCYw=",
+  "size": 1346560,
+  "title": "Pipeline Utility Steps",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-utility-steps/3.810.va_7672d206740/pipeline-utility-steps.hpi",
+  "version": "3.810.va_7672d206740",
+  "wiki": "https://plugins.jenkins.io/pipeline-utility-steps"
+}

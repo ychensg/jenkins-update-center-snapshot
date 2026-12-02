@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 16, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.63.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "geekchow",
+      "name": "geek chow"
+    }
+  ],
+  "excerpt": "This plugin executes a secure groovy script post each build. <br /> The secure groovy script could be configured globally.",
+  "gav": "io.jenkins.plugins:secure-post-script:0.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28221/secure-post-script",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28221"
+    }
+  ],
+  "labels": [],
+  "name": "secure-post-script",
+  "popularity": 165,
+  "releaseTimestamp": "2020-10-16T05:10:21.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/secure-post-script-plugin",
+  "sha1": "Bg9JkoqbZT33C28LXyfMML8dA8w=",
+  "sha256": "PzoREplGhN7nWeu/TanNd5+xfWXsl/9RpQJ6Kzlcfdg=",
+  "size": 10303,
+  "title": "Secure Post Script",
+  "url": "https://updates.jenkins.io/download/plugins/secure-post-script/0.1/secure-post-script.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/secure-post-script"
+}

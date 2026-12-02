@@ -1,0 +1,86 @@
+{
+  "buildDate": "Jun 07, 2021",
+  "compatibleSinceVersion": "2.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "performance-signature-ui",
+      "optional": false,
+      "version": "3.2.2"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.0.1"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "3.14.9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.77"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rpionke",
+      "name": "Raphael Pionke"
+    },
+    {
+      "developerId": "robkuehn",
+      "name": "Robert Kühn"
+    },
+    {
+      "developerId": "dgetzlaf",
+      "name": "David Getzlaff"
+    }
+  ],
+  "excerpt": "This plugin collects Dynatrace Performance Signature Reports and stores them locally.",
+  "gav": "de.tsystems.mms.apm:performance-signature-dynatrace:3.2.2",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21420/performance-signature-dynatrace",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21420"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "post-build",
+    "report"
+  ],
+  "name": "performance-signature-dynatrace",
+  "popularity": 54,
+  "previousTimestamp": "2021-04-15T13:54:09.00Z",
+  "previousVersion": "3.2.1",
+  "releaseTimestamp": "2021-06-07T17:59:34.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/performance-signature-dynatrace-plugin",
+  "sha1": "+e83WgFxV7ph8+pnAsnRfem5ySU=",
+  "sha256": "gc35+ZcF7MJYxRIM8AOMsMhrRfW0nYYujBo/pb30GDY=",
+  "size": 303625,
+  "title": "Performance Signature: Dynatrace AppMon",
+  "url": "https://updates.jenkins.io/download/plugins/performance-signature-dynatrace/3.2.2/performance-signature-dynatrace.hpi",
+  "version": "3.2.2",
+  "wiki": "https://plugins.jenkins.io/performance-signature-dynatrace"
+}

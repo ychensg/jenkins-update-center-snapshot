@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jun 09, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lvotypkova",
+      "name": "Lucie Votypkova"
+    }
+  ],
+  "excerpt": "This plugin parses XML result file from JavaTest, a framework used by TCKs released from Sun, and show them as test results.",
+  "gav": "org.jenkins-ci.plugins:javatest-report:1.6",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15555/javatest-report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15555"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "javatest-report",
+  "popularity": 86,
+  "previousTimestamp": "2015-01-20T09:22:20.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2015-06-09T08:50:18.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/javatest-report-plugin",
+  "sha1": "7y8rI8bbROpGNcnXHPdhtCSJQw4=",
+  "sha256": "3dAl9FGJvGyXq7Aucrlct3o7Wx1HZydx3bLVFhexzs8=",
+  "size": 32652,
+  "title": "JavaTest report",
+  "url": "https://updates.jenkins.io/download/plugins/javatest-report/1.6/javatest-report.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/javatest-report"
+}

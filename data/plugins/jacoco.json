@@ -1,0 +1,58 @@
+{
+  "buildDate": "Nov 09, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.6-3.v2e1fa_b_338cd7"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.508.va_74654f026d1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "centic",
+      "name": "centic"
+    },
+    {
+      "developerId": "ognjenb",
+      "name": "Ognjen Bubalo"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.eclemma.org/jacoco/trunk/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JaCoCo code coverage reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:jacoco:3.3.7",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16541/jacoco",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16541"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "report"
+  ],
+  "name": "jacoco",
+  "popularity": 13962,
+  "previousTimestamp": "2024-04-09T07:29:47.00Z",
+  "previousVersion": "3.3.6",
+  "releaseTimestamp": "2024-11-09T19:00:33.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/jacoco-plugin",
+  "sha1": "zvB8gbiQWyOBiGseC9VvOrdvANo=",
+  "sha256": "+ZxQMazaRF4voBa3/hHZM/hHPl5VciEEjKW/5qkODns=",
+  "size": 691836,
+  "title": "JaCoCo",
+  "url": "https://updates.jenkins.io/download/plugins/jacoco/3.3.7/jacoco.hpi",
+  "version": "3.3.7",
+  "wiki": "https://plugins.jenkins.io/jacoco"
+}

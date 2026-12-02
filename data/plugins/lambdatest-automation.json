@@ -1,0 +1,63 @@
+{
+  "buildDate": "Nov 09, 2026",
+  "compatibleSinceVersion": "1.1.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "1.1.25"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.10"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "308.v852b473a2b8c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lambdatest",
+      "name": "LambdaTest Automation"
+    }
+  ],
+  "excerpt": "Artifactory auto generated POM",
+  "gav": "org.jenkins-ci.plugins:lambdatest-automation:1.22.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24652/lambdatest-automation",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24652"
+    }
+  ],
+  "labels": [],
+  "name": "lambdatest-automation",
+  "popularity": 257,
+  "previousTimestamp": "2026-05-12T06:24:15.00Z",
+  "previousVersion": "1.21.8",
+  "releaseTimestamp": "2026-11-09T18:42:41.00Z",
+  "requiredCore": "2.120",
+  "scm": "https://github.com/jenkinsci/lambdatest-automation-plugin",
+  "sha1": "d0xNM6XKQPx+iGsb2/d6pmMEP00=",
+  "sha256": "hdoevKid5GaJBb78ro2jzo2veg1Qyv09ZjbBrPXtGBU=",
+  "size": 9254726,
+  "title": "lambdatest-automation",
+  "url": "https://updates.jenkins.io/download/plugins/lambdatest-automation/1.22.0/lambdatest-automation.hpi",
+  "version": "1.22.0",
+  "wiki": "https://plugins.jenkins.io/lambdatest-automation"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "Jun 24, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "ant",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.75"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "phreakadelle",
+      "name": "Stephan Watermeyer"
+    }
+  ],
+  "excerpt": "Plugin extends official Ant Plugin. Allows to use an Ant that is located in the Workspace.",
+  "gav": "org.jenkins-ci.plugins:ant-in-workspace:1.2.2",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21983/ant-in-workspace",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21983"
+    }
+  ],
+  "labels": [],
+  "name": "ant-in-workspace",
+  "popularity": 607,
+  "previousTimestamp": "2021-01-29T14:25:07.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2022-06-24T06:41:58.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/ant-in-workspace-plugin",
+  "sha1": "/SGqgMmTfP2yCsEciiq9WRjvzJs=",
+  "sha256": "M07g6J5bvoZrj2vWoFRLOKwBJ85x7ZIF0ZeFKhanM1Y=",
+  "size": 16737,
+  "title": "Ant In Workspace",
+  "url": "https://updates.jenkins.io/download/plugins/ant-in-workspace/1.2.2/ant-in-workspace.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/ant-in-workspace"
+}

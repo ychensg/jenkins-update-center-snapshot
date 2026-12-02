@@ -1,0 +1,115 @@
+{
+  "buildDate": "Feb 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.10.1-3.vb_25b_599b_e4f8"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides all <a href=\"https://github.com/googleapis/java-storage\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Google Cloud Storage SDK for Java</a> modules not packaged as standalone plugins.",
+  "gav": "io.jenkins.plugins:gcp-java-sdk-storage:26.23.0-31.va_efec42c4f8c",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29222/gcp-java-sdk-storage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29222"
+    }
+  ],
+  "labels": [],
+  "name": "gcp-java-sdk-storage",
+  "popularity": 114,
+  "previousTimestamp": "2024-01-25T11:01:29.00Z",
+  "previousVersion": "26.23.0-28.vd30f921a_22a_8",
+  "releaseTimestamp": "2025-02-26T14:11:51.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/gcp-java-sdk-plugin",
+  "sha1": "dIlZP9JF/QTWaIsRbDY+yThcS+E=",
+  "sha256": "64zf8GF8RKksjTJgWha9eRSG/GAxUq5WR4gDEbYn4o4=",
+  "size": 3380319,
+  "title": "Google Cloud Platform SDK :: Storage",
+  "url": "https://updates.jenkins.io/download/plugins/gcp-java-sdk-storage/26.23.0-31.va_efec42c4f8c/gcp-java-sdk-storage.hpi",
+  "version": "26.23.0-31.va_efec42c4f8c",
+  "wiki": "https://plugins.jenkins.io/gcp-java-sdk-storage"
+}

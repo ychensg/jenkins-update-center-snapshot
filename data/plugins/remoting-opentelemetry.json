@@ -1,0 +1,51 @@
+{
+  "buildDate": "Sep 13, 2021",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "aki7m",
+      "name": "Akihiro"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "stellargo",
+      "name": "stellargo"
+    }
+  ],
+  "excerpt": "Publish Jenkins remoting metrics and logs to an OpenTelemetry endpoint.",
+  "gav": "io.jenkins.plugins:remoting-opentelemetry:1.0-rc89.d67d14d05962",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/remoting-opentelemetry-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remoting-opentelemetry-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "observability"
+  ],
+  "name": "remoting-opentelemetry",
+  "popularity": 85,
+  "previousTimestamp": "2021-08-25T16:14:47.00Z",
+  "previousVersion": "1.0-rc79.8ae86679fb49",
+  "releaseTimestamp": "2021-09-13T06:00:52.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/remoting-opentelemetry-plugin/remoting-opentelemetry",
+  "sha1": "u7UYdthvSOJDEbuj/psR0BJQPMQ=",
+  "sha256": "HlRgBrYgNZClSP5m7UlATiq/5G4Q7fERrC3AazUY66k=",
+  "size": 33230219,
+  "title": "Remoting monitoring with OpenTelemetry",
+  "url": "https://updates.jenkins.io/download/plugins/remoting-opentelemetry/1.0-rc89.d67d14d05962/remoting-opentelemetry.hpi",
+  "version": "1.0-rc89.d67d14d05962",
+  "wiki": "https://plugins.jenkins.io/remoting-opentelemetry"
+}

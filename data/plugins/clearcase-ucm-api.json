@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 18, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    },
+    {
+      "developerId": "atombrella",
+      "name": "Mads Jensen"
+    }
+  ],
+  "excerpt": "",
+  "gav": "net.praqma:clearcase-ucm-api:1.0.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23749/clearcase-ucm-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23749"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "clearcase-ucm-api",
+  "popularity": 72,
+  "releaseTimestamp": "2018-06-18T10:12:44.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/clearcase-ucm-api-plugin",
+  "sha1": "wE3XgegLNnEFvgtgiLSaIb/pQDw=",
+  "sha256": "O34snTqryfS+mOVNIjN/K6x1ejB0DLp0KsZ3iYXMvDY=",
+  "size": 3574616,
+  "title": "ClearCase UCM library",
+  "url": "https://updates.jenkins.io/download/plugins/clearcase-ucm-api/1.0.0/clearcase-ucm-api.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/clearcase-ucm-api"
+}

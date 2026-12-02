@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jun 09, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1224.vc23ca_a_9a_2cb_0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.14.2-319.v37853346a_229"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aktoluna",
+      "name": "ali"
+    }
+  ],
+  "excerpt": "By adding this plugin, you can run your load tests with loadmance.com.",
+  "gav": "io.jenkins.plugins:loadmance:1.0",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/loadmance-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/loadmance-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "loadmance",
+  "popularity": 2,
+  "releaseTimestamp": "2023-06-09T08:09:33.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/loadmance-plugin",
+  "sha1": "I5eanQmuqRcV0n+O5g2Ht/K5kKo=",
+  "sha256": "lvXser6msfs0B4cGpRI9wI5tyFMT0VaDVvekJtewXmM=",
+  "size": 31279,
+  "title": "Loadmance",
+  "url": "https://updates.jenkins.io/download/plugins/loadmance/1.0/loadmance.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/loadmance"
+}

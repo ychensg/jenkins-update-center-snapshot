@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-172.vda_da_1feeb_c6e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1371.vfee6b_095f0a_3"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "eu_david",
+      "name": "Eugeniu"
+    }
+  ],
+  "excerpt": "This plug-in publishes scan report of supported tools to DefectDojo. <a href=\"https://defectdojo.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">DefectDojo</a> is platform that helps to automate the tools currently in use, combine findings, and apply templates for SLAs and mitigation—all tracked to the product or product groups defined.",
+  "gav": "io.jenkins.plugins:defectdojo:1.077.v4649733f5e1b_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29421/defectdojo",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29421"
+    }
+  ],
+  "labels": [],
+  "name": "defectdojo",
+  "popularity": 89,
+  "previousTimestamp": "2026-10-09T09:11:57.00Z",
+  "previousVersion": "1.075.va_c0551450201",
+  "releaseTimestamp": "2026-10-11T10:27:44.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/defectdojo-plugin",
+  "sha1": "xBTXRTrfxYi7l+inmRv06eFgEFA=",
+  "sha256": "QxryIu9Z/7t8DCDM60SCpZh+xCkczQIuJMzDsMPJKdA=",
+  "size": 176703,
+  "title": "DefectDojo",
+  "url": "https://updates.jenkins.io/download/plugins/defectdojo/1.077.v4649733f5e1b_/defectdojo.hpi",
+  "version": "1.077.v4649733f5e1b_",
+  "wiki": "https://plugins.jenkins.io/defectdojo"
+}

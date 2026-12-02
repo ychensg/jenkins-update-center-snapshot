@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 04, 2021",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markch",
+      "name": "Hao"
+    }
+  ],
+  "excerpt": "",
+  "gav": "io.jenkins.plugins:build-executors-filter-offline:1.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-executors-filter-offline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-executors-filter-offline-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "build-executors-filter-offline",
+  "popularity": 10,
+  "previousTimestamp": "2021-09-18T08:55:31.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2021-10-04T17:55:40.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/build-executors-filter-offline-plugin",
+  "sha1": "mDJ4l1sufpsKPav1ZEiUhMvoggk=",
+  "sha256": "lUa0OMOfQoCRvtb+Unizw1pCpxtPPpthagell1+xxZE=",
+  "size": 10307,
+  "title": "Build Executors Filter Offline",
+  "url": "https://updates.jenkins.io/download/plugins/build-executors-filter-offline/1.1/build-executors-filter-offline.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/build-executors-filter-offline"
+}

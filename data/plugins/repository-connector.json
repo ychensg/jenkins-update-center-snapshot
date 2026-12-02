@@ -1,0 +1,60 @@
+{
+  "buildDate": "Mar 15, 2023",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.13"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "1.20"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mikee805",
+      "name": "mike epstein"
+    },
+    {
+      "developerId": "jgangemi",
+      "name": "Jae Gangemi"
+    }
+  ],
+  "excerpt": "The repository connector plugin allows you to resolve artifacts from or deploy artifacts to a Maven repository.",
+  "gav": "org.jenkins-ci.plugins:repository-connector:2.2.1",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15955/repository-connector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15955"
+    }
+  ],
+  "labels": [
+    "external",
+    "maven"
+  ],
+  "name": "repository-connector",
+  "popularity": 2017,
+  "previousTimestamp": "2021-10-06T13:53:10.00Z",
+  "previousVersion": "2.2.0",
+  "releaseTimestamp": "2023-03-15T15:07:57.00Z",
+  "requiredCore": "2.263.2",
+  "scm": "https://github.com/jenkinsci/repository-connector-plugin",
+  "sha1": "sKVf5762mt7s7sSVWWCk3Q/8aE4=",
+  "sha256": "TjbSqK+wxmK0m688q+itCARugpFMsfWerlmRLFPk70k=",
+  "size": 3317082,
+  "title": "Repository Connector",
+  "url": "https://updates.jenkins.io/download/plugins/repository-connector/2.2.1/repository-connector.hpi",
+  "version": "2.2.1",
+  "wiki": "https://plugins.jenkins.io/repository-connector"
+}

@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    },
+    {
+      "name": "buildtriggerbadge",
+      "optional": true,
+      "version": "343.vb_693d3ceda_44"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "858.vb_b_eb_9a_7ea_99e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "galunto",
+      "name": "Tomer Galun"
+    },
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    },
+    {
+      "developerId": "sghill",
+      "name": "Steve Hill"
+    }
+  ],
+  "excerpt": "This plugin reschedules failed jobs.",
+  "gav": "org.jenkins-ci.plugins:naginator:1.562.ve5f2cfb_04d45",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15560/naginator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15560"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "naginator",
+  "popularity": 9150,
+  "previousTimestamp": "2026-02-26T03:49:22.00Z",
+  "previousVersion": "1.556.v14d723a_109a_c",
+  "releaseTimestamp": "2026-11-15T17:35:08.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/naginator-plugin",
+  "sha1": "yEg6jC154T1KZEpqkQA6BZQizRY=",
+  "sha256": "CM289CaDem13/gdzZxWkk324+vBhmY6IWR5jplYtoZE=",
+  "size": 44962,
+  "title": "Naginator",
+  "url": "https://updates.jenkins.io/download/plugins/naginator/1.562.ve5f2cfb_04d45/naginator.hpi",
+  "version": "1.562.ve5f2cfb_04d45",
+  "wiki": "https://plugins.jenkins.io/naginator"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "May 12, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "3.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    }
+  ],
+  "excerpt": "Allows a pipeline to use java multithreading mechanism.",
+  "gav": "io.jenkins.plugins:concurrent-step:1.0.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/concurrent-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/concurrent-step-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26322/concurrent-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26322"
+    }
+  ],
+  "labels": [],
+  "name": "concurrent-step",
+  "popularity": 384,
+  "releaseTimestamp": "2020-05-12T09:11:46.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/concurrent-step-plugin",
+  "sha1": "TWUH97hZkpyD/NfCKxHGGTuQVi4=",
+  "sha256": "NxthMrbqwVLHLjE+eMZh3i/nBE2o61fi070gKQAkwyg=",
+  "size": 51535,
+  "title": "Concurrent Step",
+  "url": "https://updates.jenkins.io/download/plugins/concurrent-step/1.0.0/concurrent-step.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/concurrent-step"
+}

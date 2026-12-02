@@ -1,0 +1,59 @@
+{
+  "buildDate": "Jan 23, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1.2"
+    },
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "erhangullu",
+      "name": "Erhan GULLU"
+    },
+    {
+      "developerId": "erdoganonur",
+      "name": "Onur Erdogan"
+    }
+  ],
+  "excerpt": "Plugin to integrate jenkins with Testinium. http://www.testinium.com/",
+  "gav": "com.testinium.jenkins:testinium:1.0",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23431/testinium",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23431"
+    }
+  ],
+  "labels": [],
+  "name": "testinium",
+  "popularity": 1,
+  "releaseTimestamp": "2018-01-23T10:31:49.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/testinium-plugin",
+  "sha1": "Ag4Y3ETq9rOWI6s0QbKpcnW7B/Q=",
+  "sha256": "dDsqVXDcEsCXa/PNbzkKpaZlkg5AiXlmqcwDi55gNPQ=",
+  "size": 1791141,
+  "title": "Testinium",
+  "url": "https://updates.jenkins.io/download/plugins/testinium/1.0/testinium.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/testinium"
+}

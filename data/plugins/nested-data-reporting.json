@@ -1,0 +1,120 @@
+{
+  "buildDate": "Sep 01, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.7-860.v1251c115c90c"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.14.0-194.v804a_dc3a_1b_d8"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "2.3.3-1383.va_5607a_a_3f3c2"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.0.0-1146.v5c8f3b_8f0573"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.0.0-851.vd1feb_218a_a_63"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-594.vb_3864f326cf0"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "6.1167.v022176c7e0ca_"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-609.vf0a_df102d9a_f"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "811.vcd33d074c2a_0"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1244.vf95c81f1641c"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.19.2-408.v18248a_324cfe"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "simonsymhoven",
+      "name": "Simon Symhoven"
+    },
+    {
+      "developerId": "totocaca123",
+      "name": "Toto"
+    }
+  ],
+  "excerpt": "This plugin visualizes user-specific content from various file formats, such as json, yaml, xml or csv. The UI displays information in various graphs and tables, like pie-charts, history charts and data tables.",
+  "gav": "io.jenkins.plugins:nested-data-reporting:1025.vf15643f73401",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nested-data-reporting-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nested-data-reporting-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "ui",
+    "view"
+  ],
+  "name": "nested-data-reporting",
+  "popularity": 262,
+  "previousTimestamp": "2025-07-19T17:38:30.00Z",
+  "previousVersion": "999.va_f6e0da_b_979f",
+  "releaseTimestamp": "2025-09-01T18:02:17.00Z",
+  "requiredCore": "2.516.1",
+  "scm": "https://github.com/jenkinsci/nested-data-reporting-plugin",
+  "sha1": "8w4ofu5X6JQbxCxfgUnoO9g6Ma4=",
+  "sha256": "8+Rx56DLSOPO8vVJSlqmI9AbRA7eV0iQnTSmaY23bRo=",
+  "size": 90746,
+  "title": "Nested Data Reporting",
+  "url": "https://updates.jenkins.io/download/plugins/nested-data-reporting/1025.vf15643f73401/nested-data-reporting.hpi",
+  "version": "1025.vf15643f73401",
+  "wiki": "https://plugins.jenkins.io/nested-data-reporting"
+}

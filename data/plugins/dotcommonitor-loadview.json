@@ -1,0 +1,46 @@
+{
+  "buildDate": "Mar 06, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dotcommonitor",
+      "name": "Vadim Mazo"
+    }
+  ],
+  "excerpt": "LoadView-Run load test scenario",
+  "gav": "io.jenkins.plugins:dotcommonitor-loadview:1.0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27020/dotcommonitor-loadview",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27020"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "deployment",
+    "performance",
+    "test",
+    "upload"
+  ],
+  "name": "dotcommonitor-loadview",
+  "popularity": 16,
+  "releaseTimestamp": "2020-03-06T11:37:43.00Z",
+  "requiredCore": "2.7.1",
+  "scm": "https://github.com/jenkinsci/dotcommonitor-loadview-plugin",
+  "sha1": "rDG9RS15RDDg/Cclbfgs/zpxay0=",
+  "sha256": "3gEiqOMpiBnRGlTENP/LcT+aJXZbb18X7qFEzzIdEto=",
+  "size": 1399278,
+  "title": "Dotcom-Monitor LoadView",
+  "url": "https://updates.jenkins.io/download/plugins/dotcommonitor-loadview/1.0/dotcommonitor-loadview.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/dotcommonitor-loadview"
+}

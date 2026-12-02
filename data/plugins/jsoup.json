@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://jsoup.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jsoup</a> APIs (v1.24.1) for other plugins.",
+  "gav": "org.jenkins-ci.plugins:jsoup:1.24.1-112.va_e71e68b_60f9",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jsoup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jsoup-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jsoup",
+  "popularity": 109532,
+  "previousTimestamp": "2026-08-26T09:43:01.00Z",
+  "previousVersion": "1.23.2-106.v1161f282b_eb_f",
+  "releaseTimestamp": "2026-11-03T12:35:16.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/jsoup-plugin",
+  "sha1": "JbNM0cRjpBEFSfnLsmH2itJzrnc=",
+  "sha256": "GWOr0RaL7BAqs/Uerq1ia3HIlYnVkCFmPrRXkIqrUyc=",
+  "size": 558045,
+  "title": "jsoup API",
+  "url": "https://updates.jenkins.io/download/plugins/jsoup/1.24.1-112.va_e71e68b_60f9/jsoup.hpi",
+  "version": "1.24.1-112.va_e71e68b_60f9",
+  "wiki": "https://plugins.jenkins.io/jsoup"
+}

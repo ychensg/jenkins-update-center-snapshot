@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 26, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "thavlice",
+      "name": "Tomáš"
+    },
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "Log Flow Visualizer plugin for viewing log marks created by the user.",
+  "gav": "io.jenkins.plugins:log-flow-visualizer:1.1",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29522/log-flow-visualizer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29522"
+    }
+  ],
+  "labels": [],
+  "name": "log-flow-visualizer",
+  "popularity": 5,
+  "previousTimestamp": "2024-11-12T11:58:23.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2024-11-26T22:12:57.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/log-flow-visualizer-plugin",
+  "sha1": "O80+uFVw4NRsGQje6lSnET28S0Y=",
+  "sha256": "D13b/WNXvcYL1E7Gp0vHMUV7ufXzue6zd7gZ9x8EMvo=",
+  "size": 108404,
+  "title": "Log Flow Visualizer",
+  "url": "https://updates.jenkins.io/download/plugins/log-flow-visualizer/1.1/log-flow-visualizer.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/log-flow-visualizer"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 06, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "steven166",
+      "name": "Steven Hermans"
+    }
+  ],
+  "excerpt": "",
+  "gav": "com.maxxton:microdocs-integration:1.2",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21700/microdocs-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21700"
+    }
+  ],
+  "labels": [],
+  "name": "microdocs-integration",
+  "popularity": 1,
+  "previousTimestamp": "2016-08-23T08:44:57.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-01-06T09:51:28.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/microdocs-integration-plugin",
+  "sha1": "QD7ws6QHWJh8ucj6dxO17yZjNvg=",
+  "sha256": "EiuVl+1/IeTPv/qpw/2L6lLeyC3NILUpLxayy42kcrQ=",
+  "size": 3353289,
+  "title": "MicroDocs Integration",
+  "url": "https://updates.jenkins.io/download/plugins/microdocs-integration/1.2/microdocs-integration.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/microdocs-integration"
+}

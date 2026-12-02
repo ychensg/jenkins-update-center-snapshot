@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jan 12, 2020",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andrewsumner",
+      "name": "Andrew Sumner"
+    }
+  ],
+  "excerpt": "Inedo BuildMaster Plugin",
+  "gav": "com.inedo.buildmaster:inedo-buildmaster:3.1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21830/inedo-buildmaster",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21830"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "inedo-buildmaster",
+  "popularity": 6,
+  "previousTimestamp": "2019-12-24T06:27:05.00Z",
+  "previousVersion": "3.0.0",
+  "releaseTimestamp": "2020-01-12T09:58:05.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/inedo-buildmaster-plugin",
+  "sha1": "NmMEghp3AXLHE2VdKteRK8Zc3rg=",
+  "sha256": "lI/3Sw8U4jWaG3JCoa/tECl6Ib4x/8rP7bQXufetaPo=",
+  "size": 3129506,
+  "title": "Inedo BuildMaster Plugin",
+  "url": "https://updates.jenkins.io/download/plugins/inedo-buildmaster/3.1.0/inedo-buildmaster.hpi",
+  "version": "3.1.0",
+  "wiki": "https://plugins.jenkins.io/inedo-buildmaster"
+}

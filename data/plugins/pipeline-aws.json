@@ -1,0 +1,154 @@
+{
+  "buildDate": "Oct 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-apigateway",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-cloudformation",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-cloudfront",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-codedeploy",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-ec2",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-ecr",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-elasticbeanstalk",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-elasticloadbalancingv2",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-iam",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-lambda",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-netty-nio-client",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-organizations",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-s3",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-sns",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "265.v8422a_f384cd9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1412.v7737b_3405f86"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hoegertn",
+      "name": "Thorsten Hoeger"
+    },
+    {
+      "developerId": "butter1484",
+      "name": "Brady Shober"
+    }
+  ],
+  "excerpt": "This plugins adds Jenkins pipeline steps to interact with the AWS API.",
+  "gav": "de.taimos:pipeline-aws:767.v48d5c10b_1899",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-aws-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-aws-plugin/issues"
+    }
+  ],
+  "labels": [
+    "aws",
+    "pipeline"
+  ],
+  "name": "pipeline-aws",
+  "popularity": 13251,
+  "previousTimestamp": "2026-09-30T06:24:10.00Z",
+  "previousVersion": "764.vb_7a_9655f7390",
+  "releaseTimestamp": "2026-10-13T13:32:55.00Z",
+  "requiredCore": "2.541.1",
+  "scm": "https://github.com/jenkinsci/pipeline-aws-plugin",
+  "sha1": "AyyIUYZRZcDlcbE6IOlMThLtS2I=",
+  "sha256": "8YBp6S3P6Z3ZyP32DZmRruXikeK0+DAcG2i9CvUnDhI=",
+  "size": 1776119,
+  "title": "Pipeline: AWS Steps",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-aws/767.v48d5c10b_1899/pipeline-aws.hpi",
+  "version": "767.v48d5c10b_1899",
+  "wiki": "https://plugins.jenkins.io/pipeline-aws"
+}

@@ -1,0 +1,79 @@
+{
+  "buildDate": "Jul 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Library offering an extension point for processes which can run outside of Jenkins yet be monitored.",
+  "gav": "org.jenkins-ci.plugins:durable-task:686.v80ff80875b_82",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/durable-task-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/durable-task-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "builder"
+  ],
+  "name": "durable-task",
+  "popularity": 224347,
+  "previousTimestamp": "2026-07-07T20:10:41.00Z",
+  "previousVersion": "683.vc64df45d8780",
+  "releaseTimestamp": "2026-07-10T23:03:43.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/durable-task-plugin",
+  "sha1": "0wWvzLNJRngwVRyEa7/bGUQhk7Q=",
+  "sha256": "H1u5LuV4TuAaTk4DB+gG+h4mDbis66Vv6NJ36Tknjfo=",
+  "size": 7109258,
+  "title": "Durable Task",
+  "url": "https://updates.jenkins.io/download/plugins/durable-task/686.v80ff80875b_82/durable-task.hpi",
+  "version": "686.v80ff80875b_82",
+  "wiki": "https://plugins.jenkins.io/durable-task"
+}

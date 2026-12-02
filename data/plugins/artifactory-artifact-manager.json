@@ -1,0 +1,72 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "artifactory-client-api",
+      "optional": false,
+      "version": "2.21.2-166.v56e395cd41e0"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "465.v25d9fdc88c26"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "725.ve52b_2328a_fde"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1502.v5c95e620ddfe"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to keep artifacts and Pipeline stashes in JFrog Artifactory",
+  "gav": "io.jenkins.plugins:artifactory-artifact-manager:333.v2d4063b_35b_8d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "artifactory-artifact-manager",
+  "popularity": 360,
+  "previousTimestamp": "2026-08-08T13:39:34.00Z",
+  "previousVersion": "330.v3585ea_2f94c2",
+  "releaseTimestamp": "2026-08-10T14:24:49.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin",
+  "sha1": "dxANgFhO7H+UIBleCPSt1LL9Gu0=",
+  "sha256": "qV6RqYUwvo9bhwO5D2/vf4tL7gdH2TB0KGVQzAi29C0=",
+  "size": 56102,
+  "title": "Artifact Manager Artifactory",
+  "url": "https://updates.jenkins.io/download/plugins/artifactory-artifact-manager/333.v2d4063b_35b_8d/artifactory-artifact-manager.hpi",
+  "version": "333.v2d4063b_35b_8d",
+  "wiki": "https://plugins.jenkins.io/artifactory-artifact-manager"
+}

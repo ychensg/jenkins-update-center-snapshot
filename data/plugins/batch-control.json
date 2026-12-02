@@ -1,0 +1,87 @@
+{
+  "buildDate": "Nov 22, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "file-parameters",
+      "optional": true,
+      "version": "433.va_0b_80359d54d"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2121.v86fe99d4b_b_a_b_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": true,
+      "version": "3.3"
+    },
+    {
+      "name": "role-strategy",
+      "optional": true,
+      "version": "927.v9cf5527c4085"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yong_goose",
+      "name": "Yongjun"
+    }
+  ],
+  "excerpt": "Adds run approval, time-boxed change permissions and an append-only audit history to Jenkins instances used as a batch execution manager.",
+  "gav": "io.jenkins.plugins:batch-control:1569.v06cfe2f15d49",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/batch-control-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/batch-control-plugin/issues"
+    }
+  ],
+  "labels": [
+    "configuration-as-code",
+    "queue",
+    "security",
+    "user"
+  ],
+  "name": "batch-control",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-08T12:08:53.00Z",
+  "previousVersion": "1545.v013d127dfcf5",
+  "releaseTimestamp": "2026-11-22T18:46:57.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/batch-control-plugin",
+  "sha1": "YU1DTGyTmZ3yYR6JeutRR3GW5A4=",
+  "sha256": "5zuPqYvevM8RBHLVb8Avo/MLx5scIiM+Yjurtn/9AvM=",
+  "size": 777703,
+  "title": "Batch Control",
+  "url": "https://updates.jenkins.io/download/plugins/batch-control/1569.v06cfe2f15d49/batch-control.hpi",
+  "version": "1569.v06cfe2f15d49",
+  "wiki": "https://plugins.jenkins.io/batch-control"
+}

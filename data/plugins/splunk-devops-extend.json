@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 17, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "splunk-devops",
+      "optional": false,
+      "version": "1.11.3"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.8"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1165.v02c3db_a_6b_e36"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2648.2651.v230593e03e9f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.41"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "625.vd896b_f445a_f8"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "813.vb_d7c3d2984a_0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fengxx",
+      "name": "Ted Xiao"
+    },
+    {
+      "developerId": "srv_splunk_devops_uploader",
+      "name": "Ted Xiao"
+    }
+  ],
+  "excerpt": "This plugin extracts pipeline job stages information",
+  "gav": "com.splunk.splunkins:splunk-devops-extend:1.11.3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21829/splunk-devops-extend",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21829"
+    }
+  ],
+  "labels": [],
+  "name": "splunk-devops-extend",
+  "popularity": 1756,
+  "previousTimestamp": "2026-02-09T17:39:26.00Z",
+  "previousVersion": "1.11.2",
+  "releaseTimestamp": "2026-11-17T13:44:31.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/splunk-devops-plugin",
+  "sha1": "Pe0Z83FlxWXRWRXT+/SWP2RGcx8=",
+  "sha256": "QhdErxPL4oYusXAuaKXwS76jlz64txu2V5GkjO32Ou4=",
+  "size": 458236,
+  "title": "Splunk Plugin Extension",
+  "url": "https://updates.jenkins.io/download/plugins/splunk-devops-extend/1.11.3/splunk-devops-extend.hpi",
+  "version": "1.11.3",
+  "wiki": "https://plugins.jenkins.io/splunk-devops-extend"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.3-1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "simplifyadmin",
+      "name": "Simplify3x"
+    }
+  ],
+  "excerpt": "SimplifyQA Automation Hub is a plugin which is meant to be used with the pipelines module of SimplifyQA.",
+  "gav": "io.jenkins.plugins:simplifyqa-pipeline-executor:1.18",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/simplifyqa-pipeline-executor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/simplifyqa-pipeline-executor-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "simplifyqa-pipeline-executor",
+  "popularity": 7,
+  "previousTimestamp": "2025-09-03T09:08:34.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2025-11-19T09:13:01.00Z",
+  "requiredCore": "2.401.1",
+  "scm": "https://github.com/jenkinsci/simplifyqa-pipeline-executor-plugin",
+  "sha1": "+Nr7t7aR/egome/KTkxbBHeBeik=",
+  "sha256": "6dTdkK5SPBchufQvOrpyGxKinm+5UOvae4hDNF0xqpQ=",
+  "size": 2195238,
+  "title": "SimplifyQA Automation Hub",
+  "url": "https://updates.jenkins.io/download/plugins/simplifyqa-pipeline-executor/1.18/simplifyqa-pipeline-executor.hpi",
+  "version": "1.18",
+  "wiki": "https://plugins.jenkins.io/simplifyqa-pipeline-executor"
+}

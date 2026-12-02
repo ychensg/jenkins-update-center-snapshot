@@ -1,0 +1,217 @@
+{
+  "buildDate": "Oct 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4263.vd2edf31c1db_0"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.144.v5ff4a_5ec5c33"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.83-289.v8426fcd19371"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1053.vd62fb_b_f7367b_"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "719.v80e905ef14eb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "664.v2b_e7a_dfff66c"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.1-428.vf8dd988fa_d8d"
+    },
+    {
+      "name": "kubernetes-client-api",
+      "optional": false,
+      "version": "7.3.1-256.v788a_0b_787114"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "4.2.37-494.v06f9a_939d33a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    },
+    {
+      "name": "kubernetes-credentials",
+      "optional": false,
+      "version": "207.v492f58828b_ed"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": true,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jequals5",
+      "name": "Marky Jackson"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    },
+    {
+      "developerId": "kerogers",
+      "name": "Kenneth Rogers"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://github.com/GoogleCloudPlatform/kubernetes/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Kubernetes</a>",
+  "gav": "org.csanchez.jenkins.plugins:kubernetes:4560.vc25b_83890c34",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/kubernetes-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kubernetes-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "cluster",
+    "kubernetes"
+  ],
+  "name": "kubernetes",
+  "popularity": 32830,
+  "previousTimestamp": "2026-09-16T21:35:15.00Z",
+  "previousVersion": "4557.ve746270f672f",
+  "releaseTimestamp": "2026-10-08T18:21:16.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/kubernetes-plugin",
+  "sha1": "FSwvu/Nrqej/vNJaDeK4kS7nEjE=",
+  "sha256": "zN2RowYtjSJZo48gM7xJ2d9racOtE5nELi92T3iIcZ8=",
+  "size": 506695,
+  "title": "Kubernetes",
+  "url": "https://updates.jenkins.io/download/plugins/kubernetes/4560.vc25b_83890c34/kubernetes.hpi",
+  "version": "4560.vc25b_83890c34",
+  "wiki": "https://plugins.jenkins.io/kubernetes"
+}

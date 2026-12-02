@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jun 26, 2018",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zeedeveloper",
+      "name": "Zephyr Developer"
+    },
+    {
+      "developerId": "mohanzephyr",
+      "name": "Mohan Kumar"
+    }
+  ],
+  "excerpt": "This plugin creates test cases in Zephyr For JIRA for the project unit tests.",
+  "gav": "org.jenkins-ci.plugins:zephyr-for-jira-test-management:1.5",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20824/zephyr-for-jira-test-management",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20824"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build"
+  ],
+  "name": "zephyr-for-jira-test-management",
+  "popularity": 104,
+  "previousTimestamp": "2017-02-27T15:07:33.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2018-06-26T14:02:03.00Z",
+  "requiredCore": "2.32.2",
+  "scm": "https://github.com/jenkinsci/jenkinsci/zephyr-for-jira-test-management-plugin",
+  "sha1": "D+bXzXWHJWe2XjVJoBH1iei4UHE=",
+  "sha256": "Nh0Z8gck6fMbLV/FVTDwZR3pHSbjl4d8nZJVyo0CT7E=",
+  "size": 11893311,
+  "title": "Zephyr for JIRA Test Management",
+  "url": "https://updates.jenkins.io/download/plugins/zephyr-for-jira-test-management/1.5/zephyr-for-jira-test-management.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/zephyr-for-jira-test-management"
+}

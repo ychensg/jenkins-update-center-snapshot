@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 21, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bjones14",
+      "name": "Brandon Jones"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"http://www.virtualbox.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VirtualBox</a> virtual machine.",
+  "gav": "org.jenkins-ci.plugins:virtualbox:0.7",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15708/virtualbox",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15708"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper",
+    "slaves"
+  ],
+  "name": "virtualbox",
+  "popularity": 146,
+  "previousTimestamp": "2012-10-07T19:15:26.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2013-10-21T21:46:12.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/virtualbox-plugin",
+  "sha1": "1+QB+i4RZ5TA9Ro9R8Ev8weyxMQ=",
+  "sha256": "K6F0fBFRaqDmmiRCnjfU7qsWMugVVboZsCWbe8u06/0=",
+  "size": 6592022,
+  "title": "VirtualBox",
+  "url": "https://updates.jenkins.io/download/plugins/virtualbox/0.7/virtualbox.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/virtualbox"
+}

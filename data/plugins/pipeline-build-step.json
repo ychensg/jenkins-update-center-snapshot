@@ -1,0 +1,92 @@
+{
+  "buildDate": "Nov 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1363.v03f731255494"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "944.v5a_859593b_98a_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Adds the Pipeline step <code>build</code> to trigger builds of other jobs.",
+  "gav": "org.jenkins-ci.plugins:pipeline-build-step:605.v00486e8f4b_3e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-build-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-build-step-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "pipeline-build-step",
+  "popularity": 219603,
+  "previousTimestamp": "2026-08-26T08:10:16.00Z",
+  "previousVersion": "601.v6d4c6d1a_9dc7",
+  "releaseTimestamp": "2026-11-11T21:52:29.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/pipeline-build-step-plugin",
+  "sha1": "iWKpv3ikM3kLf2XTmAOJJ5Roayc=",
+  "sha256": "wdm7orKwwHLrqHcLWNRkko/MudsHrMbxxRZem4qfOP4=",
+  "size": 55571,
+  "title": "Pipeline: Build Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-build-step/605.v00486e8f4b_3e/pipeline-build-step.hpi",
+  "version": "605.v00486e8f4b_3e",
+  "wiki": "https://plugins.jenkins.io/pipeline-build-step"
+}

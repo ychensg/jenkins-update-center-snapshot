@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jan 17, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.995"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nikos",
+      "name": "Niko Schmuck"
+    }
+  ],
+  "excerpt": "Send build notifications to an Amazon SNS Topic",
+  "gav": "org.jenkins-ci.plugins:snsnotify:2.1",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15978/snsnotify",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15978"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build"
+  ],
+  "name": "snsnotify",
+  "popularity": 343,
+  "previousTimestamp": "2021-04-28T14:23:49.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2025-01-17T16:34:01.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/snsnotify-plugin",
+  "sha1": "9wuyLrrWulq2WLnAD1qStlu2+IQ=",
+  "sha256": "cYO4MX4Cr20V36uB3w//48ILFBGJjxqiXNYYgdlRSaI=",
+  "size": 18324,
+  "title": "Amazon SNS Build Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/snsnotify/2.1/snsnotify.hpi",
+  "version": "2.1",
+  "wiki": "https://plugins.jenkins.io/snsnotify"
+}

@@ -1,0 +1,41 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin is used to search for strings in workspace files. The outcome of this search allows aconditional action.",
+  "gav": "org.jenkins-ci.plugins:text-finder-run-condition:6.vdf94e6f8d2c3",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17609/text-finder-run-condition",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17609"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc",
+    "runcondition"
+  ],
+  "name": "text-finder-run-condition",
+  "popularity": 1370,
+  "previousTimestamp": "2012-07-13T16:30:41.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2022-12-21T15:42:09.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/text-finder-run-condition-plugin",
+  "sha1": "xpaCX6UxV4fezmdlo3RZoO9F3nY=",
+  "sha256": "9eILp+f3f2w9X3lrD1blp1ZKwg4a6y1wksJ/NRTmhKU=",
+  "size": 17196,
+  "title": "Text Finder Run Condition",
+  "url": "https://updates.jenkins.io/download/plugins/text-finder-run-condition/6.vdf94e6f8d2c3/text-finder-run-condition.hpi",
+  "version": "6.vdf94e6f8d2c3",
+  "wiki": "https://plugins.jenkins.io/text-finder-run-condition"
+}

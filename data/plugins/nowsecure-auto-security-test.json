@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 28, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nowsecure",
+      "name": "NowSecure"
+    }
+  ],
+  "excerpt": "NowSecure Auto Security Test",
+  "gav": "io.jenkins.plugins:nowsecure-auto-security-test:1.25",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24424/nowsecure-auto-security-test",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24424"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "nowsecure-auto-security-test",
+  "popularity": 100,
+  "previousTimestamp": "2019-10-25T19:37:59.00Z",
+  "previousVersion": "1.24",
+  "releaseTimestamp": "2019-10-28T14:50:37.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/nowsecure-auto-security-test-plugin",
+  "sha1": "GG8sMmJwuoLYDaTOnuHd1yUjyag=",
+  "sha256": "Nlco6SnuwXhQzKxkfjtFCuxofTZPlbg5ufYs9jEHhw8=",
+  "size": 70703,
+  "title": "NowSecure Auto",
+  "url": "https://updates.jenkins.io/download/plugins/nowsecure-auto-security-test/1.25/nowsecure-auto-security-test.hpi",
+  "version": "1.25",
+  "wiki": "https://plugins.jenkins.io/nowsecure-auto-security-test"
+}

@@ -1,0 +1,117 @@
+{
+  "buildDate": "Aug 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-rest-api",
+      "optional": true,
+      "version": "2.34"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1496.v5b_18defc07f2"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "162.v0e6ec0fcfcf6"
+    },
+    {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1208.vf528356feca_4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.7.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1312.v1a_235a_b_94a_31"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "scm-api",
+      "optional": true,
+      "version": "703.v72ff4b_259600"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "60.v7290fc0eb_b_cd"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "efpluginsdev",
+      "name": "ElectricFlow ElectricCloud"
+    },
+    {
+      "developerId": "flowpluginteam",
+      "name": "flowpluginteam flowpluginteam"
+    },
+    {
+      "developerId": "c_jkirishnan",
+      "name": "Jayakumar"
+    },
+    {
+      "developerId": "cparimala",
+      "name": "Chandrasekar"
+    },
+    {
+      "developerId": "amonangi",
+      "name": "Aneel"
+    },
+    {
+      "developerId": "marumugam",
+      "name": "Moorthy"
+    }
+  ],
+  "excerpt": "Integrate features and APIs and from CloudBees CD/RO directly with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:electricflow:1.1.44",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22420/electricflow",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22420"
+    }
+  ],
+  "labels": [],
+  "name": "electricflow",
+  "popularity": 215,
+  "previousTimestamp": "2026-06-25T10:04:43.00Z",
+  "previousVersion": "1.1.43",
+  "releaseTimestamp": "2026-08-28T10:13:03.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/electricflow-plugin",
+  "sha1": "tR2VtOAfcdNuVeeDQvd8yBiYdtI=",
+  "sha256": "BDDKzrILBN7Qcz81RPRL5uPbzt2S9v4M+C/wK7qGavQ=",
+  "size": 315484,
+  "title": "CloudBees CD",
+  "url": "https://updates.jenkins.io/download/plugins/electricflow/1.1.44/electricflow.hpi",
+  "version": "1.1.44",
+  "wiki": "https://plugins.jenkins.io/electricflow"
+}

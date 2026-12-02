@@ -1,0 +1,45 @@
+{
+  "buildDate": "Mar 10, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "kubernetes-credentials-provider",
+      "optional": false,
+      "version": "0.10"
+    },
+    {
+      "name": "phabricator-plugin",
+      "optional": false,
+      "version": "2.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    }
+  ],
+  "excerpt": "Integrates phabricator conduit credentials with the k8s credential provider.",
+  "gav": "io.jenkins.plugins:phabricator-k8s:1.0.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24926/phabricator-k8s",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24926"
+    }
+  ],
+  "labels": [],
+  "name": "phabricator-k8s",
+  "popularity": 72,
+  "releaseTimestamp": "2019-03-10T17:34:02.00Z",
+  "requiredCore": "2.89.1",
+  "scm": "https://github.com/jenkinsci/phabricator-k8s-plugin",
+  "sha1": "IA8hAwNvKxNcYuUl+SIwZkMzdvI=",
+  "sha256": "jOymD6SXO0/BO0JS9o0AGo8h0E7RJ7egw7yFzzsCkNs=",
+  "size": 7446,
+  "title": "Phabricator - Kubernetes Intergration",
+  "url": "https://updates.jenkins.io/download/plugins/phabricator-k8s/1.0.0/phabricator-k8s.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/phabricator-k8s"
+}

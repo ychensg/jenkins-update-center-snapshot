@@ -1,0 +1,32 @@
+{
+  "buildDate": "Mar 11, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds some links to the sidebar at every build. The data are obtained from a user selected file in a working directory.",
+  "gav": "org.jenkins-ci.plugins:AnchorChain:1.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17520/AnchorChain",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17520"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "AnchorChain",
+  "popularity": 474,
+  "releaseTimestamp": "2012-03-11T14:59:11.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/anchor-chain-plugin",
+  "sha1": "rY1W96ad9TJI1F3phFG8X4LE26Q=",
+  "sha256": "kmW5FrU9RG3O06JRLJt+1YGU0rB6pQoaZ57Vzm6Oc1s=",
+  "size": 10103,
+  "title": "AnchorChain",
+  "url": "https://updates.jenkins.io/download/plugins/AnchorChain/1.0/AnchorChain.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/AnchorChain"
+}

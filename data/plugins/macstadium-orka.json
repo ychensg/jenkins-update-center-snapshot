@@ -1,0 +1,63 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.11"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "1.31.2"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "1.0.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ispasov",
+      "name": "Ivan Spasov"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.macstadium.com/orka\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Orka by MacStadium</a>, a virtualization layer for Mac build infrastructure built on genuine Apple hardware. The plugin allows you to provision both permanent and ephemeral agents in an Orka environment.",
+  "gav": "io.jenkins.plugins:macstadium-orka:2.11",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25726/macstadium-orka",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25726"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "cluster",
+    "ios",
+    "slaves"
+  ],
+  "name": "macstadium-orka",
+  "popularity": 602,
+  "previousTimestamp": "2026-06-04T12:11:30.00Z",
+  "previousVersion": "2.10",
+  "releaseTimestamp": "2026-11-03T12:17:14.00Z",
+  "requiredCore": "2.204.1",
+  "scm": "https://github.com/jenkinsci/macstadium-orka-plugin",
+  "sha1": "yeZa2m4tI96TWgmJRxWgGl6DR9A=",
+  "sha256": "zevE7LvD+U7l6Fh6vgCKmYHy2SQZTem5PWki+hFUNO0=",
+  "size": 2747357,
+  "title": "Orka by MacStadium",
+  "url": "https://updates.jenkins.io/download/plugins/macstadium-orka/2.11/macstadium-orka.hpi",
+  "version": "2.11",
+  "wiki": "https://plugins.jenkins.io/macstadium-orka"
+}

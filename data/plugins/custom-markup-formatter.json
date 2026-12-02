@@ -1,0 +1,51 @@
+{
+  "buildDate": "May 12, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-41.v94e11e6de726"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "162.v0e6ec0fcfcf6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "quic_dhapat",
+      "name": "Dhaval"
+    },
+    {
+      "developerId": "quic_hangdong",
+      "name": "Hang"
+    }
+  ],
+  "excerpt": "Allows customizing policies to sanitize HTML content used in job description. Visit <a href=\"https://github.com/jenkinsci/custom-markup-formatter/blob/master/README.md\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Github</a> for more info",
+  "gav": "io.jenkins.plugins:custom-markup-formatter:39.v291c115db_c4d",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/custom-markup-formatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-markup-formatter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "custom-markup-formatter",
+  "popularity": 456,
+  "previousTimestamp": "2023-07-13T21:49:35.00Z",
+  "previousVersion": "29.ve5d4614ca_d01",
+  "releaseTimestamp": "2025-05-12T05:40:20.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/custom-markup-formatter-plugin",
+  "sha1": "3cYAdg05WxXI1ekNG+FzB1pd2HA=",
+  "sha256": "0Y6qdmnhSTNRcX4jG3l1Vi17XWlKpSR/rxMckP277xE=",
+  "size": 15594,
+  "title": "Customizable HTML Formatter",
+  "url": "https://updates.jenkins.io/download/plugins/custom-markup-formatter/39.v291c115db_c4d/custom-markup-formatter.hpi",
+  "version": "39.v291c115db_c4d",
+  "wiki": "https://plugins.jenkins.io/custom-markup-formatter"
+}

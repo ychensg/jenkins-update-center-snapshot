@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 09, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jbpitts",
+      "name": "James Pitts"
+    }
+  ],
+  "excerpt": "This plugin sends junit xml test results to TestQuality.",
+  "gav": "org.jenkins-ci.plugins:testquality-updater:1.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23232/testquality-updater",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23232"
+    }
+  ],
+  "labels": [],
+  "name": "testquality-updater",
+  "popularity": 27,
+  "previousTimestamp": "2018-03-01T22:19:05.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2018-08-09T19:48:14.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/testquality-updater-plugin",
+  "sha1": "O8vsKVUROTKSob78P1PWLLFUyuE=",
+  "sha256": "onHFbpXXhQBQynnSOKil0vxKphFJukrj6DI7fX8iBGg=",
+  "size": 480573,
+  "title": "TestQuality Updater",
+  "url": "https://updates.jenkins.io/download/plugins/testquality-updater/1.3/testquality-updater.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/testquality-updater"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Mar 23, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nitin_kumar",
+      "name": "Nitin Kumar"
+    }
+  ],
+  "excerpt": "Upload new versions of your Android, iOS, MacOS, and (limited) Windows applications to AppCenter.",
+  "gav": "io.jenkins.plugins:appcenter:0.11.1",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25430/appcenter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25430"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "android",
+    "ios",
+    "upload"
+  ],
+  "name": "appcenter",
+  "popularity": 630,
+  "previousTimestamp": "2021-01-09T15:52:20.00Z",
+  "previousVersion": "0.11.0",
+  "releaseTimestamp": "2021-03-23T21:00:22.00Z",
+  "requiredCore": "2.222.3",
+  "scm": "https://github.com/jenkinsci/appcenter-plugin",
+  "sha1": "9oogXshRbExjdaZGdUxCQ0G8aSY=",
+  "sha256": "Qee+zCMNmcdQcok6o6sEGqGFPvpv3cg++JIuvL0pGEc=",
+  "size": 13176309,
+  "title": "App Center",
+  "url": "https://updates.jenkins.io/download/plugins/appcenter/0.11.1/appcenter.hpi",
+  "version": "0.11.1",
+  "wiki": "https://plugins.jenkins.io/appcenter"
+}

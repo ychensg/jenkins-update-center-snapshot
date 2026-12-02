@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 09, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.37"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    }
+  ],
+  "excerpt": "This plugin integrates Dr. Memory reports to Jenkins.",
+  "gav": "net.praqma:drmemory-plugin:1.12",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16540/drmemory-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16540"
+    }
+  ],
+  "labels": [
+    "builder",
+    "post-build",
+    "report"
+  ],
+  "name": "drmemory-plugin",
+  "popularity": 60,
+  "previousTimestamp": "2018-08-09T10:32:12.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2018-08-09T12:42:00.00Z",
+  "requiredCore": "2.19.4",
+  "scm": "https://github.com/jenkinsci/drmemory-plugin",
+  "sha1": "0w/k3/77NG+aLQa9FYuh/aRFlzc=",
+  "sha256": "hXuPmKFwAzzMW7k6IX99V+CbnzjX0+Gv4zdzy2YiDEs=",
+  "size": 2946958,
+  "title": "Dr. Memory",
+  "url": "https://updates.jenkins.io/download/plugins/drmemory-plugin/1.12/drmemory-plugin.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/drmemory-plugin"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "manolo",
+      "name": "Manuel Carrasco"
+    },
+    {
+      "developerId": "artem_fedorov",
+      "name": "Artem Fedorov"
+    },
+    {
+      "developerId": "a_st",
+      "name": "Alexander Straube"
+    }
+  ],
+  "excerpt": "This plugin allows tracking performance KPIs, based on results read from popular testing tools ( <a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache JMeter</a>, <a href=\"https://junit.org/junit5/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JUnit</a>, <a href=\"http://gettaurus.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Taurus</a>).",
+  "gav": "org.jenkins-ci.plugins:performance:1025.ve64297f8ccb_c",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15803/performance",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15803"
+    }
+  ],
+  "labels": [
+    "performance",
+    "pipeline",
+    "report"
+  ],
+  "name": "performance",
+  "popularity": 9542,
+  "previousTimestamp": "2026-11-01T21:33:55.00Z",
+  "previousVersion": "1024.ve69e11844523",
+  "releaseTimestamp": "2026-11-13T21:46:48.00Z",
+  "requiredCore": "2.516.1",
+  "scm": "https://github.com/jenkinsci/performance-plugin",
+  "sha1": "XWDUtWwv9b0tE+MeFQLD+94kbQs=",
+  "sha256": "8U4Ucl5MBwBQaLwhxzrKblV8gDptp8HigmjLUOA/NzM=",
+  "size": 3355646,
+  "title": "Performance",
+  "url": "https://updates.jenkins.io/download/plugins/performance/1025.ve64297f8ccb_c/performance.hpi",
+  "version": "1025.ve64297f8ccb_c",
+  "wiki": "https://plugins.jenkins.io/performance"
+}

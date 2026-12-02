@@ -1,0 +1,37 @@
+{
+  "buildDate": "May 29, 2020",
+  "compatibleSinceVersion": "5.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mcamposv",
+      "name": "Miguel Campos Varea"
+    }
+  ],
+  "excerpt": "Assign node domain as node labels",
+  "gav": "io.jenkins.plugins:netdomain-labeler:0.0.2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27249/netdomain-labeler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27249"
+    }
+  ],
+  "labels": [],
+  "name": "netdomain-labeler",
+  "popularity": 29,
+  "previousTimestamp": "2020-05-29T17:40:48.00Z",
+  "previousVersion": "0.0.1",
+  "releaseTimestamp": "2020-05-29T20:30:20.00Z",
+  "requiredCore": "2.204.2",
+  "scm": "https://github.com/jenkinsci/netdomain-labeler-plugin",
+  "sha1": "B+Z5J2aEda8LJQGB0o9e7eVabXU=",
+  "sha256": "nfJAItrMFt2aB+wL5MgKbpK0Jm+L50kI76AL/mBNPKA=",
+  "size": 11717,
+  "title": "netdomain-labeler-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/netdomain-labeler/0.0.2/netdomain-labeler.hpi",
+  "version": "0.0.2",
+  "wiki": "https://plugins.jenkins.io/netdomain-labeler"
+}

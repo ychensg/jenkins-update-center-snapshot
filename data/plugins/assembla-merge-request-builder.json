@@ -1,0 +1,48 @@
+{
+  "buildDate": "Mar 09, 2020",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.2.4"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "paveld",
+      "name": "Pavel Dotsulenko"
+    }
+  ],
+  "excerpt": "This plugin allows you to automatically build Assembla merge requests and report the result",
+  "gav": "org.jenkins-ci.plugins:assembla-merge-request-builder:1.1.13",
+  "health": 20,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21432/assembla-merge-request-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21432"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "assembla-merge-request-builder",
+  "popularity": 49,
+  "previousTimestamp": "2020-01-03T13:01:29.00Z",
+  "previousVersion": "1.1.12",
+  "releaseTimestamp": "2020-03-09T10:38:48.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/assembla-merge-request-builder",
+  "sha1": "NiDxj/d/o+MtE4uKPr/uQt7sTnw=",
+  "sha256": "1O1SiwcaLEsXIjWU3lSEah0JYk0264dTrG5Nv3bheJs=",
+  "size": 1441094,
+  "title": "Assembla merge request builder",
+  "url": "https://updates.jenkins.io/download/plugins/assembla-merge-request-builder/1.1.13/assembla-merge-request-builder.hpi",
+  "version": "1.1.13",
+  "wiki": "https://plugins.jenkins.io/assembla-merge-request-builder"
+}

@@ -1,0 +1,79 @@
+{
+  "buildDate": "Jun 26, 2019",
+  "compatibleSinceVersion": "0.3.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": true,
+      "version": "2.5"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": true,
+      "version": "2.7"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.69"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.7"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hcguersoy",
+      "name": "hcguersoy"
+    },
+    {
+      "developerId": "nfantoni",
+      "name": "Nicolas"
+    }
+  ],
+  "excerpt": "This is a simple plugin to promote artifacts. The promotion is done on the repository server(s) by moving the artifact from a &#39;staging&#39; repository into a &#39;release&#39; repository. Currently, only Sonatype Nexus (Open Source) is supported.",
+  "gav": "org.jenkins-ci.plugins:artifact-promotion:0.5.2",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifact-promotion-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifact-promotion-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18826/artifact-promotion",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18826"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "external",
+    "maven",
+    "pipeline",
+    "post-build",
+    "upload"
+  ],
+  "name": "artifact-promotion",
+  "popularity": 1339,
+  "previousTimestamp": "2018-05-17T15:10:58.00Z",
+  "previousVersion": "0.5.1",
+  "releaseTimestamp": "2019-06-26T08:02:34.00Z",
+  "requiredCore": "2.112",
+  "scm": "https://github.com/jenkinsci/artifact-promotion-plugin",
+  "sha1": "e6RsspQz1tGTKhV9Jj2h/Pu4n30=",
+  "sha256": "S6TwwA1tfZhy/JR9ECfaY+nY0AqMOQCOdMjy2JXsxjE=",
+  "size": 2890052,
+  "title": "artifact-promotion",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-promotion/0.5.2/artifact-promotion.hpi",
+  "version": "0.5.2",
+  "wiki": "https://plugins.jenkins.io/artifact-promotion"
+}

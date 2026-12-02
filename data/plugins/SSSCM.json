@@ -1,0 +1,31 @@
+{
+  "buildDate": "Sep 15, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin enables a shell script to control the source.",
+  "gav": "ssscm:SSSCM:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16063/SSSCM",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16063"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "SSSCM",
+  "popularity": 60,
+  "releaseTimestamp": "2011-09-15T21:14:36.00Z",
+  "requiredCore": "1.323",
+  "scm": "https://github.com/jenkinsci/shell-script-scm-plugin",
+  "sha1": "icFbnck8LcwZnI6+j4QPD9utxiA=",
+  "sha256": "mHt0gSE35yAZ9F+IZNjypijBMBb0EdEhuvBqVuTPdgI=",
+  "size": 11287,
+  "title": "SSSCM",
+  "url": "https://updates.jenkins.io/download/plugins/SSSCM/1.0/SSSCM.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/SSSCM"
+}

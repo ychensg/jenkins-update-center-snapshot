@@ -1,0 +1,48 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "peppe",
+      "name": "Giuseppe Landolfi"
+    },
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Prepares agents for build execution by copying files and executing scripts before the agent is used.",
+  "gav": "org.jenkins-ci.plugins:slave-setup:147.vcd1728908670",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/agent-setup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/agent-setup-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "cluster",
+    "slaves"
+  ],
+  "name": "slave-setup",
+  "popularity": 1873,
+  "previousTimestamp": "2025-03-02T15:04:52.00Z",
+  "previousVersion": "129.vee7cd5a_0e204",
+  "releaseTimestamp": "2026-08-07T14:25:27.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/agent-setup-plugin",
+  "sha1": "p14cDDCWfEv6u7nBKCm9M9rBZtQ=",
+  "sha256": "tA3TiSmM9ROjEjKbTXaVPL8UZ/tYxQCFHGO4hYUz35w=",
+  "size": 27017,
+  "title": "Agent Setup",
+  "url": "https://updates.jenkins.io/download/plugins/slave-setup/147.vcd1728908670/slave-setup.hpi",
+  "version": "147.vcd1728908670",
+  "wiki": "https://plugins.jenkins.io/slave-setup"
+}

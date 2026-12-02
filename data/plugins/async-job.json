@@ -1,0 +1,33 @@
+{
+  "buildDate": "Nov 21, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds asynchronous job type that models external asynchronous run.",
+  "gav": "org.jenkins-ci.plugins:async-job:1.3",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17577/async-job",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17577"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "async-job",
+  "popularity": 44,
+  "previousTimestamp": "2012-11-21T19:10:05.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2012-11-21T19:33:42.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/async-job-plugin",
+  "sha1": "WaHABPk+pZbS91vn/A9MxuA4CwU=",
+  "sha256": "acNsn/l8MLvZbGDSFo+tRbEy2E+/n6dkVi9b1dK2iYs=",
+  "size": 9955,
+  "title": "Asynchronous Job type",
+  "url": "https://updates.jenkins.io/download/plugins/async-job/1.3/async-job.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/async-job"
+}

@@ -1,0 +1,70 @@
+{
+  "buildDate": "Nov 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1458.v38661c0638e2"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "kanaduchi",
+      "name": "Andrey"
+    }
+  ],
+  "excerpt": "Multi-configuration (matrix) project type.",
+  "gav": "org.jenkins-ci.plugins:matrix-project:954.v656d2cf610c4",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/matrix-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-project-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "matrix-project",
+  "popularity": 223698,
+  "previousTimestamp": "2026-09-24T19:23:45.00Z",
+  "previousVersion": "928.v1effc3f3a_236",
+  "releaseTimestamp": "2026-11-22T19:22:27.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/matrix-project-plugin",
+  "sha1": "0lIZBkRpidEGO5C0RBjo4fuVMrU=",
+  "sha256": "Cijx852KANT2E7K+Ozc5sQS+XYm2OwUE9yTNtjliFs0=",
+  "size": 237339,
+  "title": "Matrix Project",
+  "url": "https://updates.jenkins.io/download/plugins/matrix-project/954.v656d2cf610c4/matrix-project.hpi",
+  "version": "954.v656d2cf610c4",
+  "wiki": "https://plugins.jenkins.io/matrix-project"
+}

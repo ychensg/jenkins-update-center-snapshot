@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jan 15, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tvon",
+      "name": "Tom von Schwerdtner"
+    }
+  ],
+  "excerpt": "Use Environment Variables to insert content into Jenkins Pages via the PageDecorator API",
+  "gav": "org.jenkins-ci.plugins:environment-variable-page-decoration:1.3.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23229/environment-variable-page-decoration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23229"
+    }
+  ],
+  "labels": [],
+  "name": "environment-variable-page-decoration",
+  "popularity": 55,
+  "previousTimestamp": "2019-05-03T13:25:38.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2020-01-15T02:35:38.00Z",
+  "requiredCore": "2.150.3",
+  "scm": "https://github.com/jenkinsci/environment-variable-page-decoration-plugin",
+  "sha1": "ZOAcRG+UTD/vLB8TOokSqrE5Umg=",
+  "sha256": "vX/lEZyX/CoOoHTxrAhx2T75K4XG+/XS6O7ROWbvIWw=",
+  "size": 4313,
+  "title": "Env Variable Page Decoration",
+  "url": "https://updates.jenkins.io/download/plugins/environment-variable-page-decoration/1.3.0/environment-variable-page-decoration.hpi",
+  "version": "1.3.0",
+  "wiki": "https://plugins.jenkins.io/environment-variable-page-decoration"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 17, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:tibco-builder:1.4",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18154/tibco-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18154"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "tibco-builder",
+  "popularity": 15,
+  "previousTimestamp": "2013-12-08T17:29:07.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2013-12-17T16:45:28.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/tibco-builder-plugin",
+  "sha1": "39aFbwdqBA9IbOiEr6XuQdNkYf0=",
+  "sha256": "T4cOEXtSEEgi1eEWl4EKHX2L6Nj/bM5ZT0y7uNtjqwA=",
+  "size": 45580,
+  "title": "Tibco Builder",
+  "url": "https://updates.jenkins.io/download/plugins/tibco-builder/1.4/tibco-builder.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/tibco-builder"
+}

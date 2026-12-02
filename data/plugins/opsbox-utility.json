@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jul 12, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "list-git-branches-parameter",
+      "optional": false,
+      "version": "0.0.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "seanly",
+      "name": "Sean Ly"
+    }
+  ],
+  "excerpt": "Opsbox Utility Plugin - A utility plugin providing various helper functions for Jenkins pipelines",
+  "gav": "io.jenkins.plugins:opsbox-utility:1.0.0.25.v403b_2c237e6a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29728/opsbox-utility",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29728"
+    }
+  ],
+  "labels": [],
+  "name": "opsbox-utility",
+  "popularity": 5,
+  "releaseTimestamp": "2025-07-12T10:39:39.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/opsbox-utility-plugin",
+  "sha1": "G3XxjnmakFl4AwLvRdX9MTWsJ6A=",
+  "sha256": "3dgCvk9CMQnw7HbU6QgR/UKHA4stuUgDLTlXXnMLFv0=",
+  "size": 17736,
+  "title": "Opsbox Utility",
+  "url": "https://updates.jenkins.io/download/plugins/opsbox-utility/1.0.0.25.v403b_2c237e6a_/opsbox-utility.hpi",
+  "version": "1.0.0.25.v403b_2c237e6a_",
+  "wiki": "https://plugins.jenkins.io/opsbox-utility"
+}

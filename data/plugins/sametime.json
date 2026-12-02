@@ -1,0 +1,32 @@
+{
+  "buildDate": "Mar 14, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Sends notifications to a number of people via the Sametime protocol.",
+  "gav": "org.jenkins-ci.plugins:sametime:0.4",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15574/sametime",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15574"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "sametime",
+  "popularity": 19,
+  "releaseTimestamp": "2013-03-14T17:18:58.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/sametime-plugin",
+  "sha1": "DMXbUfb/70zxS/TnRV6VZ8VELbg=",
+  "sha256": "tSDjG5ELf0nnl2etFtRrnKzPCFiTfaW6tIcwrVS2uTY=",
+  "size": 723192,
+  "title": "Sametime",
+  "url": "https://updates.jenkins.io/download/plugins/sametime/0.4/sametime.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/sametime"
+}

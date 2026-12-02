@@ -1,0 +1,49 @@
+{
+  "buildDate": "Apr 14, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.84"
+    },
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.444"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin makes it possible to populate as environment variables some objects such as public file paths, Clearcase objects, locations of installed tools and so on. This plugin contributes to the EnvInject plugin.",
+  "gav": "org.jenkins-ci.plugins:shared-objects:0.44",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16525/shared-objects",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16525"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "shared-objects",
+  "popularity": 603,
+  "previousTimestamp": "2013-01-31T22:19:14.00Z",
+  "previousVersion": "0.43",
+  "releaseTimestamp": "2013-04-14T13:14:43.00Z",
+  "requiredCore": "1.444",
+  "scm": "https://github.com/jenkinsci/shared-objects-plugin",
+  "sha1": "RlpTQjTY9VArhSPZfEGORneQVJU=",
+  "sha256": "GboM4YasxFu0I2/zB1vByolaQi21EKT1wxuTT5UR+UA=",
+  "size": 1832637,
+  "title": "Shared Objects",
+  "url": "https://updates.jenkins.io/download/plugins/shared-objects/0.44/shared-objects.hpi",
+  "version": "0.44",
+  "wiki": "https://plugins.jenkins.io/shared-objects"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Dec 15, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kazssym",
+      "name": "Kaz Nishimura"
+    },
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin allows users to add labels dynamically to every node with a specific tool installation so that a job can restrict the nodes where it runs by their tool locations.",
+  "gav": "org.jenkins-ci.plugins:tool-labels-plugin:3.0",
+  "health": 25,
+  "labels": [
+    "misc"
+  ],
+  "name": "tool-labels-plugin",
+  "popularity": 100,
+  "previousTimestamp": "2014-12-03T08:41:59.00Z",
+  "previousVersion": "2.1",
+  "releaseTimestamp": "2014-12-15T00:37:25.00Z",
+  "requiredCore": "1.532",
+  "sha1": "DNi6ntDkZRxudHu5VxmonAWfT50=",
+  "sha256": "Fk1N5MzIjvILZN5YLpOdXAyvia9XjQy4fDKKvJoB2Vk=",
+  "size": 16005,
+  "title": "Tool Labels",
+  "url": "https://updates.jenkins.io/download/plugins/tool-labels-plugin/3.0/tool-labels-plugin.hpi",
+  "version": "3.0",
+  "wiki": "https://plugins.jenkins.io/tool-labels-plugin"
+}

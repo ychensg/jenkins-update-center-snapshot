@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows build steps to be performed before the SCM step performs an action.",
+  "gav": "org.jenkins-ci.plugins:preSCMbuildstep:115.vf9808414429d",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pre-scm-buildstep-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pre-scm-buildstep-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "preSCMbuildstep",
+  "popularity": 4230,
+  "previousTimestamp": "2023-04-08T04:08:00.00Z",
+  "previousVersion": "71.v1f2990a_37e27",
+  "releaseTimestamp": "2025-02-03T19:22:13.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/pre-scm-buildstep-plugin",
+  "sha1": "Eylf333eSc91KmmxMs1c0qGVEh8=",
+  "sha256": "KhDdRvkVLnF/CMxQ64u/rrKY7nfdGkV5iLqH4iCyBtw=",
+  "size": 10176,
+  "title": "Pre SCM BuildStep",
+  "url": "https://updates.jenkins.io/download/plugins/preSCMbuildstep/115.vf9808414429d/preSCMbuildstep.hpi",
+  "version": "115.vf9808414429d",
+  "wiki": "https://plugins.jenkins.io/preSCMbuildstep"
+}

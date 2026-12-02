@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 28, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "v2v",
+      "name": "Victor Martinez"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:maintenance-jobs-scheduler:0.1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21124/maintenance-jobs-scheduler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21124"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "maintenance-jobs-scheduler",
+  "popularity": 61,
+  "releaseTimestamp": "2015-12-28T16:31:24.00Z",
+  "requiredCore": "1.590",
+  "scm": "https://github.com/jenkinsci/maintenance-jobs-scheduler-plugin",
+  "sha1": "4YRafGcWp5gNuatUlUcHbgKHPsk=",
+  "sha256": "UHTTY/vO9K9LOGgOEjnl6kok8Nm2Mwb+mRzAtSh17vc=",
+  "size": 15137,
+  "title": "Maintenance Jobs Scheduler",
+  "url": "https://updates.jenkins.io/download/plugins/maintenance-jobs-scheduler/0.1.0/maintenance-jobs-scheduler.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/maintenance-jobs-scheduler"
+}

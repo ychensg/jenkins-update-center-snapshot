@@ -1,0 +1,111 @@
+{
+  "buildDate": "Nov 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6.4-207.vd5b_a_c15e4de5"
+    },
+    {
+      "name": "gitlab-branch-source",
+      "optional": true,
+      "version": "743.ve0c8154a_8da_b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": true,
+      "version": "937.3.11"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1107.v31f8955765c8"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1986.v801e40614d00"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zaman_akib",
+      "name": "Akib"
+    },
+    {
+      "developerId": "jahid1209",
+      "name": "Jahid"
+    },
+    {
+      "developerId": "maksud_rahman",
+      "name": "Maksudur Rahman"
+    },
+    {
+      "developerId": "gouravjblackduck",
+      "name": "Gourav"
+    },
+    {
+      "developerId": "ashahrior",
+      "name": "Ashef"
+    },
+    {
+      "developerId": "lokeshbd",
+      "name": "Lokesh"
+    },
+    {
+      "developerId": "smohanty0804",
+      "name": "Sashikanta"
+    }
+  ],
+  "excerpt": "Black Duck Security Scan Plugin",
+  "gav": "io.jenkins.plugins:blackduck-security-scan:3.0.0-1583.v2e762f526a_82",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blackduck-security-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blackduck-security-scan-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "blackduck-security-scan",
+  "popularity": 230,
+  "previousTimestamp": "2026-09-23T07:44:59.00Z",
+  "previousVersion": "2.11.0-1556.v97b_76a_61f936",
+  "releaseTimestamp": "2026-11-20T09:45:14.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/blackduck-security-scan-plugin",
+  "sha1": "efr9nqMKLiH2/VARiR3BAZo8v8Q=",
+  "sha256": "evHPSB12rcJnkEzFKAL80vK87MLsd/ter5MUiciKuGA=",
+  "size": 260053,
+  "title": "Black Duck Security Scan",
+  "url": "https://updates.jenkins.io/download/plugins/blackduck-security-scan/3.0.0-1583.v2e762f526a_82/blackduck-security-scan.hpi",
+  "version": "3.0.0-1583.v2e762f526a_82",
+  "wiki": "https://plugins.jenkins.io/blackduck-security-scan"
+}

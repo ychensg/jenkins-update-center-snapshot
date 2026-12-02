@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 08, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin implements a <a href=\"http://www.jboss.org/jbpm\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jBPM</a> build step, which can be used to execute a test plan described by a business process.",
+  "gav": "jenkins.plugins.jbpm:jbpm-workflow-plugin:0.3",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17591/jbpm-workflow-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17591"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "jbpm-workflow-plugin",
+  "popularity": 27,
+  "releaseTimestamp": "2013-02-08T20:19:30.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/jbpm-workflow-plugin",
+  "sha1": "DtzhmqmjEhm2FLcXdWG8EBPQZck=",
+  "sha256": "BpUaWU6ZlK5J/BJULmHTKZynrwAuBWPEufMJBWC5pu4=",
+  "size": 27713576,
+  "title": "jBPM workflow",
+  "url": "https://updates.jenkins.io/download/plugins/jbpm-workflow-plugin/0.3/jbpm-workflow-plugin.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/jbpm-workflow-plugin"
+}

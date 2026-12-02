@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 28, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "frdiaz",
+      "name": "Francisco Díaz Bayón"
+    },
+    {
+      "developerId": "mmariscalg",
+      "name": "Mario Mariscal"
+    }
+  ],
+  "excerpt": "This plugin simply add a button to display a fullscreen Jobs Monitor.",
+  "gav": "org.jenkins-ci.plugins:monitor-pro:1.0.9",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21956/monitor-pro",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21956"
+    }
+  ],
+  "labels": [],
+  "name": "monitor-pro",
+  "popularity": 113,
+  "previousTimestamp": "2018-06-27T16:07:32.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2018-06-28T10:39:07.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/monitor-pro-plugin",
+  "sha1": "wi812fkiYB+omLLTqhn/sTilLrs=",
+  "sha256": "G33o3jsw8oWBBf8ubooZAeCLWc3u6R/Ka0e+JihjyV4=",
+  "size": 1337510,
+  "title": "Monitor Pro",
+  "url": "https://updates.jenkins.io/download/plugins/monitor-pro/1.0.9/monitor-pro.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/monitor-pro"
+}

@@ -1,0 +1,35 @@
+{
+  "buildDate": "Mar 25, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "xunit",
+      "optional": false,
+      "version": "1.90"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fmiguelez",
+      "name": "Fernando Miguelez"
+    }
+  ],
+  "excerpt": "This plugin is a <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/xUnit&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">xUnit Plugin</a> extension that allows transforming <a href=\"http://en.wikipedia.org/wiki/TestComplete\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestComplete</a> MHT test reports into xUnit format so they can be integrated with Jenkins&#39; JUnit features.",
+  "gav": "org.jenkins-ci.plugins:testcomplete-xunit:1.1",
+  "health": 56,
+  "labels": [],
+  "name": "testcomplete-xunit",
+  "popularity": 352,
+  "previousTimestamp": "2015-03-17T22:29:27.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-03-25T21:07:12.00Z",
+  "requiredCore": "1.598",
+  "scm": "https://github.com/jenkinsci/testcomplete-xunit-plugin",
+  "sha1": "G4oW3qLgxlIEyloKZiRfx/gcjZM=",
+  "sha256": "Osuk2Y9KtXkojmnd3NdvU53sUkigLXu0yFZHijKKXXQ=",
+  "size": 21480,
+  "title": "TestComplete xUnit",
+  "url": "https://updates.jenkins.io/download/plugins/testcomplete-xunit/1.1/testcomplete-xunit.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/testcomplete-xunit"
+}

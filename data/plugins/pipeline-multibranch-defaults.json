@@ -1,0 +1,88 @@
+{
+  "buildDate": "Sep 12, 2019",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.29"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.56"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.25"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.20"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.6"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "3.2"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vaimr",
+      "name": "Denis Saponenko"
+    },
+    {
+      "developerId": "sag47",
+      "name": "Sam Gleske"
+    }
+  ],
+  "excerpt": "Enhances Pipeline plugin to handle branches better by automatically grouping builds from different branches. Supports enable one default pipeline",
+  "gav": "org.jenkins-ci.plugins:pipeline-multibranch-defaults:2.1",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21926/pipeline-multibranch-defaults",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21926"
+    }
+  ],
+  "labels": [
+    "cli",
+    "misc",
+    "scm-related",
+    "slaves",
+    "trigger"
+  ],
+  "name": "pipeline-multibranch-defaults",
+  "popularity": 7781,
+  "previousTimestamp": "2018-10-01T07:50:57.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2019-09-12T02:32:50.00Z",
+  "requiredCore": "2.130",
+  "scm": "https://github.com/jenkinsci/pipeline-multibranch-defaults-plugin",
+  "sha1": "ERlwly9+3fBeN3p1VQdWoXeG5dI=",
+  "sha256": "q6pWWyEBLXGxG1xxpP99Fq1AlqTLDiz0ANM3xmLWU70=",
+  "size": 44190,
+  "title": "Pipeline: Multibranch with defaults",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-multibranch-defaults/2.1/pipeline-multibranch-defaults.hpi",
+  "version": "2.1",
+  "wiki": "https://plugins.jenkins.io/pipeline-multibranch-defaults"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 10, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:beaker-builder:1.10",
+  "health": 34,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18021/beaker-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18021"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "external"
+  ],
+  "name": "beaker-builder",
+  "popularity": 4,
+  "previousTimestamp": "2016-08-09T13:30:22.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2019-09-10T07:54:34.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/beaker-builder-plugin",
+  "sha1": "/x3hxAgseXr1urZYJBfAEf8gWKw=",
+  "sha256": "gk85k+D8EENC8UQmbIDNIZpaT5/lycDHCLYobTqt5MM=",
+  "size": 748336,
+  "title": "Beaker builder",
+  "url": "https://updates.jenkins.io/download/plugins/beaker-builder/1.10/beaker-builder.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/beaker-builder"
+}

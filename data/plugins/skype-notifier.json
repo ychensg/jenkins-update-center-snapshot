@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 14, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "instant-messaging",
+      "optional": false,
+      "version": "1.16"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Sends build notifications to skype contacts. <b>This plugin requires manual steps, please check plugin wiki</b> Note that the <b>instant-messaging plugin 1.16</b> is a requirement for this plugin. <em>Please make sure that it is installed, too!</em>",
+  "gav": "org.jenkins-ci.plugins:skype-notifier:1.1.0",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15963/skype-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15963"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "skype-notifier",
+  "popularity": 91,
+  "previousTimestamp": "2011-05-06T19:49:34.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2011-05-14T18:22:54.00Z",
+  "requiredCore": "1.404",
+  "scm": "https://github.com/jenkinsci/skype-im-plugin",
+  "sha1": "0/aVziykcHu6OkRmUGXj7GZ00H8=",
+  "sha256": "2p5Hr7MqZs5jM+EAfbiSArWqBYSBipoLvZpGZoAGU0Q=",
+  "size": 2129836,
+  "title": "Skype notifier",
+  "url": "https://updates.jenkins.io/download/plugins/skype-notifier/1.1.0/skype-notifier.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/skype-notifier"
+}

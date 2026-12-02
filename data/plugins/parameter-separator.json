@@ -1,0 +1,53 @@
+{
+  "buildDate": "Jan 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olhado",
+      "name": "Mike Chmielewski"
+    },
+    {
+      "developerId": "ppaczyn",
+      "name": "Piotr Paczyński"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Allows organizing build parameters into sections, using stylizable visual separators.",
+  "gav": "org.jenkins-ci.plugins:parameter-separator:334.v1fc0e534c71d",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/parameter-separator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parameter-separator-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "ui"
+  ],
+  "name": "parameter-separator",
+  "popularity": 7231,
+  "previousTimestamp": "2026-01-04T10:52:47.00Z",
+  "previousVersion": "322.vc4a_ff1cde55a_",
+  "releaseTimestamp": "2026-01-18T14:33:09.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/parameter-separator-plugin",
+  "sha1": "3do1LcRkwsmkHuxxVp4rrwhxe0U=",
+  "sha256": "olVTsFJOCIomP1nEqQ9K6SZJeIwQ+gtogfzr+2lIPDw=",
+  "size": 15126,
+  "title": "Parameter Separator",
+  "url": "https://updates.jenkins.io/download/plugins/parameter-separator/334.v1fc0e534c71d/parameter-separator.hpi",
+  "version": "334.v1fc0e534c71d",
+  "wiki": "https://plugins.jenkins.io/parameter-separator"
+}

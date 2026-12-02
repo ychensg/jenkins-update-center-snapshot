@@ -1,0 +1,38 @@
+{
+  "buildDate": "May 08, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "nullin",
+      "name": "Nalin Makar"
+    }
+  ],
+  "excerpt": "For a given Parameterized Project, this plugin shows the builds sorted by the parameters used to execute the builds",
+  "gav": "org.jenkins-ci.plugins:simple-parameterized-builds-report:1.5",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17610/simple-parameterized-builds-report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17610"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "simple-parameterized-builds-report",
+  "popularity": 749,
+  "previousTimestamp": "2014-10-05T16:11:02.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2016-05-08T22:32:13.00Z",
+  "requiredCore": "1.447",
+  "scm": "https://github.com/jenkinsci/simple-parameterized-builds-report-plugin",
+  "sha1": "unDVxs2Yuyw5yVfZY6ollokM7WI=",
+  "sha256": "Ey71fgR5pQ/wkct+UL5aTBiwORRzTdSwi/5xhnR1X/A=",
+  "size": 16336,
+  "title": "Simple Parameterized Builds Report",
+  "url": "https://updates.jenkins.io/download/plugins/simple-parameterized-builds-report/1.5/simple-parameterized-builds-report.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/simple-parameterized-builds-report"
+}

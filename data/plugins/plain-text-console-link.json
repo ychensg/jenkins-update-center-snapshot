@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jan 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "Adds the &#34;View as plain text&#34; link back to the sidepanel of builds (removed in Jenkins 2.460&#43;)",
+  "gav": "io.jenkins.plugins:plain-text-console-link:9.vd340b_6d6312a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/plain-text-console-link-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/plain-text-console-link-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "plain-text-console-link",
+  "popularity": 111,
+  "previousTimestamp": "2024-09-02T18:26:01.00Z",
+  "previousVersion": "3.v4d0a_0211e683",
+  "releaseTimestamp": "2026-01-18T14:57:17.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/plain-text-console-link-plugin",
+  "sha1": "Dra26kit8zcyrmOY1iCRUUdykq0=",
+  "sha256": "f1re9Ty3Nbgx5m2q1gQ7euIjDVYnQMK6lRSwiJxm/qw=",
+  "size": 7642,
+  "title": "Plain Text Console Link",
+  "url": "https://updates.jenkins.io/download/plugins/plain-text-console-link/9.vd340b_6d6312a_/plain-text-console-link.hpi",
+  "version": "9.vd340b_6d6312a_",
+  "wiki": "https://plugins.jenkins.io/plain-text-console-link"
+}

@@ -1,0 +1,82 @@
+{
+  "buildDate": "Aug 20, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "716.vc692a_e52371b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "625.vd896b_f445a_f8"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-1.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1087.1089.v2f1b_9a_b_040e4"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "4.11.3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.3-285.vc03c0256d517"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "435.v79ef3972b_5c7"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "2.15.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ikikko",
+      "name": "Tomonari Nakamura"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.backlog.jp/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Backlog</a>.",
+  "gav": "org.jenkins-ci.plugins:backlog:2.7",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15812/backlog",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15812"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier",
+    "upload",
+    "user"
+  ],
+  "name": "backlog",
+  "popularity": 199,
+  "previousTimestamp": "2020-03-12T15:25:00.00Z",
+  "previousVersion": "2.6",
+  "releaseTimestamp": "2022-08-20T14:56:20.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/backlog-plugin",
+  "sha1": "Ci5vSOHja/AWpySJrZc2d89kJII=",
+  "sha256": "VqHj3ZyaKOQmQE2i+jJbIc/OkwjHWSbXxXTTwXwVvXE=",
+  "size": 861557,
+  "title": "Backlog",
+  "url": "https://updates.jenkins.io/download/plugins/backlog/2.7/backlog.hpi",
+  "version": "2.7",
+  "wiki": "https://plugins.jenkins.io/backlog"
+}

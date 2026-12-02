@@ -1,0 +1,63 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "extended-timer-trigger",
+      "optional": true,
+      "version": "62.v93d8b_9ef4288"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-619.vdb_10e002501a_"
+    },
+    {
+      "name": "parameterized-scheduler",
+      "optional": true,
+      "version": "379.v95c73f233a_df"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "svenschoenung",
+      "name": "Sven Schoenung"
+    },
+    {
+      "developerId": "malice00",
+      "name": "Roland Asmann"
+    }
+  ],
+  "excerpt": "Shows past and future builds in a calendar view.",
+  "gav": "io.jenkins.plugins:calendar-view:0.5.3",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23933/calendar-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23933"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "calendar-view",
+  "popularity": 1922,
+  "previousTimestamp": "2026-06-11T13:47:03.00Z",
+  "previousVersion": "0.5.2",
+  "releaseTimestamp": "2026-08-04T06:29:03.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/calendar-view-plugin",
+  "sha1": "lx/DmhrqqJK39HMUpDP5PHGbb+w=",
+  "sha256": "FveFEbsmff/W7Gza/VduOAYMf6VqNCth34ay2uODiKg=",
+  "size": 526751,
+  "title": "Calendar View",
+  "url": "https://updates.jenkins.io/download/plugins/calendar-view/0.5.3/calendar-view.hpi",
+  "version": "0.5.3",
+  "wiki": "https://plugins.jenkins.io/calendar-view"
+}

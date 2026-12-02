@@ -1,0 +1,57 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "369.v7cc1d6d0b_601"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Adds a dark theme to Jenkins, respecting browser and OS themes if configured.",
+  "gav": "io.jenkins.plugins:dark-theme:719.v705d3d907c71",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dark-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dark-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "dark-theme",
+  "popularity": 103109,
+  "previousTimestamp": "2026-11-29T18:35:20.00Z",
+  "previousVersion": "718.ve3a_e9f46de71",
+  "releaseTimestamp": "2026-12-01T11:50:16.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/dark-theme-plugin",
+  "sha1": "XtimebPqVFFhVlRrZ/Ya/dUWzpA=",
+  "sha256": "XwJQ9SdcaemjFen2PPLZ1xeqmkQ9zz7NOcazPvSx0nA=",
+  "size": 9789,
+  "title": "Dark Theme",
+  "url": "https://updates.jenkins.io/download/plugins/dark-theme/719.v705d3d907c71/dark-theme.hpi",
+  "version": "719.v705d3d907c71",
+  "wiki": "https://plugins.jenkins.io/dark-theme"
+}

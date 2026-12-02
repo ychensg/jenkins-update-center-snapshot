@@ -1,0 +1,62 @@
+{
+  "buildDate": "Sep 21, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "htmlpublisher",
+      "optional": false,
+      "version": "1.21"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.26"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qfs",
+      "name": "Thomas Max"
+    },
+    {
+      "developerId": "tmax",
+      "name": "Thomas Max"
+    }
+  ],
+  "excerpt": "<a href=\"http://www.qfs.de/en/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">QF-Test</a> is a cross-platform software tool for the GUI test automation specialized on Java and Web applications.",
+  "gav": "org.jenkins-ci.plugins:qftest:2.1.1",
+  "health": 77,
+  "labels": [
+    "builder",
+    "report"
+  ],
+  "name": "qftest",
+  "popularity": 134,
+  "previousTimestamp": "2020-08-25T12:34:33.00Z",
+  "previousVersion": "2.1.0",
+  "releaseTimestamp": "2020-09-21T12:28:43.00Z",
+  "requiredCore": "2.150.3",
+  "scm": "https://github.com/jenkinsci/qftest-plugin",
+  "sha1": "CjGnvBgxP49kRskWlGKodcuDeUk=",
+  "sha256": "IIEXuDMDS0KwY8mgBdbN2+1BNjt3ySZtFsm8tMpioJw=",
+  "size": 53628,
+  "title": "QF-Test",
+  "url": "https://updates.jenkins.io/download/plugins/qftest/2.1.1/qftest.hpi",
+  "version": "2.1.1",
+  "wiki": "https://plugins.jenkins.io/qftest"
+}

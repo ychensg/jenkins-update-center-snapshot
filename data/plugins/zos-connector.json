@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1378.v81ef4269d764"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "candiduslynx",
+      "name": "Alexander Shcherbakov"
+    }
+  ],
+  "excerpt": "This plugin provides connectors between Jenkins and IBM z/OS including integration of IBM SCLM as SCM.",
+  "gav": "org.jenkins-ci.plugins:zos-connector:3.315.v15c7dd105d9e",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20638/zos-connector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20638"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "scm"
+  ],
+  "name": "zos-connector",
+  "popularity": 80,
+  "previousTimestamp": "2025-01-14T14:49:08.00Z",
+  "previousVersion": "3.313.v1342f28a_5310",
+  "releaseTimestamp": "2026-08-07T21:58:16.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/zos-connector-plugin",
+  "sha1": "Wcow1WmkhONXrVCahOZUFAKLlb8=",
+  "sha256": "Ea9k1AFF5xwMskOM8cqGvZTas2fyp8KfR9FbRBn554c=",
+  "size": 449501,
+  "title": "IBM z/OS Connector",
+  "url": "https://updates.jenkins.io/download/plugins/zos-connector/3.315.v15c7dd105d9e/zos-connector.hpi",
+  "version": "3.315.v15c7dd105d9e",
+  "wiki": "https://plugins.jenkins.io/zos-connector"
+}

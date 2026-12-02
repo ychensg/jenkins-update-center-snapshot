@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 10, 2023",
+  "compatibleSinceVersion": "0.2.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ceilfors",
+      "name": "Wisen Tanasa"
+    }
+  ],
+  "excerpt": "JIRA Trigger",
+  "gav": "org.jenkins-ci.plugins:jira-trigger:1.0.3",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21140/jira-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21140"
+    }
+  ],
+  "labels": [
+    "external",
+    "trigger"
+  ],
+  "name": "jira-trigger",
+  "popularity": 2610,
+  "previousTimestamp": "2023-02-28T09:36:53.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2023-05-10T06:13:50.00Z",
+  "requiredCore": "2.76",
+  "scm": "https://github.com/jenkinsci/jira-trigger-plugin",
+  "sha1": "mpTlHJ/BLMzxgnlWFz8dy87lShU=",
+  "sha256": "f0aThhIrp5pNLYZ/4K7PK0UjT+7jg8ubSwfk2RV2Rkc=",
+  "size": 9232504,
+  "title": "JIRA Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/jira-trigger/1.0.3/jira-trigger.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/jira-trigger"
+}

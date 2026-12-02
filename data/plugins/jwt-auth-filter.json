@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 08, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "nimbus-jose-jwt-api",
+      "optional": false,
+      "version": "10.10-12.vd4e6d651b_7f7"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "JWT Auth Filter Plugin provides an auth/authz filter that validate incoming JWT tokens (as Bearer token) and authenticate/authorize users based on access token content.",
+  "gav": "io.jenkins.plugins:jwt-auth-filter:84.v389143081edd",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jwt-auth-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jwt-auth-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jwt-auth-filter",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-08T14:57:40.00Z",
+  "previousVersion": "82.v038d50f33833",
+  "releaseTimestamp": "2026-10-08T15:48:17.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/jwt-auth-filter-plugin",
+  "sha1": "xZYmLPrII94/TisROtAJXagWS3E=",
+  "sha256": "/GJCa5WTfN/vot3hf8kIz2vomFUo+kvyqOZjEUuhF5Y=",
+  "size": 36877,
+  "title": "JWT Auth Filter",
+  "url": "https://updates.jenkins.io/download/plugins/jwt-auth-filter/84.v389143081edd/jwt-auth-filter.hpi",
+  "version": "84.v389143081edd",
+  "wiki": "https://plugins.jenkins.io/jwt-auth-filter"
+}

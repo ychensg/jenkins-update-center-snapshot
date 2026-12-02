@@ -1,0 +1,71 @@
+{
+  "buildDate": "Jul 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2031.veb_a_fdda_b_3ffd"
+    },
+    {
+      "name": "sshd",
+      "optional": false,
+      "version": "3.374.v19b_d59ce6610"
+    },
+    {
+      "name": "git-server",
+      "optional": false,
+      "version": "137.ve0060b_432302"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mtughan",
+      "name": "Michael Tughan"
+    }
+  ],
+  "excerpt": "Scriptler allows you to store/edit/execute Groovy scripts on any of the nodes... no need for copy paste Groovy code anymore. Beside administer your scripts, Scriptler also provides a way to share scripts between users via hosted script catalogs on the internet.",
+  "gav": "org.jenkins-ci.plugins:scriptler:463.v0a_1f378da_06f",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15743/scriptler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15743"
+    }
+  ],
+  "labels": [
+    "groovy-related",
+    "misc",
+    "slaves"
+  ],
+  "name": "scriptler",
+  "popularity": 5990,
+  "previousTimestamp": "2026-07-06T19:09:18.00Z",
+  "previousVersion": "462.vdc882580c93c",
+  "releaseTimestamp": "2026-07-10T14:27:51.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/scriptler-plugin",
+  "sha1": "TgPY6G7Rlm+2qXuHLfOisb68W2k=",
+  "sha256": "7/kO0KEL5UTfKiCvK5BOdswGPZYUiwf2cHh/C26Qm3w=",
+  "size": 130749,
+  "title": "Scriptler",
+  "url": "https://updates.jenkins.io/download/plugins/scriptler/463.v0a_1f378da_06f/scriptler.hpi",
+  "version": "463.v0a_1f378da_06f",
+  "wiki": "https://plugins.jenkins.io/scriptler"
+}

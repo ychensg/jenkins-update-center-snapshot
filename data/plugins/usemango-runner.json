@@ -1,0 +1,57 @@
+{
+  "buildDate": "Nov 05, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ian_bisset",
+      "name": "Ian Bisset"
+    },
+    {
+      "developerId": "jumpalongjim",
+      "name": "James Johnson"
+    },
+    {
+      "developerId": "psiingh",
+      "name": "Paramjit Singh"
+    },
+    {
+      "developerId": "SubodhBorkar"
+    },
+    {
+      "developerId": "techtrash",
+      "name": "Piyush Sharma"
+    }
+  ],
+  "excerpt": "This plugin integrates useMango with Jenkins.",
+  "gav": "it.infuse.jenkins:usemango-runner:1.12",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24627/usemango-runner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24627"
+    }
+  ],
+  "labels": [],
+  "name": "usemango-runner",
+  "popularity": 5,
+  "previousTimestamp": "2020-08-17T15:58:01.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2020-11-05T17:36:24.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/usemango-runner-plugin",
+  "sha1": "GYml94KJvCPUZJropxvRMm/JPhk=",
+  "sha256": "b8mOjQKGJZ0OXTJgXKjblm7FSv+h+/bG3O8l8vnWD7E=",
+  "size": 9603123,
+  "title": "useMango Runner",
+  "url": "https://updates.jenkins.io/download/plugins/usemango-runner/1.12/usemango-runner.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/usemango-runner"
+}

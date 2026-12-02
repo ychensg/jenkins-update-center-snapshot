@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jul 24, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows jobs to be triggered by XMPP Pub/Sub events.",
+  "gav": "com.technicolor:elOyente:1.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17504/elOyente",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17504"
+    }
+  ],
+  "labels": [
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "elOyente",
+  "popularity": 3,
+  "previousTimestamp": "2013-02-15T17:09:45.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2013-07-24T08:15:11.00Z",
+  "requiredCore": "1.499",
+  "scm": "https://github.com/jenkinsci/eloyente-plugin",
+  "sha1": "RASfVCzk8vJi7lXxU1vwsG5o9vM=",
+  "sha256": "nq4OukTAnKVyBZ0nIYxmT4MBqatjslyi+emoZ8RruSc=",
+  "size": 1237875,
+  "title": "elOyente",
+  "url": "https://updates.jenkins.io/download/plugins/elOyente/1.3/elOyente.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/elOyente"
+}

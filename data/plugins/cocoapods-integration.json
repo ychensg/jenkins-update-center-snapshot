@@ -1,0 +1,26 @@
+{
+  "buildDate": "Nov 16, 2012",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is adds CocoaPods (http://cocoapods.org) support to your Jenkins Build",
+  "gav": "com.thoughtsonmobile:cocoapods-integration:0.2.0",
+  "health": 25,
+  "labels": [
+    "ios",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "cocoapods-integration",
+  "popularity": 261,
+  "previousTimestamp": "2012-11-08T18:00:49.00Z",
+  "previousVersion": "0.1.1",
+  "releaseTimestamp": "2012-11-16T11:04:37.00Z",
+  "requiredCore": "1.480",
+  "sha1": "GzH3wqVWk+Sceu7aaJCjCmd5G5k=",
+  "sha256": "hrVF8o3sDlI+P4SnSGj9iqnevr11eQMkt6OkfF0Lnsg=",
+  "size": 9042,
+  "title": "CocoaPods Jenkins Integration",
+  "url": "https://updates.jenkins.io/download/plugins/cocoapods-integration/0.2.0/cocoapods-integration.hpi",
+  "version": "0.2.0",
+  "wiki": "https://plugins.jenkins.io/cocoapods-integration"
+}

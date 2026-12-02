@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 10, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "philrumble",
+      "name": "Phil Rumble"
+    }
+  ],
+  "excerpt": "This plugin will post build status and or forum messages to Lotus Connections.",
+  "gav": "org.jenkins-ci.plugins:lotus-connections-plugin:1.25",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17221/lotus-connections-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17221"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "lotus-connections-plugin",
+  "popularity": 5,
+  "previousTimestamp": "2014-01-09T07:35:24.00Z",
+  "previousVersion": "1.24",
+  "releaseTimestamp": "2014-01-10T01:01:09.00Z",
+  "requiredCore": "1.425",
+  "scm": "https://github.com/jenkinsci/lotus-connections-plugin",
+  "sha1": "Ptp78oxPtUi4TIYkTiWibKEbsNs=",
+  "sha256": "kxbFcAu92EGHiBpO/BwAGIn+PWKYSyG69RbTrJaNpqo=",
+  "size": 17365049,
+  "title": "Lotus Connections",
+  "url": "https://updates.jenkins.io/download/plugins/lotus-connections-plugin/1.25/lotus-connections-plugin.hpi",
+  "version": "1.25",
+  "wiki": "https://plugins.jenkins.io/lotus-connections-plugin"
+}

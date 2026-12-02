@@ -1,0 +1,98 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.16.0-167.va_269f38cc024"
+    },
+    {
+      "name": "mina-sshd-api-core",
+      "optional": false,
+      "version": "2.16.0-167.va_269f38cc024"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2036.v0b_c2de701dcb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1399.ve6a_66547f6e1"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Utility plugin for Git support in Jenkins",
+  "gav": "org.jenkins-ci.plugins:git-client:6.7.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-client-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-client-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "library"
+  ],
+  "name": "git-client",
+  "popularity": 226361,
+  "previousTimestamp": "2026-11-10T06:33:43.00Z",
+  "previousVersion": "6.7.0",
+  "releaseTimestamp": "2026-11-12T16:54:00.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/git-client-plugin",
+  "sha1": "NeO7+f8lDSKk519DmQmB+30qpA8=",
+  "sha256": "PRkAiAhoNmeWm4V15js3oMYoO/pQs4QJbcmlOa1gtEE=",
+  "size": 4063059,
+  "title": "Git client",
+  "url": "https://updates.jenkins.io/download/plugins/git-client/6.7.1/git-client.hpi",
+  "version": "6.7.1",
+  "wiki": "https://plugins.jenkins.io/git-client"
+}

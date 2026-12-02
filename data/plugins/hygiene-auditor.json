@@ -1,0 +1,100 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.15.0-212.v085f60a_8093b_"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": true,
+      "version": "806.v408277b_33d1d"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2147.v8a_8d38668c72"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1107.v31f8955765c8"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "metrics",
+      "optional": true,
+      "version": "4.2.37-494.v06f9a_939d33a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "salmanshk",
+      "name": "Salman"
+    }
+  ],
+  "excerpt": "Read-only, evidence-based auditor that reports likely-unused credentials, stale jobs, offline agents, unreferenced shared libraries and orphaned plugin data, each with a confidence level and the evidence behind it. It never deletes or modifies anything.",
+  "gav": "io.jenkins.plugins:hygiene-auditor:36.ved2eb_7100d17",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hygiene-auditor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hygiene-auditor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "credentials",
+    "pipeline",
+    "report",
+    "security"
+  ],
+  "name": "hygiene-auditor",
+  "popularity": 0,
+  "releaseTimestamp": "2026-11-26T08:18:02.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/hygiene-auditor-plugin",
+  "sha1": "i9pMGY95CHaUmvbPtZuKAUoBCHU=",
+  "sha256": "SHUe9YrW95IrmY2+z4vb1fDKZtyzDKSaoLgAzfOzLv0=",
+  "size": 289456,
+  "title": "Hygiene Auditor",
+  "url": "https://updates.jenkins.io/download/plugins/hygiene-auditor/36.ved2eb_7100d17/hygiene-auditor.hpi",
+  "version": "36.ved2eb_7100d17",
+  "wiki": "https://plugins.jenkins.io/hygiene-auditor"
+}

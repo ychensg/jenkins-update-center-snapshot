@@ -1,0 +1,82 @@
+{
+  "buildDate": "Mar 02, 2022",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.40"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.25"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.33"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.12.89-292.v2712528e879c"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.10.3"
+    },
+    {
+      "name": "multiple-scms",
+      "optional": false,
+      "version": "0.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ronaldtse",
+      "name": "Ronald Tse"
+    },
+    {
+      "developerId": "phuonghqh",
+      "name": "Phuong Huynh"
+    }
+  ],
+  "excerpt": "This plugin triggers builds on all events received via Amazon Web Services Simple Queue Service (AWS SQS) on a specified Queue.",
+  "gav": "org.jenkins-ci.plugins:aws-codecommit-trigger:3.0.12",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-codecommit-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-codecommit-trigger-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23031/aws-codecommit-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23031"
+    }
+  ],
+  "labels": [
+    "aws",
+    "external",
+    "scm-related",
+    "trigger"
+  ],
+  "name": "aws-codecommit-trigger",
+  "popularity": 302,
+  "previousTimestamp": "2021-07-17T09:54:00.00Z",
+  "previousVersion": "3.0.11",
+  "releaseTimestamp": "2022-03-02T03:59:27.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/aws-codecommit-trigger-plugin",
+  "sha1": "oRGJ8OQXdmT4xHzX1RSEtqw/nbM=",
+  "sha256": "3gnqa0YLm8hK6MDQugRjt/NPIs8Ncsw8IcPv9nYVKa0=",
+  "size": 190890,
+  "title": "AWS CodeCommit Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/aws-codecommit-trigger/3.0.12/aws-codecommit-trigger.hpi",
+  "version": "3.0.12",
+  "wiki": "https://plugins.jenkins.io/aws-codecommit-trigger"
+}

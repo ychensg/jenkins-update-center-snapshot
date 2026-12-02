@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 15, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oxcafebabe",
+      "name": "Ed Hurst-Frost"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to play audio clips as build notifications.",
+  "gav": "org.jenkins-ci.plugins:sounds:0.7",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16064/sounds",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16064"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "sounds",
+  "popularity": 219,
+  "previousTimestamp": "2020-03-10T11:20:10.00Z",
+  "previousVersion": "0.6.1",
+  "releaseTimestamp": "2022-04-15T12:52:15.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/sounds-plugin",
+  "sha1": "JiG8VFqZl/wIGdj3mE81TDcdhlM=",
+  "sha256": "K6rhV6h1BftQoP85XoB+6ElZfmP2OFU1IohjbC7hvjo=",
+  "size": 1446984,
+  "title": "Sounds",
+  "url": "https://updates.jenkins.io/download/plugins/sounds/0.7/sounds.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/sounds"
+}

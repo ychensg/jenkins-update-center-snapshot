@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 09, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "uday4923",
+      "name": "uday"
+    }
+  ],
+  "excerpt": "Can receive any HTTP request from microsoft teams outgoing webhook,extract any values from JSON or XML and trigger a job with parameters..",
+  "gav": "io.jenkins.plugins:teams-webhook-trigger:0.1.1",
+  "health": 60,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/teams-webhook-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/teams-webhook-trigger-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "teams-webhook-trigger",
+  "popularity": 234,
+  "previousTimestamp": "2021-09-24T20:08:52.00Z",
+  "previousVersion": "0.1.0",
+  "releaseTimestamp": "2021-10-09T07:44:36.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/teams-webhook-trigger-plugin",
+  "sha1": "FUvmZi245BdaBjO9s6SS+6j6cuo=",
+  "sha256": "9ikyIo5Ir/jh8b3rEnN9sPXMe/wlPstJN8GdYH+DiG8=",
+  "size": 739331,
+  "title": "MSTeams Webhook Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/teams-webhook-trigger/0.1.1/teams-webhook-trigger.hpi",
+  "version": "0.1.1",
+  "wiki": "https://plugins.jenkins.io/teams-webhook-trigger"
+}

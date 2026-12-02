@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 05, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin enables use of <a href=\"http://www.atlassian.com/crowd\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Atlassian Crowd</a> as an authentication source.",
+  "gav": "com.ds.tools.hudson:crowd:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15601/crowd",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15601"
+    }
+  ],
+  "labels": [
+    "user",
+    "adopt-this-plugin"
+  ],
+  "name": "crowd",
+  "popularity": 66,
+  "releaseTimestamp": "2011-08-05T15:14:43.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/crowd-plugin",
+  "sha1": "FlNYLD4WehRNrWrkmte84TBWlaY=",
+  "sha256": "nznYLyjt1TnfruplKkg7M46F7WCNEiIyL7tTvOszNgc=",
+  "size": 6621415,
+  "title": "Crowd Integration",
+  "url": "https://updates.jenkins.io/download/plugins/crowd/1.2/crowd.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/crowd"
+}

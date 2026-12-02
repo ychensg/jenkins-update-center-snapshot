@@ -1,0 +1,93 @@
+{
+  "buildDate": "Nov 27, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-collections4-api",
+      "optional": false,
+      "version": "4.5.0-8.va_d5448ef9011"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.0-177.vd7e9347b_e7d5"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "173.v680e3a_b_69ff3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.22.1-76.v9cdb_2456c0e3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dszczepanik",
+      "name": "Damian Szczepanik"
+    },
+    {
+      "developerId": "kingsleyh",
+      "name": "Kingsley Hendrickse"
+    }
+  ],
+  "excerpt": "Provides pretty html reports for Cucumber. Can be used anywhere a json report is generated (Java, Ruby, JavaScript and other implementations).",
+  "gav": "net.masterthought.jenkins:cucumber-reports:5.12.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cucumber-reports-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cucumber-reports-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17438/cucumber-reports",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17438"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "cucumber-reports",
+  "popularity": 8393,
+  "previousTimestamp": "2026-11-23T21:57:24.00Z",
+  "previousVersion": "5.12.0",
+  "releaseTimestamp": "2026-11-27T22:18:26.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/cucumber-reports-plugin",
+  "sha1": "xLRcRunZ6tIy3oLsf9IN44BzxMg=",
+  "sha256": "cdm6+qDK+2hT2P8deWUU8Zj8JYvb1fVGH59v4FYNWtk=",
+  "size": 2058424,
+  "title": "Cucumber reports",
+  "url": "https://updates.jenkins.io/download/plugins/cucumber-reports/5.12.1/cucumber-reports.hpi",
+  "version": "5.12.1",
+  "wiki": "https://plugins.jenkins.io/cucumber-reports"
+}

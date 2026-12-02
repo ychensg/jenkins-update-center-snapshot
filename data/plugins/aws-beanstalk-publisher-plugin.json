@@ -1,0 +1,54 @@
+{
+  "buildDate": "Apr 14, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-elasticbeanstalk",
+      "optional": false,
+      "version": "1.12.163-315.v2b_716ec8e4df"
+    },
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.163-315.v2b_716ec8e4df"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "davidtanner",
+      "name": "David Tanner"
+    }
+  ],
+  "excerpt": "This Plugin allows you to deploy into AWS Elastic Beanstalk",
+  "gav": "org.jenkins-ci.plugins:aws-beanstalk-publisher-plugin:1.8.2",
+  "health": 52,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19525/aws-beanstalk-publisher-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19525"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "aws-beanstalk-publisher-plugin",
+  "popularity": 273,
+  "previousTimestamp": "2020-01-29T17:01:54.00Z",
+  "previousVersion": "1.8.1",
+  "releaseTimestamp": "2022-04-14T13:24:02.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin",
+  "sha1": "WAF7y6g6vdA0XEhJgTvNP7Fcm8Q=",
+  "sha256": "y8qYt76q5dMu6vrFtGwaV5DBz0uIVG4SJlgmOZK7VdU=",
+  "size": 57637,
+  "title": "AWS Elastic Beanstalk Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/aws-beanstalk-publisher-plugin/1.8.2/aws-beanstalk-publisher-plugin.hpi",
+  "version": "1.8.2",
+  "wiki": "https://plugins.jenkins.io/aws-beanstalk-publisher-plugin"
+}

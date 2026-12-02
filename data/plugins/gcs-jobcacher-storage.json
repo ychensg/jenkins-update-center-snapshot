@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gcp-java-sdk-storage",
+      "optional": false,
+      "version": "26.23.0-31.va_efec42c4f8c"
+    },
+    {
+      "name": "jobcacher",
+      "optional": false,
+      "version": "842.v74b_a_026267b_6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drfaust92",
+      "name": "Ilia"
+    }
+  ],
+  "excerpt": "Extension of the Job Cacher plugin that adds Google Cloud Storage as a cache item storage backend, authenticating with Application Default Credentials (Workload Identity on GKE).",
+  "gav": "io.jenkins.plugins:gcs-jobcacher-storage:15.v4a_01d7f533a_b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gcs-jobcacher-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gcs-jobcacher-storage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gcs-jobcacher-storage",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-15T16:03:24.00Z",
+  "previousVersion": "9.vfa_c8d62e32a_1",
+  "releaseTimestamp": "2026-09-05T04:15:17.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/gcs-jobcacher-storage-plugin",
+  "sha1": "oQt9Oq3rz/cB+1U6ixR225qqYwM=",
+  "sha256": "aMsR7H6fUmRHiEljRg4tZzdVIbWT0MF7jwkDQ18EGyU=",
+  "size": 22430,
+  "title": "Jobcacher GCS Storage Extension",
+  "url": "https://updates.jenkins.io/download/plugins/gcs-jobcacher-storage/15.v4a_01d7f533a_b_/gcs-jobcacher-storage.hpi",
+  "version": "15.v4a_01d7f533a_b_",
+  "wiki": "https://plugins.jenkins.io/gcs-jobcacher-storage"
+}

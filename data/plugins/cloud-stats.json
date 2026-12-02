@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jun 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "pnag90",
+      "name": "Pedro"
+    }
+  ],
+  "excerpt": "Report Jenkins dynamic provisioning activities and statistics",
+  "gav": "org.jenkins-ci.plugins:cloud-stats:423.v63f017a_f582c",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloud-stats-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloud-stats-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "cloud-stats",
+  "popularity": 34082,
+  "previousTimestamp": "2025-01-25T15:56:32.00Z",
+  "previousVersion": "377.vd8a_6c953e98e",
+  "releaseTimestamp": "2026-06-08T13:15:57.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/cloud-stats-plugin",
+  "sha1": "TuiQR5tHp22LF5Pf2j8iimRg7Ys=",
+  "sha256": "Za2vhWzqj92IvPYkw2JiXy1/S4JehK6UcEezGoR0KI0=",
+  "size": 54393,
+  "title": "Cloud Statistics",
+  "url": "https://updates.jenkins.io/download/plugins/cloud-stats/423.v63f017a_f582c/cloud-stats.hpi",
+  "version": "423.v63f017a_f582c",
+  "wiki": "https://plugins.jenkins.io/cloud-stats"
+}

@@ -1,0 +1,49 @@
+{
+  "buildDate": "Feb 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    },
+    {
+      "name": "xtrigger-api",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to monitor the build results of other jobs.",
+  "gav": "org.jenkins-ci.plugins:buildresult-trigger:1.01",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15969/buildresult-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15969"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "buildresult-trigger",
+  "popularity": 1465,
+  "previousTimestamp": "2022-11-17T21:07:05.00Z",
+  "previousVersion": "0.18",
+  "releaseTimestamp": "2025-02-19T23:01:56.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/buildresult-trigger-plugin",
+  "sha1": "6Yoxdm5DtUbZwKX/2amYeHItd34=",
+  "sha256": "rrQfo94RcUZbnA5SDMOcmes1vbB3IWaJYg2WmbS0BQ0=",
+  "size": 24874,
+  "title": "BuildResultTrigger",
+  "url": "https://updates.jenkins.io/download/plugins/buildresult-trigger/1.01/buildresult-trigger.hpi",
+  "version": "1.01",
+  "wiki": "https://plugins.jenkins.io/buildresult-trigger"
+}

@@ -1,0 +1,74 @@
+{
+  "buildDate": "Aug 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "845.vffd7fa_f27555"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mcrooney",
+      "name": "mcrooney"
+    },
+    {
+      "developerId": "r2b2_nz",
+      "name": "Richard Bywater"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin publishes HTML reports.",
+  "gav": "org.jenkins-ci.plugins:htmlpublisher:429",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/htmlpublisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/htmlpublisher-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "htmlpublisher",
+  "popularity": 81316,
+  "previousTimestamp": "2026-08-09T10:40:40.00Z",
+  "previousVersion": "428",
+  "releaseTimestamp": "2026-08-14T06:04:24.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/htmlpublisher-plugin",
+  "sha1": "ANrmHZOmJMfhwaOS1ETOTfPKduk=",
+  "sha256": "Wo8HA//fYquOEB0gJPuul5s2+Qoc6WBiu3ad1iYkjzw=",
+  "size": 89249,
+  "title": "HTML Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/htmlpublisher/429/htmlpublisher.hpi",
+  "version": "429",
+  "wiki": "https://plugins.jenkins.io/htmlpublisher"
+}

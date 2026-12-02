@@ -1,0 +1,43 @@
+{
+  "buildDate": "Feb 24, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tbaum",
+      "name": "Dimitri Tenenbaum"
+    }
+  ],
+  "excerpt": "This plugin lets you monitor or operate GUI of your running build. You can start HTML5 based VNC viewer via HTML link directly from &#39;Console output&#39; of the build. This plugin can be used in combination with <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Xvnc&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Xvnc plugin</a> and <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/VncRecorder&#43;Plugin.\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VncRecorder</a>",
+  "gav": "org.jenkins-ci.plugins:vncviewer:1.9",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20325/vncviewer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20325"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/vncviewer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vncviewer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "vncviewer",
+  "popularity": 296,
+  "previousTimestamp": "2020-06-08T20:25:45.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2022-02-24T17:34:14.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/vncviewer-plugin",
+  "sha1": "5uMfio/owbvv2FmlRI/Yy+WMLhc=",
+  "sha256": "e+ansCyWKSJhv1loqXj87SaVhIKcbH2pv8tEVjuaJ3w=",
+  "size": 1087391,
+  "title": "VncViewer",
+  "url": "https://updates.jenkins.io/download/plugins/vncviewer/1.9/vncviewer.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/vncviewer"
+}

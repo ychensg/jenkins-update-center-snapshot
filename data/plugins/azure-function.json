@@ -1,0 +1,60 @@
+{
+  "buildDate": "Feb 20, 2021",
+  "defaultBranch": "dev",
+  "dependencies": [
+    {
+      "name": "azure-app-service",
+      "optional": false,
+      "version": "1.0.0"
+    },
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "1.0.4"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.1"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.4.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to deploy Azure Function",
+  "gav": "org.jenkins-ci.plugins:azure-function:0.3.3",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23160/azure-function",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23160"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "azure-function",
+  "popularity": 197,
+  "previousTimestamp": "2020-10-26T08:16:56.00Z",
+  "previousVersion": "0.3.2",
+  "releaseTimestamp": "2021-02-20T09:33:59.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/azure-function-plugin",
+  "sha1": "StkvXXYIUFaIFsiEo9c5I58/HzI=",
+  "sha256": "NLcKrCHCSafdJPofzuFAgegTZRlvtnxTZSiL+ag5Mt8=",
+  "size": 32420011,
+  "title": "Azure Function",
+  "url": "https://updates.jenkins.io/download/plugins/azure-function/0.3.3/azure-function.hpi",
+  "version": "0.3.3",
+  "wiki": "https://plugins.jenkins.io/azure-function"
+}

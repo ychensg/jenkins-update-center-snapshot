@@ -1,0 +1,46 @@
+{
+  "buildDate": "Dec 06, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "support-core",
+      "optional": false,
+      "version": "2.35"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    }
+  ],
+  "excerpt": "<b>CloudBees Jenkins Enterprise Plugin</b><br /> This Diagnostic plugin allows the execution of diagnostics to aid resolution of support requests.",
+  "gav": "org.jenkins-ci.plugins:diagnostics:1.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23220/diagnostics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23220"
+    }
+  ],
+  "labels": [],
+  "name": "diagnostics",
+  "popularity": 52,
+  "previousTimestamp": "2017-12-05T11:22:00.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-12-06T08:33:50.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/diagnostics-plugin",
+  "sha1": "4SuWHCtqZ8F728Sk2JR35MFEbUA=",
+  "sha256": "lzdbiW5PJR32ILs+RnudkUmOVY5NIAz0bctJo4fl7sg=",
+  "size": 210139,
+  "title": "Diagnostics",
+  "url": "https://updates.jenkins.io/download/plugins/diagnostics/1.2/diagnostics.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/diagnostics"
+}

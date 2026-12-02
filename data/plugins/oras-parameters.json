@@ -1,0 +1,57 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "oras-java-api",
+      "optional": false,
+      "version": "0.8.1-211.v1c439df970b_b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "ORAS Tags Parameter plugin",
+  "gav": "io.jenkins.plugins:oras-parameters:50.v2e55a_84cdd0d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oras-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oras-parameters-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "oras-parameters",
+  "popularity": 0,
+  "previousTimestamp": "2026-07-09T08:24:36.00Z",
+  "previousVersion": "38.vc7452dd055d3",
+  "releaseTimestamp": "2026-11-06T12:23:35.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/oras-parameters-plugin",
+  "sha1": "oTzs+rUSrazLivyEpnIWMktUBWk=",
+  "sha256": "THX7LwA10lZEZ+J1uRZQkmXekcop+1WLGpb55hasKlE=",
+  "size": 46043,
+  "title": "ORAS Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/oras-parameters/50.v2e55a_84cdd0d/oras-parameters.hpi",
+  "version": "50.v2e55a_84cdd0d",
+  "wiki": "https://plugins.jenkins.io/oras-parameters"
+}

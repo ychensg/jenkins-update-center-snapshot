@@ -1,0 +1,52 @@
+{
+  "buildDate": "Sep 08, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "3.6"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    }
+  ],
+  "excerpt": "A Jenkins Plugin Reads Spring Boot Style Config",
+  "gav": "io.jenkins.plugins:spring-config:2.0.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/spring-config-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/spring-config-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "spring-config",
+  "popularity": 58,
+  "previousTimestamp": "2022-11-24T03:12:43.00Z",
+  "previousVersion": "2.0.1",
+  "releaseTimestamp": "2023-09-08T23:37:44.00Z",
+  "requiredCore": "2.263.4",
+  "scm": "https://github.com/jenkinsci/spring-config-plugin",
+  "sha1": "CNbvudc+fDgxZamf5E3QLktS0nc=",
+  "sha256": "NFmt92ufTxig19ZSlIoqW65FfYiNmNaphj4pod4BvYo=",
+  "size": 6869796,
+  "title": "Spring Config",
+  "url": "https://updates.jenkins.io/download/plugins/spring-config/2.0.2/spring-config.hpi",
+  "version": "2.0.2",
+  "wiki": "https://plugins.jenkins.io/spring-config"
+}

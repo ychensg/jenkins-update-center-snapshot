@@ -1,0 +1,51 @@
+{
+  "buildDate": "Sep 03, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-httpclient3-api",
+      "optional": false,
+      "version": "3.1-3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1087.1089.v2f1b_9a_b_040e4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bhoffman20",
+      "name": "Ben Hoffman"
+    },
+    {
+      "developerId": "flexagon9",
+      "name": "flex agon"
+    }
+  ],
+  "excerpt": "This is a plugin for interacting with FlexDeploy from Jenkins.",
+  "gav": "org.jenkins-ci.plugins:flexdeploy:3.300",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22426/flexdeploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22426"
+    }
+  ],
+  "labels": [],
+  "name": "flexdeploy",
+  "popularity": 11,
+  "previousTimestamp": "2022-09-26T18:29:43.00Z",
+  "previousVersion": "3.135.v9b_6755b_0ce0f",
+  "releaseTimestamp": "2024-09-03T14:34:49.00Z",
+  "requiredCore": "2.346.1",
+  "scm": "https://github.com/jenkinsci/flexdeploy-plugin",
+  "sha1": "Mo4NNcDwYitfpc0p4Oi/rnp9BIA=",
+  "sha256": "A65TahXtuIDYQRFdFnnCCzEOCcYpY5WvzIBTmI95UTU=",
+  "size": 1416133,
+  "title": "FlexDeploy",
+  "url": "https://updates.jenkins.io/download/plugins/flexdeploy/3.300/flexdeploy.hpi",
+  "version": "3.300",
+  "wiki": "https://plugins.jenkins.io/flexdeploy"
+}

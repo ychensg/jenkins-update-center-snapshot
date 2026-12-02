@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jun 19, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "frankstratton",
+      "name": "Frank Stratton"
+    },
+    {
+      "developerId": "mansilladev",
+      "name": "Neil Mansilla"
+    }
+  ],
+  "excerpt": "Runscope Jenkins plugin to trigger external tests.",
+  "gav": "com.runscope.jenkins:runscope:1.50",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20720/runscope",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20720"
+    }
+  ],
+  "labels": [
+    "builder",
+    "external"
+  ],
+  "name": "runscope",
+  "popularity": 48,
+  "previousTimestamp": "2016-04-25T22:54:42.00Z",
+  "previousVersion": "1.47",
+  "releaseTimestamp": "2017-06-19T22:13:45.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/runscope-plugin",
+  "sha1": "Du8jUPbFl4z7ns39g8IGn4FC+Ck=",
+  "sha256": "3mb20qW4u44tqNRKsgPZfo87sfwJIngUJSaPfPbZaXM=",
+  "size": 1675833,
+  "title": "Runscope",
+  "url": "https://updates.jenkins.io/download/plugins/runscope/1.50/runscope.hpi",
+  "version": "1.50",
+  "wiki": "https://plugins.jenkins.io/runscope"
+}

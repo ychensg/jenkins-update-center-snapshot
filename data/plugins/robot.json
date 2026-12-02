@@ -1,0 +1,83 @@
+{
+  "buildDate": "Oct 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-rest-impl",
+      "optional": true,
+      "version": "1.27.16"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "400.v35420b_922dcb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aleksisimell",
+      "name": "Aleksi Simell"
+    },
+    {
+      "developerId": "tattoo",
+      "name": "Tatu Kairi"
+    }
+  ],
+  "excerpt": "This publisher stores <a href=\"https://robotframework.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Robot Framework</a> test reports for builds and shows summaries of them in project and build views along with trend graph.",
+  "gav": "org.jenkins-ci.plugins:robot:6.4.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15773/robot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15773"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "robot",
+  "popularity": 7362,
+  "previousTimestamp": "2026-09-14T10:02:19.00Z",
+  "previousVersion": "6.3.0",
+  "releaseTimestamp": "2026-10-26T07:29:18.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/robot-plugin",
+  "sha1": "+NFZWHLnhM4diGDJYlTBS/Mo3zs=",
+  "sha256": "J7xocJMzXpUUr/0Bc2cirPZBbbzyDSYGxAwMEbOXBzs=",
+  "size": 138559,
+  "title": "Robot Framework",
+  "url": "https://updates.jenkins.io/download/plugins/robot/6.4.0/robot.hpi",
+  "version": "6.4.0",
+  "wiki": "https://plugins.jenkins.io/robot"
+}

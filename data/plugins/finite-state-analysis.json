@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 22, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "finitestateinc",
+      "name": "Finite"
+    }
+  ],
+  "excerpt": "Finite State plugin for uploading files for analysis.",
+  "gav": "io.jenkins.plugins:finite-state-analysis:1.095.vfb_1cc0b_0da_11",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/finite-state-analysis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/finite-state-analysis-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "finite-state-analysis",
+  "popularity": 10,
+  "previousTimestamp": "2026-07-21T20:10:14.00Z",
+  "previousVersion": "1.094.vf6a_efb_ca_4a_61",
+  "releaseTimestamp": "2026-07-22T14:39:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/finite-state-analysis-plugin",
+  "sha1": "ZIK+0kPPiU//IJw0eYnik/O7de4=",
+  "sha256": "GaWFq4kJ5OaI4Egt2THP4V3AHXHFPmyrVwFrukIxKq4=",
+  "size": 60140,
+  "title": "Finite State Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/finite-state-analysis/1.095.vfb_1cc0b_0da_11/finite-state-analysis.hpi",
+  "version": "1.095.vfb_1cc0b_0da_11",
+  "wiki": "https://plugins.jenkins.io/finite-state-analysis"
+}

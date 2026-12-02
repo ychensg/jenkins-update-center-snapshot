@@ -1,0 +1,48 @@
+{
+  "buildDate": "May 06, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "plot",
+      "optional": false,
+      "version": "2.1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "silk",
+      "name": "Silk Performer"
+    },
+    {
+      "developerId": "mihai_virag",
+      "name": "Mihai Virag"
+    }
+  ],
+  "excerpt": "Allows you to execute load tests through Jenkins and validate success criteria.",
+  "gav": "org.jenkins-ci.plugins:silk-performer-plugin:2.0.32",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21040/silk-performer-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21040"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "silk-performer-plugin",
+  "popularity": 6,
+  "previousTimestamp": "2020-04-02T17:15:13.00Z",
+  "previousVersion": "2.0.31",
+  "releaseTimestamp": "2020-05-06T06:40:56.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/silk-performer-plugin",
+  "sha1": "y2y1wVeG4bg/sAehvksgjTpjAIg=",
+  "sha256": "PKf84hW1gOXWJDWfTs16HAi3Zg1+m3VDGurunxom8iU=",
+  "size": 1839069,
+  "title": "Silk Performer",
+  "url": "https://updates.jenkins.io/download/plugins/silk-performer-plugin/2.0.32/silk-performer-plugin.hpi",
+  "version": "2.0.32",
+  "wiki": "https://plugins.jenkins.io/silk-performer-plugin"
+}

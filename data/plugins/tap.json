@@ -1,0 +1,55 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    }
+  ],
+  "excerpt": "This plugin publishes TAP test results.",
+  "gav": "org.tap4j:tap:2.5.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tap-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tap-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "tap",
+  "popularity": 1458,
+  "previousTimestamp": "2025-03-13T19:57:22.00Z",
+  "previousVersion": "2.4.4",
+  "releaseTimestamp": "2026-11-15T20:02:27.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/tap-plugin",
+  "sha1": "Oney+/0ZporzhDfjeblrLt3pZe4=",
+  "sha256": "moqwto7NJFuF45293jY7xsEd8vH6V8jo3OV1WTq4gnU=",
+  "size": 413376,
+  "title": "TAP",
+  "url": "https://updates.jenkins.io/download/plugins/tap/2.5.0/tap.hpi",
+  "version": "2.5.0",
+  "wiki": "https://plugins.jenkins.io/tap"
+}

@@ -1,0 +1,56 @@
+{
+  "buildDate": "Dec 31, 2018",
+  "compatibleSinceVersion": "1.1.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": true,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yunlzheng",
+      "name": "yunlong zheng"
+    }
+  ],
+  "excerpt": "This plugin is a rancher plugin to deploy/upgrade service to rancher",
+  "gav": "org.jenkins-ci.plugins:rancher:1.0.13",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rancher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rancher-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23033/rancher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23033"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "docker"
+  ],
+  "name": "rancher",
+  "popularity": 20,
+  "previousTimestamp": "2018-04-27T01:53:49.00Z",
+  "previousVersion": "1.0.11",
+  "releaseTimestamp": "2018-12-31T08:37:49.00Z",
+  "requiredCore": "2.11",
+  "scm": "https://github.com/jenkinsci/rancher-plugin",
+  "sha1": "xDkzuLvnHS1aIdMjHDH8sfo//a4=",
+  "sha256": "A20AA76O4hK4zaZ6by+14SKKKLej7kIhyoM2Fg3UAWs=",
+  "size": 1716441,
+  "title": "Rancher",
+  "url": "https://updates.jenkins.io/download/plugins/rancher/1.0.13/rancher.hpi",
+  "version": "1.0.13",
+  "wiki": "https://plugins.jenkins.io/rancher"
+}

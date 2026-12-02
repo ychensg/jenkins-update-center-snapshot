@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jul 19, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mtizzoni",
+      "name": "Marco Tizzoni"
+    }
+  ],
+  "excerpt": "Signs RPMs using GPG.",
+  "gav": "org.jenkins-ci.plugins:rpmsign-plugin:0.5.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rpmsign-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rpmsign-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17549/rpmsign-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17549"
+    }
+  ],
+  "labels": [
+    "post-build"
+  ],
+  "name": "rpmsign-plugin",
+  "popularity": 224,
+  "previousTimestamp": "2018-08-17T17:40:17.00Z",
+  "previousVersion": "0.5.0",
+  "releaseTimestamp": "2022-07-19T13:36:00.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/rpmsign-plugin",
+  "sha1": "L8guUDJ67nhIKOBKkBKqrEjZ9gs=",
+  "sha256": "3fX4Hw+tIgW2Is2WhxwfC0VfwiWSg0PDlloP71N12Fs=",
+  "size": 17998,
+  "title": "rpmsign-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/rpmsign-plugin/0.5.1/rpmsign-plugin.hpi",
+  "version": "0.5.1",
+  "wiki": "https://plugins.jenkins.io/rpmsign-plugin"
+}

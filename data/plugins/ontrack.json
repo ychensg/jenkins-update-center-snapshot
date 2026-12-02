@@ -1,0 +1,95 @@
+{
+  "buildDate": "Jan 20, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.10"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.19"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.92.1"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.71"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.26.1"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.57"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "damien_coraboeuf",
+      "name": "Damien Coraboeuf"
+    }
+  ],
+  "excerpt": "This plug-in allows to control builds and validation runs in ontrack.",
+  "gav": "org.jenkins-ci.plugins:ontrack:4.1.2",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ontrack-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ontrack-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "notifier"
+  ],
+  "name": "ontrack",
+  "popularity": 18,
+  "previousTimestamp": "2022-12-20T14:51:00.00Z",
+  "previousVersion": "4.1.1",
+  "releaseTimestamp": "2023-01-20T11:02:52.00Z",
+  "requiredCore": "2.107.3",
+  "scm": "https://github.com/jenkinsci/ontrack-plugin",
+  "sha1": "vzHb36LsY7wxASURtVKhIChxZdI=",
+  "sha256": "/qfdb23wm+DXcut2bX8AtQZQoLW8ZU8hW/9IDIsDqSo=",
+  "size": 15279674,
+  "title": "ontrack Jenkins",
+  "url": "https://updates.jenkins.io/download/plugins/ontrack/4.1.2/ontrack.hpi",
+  "version": "4.1.2",
+  "wiki": "https://plugins.jenkins.io/ontrack"
+}

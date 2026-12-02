@@ -1,0 +1,86 @@
+{
+  "buildDate": "Mar 06, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "multiple-scms",
+      "optional": false,
+      "version": "0.6"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "0.4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.22"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1.54"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "flagbit",
+      "name": "Antonio Mansilla"
+    }
+  ],
+  "excerpt": "This plugin is a Bitbucket build status notifier that can publish your build status to Bitbucket Cloud.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-build-status-notifier:1.4.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21138/bitbucket-build-status-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21138"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "notifier",
+    "scm-related"
+  ],
+  "name": "bitbucket-build-status-notifier",
+  "popularity": 3873,
+  "previousTimestamp": "2018-10-05T16:04:55.00Z",
+  "previousVersion": "1.4.1",
+  "releaseTimestamp": "2020-03-06T08:53:57.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/bitbucket-build-status-notifier-plugin",
+  "sha1": "lSph1ZoTEWxMwzaA1pQwBkaJazQ=",
+  "sha256": "SEpYbPRY1UJUafF8aIPwZP4kPyhT2gpH3yvS9JLh7GE=",
+  "size": 532724,
+  "title": "Bitbucket Build Status Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-build-status-notifier/1.4.2/bitbucket-build-status-notifier.hpi",
+  "version": "1.4.2",
+  "wiki": "https://plugins.jenkins.io/bitbucket-build-status-notifier"
+}

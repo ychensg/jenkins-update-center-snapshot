@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 04, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "fmiguelez",
+      "name": "Fernando Miguelez"
+    }
+  ],
+  "excerpt": "This plugin allows configuring a job to prevent the rest from starting its execution while this is running.",
+  "gav": "org.jenkins-ci.plugins:exclusive-execution:0.8",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15778/exclusive-execution",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15778"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "exclusive-execution",
+  "popularity": 548,
+  "previousTimestamp": "2011-07-31T14:37:35.00Z",
+  "previousVersion": "0.7",
+  "releaseTimestamp": "2015-02-04T12:09:38.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/exclusive-execution-plugin",
+  "sha1": "ya8OUYp8JISShaxXPey18PVSc58=",
+  "sha256": "DUxGH46YSa4CSWakgQJKSq4FERDyW1bDVmVv08ruIvQ=",
+  "size": 14161,
+  "title": "Exclusive Execution",
+  "url": "https://updates.jenkins.io/download/plugins/exclusive-execution/0.8/exclusive-execution.hpi",
+  "version": "0.8",
+  "wiki": "https://plugins.jenkins.io/exclusive-execution"
+}

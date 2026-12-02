@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 23, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/apache/commons-math\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Commons Math3</a> APIs (v3.6.1) for other plugins.",
+  "gav": "io.jenkins.plugins:commons-math3-api:3.6.1-104.vc3227d955289",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/commons-math3-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/commons-math3-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "commons-math3-api",
+  "popularity": 991,
+  "previousTimestamp": "2025-07-27T10:22:13.00Z",
+  "previousVersion": "3.6.1-70.v4fe220fa_63dd",
+  "releaseTimestamp": "2026-02-23T10:51:05.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/commons-math3-api-plugin",
+  "sha1": "+z2V5DRQrcUKJvFXZe8JN3c7PFg=",
+  "sha256": "UPvrxwcqXXgM2gl/7RPUehqX0126Zvznm+VGjmXQcpo=",
+  "size": 1971316,
+  "title": "Commons Math3 API",
+  "url": "https://updates.jenkins.io/download/plugins/commons-math3-api/3.6.1-104.vc3227d955289/commons-math3-api.hpi",
+  "version": "3.6.1-104.vc3227d955289",
+  "wiki": "https://plugins.jenkins.io/commons-math3-api"
+}

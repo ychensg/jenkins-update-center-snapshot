@@ -1,0 +1,106 @@
+{
+  "buildDate": "Aug 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4350.vcc65d4958821"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "477.v289085a_b_6896"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2291.v2934911987b_6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas"
+    }
+  ],
+  "excerpt": "Build and use Docker containers from pipelines.",
+  "gav": "org.jenkins-ci.plugins:docker-workflow:653.v2f2c08eff0ec",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/docker-workflow-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-workflow-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "deployment",
+    "devops",
+    "docker",
+    "pipeline"
+  ],
+  "name": "docker-workflow",
+  "popularity": 84018,
+  "previousTimestamp": "2026-07-28T17:50:13.00Z",
+  "previousVersion": "647.vf474049b_b_303",
+  "releaseTimestamp": "2026-08-13T13:54:40.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/docker-workflow-plugin",
+  "sha1": "mYCoc14caVfVdpfdZugesW7sTls=",
+  "sha256": "obWUEzqiMcUbO+ZzqZRodmCjnVWAB/bZQf8Pke1Ud0I=",
+  "size": 112696,
+  "title": "Docker Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/docker-workflow/653.v2f2c08eff0ec/docker-workflow.hpi",
+  "version": "653.v2f2c08eff0ec",
+  "wiki": "https://plugins.jenkins.io/docker-workflow"
+}

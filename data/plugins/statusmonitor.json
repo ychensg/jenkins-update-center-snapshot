@@ -1,0 +1,50 @@
+{
+  "buildDate": "Jan 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "This plugin shows all specified jobs on a single screen overview, that could be used to present the state of Jenkins to a teams visually.",
+  "gav": "io.jenkins.plugins:statusmonitor:61.v0b_e2f4db_8127",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/statusmonitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/statusmonitor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "ui"
+  ],
+  "name": "statusmonitor",
+  "popularity": 691,
+  "previousTimestamp": "2025-01-12T13:26:49.00Z",
+  "previousVersion": "44.v3d97a_d2810f1",
+  "releaseTimestamp": "2026-01-18T17:40:50.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/statusmonitor-plugin",
+  "sha1": "xiuZfttFAf6JtsJ+JpuzfIlEc7s=",
+  "sha256": "pVoRgD1ANfDkHs6ayEzWgez8eA2naDXi51bgiROf2oc=",
+  "size": 15596,
+  "title": "Status Monitor",
+  "url": "https://updates.jenkins.io/download/plugins/statusmonitor/61.v0b_e2f4db_8127/statusmonitor.hpi",
+  "version": "61.v0b_e2f4db_8127",
+  "wiki": "https://plugins.jenkins.io/statusmonitor"
+}

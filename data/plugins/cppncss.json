@@ -1,0 +1,45 @@
+{
+  "buildDate": "Feb 03, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://cppncss.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cpp NCSS reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:cppncss:1.2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16023/cppncss",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16023"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "cppncss",
+  "popularity": 270,
+  "previousTimestamp": "2011-02-18T20:17:14.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2018-02-03T22:16:00.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/cppncss-plugin",
+  "sha1": "u1Ed3Qb3n4bHnYV+XAIFxGOTViY=",
+  "sha256": "iWPrlbxzqvDp/I2TAVIknUe74vXRjxJLmdoAxB8iEwU=",
+  "size": 72983,
+  "title": "CppNCSS",
+  "url": "https://updates.jenkins.io/download/plugins/cppncss/1.2/cppncss.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/cppncss"
+}

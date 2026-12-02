@@ -1,0 +1,90 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": true,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4169.vb_7e492a_1c7b_e"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1442.vb_a_b_f5f3da_9f9"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1417.vd854994a_f6b_e"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "Provides a build step that generates mock load on the build node for use when testing Jenkins scalability.",
+  "gav": "org.jenkins-ci.plugins:mock-load-builder:136.v4a_cfb_981a_347",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mock-load-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mock-load-builder-plugin/issues"
+    },
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18828"
+    }
+  ],
+  "labels": [],
+  "name": "mock-load-builder",
+  "popularity": 9,
+  "previousTimestamp": "2024-04-24T19:29:46.00Z",
+  "previousVersion": "105.v1fc7e407a_0b_1",
+  "releaseTimestamp": "2026-08-07T16:58:30.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/mock-load-builder-plugin",
+  "sha1": "Cdoph9syrids5eW5Cbl7srVu7BI=",
+  "sha256": "0T4QuSO97VSODs35IggqAfsR4Ahh9Efzsfd6LgLJ5Vo=",
+  "size": 51912,
+  "title": "Mock Load Builder",
+  "url": "https://updates.jenkins.io/download/plugins/mock-load-builder/136.v4a_cfb_981a_347/mock-load-builder.hpi",
+  "version": "136.v4a_cfb_981a_347",
+  "wiki": "https://plugins.jenkins.io/mock-load-builder"
+}

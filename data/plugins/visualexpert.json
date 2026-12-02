@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "devnovalys",
+      "name": "Brice"
+    }
+  ],
+  "excerpt": "Visual Expert",
+  "gav": "io.jenkins.plugins:visualexpert:2026.10.1",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/visualexpert-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/visualexpert-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "visualexpert",
+  "popularity": 7,
+  "previousTimestamp": "2026-09-29T11:52:08.00Z",
+  "previousVersion": "2026.9.2",
+  "releaseTimestamp": "2026-10-07T12:19:24.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/visualexpert-plugin",
+  "sha1": "X0dZQNcmNzCO2nNWqQi65P9mDuw=",
+  "sha256": "M7f40yBONScHDmwJCRGjTeVEjOLezYcHOIBVdKuWfgE=",
+  "size": 23778,
+  "title": "visualexpert",
+  "url": "https://updates.jenkins.io/download/plugins/visualexpert/2026.10.1/visualexpert.hpi",
+  "version": "2026.10.1",
+  "wiki": "https://plugins.jenkins.io/visualexpert"
+}

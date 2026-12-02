@@ -1,0 +1,113 @@
+{
+  "buildDate": "Nov 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "warnings-ng",
+      "optional": true,
+      "version": "13.10333.v259db_dd5b_b_02"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "build-pipeline-plugin",
+      "optional": true,
+      "version": "2.2.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1442.vb_b_a_467df2767"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "893.va_383a_9b_a_4c11"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": true,
+      "version": "601.v6d4c6d1a_9dc7"
+    },
+    {
+      "name": "pipeline-graph-analysis",
+      "optional": false,
+      "version": "254.v0f63a_a_447dca_"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "560.v56198a_642157"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "1029.v979cc7835e39"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": true,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rzanner",
+      "name": "René Zanner"
+    },
+    {
+      "developerId": "gsoffredini",
+      "name": "Gianluca"
+    }
+  ],
+  "excerpt": "Visualises delivery pipelines built from chained jobs, Pipeline (Jenkinsfile) jobs and multibranch projects, for information radiators and everyday use.",
+  "gav": "se.diabol.jenkins.pipeline:delivery-pipeline-plugin:1131.v20dd664f6ddd",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/delivery-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/delivery-pipeline-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "delivery-pipeline-plugin",
+  "popularity": 5359,
+  "previousTimestamp": "2026-10-06T18:08:13.00Z",
+  "previousVersion": "1125.vb_541b_47dfd78",
+  "releaseTimestamp": "2026-11-08T21:53:10.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/delivery-pipeline-plugin",
+  "sha1": "YeSx1mke8kHwLFyMeeBPmTpZh6w=",
+  "sha256": "F6Ygh1mbhGO1m3IksL5hkjEH5cYymcLEYrv/M2ie8DY=",
+  "size": 270383,
+  "title": "Delivery Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/delivery-pipeline-plugin/1131.v20dd664f6ddd/delivery-pipeline-plugin.hpi",
+  "version": "1131.v20dd664f6ddd",
+  "wiki": "https://plugins.jenkins.io/delivery-pipeline-plugin"
+}

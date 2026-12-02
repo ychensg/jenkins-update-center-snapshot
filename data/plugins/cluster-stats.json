@@ -1,0 +1,37 @@
+{
+  "buildDate": "Dec 30, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "toomasr",
+      "name": "toomasr"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.zeroturnaround:cluster-stats:0.4.6",
+  "health": 13,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17540/cluster-stats",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17540"
+    }
+  ],
+  "labels": [
+    "cluster"
+  ],
+  "name": "cluster-stats",
+  "popularity": 37,
+  "previousTimestamp": "2014-08-25T08:16:33.00Z",
+  "previousVersion": "0.4.5",
+  "releaseTimestamp": "2014-12-30T09:43:11.00Z",
+  "requiredCore": "1.557",
+  "scm": "https://github.com/jenkinsci/cluster-stats",
+  "sha1": "8/cob4ollV4bHpEX7sxZTIdHeQg=",
+  "sha256": "2Pclxx2EXUOTnKR8qbExNsXxqC3JBkrcxDU8p6dxvdI=",
+  "size": 1940595,
+  "title": "Cluster Statistics",
+  "url": "https://updates.jenkins.io/download/plugins/cluster-stats/0.4.6/cluster-stats.hpi",
+  "version": "0.4.6",
+  "wiki": "https://plugins.jenkins.io/cluster-stats"
+}

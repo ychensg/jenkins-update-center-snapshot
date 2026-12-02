@@ -1,0 +1,72 @@
+{
+  "buildDate": "Jun 07, 2021",
+  "compatibleSinceVersion": "2.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap4-api",
+      "optional": false,
+      "version": "4.6.0-3"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "1.10.23-3"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "5.15.3-2"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.50"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rpionke",
+      "name": "Raphael Pionke"
+    },
+    {
+      "developerId": "robkuehn",
+      "name": "Robert Kühn"
+    }
+  ],
+  "excerpt": "This plugin collects Dynatrace Performance Signature Reports and stores them locally.",
+  "gav": "de.tsystems.mms.apm:performance-signature-ui:3.2.2",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21420/performance-signature-ui",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21420"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "post-build",
+    "report"
+  ],
+  "name": "performance-signature-ui",
+  "popularity": 135,
+  "previousTimestamp": "2021-04-15T13:53:24.00Z",
+  "previousVersion": "3.2.1",
+  "releaseTimestamp": "2021-06-07T17:58:36.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/performance-signature-dynatrace-plugin",
+  "sha1": "qUFnsOOo1AmO22GDlC9wMG4hcA8=",
+  "sha256": "xT1nNcRBLxxGY9EsXWwlFpQPiKneK/e7X/SpI6ecq74=",
+  "size": 385429,
+  "title": "Performance Signature: UI",
+  "url": "https://updates.jenkins.io/download/plugins/performance-signature-ui/3.2.2/performance-signature-ui.hpi",
+  "version": "3.2.2",
+  "wiki": "https://plugins.jenkins.io/performance-signature-ui"
+}

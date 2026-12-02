@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1107.v31f8955765c8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ks_nenasheva",
+      "name": "Kseniia Nenasheva"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "ayyYoSam"
+    }
+  ],
+  "excerpt": "Allows checking user permissions for particular jobs and nodes. The plugin can create various reports upon the request by Jenkins administrators.",
+  "gav": "org.jenkins-ci.plugins:security-inspector:173.v3e39b_de685f1",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21938/security-inspector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21938"
+    }
+  ],
+  "labels": [
+    "report",
+    "security"
+  ],
+  "name": "security-inspector",
+  "popularity": 126,
+  "previousTimestamp": "2026-11-16T15:30:09.00Z",
+  "previousVersion": "169.v1b_0b_ecb_50184",
+  "releaseTimestamp": "2026-11-18T03:08:43.00Z",
+  "requiredCore": "2.580.2",
+  "scm": "https://github.com/jenkinsci/security-inspector-plugin",
+  "sha1": "NN6woOPOn2HN3Vh+AhcrvRfywHk=",
+  "sha256": "KT6WkYExVf63RQkDwFEFFfF6z0W/tJozpLKGZkYjmHg=",
+  "size": 81069,
+  "title": "Security Inspector",
+  "url": "https://updates.jenkins.io/download/plugins/security-inspector/173.v3e39b_de685f1/security-inspector.hpi",
+  "version": "173.v3e39b_de685f1",
+  "wiki": "https://plugins.jenkins.io/security-inspector"
+}

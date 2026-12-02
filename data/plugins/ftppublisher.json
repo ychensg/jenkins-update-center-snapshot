@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jul 13, 2011",
+  "compatibleSinceVersion": "1.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin can be used to upload project artifacts and whole directories to an ftp server.",
+  "gav": "org.jvnet.hudson.plugins:ftppublisher:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15522/ftppublisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15522"
+    }
+  ],
+  "labels": [
+    "upload",
+    "adopt-this-plugin"
+  ],
+  "name": "ftppublisher",
+  "popularity": 915,
+  "previousTimestamp": "2011-07-05T23:52:20.00Z",
+  "previousVersion": "1.1.4",
+  "releaseTimestamp": "2011-07-13T23:45:32.00Z",
+  "requiredCore": "1.349",
+  "scm": "https://github.com/jenkinsci/ftppublisher-plugin",
+  "sha1": "zDbyUSuiDuAkPwYLMkBlPITrAnc=",
+  "sha256": "gN+WrpmdMdlNxg9hHD9S1dBJWarIjwMObDLQ7B/Rv7A=",
+  "size": 345704,
+  "title": "FTP publisher",
+  "url": "https://updates.jenkins.io/download/plugins/ftppublisher/1.2/ftppublisher.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ftppublisher"
+}

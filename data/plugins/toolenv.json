@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jul 04, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "skundrik",
+      "name": "Slavomir Kundrik"
+    }
+  ],
+  "excerpt": "Lets you use &#34;tools&#34; in unusual ways, such as from shell scripts.",
+  "gav": "org.jenkins-ci.plugins:toolenv:1.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16058/toolenv",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16058"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "toolenv",
+  "popularity": 1033,
+  "previousTimestamp": "2013-03-27T12:22:37.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2020-07-04T13:45:38.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/toolenv-plugin",
+  "sha1": "eUmIISSWedslCjuCDlkNM4wJ1Lw=",
+  "sha256": "hgUGtjdWzMfQNEMvcMld5fySSb0khJzQOo3bFBAfMLs=",
+  "size": 9432,
+  "title": "Tool Environment",
+  "url": "https://updates.jenkins.io/download/plugins/toolenv/1.2/toolenv.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/toolenv"
+}

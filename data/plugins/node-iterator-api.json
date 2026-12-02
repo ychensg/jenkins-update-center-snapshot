@@ -1,0 +1,54 @@
+{
+  "buildDate": "Mar 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin provides support for iterating through all the <a href=\"https://javadoc.jenkins.io/jenkins/model/Nodes.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Node</a> instances that are in use by <code>Jenkins</code>, even those <code>Node</code> instances that are not traditionally attached to Jenkins. The API exposed by this plugin can be used by cloud provider plugins to identify unused provisioned resource.",
+  "gav": "org.jenkins-ci.plugins:node-iterator-api:72.vc90e81737df1",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18151/node-iterator-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18151"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "node-iterator-api",
+  "popularity": 13024,
+  "previousTimestamp": "2023-10-23T16:49:02.00Z",
+  "previousVersion": "55.v3b_77d4032326",
+  "releaseTimestamp": "2025-03-03T17:11:19.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/node-iterator-api-plugin",
+  "sha1": "Q3we4Oa6bo364gigxesWxtOrSt0=",
+  "sha256": "PljN/6/1HUsLDjMDK2KXVtFuWg35H89h356DzA1UO9Y=",
+  "size": 11306,
+  "title": "Node Iterator API",
+  "url": "https://updates.jenkins.io/download/plugins/node-iterator-api/72.vc90e81737df1/node-iterator-api.hpi",
+  "version": "72.vc90e81737df1",
+  "wiki": "https://plugins.jenkins.io/node-iterator-api"
+}

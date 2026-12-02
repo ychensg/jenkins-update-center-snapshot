@@ -1,0 +1,144 @@
+{
+  "buildDate": "Jul 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.33.4-62.vc1a_8df64b_4c9"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "442.v99039087229b_"
+    },
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "254.v978a_5e206a_d7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to configure AWS related settings",
+  "gav": "io.jenkins.plugins:aws-global-configuration:165.v712c4a_e4a_078",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-global-configuration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-global-configuration-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "aws-global-configuration",
+  "popularity": 3134,
+  "previousTimestamp": "2026-03-17T07:46:16.00Z",
+  "previousVersion": "159.v882a_ecd03fe6",
+  "releaseTimestamp": "2026-07-23T20:02:57.00Z",
+  "requiredCore": "2.541.1",
+  "scm": "https://github.com/jenkinsci/aws-global-configuration-plugin",
+  "sha1": "LuJrhswLPNCREZNSrXjtxoy+XKo=",
+  "sha256": "P3OYkB6MJeRRNzSGqL9XnB5JIeT0bcgUCGLpm06mzoA=",
+  "size": 19693,
+  "title": "AWS Global Configuration",
+  "url": "https://updates.jenkins.io/download/plugins/aws-global-configuration/165.v712c4a_e4a_078/aws-global-configuration.hpi",
+  "version": "165.v712c4a_e4a_078",
+  "wiki": "https://plugins.jenkins.io/aws-global-configuration"
+}

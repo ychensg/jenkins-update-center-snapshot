@@ -1,0 +1,101 @@
+{
+  "buildDate": "Mar 16, 2020",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bootstrap4-api",
+      "optional": false,
+      "version": "4.4.1-10"
+    },
+    {
+      "name": "code-coverage-api",
+      "optional": false,
+      "version": "1.1.2"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "1.10.20-13"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "4.6.0-7"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "5.12.0-7"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "0.7.0"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.4.1-10"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "1.0.1"
+    },
+    {
+      "name": "warnings-ng",
+      "optional": false,
+      "version": "8.0.0"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.37"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andipabst",
+      "name": "Andreas Pabst"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "The Metrics Aggregation plugin collects and visualizes metrics from different sources",
+  "gav": "io.jenkins.plugins:metrics-aggregation:0.2.0",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/metrics-aggregation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/metrics-aggregation-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "metrics-aggregation",
+  "popularity": 36,
+  "previousTimestamp": "2020-03-09T16:52:02.00Z",
+  "previousVersion": "0.1.2",
+  "releaseTimestamp": "2020-03-16T15:41:01.00Z",
+  "requiredCore": "2.150.3",
+  "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
+  "sha1": "xSIcW0gYiFuYjxkwKiqeZAMkbPo=",
+  "sha256": "fy/7hVnE1QXpn8p5/+kWL+TNRbayYDIRRGz0DaNhoVI=",
+  "size": 17352133,
+  "title": "Metrics Aggregation",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/0.2.0/metrics-aggregation.hpi",
+  "version": "0.2.0",
+  "wiki": "https://plugins.jenkins.io/metrics-aggregation"
+}

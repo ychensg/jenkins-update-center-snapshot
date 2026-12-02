@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jul 09, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.11"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cstarner",
+      "name": "Colin Starner"
+    }
+  ],
+  "excerpt": "Allows a Durable Task (sh or bat) to be executed within a Python virtualenv",
+  "gav": "org.jenkins-ci.plugins:pyenv-pipeline:2.1.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pyenv-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pyenv-pipeline-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23146/pyenv-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23146"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "python"
+  ],
+  "name": "pyenv-pipeline",
+  "popularity": 3857,
+  "previousTimestamp": "2019-02-26T21:25:12.00Z",
+  "previousVersion": "2.1.1-STAGING",
+  "releaseTimestamp": "2019-07-09T01:55:31.00Z",
+  "requiredCore": "1.651.2",
+  "scm": "https://github.com/jenkinsci/pyenv-pipeline-plugin",
+  "sha1": "3GffYhockeE2tlEjHMLa+WwADfM=",
+  "sha256": "EvcLOULk8d2LUAzOTlbQ5MNLTh1L98YEEnIPIcJ6EZs=",
+  "size": 31151,
+  "title": "Pyenv Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/pyenv-pipeline/2.1.2/pyenv-pipeline.hpi",
+  "version": "2.1.2",
+  "wiki": "https://plugins.jenkins.io/pyenv-pipeline"
+}

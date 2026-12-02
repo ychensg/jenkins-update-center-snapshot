@@ -1,0 +1,63 @@
+{
+  "buildDate": "Nov 11, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "r0bbie",
+      "name": "Robbie Cargill"
+    }
+  ],
+  "excerpt": "Allows uploading build artifacts to Buildstash, for management and organization of binaries, sharing with your team and collaborators, and deployment. This plugin provides both Pipeline and Freestyle project support.",
+  "gav": "io.jenkins.plugins:buildstash:1.58.v043482c8e823",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/buildstash-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buildstash-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "cloud",
+    "deployment",
+    "devops",
+    "ios",
+    "pipeline",
+    "upload"
+  ],
+  "name": "buildstash",
+  "popularity": 4,
+  "releaseTimestamp": "2025-11-11T17:26:39.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/buildstash-plugin",
+  "sha1": "KXZmr08WFyMRsIURG3jXRdS4X3Q=",
+  "sha256": "eO60W/ttfOkhFn32udXArqWVhArR7JVFkJKEYQe2jD0=",
+  "size": 53499,
+  "title": "Buildstash",
+  "url": "https://updates.jenkins.io/download/plugins/buildstash/1.58.v043482c8e823/buildstash.hpi",
+  "version": "1.58.v043482c8e823",
+  "wiki": "https://plugins.jenkins.io/buildstash"
+}

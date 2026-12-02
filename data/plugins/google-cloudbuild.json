@@ -1,0 +1,73 @@
+{
+  "buildDate": "Jun 02, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "0.5"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "a_goulti",
+      "name": "Alexandra Goultiaeva"
+    },
+    {
+      "developerId": "bwkimmel",
+      "name": "Brad Kimmel"
+    },
+    {
+      "developerId": "donmccasland",
+      "name": "Don McCasland"
+    },
+    {
+      "developerId": "tarahernandez",
+      "name": "Tara Hernandez"
+    },
+    {
+      "developerId": "vishalapatel",
+      "name": "Vishal Patel"
+    }
+  ],
+  "excerpt": "${%PluginDescription}",
+  "gav": "org.jenkins-ci.plugins:google-cloudbuild:0.2.6",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-cloudbuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-cloudbuild-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23166/google-cloudbuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23166"
+    }
+  ],
+  "labels": [],
+  "name": "google-cloudbuild",
+  "popularity": 205,
+  "previousTimestamp": "2021-05-05T22:26:14.00Z",
+  "previousVersion": "0.2.5",
+  "releaseTimestamp": "2021-06-02T18:44:27.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/google-cloudbuild-plugin",
+  "sha1": "e4zizYtn//jig7F0U0J7npfiSFA=",
+  "sha256": "kwqMcnR12U8qk2sf+tvby2iOAxYits6KFewIz4lQQ6Y=",
+  "size": 4596565,
+  "title": "Google Cloud Build",
+  "url": "https://updates.jenkins.io/download/plugins/google-cloudbuild/0.2.6/google-cloudbuild.hpi",
+  "version": "0.2.6",
+  "wiki": "https://plugins.jenkins.io/google-cloudbuild"
+}

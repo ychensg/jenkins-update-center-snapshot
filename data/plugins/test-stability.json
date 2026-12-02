@@ -1,0 +1,45 @@
+{
+  "buildDate": "Aug 07, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1279.v72cf99b_25c43"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "seanf",
+      "name": "Sean Flanigan"
+    }
+  ],
+  "excerpt": "Displays test stabilities - i.e. the history of failed tests.",
+  "gav": "de.esailors.jenkins:test-stability:2.4",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17661/test-stability",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17661"
+    }
+  ],
+  "labels": [
+    "misc",
+    "report"
+  ],
+  "name": "test-stability",
+  "popularity": 848,
+  "previousTimestamp": "2017-09-15T08:10:08.00Z",
+  "previousVersion": "2.3",
+  "releaseTimestamp": "2024-08-07T13:33:38.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/test-stability-plugin",
+  "sha1": "AqEnCBytzssLtILncj+FKo9aVgI=",
+  "sha256": "9b5pFoi+OaUhLmDplrEtYBX+zY3fg5YRTWlleHIEp4Q=",
+  "size": 17954,
+  "title": "Test stability history",
+  "url": "https://updates.jenkins.io/download/plugins/test-stability/2.4/test-stability.hpi",
+  "version": "2.4",
+  "wiki": "https://plugins.jenkins.io/test-stability"
+}

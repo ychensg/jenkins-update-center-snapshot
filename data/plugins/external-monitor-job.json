@@ -1,0 +1,59 @@
+{
+  "buildDate": "Mar 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Adds the ability to monitor the result of externally executed jobs",
+  "gav": "org.jenkins-ci.plugins:external-monitor-job:223.vb_fddcf42c9b_3",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17123/external-monitor-job",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17123"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc"
+  ],
+  "name": "external-monitor-job",
+  "popularity": 55209,
+  "previousTimestamp": "2025-01-24T18:42:48.00Z",
+  "previousVersion": "221.v35059272565b_",
+  "releaseTimestamp": "2025-03-22T23:09:06.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/external-monitor-job-plugin",
+  "sha1": "PXbj4FVpoczmSqdVch8wKUgW50k=",
+  "sha256": "WS5arb6/tGevHdy4VRBvVuTi3OgzZJu2a/Nt+KlBID0=",
+  "size": 39600,
+  "title": "External Monitor Job Type",
+  "url": "https://updates.jenkins.io/download/plugins/external-monitor-job/223.vb_fddcf42c9b_3/external-monitor-job.hpi",
+  "version": "223.vb_fddcf42c9b_3",
+  "wiki": "https://plugins.jenkins.io/external-monitor-job"
+}

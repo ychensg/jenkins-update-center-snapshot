@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 18, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "promissing",
+      "name": "WENJUN XIAO"
+    }
+  ],
+  "excerpt": "Use multiple security realm at the same time",
+  "gav": "io.jenkins.plugins:mixing-security-realm:1.3",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28024/mixing-security-realm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28024"
+    }
+  ],
+  "labels": [],
+  "name": "mixing-security-realm",
+  "popularity": 140,
+  "releaseTimestamp": "2021-09-18T00:32:29.00Z",
+  "requiredCore": "2.222.1",
+  "scm": "https://github.com/jenkinsci/mixing-security-realm-plugin",
+  "sha1": "9tPebqxj1BU9Rdxgwi5oq7dkA8c=",
+  "sha256": "tZZdiBZVtFEzUsVG3Cg5T6F1wv2tp0nuiQ8DBvhxKXk=",
+  "size": 22772,
+  "title": "Mixing Security Realm",
+  "url": "https://updates.jenkins.io/download/plugins/mixing-security-realm/1.3/mixing-security-realm.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/mixing-security-realm"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tyler_havener",
+      "name": "Tyler"
+    }
+  ],
+  "excerpt": "Plugin for abendaid.",
+  "gav": "io.jenkins.plugins:abend-aid:2.1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/abend-aid-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/abend-aid-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "abend-aid",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-11T19:11:37.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2026-11-12T18:17:34.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/abend-aid-plugin",
+  "sha1": "Z8cdKVGnY6sy1LVVOftyJJqV6h0=",
+  "sha256": "DBbTRRZrYeqgp1DGd6o8yQs8crJhea89p5C4FnZzfvY=",
+  "size": 86395,
+  "title": "abend aid api",
+  "url": "https://updates.jenkins.io/download/plugins/abend-aid/2.1/abend-aid.hpi",
+  "version": "2.1",
+  "wiki": "https://plugins.jenkins.io/abend-aid"
+}

@@ -1,0 +1,64 @@
+{
+  "buildDate": "Nov 13, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "74.v93d5eb_813d5f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1400.v7fd111b_ec82f"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1200.v4b_a_3da_2eb_db_4"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.87"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "839.vff91cd7e3a_b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "akom",
+      "name": "Alexander Komarov"
+    }
+  ],
+  "excerpt": "Sets the build number Jenkins will use for a job&#39;s next build",
+  "gav": "org.jenkins-ci.plugins:next-build-number:66.v4b_4762172d53",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15651/next-build-number",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15651"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "next-build-number",
+  "popularity": 7100,
+  "previousTimestamp": "2022-02-07T21:38:50.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2024-11-13T22:03:32.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/next-build-number-plugin",
+  "sha1": "KLjtj/qJ3/V1pXThtX/7/lmOTBA=",
+  "sha256": "Zlj5rwnzve84LDUNynLJjwlTrT0iV6dPAjRdmYSNRd8=",
+  "size": 13454,
+  "title": "Next Build Number",
+  "url": "https://updates.jenkins.io/download/plugins/next-build-number/66.v4b_4762172d53/next-build-number.hpi",
+  "version": "66.v4b_4762172d53",
+  "wiki": "https://plugins.jenkins.io/next-build-number"
+}

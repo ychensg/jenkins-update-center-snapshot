@@ -1,0 +1,66 @@
+{
+  "buildDate": "Mar 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "chrisheppell",
+      "name": "Chris Heppell"
+    },
+    {
+      "developerId": "jasoncrease",
+      "name": "Jason Crease"
+    },
+    {
+      "developerId": "petergerrard",
+      "name": "Peter Gerrard"
+    },
+    {
+      "developerId": "lubosmichalic",
+      "name": "Lubos Michalic"
+    },
+    {
+      "developerId": "danielpottenger",
+      "name": "Daniel Pottenger"
+    },
+    {
+      "developerId": "diogoduarterg",
+      "name": "Diogo Duarte"
+    },
+    {
+      "developerId": "jackdewinter",
+      "name": "Jack Dewinter"
+    },
+    {
+      "developerId": "markan",
+      "name": "Marcin"
+    }
+  ],
+  "excerpt": "The Redgate SQL Change Automation Jenkins Plugin is an open-source plugin for using Redgate SQL Change Automation from within Jenkins. You can build, test, sync and publish database NuGet packages.",
+  "gav": "com.redgate.plugins.redgatesqlci:redgate-sql-ci:2.0.8",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/redgate-sql-ci-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redgate-sql-ci-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "redgate-sql-ci",
+  "popularity": 136,
+  "previousTimestamp": "2020-10-07T13:45:10.00Z",
+  "previousVersion": "2.0.7",
+  "releaseTimestamp": "2021-03-25T14:32:43.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/redgate-sql-ci-plugin",
+  "sha1": "rFszQT7+kGG/Sz8oTPRRgcZq+fM=",
+  "sha256": "Y2nTEbZyXa+KdcmTEucAB3ggbSdjSvh+CbJj3Y/yP0g=",
+  "size": 49908,
+  "title": "Redgate SQL Change Automation",
+  "url": "https://updates.jenkins.io/download/plugins/redgate-sql-ci/2.0.8/redgate-sql-ci.hpi",
+  "version": "2.0.8",
+  "wiki": "https://plugins.jenkins.io/redgate-sql-ci"
+}

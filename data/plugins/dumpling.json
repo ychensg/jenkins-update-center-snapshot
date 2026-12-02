@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 09, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:dumpling:2.2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21705/dumpling",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21705"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "dumpling",
+  "popularity": 125,
+  "previousTimestamp": "2016-07-18T14:53:13.00Z",
+  "previousVersion": "2.1",
+  "releaseTimestamp": "2016-12-09T12:39:04.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/dumpling-plugin",
+  "sha1": "KEuqHp7XILDtDLjfzqtMwotMmKw=",
+  "sha256": "72vNYGyTdvLK+EwjYrldCHZ3dxyYMEVSRYIewgYaqb4=",
+  "size": 4104211,
+  "title": "Use Dumpling from Jenkins groovy scripts",
+  "url": "https://updates.jenkins.io/download/plugins/dumpling/2.2/dumpling.hpi",
+  "version": "2.2",
+  "wiki": "https://plugins.jenkins.io/dumpling"
+}

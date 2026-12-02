@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jan 31, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin understands cucumber json files and converts them to Jenkins TestCase so they can be seen in the standard test reports.",
+  "gav": "org.jenkins-ci.plugins:cucumber-testresult-plugin:0.10.1",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18324/cucumber-testresult-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18324"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "cucumber-testresult-plugin",
+  "popularity": 1711,
+  "previousTimestamp": "2018-01-25T13:07:33.00Z",
+  "previousVersion": "0.10",
+  "releaseTimestamp": "2018-01-31T09:38:17.00Z",
+  "requiredCore": "1.651",
+  "scm": "https://github.com/jenkinsci/cucumber-testresult-plugin",
+  "sha1": "emv8WzdEUjggKQcjiTEuWdKhjhI=",
+  "sha256": "LS8XGoVh7JGhHe85o/HnUwJRbwl+hhV/W90UAvKYWL8=",
+  "size": 3175567,
+  "title": "Cucumber json test reporting",
+  "url": "https://updates.jenkins.io/download/plugins/cucumber-testresult-plugin/0.10.1/cucumber-testresult-plugin.hpi",
+  "version": "0.10.1",
+  "wiki": "https://plugins.jenkins.io/cucumber-testresult-plugin"
+}

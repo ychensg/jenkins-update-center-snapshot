@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.8-163.vb_2a_96d3f9c3c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/json-path/JsonPath\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSON Path</a> APIs (v3.0.0) for other plugins.",
+  "gav": "io.jenkins.plugins:json-path-api:3.0.0-236.v4298487c9d01",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/json-path-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/json-path-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "json-path-api",
+  "popularity": 173739,
+  "previousTimestamp": "2026-02-23T08:12:08.00Z",
+  "previousVersion": "3.0.0-218.vcd4dd1355de2",
+  "releaseTimestamp": "2026-11-16T06:16:00.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/json-path-api-plugin",
+  "sha1": "LSMN/Oi+CZtXcFUk7andaon9Wz4=",
+  "sha256": "OwesvUZNhEl6RAiVMdgfcxqn2Lu5qRNn2whXq3MFwF4=",
+  "size": 427319,
+  "title": "JSON Path API",
+  "url": "https://updates.jenkins.io/download/plugins/json-path-api/3.0.0-236.v4298487c9d01/json-path-api.hpi",
+  "version": "3.0.0-236.v4298487c9d01",
+  "wiki": "https://plugins.jenkins.io/json-path-api"
+}

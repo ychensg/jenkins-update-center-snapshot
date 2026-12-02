@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jan 17, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Log&#43;Logger&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Log Logger Plugin</a> writes the job log to the underlying logging system.",
+  "gav": "org.jenkins-ci.plugins:job-log-logger-plugin:1.0",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16421/job-log-logger-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16421"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "logging",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "job-log-logger-plugin",
+  "popularity": 281,
+  "releaseTimestamp": "2012-01-17T05:14:20.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/job-log-logger-plugin",
+  "sha1": "ikHWj/fSsoafQKcxjIV9Ov5UOm0=",
+  "sha256": "i8JOwJj37a+yJ094wB54T/uixEOk2vASdGcEY6SRlRQ=",
+  "size": 165379,
+  "title": "Job Log Logger",
+  "url": "https://updates.jenkins.io/download/plugins/job-log-logger-plugin/1.0/job-log-logger-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/job-log-logger-plugin"
+}

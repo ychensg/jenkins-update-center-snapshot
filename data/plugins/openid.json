@@ -1,0 +1,49 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "openid4java",
+      "optional": false,
+      "version": "8.v97c390826b_59"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "This plugin enables user authentication via OpenID.",
+  "gav": "org.jenkins-ci.plugins:openid:255.ved7e700f2215",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15793/openid",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15793"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "openid",
+  "popularity": 460,
+  "previousTimestamp": "2026-11-20T07:42:28.00Z",
+  "previousVersion": "254.v3785502a_4745",
+  "releaseTimestamp": "2026-11-21T11:12:43.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/openid-plugin",
+  "sha1": "aXmurEUCK1XkUwf0ysWZpgNn/GU=",
+  "sha256": "nT3hK2BUlrde+4kK6f8X01SwqgQ+MHM/EQWUHCtzpFA=",
+  "size": 62400,
+  "title": "OpenID",
+  "url": "https://updates.jenkins.io/download/plugins/openid/255.ved7e700f2215/openid.hpi",
+  "version": "255.ved7e700f2215",
+  "wiki": "https://plugins.jenkins.io/openid"
+}

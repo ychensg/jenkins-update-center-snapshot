@@ -1,0 +1,71 @@
+{
+  "buildDate": "Apr 24, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "hashicorp-vault-plugin",
+      "optional": false,
+      "version": "2.2.0"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "2.4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.21"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.3-2.0"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.28"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "james_mcshane",
+      "name": "James McShane"
+    },
+    {
+      "developerId": "pdkreid",
+      "name": "Peter Kreidermacher"
+    }
+  ],
+  "excerpt": "Provides an interface to the Service Now API in Jenkins workflow steps",
+  "gav": "org.jenkins-ci.plugins:service-now:0.0.4",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/service-now-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/service-now-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23437/service-now",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23437"
+    }
+  ],
+  "labels": [],
+  "name": "service-now",
+  "popularity": 248,
+  "previousTimestamp": "2018-06-08T18:11:25.00Z",
+  "previousVersion": "0.0.3",
+  "releaseTimestamp": "2019-04-24T21:07:54.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/service-now-plugin",
+  "sha1": "J2DzgXNMdDns5wFmITHOJjjW0sI=",
+  "sha256": "Auz2ORvn7JIq2KpxOR0kNl9Ko+xmqGZcwpB9y/cPRP8=",
+  "size": 2558936,
+  "title": "Service Now",
+  "url": "https://updates.jenkins.io/download/plugins/service-now/0.0.4/service-now.hpi",
+  "version": "0.0.4",
+  "wiki": "https://plugins.jenkins.io/service-now"
+}

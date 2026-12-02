@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 31, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mariadb-api",
+      "optional": false,
+      "version": "3.5.6-169.v80b_cb_db_d684f"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "274.vea_2e859b_2661"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Adds MariaDB connectivity to the database plugin",
+  "gav": "io.jenkins.plugins:database-mariadb:182.v8f1d21b_7c825",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-mariadb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-mariadb-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "database"
+  ],
+  "name": "database-mariadb",
+  "popularity": 42,
+  "previousTimestamp": "2025-07-27T11:19:19.00Z",
+  "previousVersion": "164.v626f5b_6c0114",
+  "releaseTimestamp": "2025-10-31T15:47:57.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/database-mariadb-plugin",
+  "sha1": "JKze0zXtLs5nN5m/A9hE480CpOU=",
+  "sha256": "deqmmne0oeqsMn5iwyqLJ5W/n6M5BuKAHogsQTzea5Y=",
+  "size": 7375,
+  "title": "MariaDB Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-mariadb/182.v8f1d21b_7c825/database-mariadb.hpi",
+  "version": "182.v8f1d21b_7c825",
+  "wiki": "https://plugins.jenkins.io/database-mariadb"
+}

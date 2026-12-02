@@ -1,0 +1,57 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.1-92.vd25c2e23c180"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sssousa",
+      "name": "Samuel"
+    }
+  ],
+  "excerpt": "Replaces <strong>existing</strong> scalar values in JSON and .NET XML configuration files (<code>appsettings.json</code> and <code>web.config</code>) from a Pipeline step, preserving every byte it was not asked to change: comments, indentation, key order, attribute order, quote style, BOM state and line endings all survive. Values may be literals or Jenkins Secret Text credentials. Nothing is ever created: a property path that does not resolve is a missing path, never a new field.",
+  "gav": "io.jenkins.plugins:config-splice:14.veb_b_721666493",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/config-splice-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/config-splice-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "config-splice",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-04T00:10:17.00Z",
+  "previousVersion": "13.v67a_cf42750d4",
+  "releaseTimestamp": "2026-08-04T06:18:51.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/config-splice-plugin",
+  "sha1": "SmGL3iuObi8ilBe4j9svft3pi0Y=",
+  "sha256": "C6VRq35xBzeWlP+xuMBcGmWgO6a7V4QIN6YklIpA1lc=",
+  "size": 130421,
+  "title": "Config Splice",
+  "url": "https://updates.jenkins.io/download/plugins/config-splice/14.veb_b_721666493/config-splice.hpi",
+  "version": "14.veb_b_721666493",
+  "wiki": "https://plugins.jenkins.io/config-splice"
+}

@@ -1,0 +1,41 @@
+{
+  "buildDate": "Jun 16, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "fen_x",
+      "name": "Ivan Nikitin"
+    }
+  ],
+  "excerpt": "Jenkins plugin to use Xamarin Studio Tool Runner - mdtool.",
+  "gav": "org.jenkins-ci.plugins:mdtool:0.1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19024/mdtool",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19024"
+    }
+  ],
+  "labels": [
+    "android",
+    "builder",
+    "external",
+    "ios"
+  ],
+  "name": "mdtool",
+  "popularity": 26,
+  "previousTimestamp": "2014-06-16T12:39:42.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2014-06-16T23:19:40.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/mdtool-plugin",
+  "sha1": "nn+zR+GI8fsSB5kiUki7EEvy/ho=",
+  "sha256": "HB4HcLO+A5H0myA9fLrkj6uhoA/VC09LVClUGLxMwxg=",
+  "size": 30255,
+  "title": "Xamarin Studio Tool Runner",
+  "url": "https://updates.jenkins.io/download/plugins/mdtool/0.1.1/mdtool.hpi",
+  "version": "0.1.1",
+  "wiki": "https://plugins.jenkins.io/mdtool"
+}

@@ -1,0 +1,71 @@
+{
+  "buildDate": "Aug 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "806.vb_b_688f609ee9"
+    },
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": true,
+      "version": "936.3.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1309.v6802b_f0efb_b_9"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "704.v3ce5c542825a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tzach_solomon",
+      "name": "Tzach Solomon"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Integrates with BitBucket",
+  "gav": "org.jenkins-ci.plugins:bitbucket:322.v882c6a_b_82c52",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "bitbucket",
+  "popularity": 18141,
+  "previousTimestamp": "2026-04-10T10:50:52.00Z",
+  "previousVersion": "307.va_9f30d0b_8f0d",
+  "releaseTimestamp": "2026-08-29T07:08:40.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-plugin",
+  "sha1": "824/nMKae+spipXaPztDX6yZ1A4=",
+  "sha256": "bzC2i0q9luVyPwZFc6XYio2aOzbpwv13trQ1NvT5RiI=",
+  "size": 55625,
+  "title": "Bitbucket",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket/322.v882c6a_b_82c52/bitbucket.hpi",
+  "version": "322.v882c6a_b_82c52",
+  "wiki": "https://plugins.jenkins.io/bitbucket"
+}

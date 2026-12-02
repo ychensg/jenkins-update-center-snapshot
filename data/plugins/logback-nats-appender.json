@@ -1,0 +1,34 @@
+{
+  "buildDate": "Apr 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lucamilanesio",
+      "name": "Luca Domenico Milanesio"
+    }
+  ],
+  "excerpt": "Provides a LOGBack JAR library to send logs to NATS topic",
+  "gav": "org.jenkins-ci.plugins:logback-nats-appender:0.2.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23550/logback-nats-appender",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23550"
+    }
+  ],
+  "labels": [],
+  "name": "logback-nats-appender",
+  "popularity": 55,
+  "releaseTimestamp": "2018-04-19T21:13:03.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/logback-nats-appender-plugin",
+  "sha1": "RVJ2+sjT49DsFMzPZd+rO2NMbc4=",
+  "sha256": "zy/L9TWQi3LiE3AuMtdWeg7g1wKolaUFczUuws9ax28=",
+  "size": 996168,
+  "title": "LOGBack appender to NATS pub/sub topic",
+  "url": "https://updates.jenkins.io/download/plugins/logback-nats-appender/0.2.2/logback-nats-appender.hpi",
+  "version": "0.2.2",
+  "wiki": "https://plugins.jenkins.io/logback-nats-appender"
+}

@@ -1,0 +1,110 @@
+{
+  "buildDate": "Feb 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"http://www.mapdb.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MapDB</a> library so that other plugins can co-operate when using this library.",
+  "gav": "org.jenkins-ci.plugins:mapdb-api:1.0.9-44.va_1e1310c9118",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mapdb-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mapdb-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "mapdb-api",
+  "popularity": 63297,
+  "previousTimestamp": "2024-03-29T23:01:23.00Z",
+  "previousVersion": "1.0.9-40.v58107308b_7a_7",
+  "releaseTimestamp": "2025-02-25T21:04:20.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/mapdb-api-plugin",
+  "sha1": "fsOdjNYdLuifxRp+tgaPd5zPTY8=",
+  "sha256": "6e88ZQcoubjTkZZigYEaDjJrIxFn2O9+N2H3+YUZa6o=",
+  "size": 396390,
+  "title": "MapDB API",
+  "url": "https://updates.jenkins.io/download/plugins/mapdb-api/1.0.9-44.va_1e1310c9118/mapdb-api.hpi",
+  "version": "1.0.9-44.va_1e1310c9118",
+  "wiki": "https://plugins.jenkins.io/mapdb-api"
+}

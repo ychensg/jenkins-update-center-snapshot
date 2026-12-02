@@ -1,0 +1,52 @@
+{
+  "buildDate": "Jul 21, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.7"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin adds support for Compuware&#39;s Topaz for Enterprise Data.",
+  "gav": "com.compuware.jenkins:compuware-topaz-for-enterprise-data:1.1.1",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/compuware-topaz-for-enterprise-data-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-topaz-for-enterprise-data-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-topaz-for-enterprise-data",
+  "popularity": 8,
+  "previousTimestamp": "2023-07-21T11:27:25.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2023-07-21T14:20:20.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/compuware-topaz-for-enterprise-data-plugin",
+  "sha1": "Vgz9UsWDsJQ37TQDHn/B9VmXKvY=",
+  "sha256": "9xlVMksMqQWqIwbN9/KCygoZuPwqqlFHQinDwQr7dsg=",
+  "size": 504597,
+  "title": "BMC AMI DevX Data Studio",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-topaz-for-enterprise-data/1.1.1/compuware-topaz-for-enterprise-data.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/compuware-topaz-for-enterprise-data"
+}

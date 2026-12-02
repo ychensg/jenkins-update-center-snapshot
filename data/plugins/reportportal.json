@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 21, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "avarabyeu",
+      "name": "Andrei Varabyeu"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to integrate data from <b>ReportPortal</b> into your Jenkins build.<br /> Required parameters are configurable for your private ReportPortal server as well.",
+  "gav": "org.jenkins-ci.plugins:reportportal:0.5",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23047/reportportal",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23047"
+    }
+  ],
+  "labels": [],
+  "name": "reportportal",
+  "popularity": 121,
+  "previousTimestamp": "2017-09-25T12:52:41.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2017-11-21T11:39:35.00Z",
+  "requiredCore": "2.46.1",
+  "scm": "https://github.com/jenkinsci/reportportal-plugin",
+  "sha1": "tMdrbRJn/+50kzqGo+hewLiUcYU=",
+  "sha256": "eWLwX3awa63FSUHziG54stf4KZjEKRvKPRNzzVqlSYA=",
+  "size": 6330695,
+  "title": "Report Portal",
+  "url": "https://updates.jenkins.io/download/plugins/reportportal/0.5/reportportal.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/reportportal"
+}

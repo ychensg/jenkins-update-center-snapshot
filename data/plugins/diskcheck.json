@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jul 03, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mthakkar",
+      "name": "Manoj Thakkar"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:diskcheck:0.30",
+  "health": 63,
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "diskcheck",
+  "popularity": 343,
+  "previousTimestamp": "2017-06-16T07:44:15.00Z",
+  "previousVersion": "0.29",
+  "releaseTimestamp": "2017-07-03T02:32:45.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/diskcheck-plugin",
+  "sha1": "S5NYNavz7ljSfAgWZ2IWf0WEZ7M=",
+  "sha256": "Hmmihy5F1s4376tpRYdm6vsxSqdP+2rX4saxLm739Qs=",
+  "size": 10861,
+  "title": "diskcheck",
+  "url": "https://updates.jenkins.io/download/plugins/diskcheck/0.30/diskcheck.hpi",
+  "version": "0.30",
+  "wiki": "https://plugins.jenkins.io/diskcheck"
+}

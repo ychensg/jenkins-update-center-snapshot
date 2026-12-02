@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 29, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/JodaOrg/joda-time\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Joda Time</a> APIs (v2.15.1) for other plugins.",
+  "gav": "io.jenkins.plugins:joda-time-api:2.15.1-211.ve499f52b_da_33",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/joda-time-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/joda-time-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "joda-time-api",
+  "popularity": 171229,
+  "previousTimestamp": "2026-10-01T17:53:19.00Z",
+  "previousVersion": "2.15.0-208.v6b_084e7a_d9f0",
+  "releaseTimestamp": "2026-10-29T05:08:45.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/joda-time-api-plugin",
+  "sha1": "h8gza6NNLfdFwplTxc+zbeIP9RA=",
+  "sha256": "KVVZhd8zBvyafRxqbahVsZBjaUpeoVpGOjAmNN7bYZc=",
+  "size": 545406,
+  "title": "Joda Time API",
+  "url": "https://updates.jenkins.io/download/plugins/joda-time-api/2.15.1-211.ve499f52b_da_33/joda-time-api.hpi",
+  "version": "2.15.1-211.ve499f52b_da_33",
+  "wiki": "https://plugins.jenkins.io/joda-time-api"
+}

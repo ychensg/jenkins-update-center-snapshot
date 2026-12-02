@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin auto-installs <a href=\"http://code.google.com/p/selenium/wiki/ChromeDriver\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">chromedriver</a> to all the slaves.",
+  "gav": "org.jenkins-ci.plugins:chromedriver:1.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17486/chromedriver",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17486"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "chromedriver",
+  "popularity": 1504,
+  "previousTimestamp": "2014-03-31T14:02:02.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-08-18T09:11:28.00Z",
+  "requiredCore": "1.609",
+  "scm": "https://github.com/jenkinsci/chromedriver-plugin",
+  "sha1": "BUsc8yLZKDj6+2zeTeu7yq2UvPs=",
+  "sha256": "RNZ5AokPMaWscCp1wzcsLk4QLg6QUZatQtFY/VgeCkk=",
+  "size": 9438,
+  "title": "chromedriver",
+  "url": "https://updates.jenkins.io/download/plugins/chromedriver/1.2/chromedriver.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/chromedriver"
+}

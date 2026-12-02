@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jun 28, 2022",
+  "compatibleSinceVersion": "0.0.20",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "testsigma",
+      "name": "Testsigma Technologies"
+    }
+  ],
+  "excerpt": "This plugin can be used to trigger a Testsigma execution as part of build process.",
+  "gav": "io.jenkins.plugins:testsigma:1.6",
+  "health": 34,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27426/testsigma",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27426"
+    }
+  ],
+  "labels": [],
+  "name": "testsigma",
+  "popularity": 25,
+  "previousTimestamp": "2022-06-25T11:34:37.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2022-06-28T12:14:58.00Z",
+  "requiredCore": "2.164.2",
+  "scm": "https://github.com/jenkinsci/testsigma-plugin",
+  "sha1": "aDeO1KkImm8bk5qIjaxQqC6b/bM=",
+  "sha256": "WcOpKYf8J4PA0VOb3AHIGJOmsSYHd2QZGtINrrfCqOM=",
+  "size": 3335436,
+  "title": "Testsigma Test Plan run",
+  "url": "https://updates.jenkins.io/download/plugins/testsigma/1.6/testsigma.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/testsigma"
+}

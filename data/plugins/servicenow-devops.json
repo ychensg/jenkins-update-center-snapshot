@@ -1,0 +1,106 @@
+{
+  "buildDate": "Mar 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.46"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.92"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.41"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.12.3"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.50"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mdavireddy",
+      "name": "Manohar"
+    },
+    {
+      "developerId": "sampath_methuku_servicenow",
+      "name": "sampath"
+    },
+    {
+      "developerId": "felipefaraco",
+      "name": "Felipe"
+    },
+    {
+      "developerId": "eshwar_molugu",
+      "name": "Eshwar"
+    },
+    {
+      "developerId": "ramasnow",
+      "name": "Ramachandra"
+    },
+    {
+      "developerId": "snraonow",
+      "name": "Santosh"
+    },
+    {
+      "developerId": "mohansaira_medisetti",
+      "name": "Mohan"
+    }
+  ],
+  "excerpt": "ServiceNow Enterprise DevOps plugin.",
+  "gav": "io.jenkins.plugins:servicenow-devops:6.3.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28628/servicenow-devops",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28628"
+    }
+  ],
+  "labels": [],
+  "name": "servicenow-devops",
+  "popularity": 296,
+  "previousTimestamp": "2025-12-11T13:40:27.00Z",
+  "previousVersion": "6.2.0",
+  "releaseTimestamp": "2026-03-12T18:33:08.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/servicenow-devops-plugin",
+  "sha1": "brgM42W6PHMHzMQ73EymYqDmc5k=",
+  "sha256": "8E20y//hSZhTB137O3lFxd7X8EOm5nM+kaFdh9cq6rQ=",
+  "size": 5108383,
+  "title": "ServiceNow DevOps",
+  "url": "https://updates.jenkins.io/download/plugins/servicenow-devops/6.3.0/servicenow-devops.hpi",
+  "version": "6.3.0",
+  "wiki": "https://plugins.jenkins.io/servicenow-devops"
+}

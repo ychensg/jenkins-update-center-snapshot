@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 11, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "migger",
+      "name": "Igor Mihaylyuk"
+    }
+  ],
+  "excerpt": "Add build parameter to be able to select spring dependencies(Spring Initalzr, http://start.spring.io) Add pipeline step 'springBoot' to create spring boot application",
+  "gav": "org.jenkins-ci.plugins:spring-initalzr:1.6",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22427/spring-initalzr",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22427"
+    }
+  ],
+  "labels": [],
+  "name": "spring-initalzr",
+  "popularity": 92,
+  "previousTimestamp": "2017-05-10T10:20:44.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2017-05-11T07:25:24.00Z",
+  "requiredCore": "2.46.1",
+  "scm": "https://github.com/jenkinsci/spring-initalzr-plugin",
+  "sha1": "hT9r8JMDkJy+MzPq9ihTZyN4Mno=",
+  "sha256": "xcDsWCFBEJGfQp19V4vQy0yGs8hDx5YrfpDV0rU+tbA=",
+  "size": 1832615,
+  "title": "Spring Initalzr",
+  "url": "https://updates.jenkins.io/download/plugins/spring-initalzr/1.6/spring-initalzr.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/spring-initalzr"
+}

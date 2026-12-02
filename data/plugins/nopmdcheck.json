@@ -1,0 +1,23 @@
+{
+  "buildDate": "Oct 25, 2012",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin checks sourcecodes&#39; lines including &#39;NOPMD&#39; keyword.",
+  "gav": "org.jenkins-ci.plugins:nopmdcheck:0.9",
+  "health": 25,
+  "labels": [
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "nopmdcheck",
+  "popularity": 22,
+  "releaseTimestamp": "2012-10-25T15:22:48.00Z",
+  "requiredCore": "1.431",
+  "sha1": "xOSCCk+0dudR2JIXXJOR3C/Vblo=",
+  "sha256": "ywUI3uKS7Qf52AnU8a3aAq2+X5QVdvMxl0T9EalhyZ4=",
+  "size": 108316,
+  "title": "NOPMD check",
+  "url": "https://updates.jenkins.io/download/plugins/nopmdcheck/0.9/nopmdcheck.hpi",
+  "version": "0.9",
+  "wiki": "https://plugins.jenkins.io/nopmdcheck"
+}

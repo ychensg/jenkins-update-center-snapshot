@@ -1,0 +1,95 @@
+{
+  "buildDate": "Nov 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "eddsa-api",
+      "optional": false,
+      "version": "0.3.0.1-19.vc432d923e5ee"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-189.v976fa_d3379d6"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "377.vd8a_6c953e98e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "359.v2191c4cf635f"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1031.v72c6b_883b_869"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.209.v0e69b_c43c245"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rkosegi",
+      "name": "Richard Kosegi"
+    }
+  ],
+  "excerpt": "This plugin provides integration with <a href=\"https://www.hetzner.com/cloud\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Hetzner Cloud</a>",
+  "gav": "io.jenkins.plugins:hetzner-cloud:115.v8f91a_ec621b_f",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hetzner-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hetzner-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud"
+  ],
+  "name": "hetzner-cloud",
+  "popularity": 78,
+  "previousTimestamp": "2026-10-15T11:08:43.00Z",
+  "previousVersion": "111.vcc9b_edfee70b_",
+  "releaseTimestamp": "2026-11-20T12:41:34.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/hetzner-cloud-plugin",
+  "sha1": "p0/WQXG5be6s42sVfKC22UKnoqA=",
+  "sha256": "4/WqfYtuVdlRoVODrJhrSOwy+WuAQWkhEFjUerKTDCs=",
+  "size": 378722,
+  "title": "Hetzner Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/hetzner-cloud/115.v8f91a_ec621b_f/hetzner-cloud.hpi",
+  "version": "115.v8f91a_ec621b_f",
+  "wiki": "https://plugins.jenkins.io/hetzner-cloud"
+}

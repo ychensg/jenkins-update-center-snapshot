@@ -1,0 +1,60 @@
+{
+  "buildDate": "Apr 13, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "conditional-buildstep",
+      "optional": false,
+      "version": "1.2.2"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "0.10"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "syl20bnr",
+      "name": "Sylvain Benner"
+    }
+  ],
+  "excerpt": "Generate job configurations.",
+  "gav": "org.jenkins-ci.plugins:jobgenerator:1.22",
+  "health": 17,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17435/jobgenerator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17435"
+    }
+  ],
+  "labels": [
+    "misc",
+    "parameter"
+  ],
+  "name": "jobgenerator",
+  "popularity": 873,
+  "previousTimestamp": "2014-02-16T05:06:05.00Z",
+  "previousVersion": "1.21",
+  "releaseTimestamp": "2014-04-13T22:52:14.00Z",
+  "requiredCore": "1.489",
+  "scm": "https://github.com/jenkinsci/jobgenerator-plugin",
+  "sha1": "D6LQdHWhkxALpHICElpfhtFkXvs=",
+  "sha256": "jtCQmOOdLhhRU+AUvqJGK7t4Ea1lbv2n5DXeaFYEqek=",
+  "size": 120252,
+  "title": "Job Generator",
+  "url": "https://updates.jenkins.io/download/plugins/jobgenerator/1.22/jobgenerator.hpi",
+  "version": "1.22",
+  "wiki": "https://plugins.jenkins.io/jobgenerator"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 27, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ialbors",
+      "name": "Ignacio Albors"
+    }
+  ],
+  "excerpt": "",
+  "gav": "ws.albors:countjobs-viewstabbar:1.0.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17467/countjobs-viewstabbar",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17467"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "countjobs-viewstabbar",
+  "popularity": 293,
+  "previousTimestamp": "2012-01-10T23:27:23.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2019-10-27T20:30:18.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/countjobs-viewstabbar-plugin",
+  "sha1": "Esr6UQ8MUFnzefWzVbYhnoL21sg=",
+  "sha256": "OwcZEJhDLsIhktFBk8lfTsvZG/Erf8TZmyZDFo8hOtY=",
+  "size": 6867,
+  "title": "countjobs-viewstabbar",
+  "url": "https://updates.jenkins.io/download/plugins/countjobs-viewstabbar/1.0.1/countjobs-viewstabbar.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/countjobs-viewstabbar"
+}

@@ -1,0 +1,60 @@
+{
+  "buildDate": "Aug 21, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "<strong>Deprecated</strong>: no longer necessary in new versions of Jenkins.",
+  "gav": "org.jenkins-ci.plugins:suppress-stack-trace:1.6",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/suppress-stack-trace-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/suppress-stack-trace-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "security",
+    "ui"
+  ],
+  "name": "suppress-stack-trace",
+  "popularity": 92,
+  "previousTimestamp": "2016-07-06T17:29:38.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2020-08-21T14:41:56.00Z",
+  "requiredCore": "2.224",
+  "scm": "https://github.com/jenkinsci/suppress-stack-trace-plugin",
+  "sha1": "39A91YUmKma0EO10oIjLBlFJq+s=",
+  "sha256": "RP1ge9Ur3Q1b7ITJ0MkzkSO3/sRiuhbPHcvATUG9YWQ=",
+  "size": 5086,
+  "title": "Stack Trace Suppression Plugin (deprecated)",
+  "url": "https://updates.jenkins.io/download/plugins/suppress-stack-trace/1.6/suppress-stack-trace.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/suppress-stack-trace"
+}

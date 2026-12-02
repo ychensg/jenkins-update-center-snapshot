@@ -1,0 +1,45 @@
+{
+  "buildDate": "Dec 04, 2025",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "This plugin implements Content Security Policy protection for Jenkins.",
+  "gav": "io.jenkins.plugins:csp:2.58.v31cd65258cb_2",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/csp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/csp-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "csp",
+  "popularity": 338,
+  "previousTimestamp": "2025-11-26T15:00:40.00Z",
+  "previousVersion": "2.57.va_b_326b_54f1ee",
+  "releaseTimestamp": "2025-12-04T15:08:17.00Z",
+  "requiredCore": "2.539",
+  "scm": "https://github.com/jenkinsci/csp-plugin",
+  "sha1": "VvsbfNa2oknL2TRLq7BvB2ubfkw=",
+  "sha256": "MP1RNSxLNXj6tXAEgo6kgnxdeF7tQBnEQwipZL8gqMo=",
+  "size": 52136,
+  "title": "Content Security Policy",
+  "url": "https://updates.jenkins.io/download/plugins/csp/2.58.v31cd65258cb_2/csp.hpi",
+  "version": "2.58.v31cd65258cb_2",
+  "wiki": "https://plugins.jenkins.io/csp"
+}

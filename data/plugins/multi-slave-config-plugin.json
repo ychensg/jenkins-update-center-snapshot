@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 15, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "lenientshutdown",
+      "optional": true,
+      "version": "1.0.0"
+    },
+    {
+      "name": "windows-slaves",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin allows administrators to configure, add and delete several dumb slaves at the same time.",
+  "gav": "com.sonyericsson.hudson.plugins.multi-slave-config-plugin:multi-slave-config-plugin:1.2.0",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15928/multi-slave-config-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15928"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "slaves"
+  ],
+  "name": "multi-slave-config-plugin",
+  "popularity": 542,
+  "previousTimestamp": "2014-07-22T09:13:35.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2014-08-15T11:40:33.00Z",
+  "requiredCore": "1.554",
+  "scm": "https://github.com/jenkinsci/multi-slave-config-plugin",
+  "sha1": "ZXOez/d74JwkAdvNCbQqFpgW18o=",
+  "sha256": "tNCLrLIEN2BKi5P5yD+8FuT4zW0gerC4SOspEFsmaDo=",
+  "size": 73592,
+  "title": "Multi slave config",
+  "url": "https://updates.jenkins.io/download/plugins/multi-slave-config-plugin/1.2.0/multi-slave-config-plugin.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/multi-slave-config-plugin"
+}

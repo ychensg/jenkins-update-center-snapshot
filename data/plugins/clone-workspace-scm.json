@@ -1,0 +1,45 @@
+{
+  "buildDate": "Feb 04, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "845.vffd7fa_f27555"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to archive the workspace from builds of one project and reuse them as the SCM source for another project.",
+  "gav": "org.jenkins-ci.plugins:clone-workspace-scm:121.vf1f73b_d671ef",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jenkins-clone-workspace-scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jenkins-clone-workspace-scm-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "clone-workspace-scm",
+  "popularity": 1394,
+  "previousTimestamp": "2023-01-08T23:47:55.00Z",
+  "previousVersion": "84.v147686859e1c",
+  "releaseTimestamp": "2025-02-04T03:20:15.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/jenkins-clone-workspace-scm-plugin",
+  "sha1": "Kow6GQ6Kzpo2dfiiYjcrBJQ8sSQ=",
+  "sha256": "wS5zRIi22u3CMMT6hONtccxu1f6V1JJQnCNIcfoRUFw=",
+  "size": 30757,
+  "title": "Clone Workspace SCM",
+  "url": "https://updates.jenkins.io/download/plugins/clone-workspace-scm/121.vf1f73b_d671ef/clone-workspace-scm.hpi",
+  "version": "121.vf1f73b_d671ef",
+  "wiki": "https://plugins.jenkins.io/clone-workspace-scm"
+}

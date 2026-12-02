@@ -1,0 +1,50 @@
+{
+  "buildDate": "Apr 07, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "3.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jeremybdk",
+      "name": "Jeremy Bodokh"
+    },
+    {
+      "developerId": "ammelanie",
+      "name": "Mélanie"
+    }
+  ],
+  "excerpt": "Publish your mobile applications (Android, iOS, ...) to the <a href=\"http://www.appaloosa-store.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">appaloosa-store</a> platform.",
+  "gav": "org.jenkins-ci.plugins:appaloosa-plugin:1.4.12",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16121/appaloosa-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16121"
+    }
+  ],
+  "labels": [
+    "android",
+    "ios",
+    "upload"
+  ],
+  "name": "appaloosa-plugin",
+  "popularity": 95,
+  "previousTimestamp": "2019-07-12T09:40:55.00Z",
+  "previousVersion": "1.4.11",
+  "releaseTimestamp": "2023-04-07T13:21:25.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/appaloosa-plugin",
+  "sha1": "LXIVCUTElq2IJ5MVrS69ud/kBGY=",
+  "sha256": "kRDhfrMu3yRPbdCcIVfXTy6adt2Xyk3sLG56kpN2X+I=",
+  "size": 2489200,
+  "title": "Appaloosa",
+  "url": "https://updates.jenkins.io/download/plugins/appaloosa-plugin/1.4.12/appaloosa-plugin.hpi",
+  "version": "1.4.12",
+  "wiki": "https://plugins.jenkins.io/appaloosa-plugin"
+}

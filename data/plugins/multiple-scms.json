@@ -1,0 +1,47 @@
+{
+  "buildDate": "May 21, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "elksson",
+      "name": "Tyrel Alastair Hunter"
+    },
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    },
+    {
+      "developerId": "rodrigc",
+      "name": "Craig Rodrigues"
+    }
+  ],
+  "excerpt": "This plugin enables the selection of multiple source code management systems for a build. For example, it enables checking out the source code from one SCM while checking out legacy or third-party code from another.",
+  "gav": "org.jenkins-ci.plugins:multiple-scms:0.8",
+  "health": 60,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15810/multiple-scms",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15810"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "scm"
+  ],
+  "name": "multiple-scms",
+  "popularity": 14424,
+  "previousTimestamp": "2021-05-21T15:12:42.00Z",
+  "previousVersion": "0.7",
+  "releaseTimestamp": "2021-05-21T18:42:09.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/multiple-scms-plugin",
+  "sha1": "m6P21ZFj1X9qspLB3+VjzwPTCiU=",
+  "sha256": "797yelBeXxnSMhrLJFd96kvYO7gTg6V1/a+9KZb1KBM=",
+  "size": 27907,
+  "title": "Multiple SCMs",
+  "url": "https://updates.jenkins.io/download/plugins/multiple-scms/0.8/multiple-scms.hpi",
+  "version": "0.8",
+  "wiki": "https://plugins.jenkins.io/multiple-scms"
+}

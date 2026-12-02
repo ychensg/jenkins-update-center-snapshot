@@ -1,0 +1,71 @@
+{
+  "buildDate": "Jul 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bryanateoan",
+      "name": "Bryan Ateo-an"
+    },
+    {
+      "developerId": "cgperez",
+      "name": "Carlos"
+    },
+    {
+      "developerId": "NoahContrast"
+    },
+    {
+      "developerId": "arturo_contrast",
+      "name": "Arturo"
+    }
+  ],
+  "excerpt": "This plugin is for continuous application security with Contrast integration.",
+  "gav": "org.jenkins-ci.plugins:contrast-continuous-application-security:3.13",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21664/contrast-continuous-application-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21664"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/contrast-continuous-application-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/contrast-continuous-application-security-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devsecops",
+    "security"
+  ],
+  "name": "contrast-continuous-application-security",
+  "popularity": 261,
+  "previousTimestamp": "2026-06-18T17:29:42.00Z",
+  "previousVersion": "3.12",
+  "releaseTimestamp": "2026-07-15T20:26:42.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/contrast-continuous-application-security-plugin",
+  "sha1": "jf12LoBSgy8H3pdntPGWmMVmwwg=",
+  "sha256": "qG+hznbfVPHjWh+7N4AWO5b8X04R/GFTv9ad/WZ57Wc=",
+  "size": 1244954,
+  "title": "Contrast Continuous Application Security",
+  "url": "https://updates.jenkins.io/download/plugins/contrast-continuous-application-security/3.13/contrast-continuous-application-security.hpi",
+  "version": "3.13",
+  "wiki": "https://plugins.jenkins.io/contrast-continuous-application-security"
+}

@@ -1,0 +1,43 @@
+{
+  "buildDate": "May 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "greg2001",
+      "name": "Gregory Moltchadski"
+    }
+  ],
+  "excerpt": "String, text, boolean and choice parameters with default values set from the previous build (if any).",
+  "gav": "org.jenkins-ci.plugins:persistent-parameter:1.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/persistent-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/persistent-parameter-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23026/persistent-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23026"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "persistent-parameter",
+  "popularity": 3684,
+  "previousTimestamp": "2020-04-27T10:33:15.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2021-05-25T10:03:05.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/persistent-parameter-plugin",
+  "sha1": "X8mdHf83h7vc17ICClMbR9y4BTE=",
+  "sha256": "/lVJzxP84pTjyvpG85PurWH1efQ1OVztNxWk+bdX1Ec=",
+  "size": 52786,
+  "title": "Persistent Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/persistent-parameter/1.3/persistent-parameter.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/persistent-parameter"
+}

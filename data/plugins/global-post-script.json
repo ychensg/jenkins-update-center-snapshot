@@ -1,0 +1,44 @@
+{
+  "buildDate": "Feb 13, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "orctom",
+      "name": "Hao CHEN"
+    },
+    {
+      "developerId": "abie_in",
+      "name": "Mohammed Abdullah"
+    }
+  ],
+  "excerpt": "This plugin execute a script configured in global configure after all builds, all jobs.<br /> <b>Caution: jython script supports removed since 1.1.0</b>",
+  "gav": "org.jenkins-ci.plugins:global-post-script:1.1.4",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20637/global-post-script",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20637"
+    }
+  ],
+  "labels": [
+    "groovy-related",
+    "post-build",
+    "trigger"
+  ],
+  "name": "global-post-script",
+  "popularity": 902,
+  "previousTimestamp": "2016-08-31T13:01:54.00Z",
+  "previousVersion": "1.1.3",
+  "releaseTimestamp": "2018-02-13T08:15:31.00Z",
+  "requiredCore": "1.565.3",
+  "scm": "https://github.com/jenkinsci/global-post-script-plugin",
+  "sha1": "1EDur/sCqPv/iw763B+V19xTis8=",
+  "sha256": "o8SqzXKWH7FoVWxbiXj0BhFxoebUdl4mGtmXFx4NfTo=",
+  "size": 265288,
+  "title": "Global Post Script",
+  "url": "https://updates.jenkins.io/download/plugins/global-post-script/1.1.4/global-post-script.hpi",
+  "version": "1.1.4",
+  "wiki": "https://plugins.jenkins.io/global-post-script"
+}

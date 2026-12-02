@@ -1,0 +1,74 @@
+{
+  "buildDate": "May 24, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.15"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "2.6.5"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1.6"
+    },
+    {
+      "name": "mercurial",
+      "optional": true,
+      "version": "1.54"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "2.5.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "intland_support",
+      "name": "Support Intland"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://intland.com/codebeamer-alm-software/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">codeBeamer</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:codebeamer-xunit-importer:1.9",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21626/codebeamer-xunit-importer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21626"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "codebeamer-xunit-importer",
+  "popularity": 50,
+  "previousTimestamp": "2019-03-11T15:08:44.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2019-05-24T14:33:17.00Z",
+  "requiredCore": "2.46.3",
+  "scm": "https://github.com/jenkinsci/codebeamer-xunit-importer-plugin",
+  "sha1": "GSUmE1p7Wlq9Ws9iKwUxTY2sw2c=",
+  "sha256": "Nv9csxeHNoVNUzlY+0Y5y6/IfEiqKJvr3Nc44xdLcmo=",
+  "size": 2879874,
+  "title": "Codebeamer xUnit Importer",
+  "url": "https://updates.jenkins.io/download/plugins/codebeamer-xunit-importer/1.9/codebeamer-xunit-importer.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/codebeamer-xunit-importer"
+}

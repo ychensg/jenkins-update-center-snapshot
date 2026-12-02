@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 22, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "abdelatifaitbara",
+      "name": "Abdelatif"
+    }
+  ],
+  "excerpt": "Change the build result to help testing job configuration.",
+  "gav": "org.jenkins-ci.plugins:fail-the-build-plugin:5.v153b_2c826ef0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15895/fail-the-build-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15895"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "fail-the-build-plugin",
+  "popularity": 1390,
+  "previousTimestamp": "2011-07-18T18:19:31.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2022-12-22T13:05:48.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/fail-the-build-plugin",
+  "sha1": "rnatVpv5wa6goA2D7U6kfbntPdM=",
+  "sha256": "7lzQTaRorbLFM1JMwnZwE5Ii1MOtrbJF5pDX0K3rmjo=",
+  "size": 20865,
+  "title": "Fail The Build",
+  "url": "https://updates.jenkins.io/download/plugins/fail-the-build-plugin/5.v153b_2c826ef0/fail-the-build-plugin.hpi",
+  "version": "5.v153b_2c826ef0",
+  "wiki": "https://plugins.jenkins.io/fail-the-build-plugin"
+}

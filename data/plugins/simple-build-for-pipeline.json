@@ -1,0 +1,57 @@
+{
+  "buildDate": "Feb 26, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.15"
+    },
+    {
+      "name": "docker-workflow",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    }
+  ],
+  "excerpt": "This provides simple build DSLs for Jenkins Pipelines.",
+  "gav": "org.jenkins-ci.plugins:simple-build-for-pipeline:0.2",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21421/simple-build-for-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21421"
+    }
+  ],
+  "labels": [],
+  "name": "simple-build-for-pipeline",
+  "popularity": 676,
+  "previousTimestamp": "2016-02-24T04:50:26.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2016-02-26T04:48:17.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/simple-build-for-pipeline-plugin",
+  "sha1": "VNnnjN7CLrQsmf63J05r38fkNeo=",
+  "sha256": "g2WvamYMTnfZwu7kuI+mBWoIJMbfIm42h+6uhxL9WHk=",
+  "size": 2589919,
+  "title": "Simple Build DSL for Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/simple-build-for-pipeline/0.2/simple-build-for-pipeline.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/simple-build-for-pipeline"
+}

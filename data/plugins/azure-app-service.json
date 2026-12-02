@@ -1,0 +1,65 @@
+{
+  "buildDate": "Feb 20, 2021",
+  "defaultBranch": "dev",
+  "dependencies": [
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "0.2.11"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.1"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.4.0"
+    },
+    {
+      "name": "docker-java-api",
+      "optional": false,
+      "version": "3.0.14"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.4.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to deploys apps to Azure App Service",
+  "gav": "org.jenkins-ci.plugins:azure-app-service:1.0.2",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23036/azure-app-service",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23036"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "azure-app-service",
+  "popularity": 428,
+  "previousTimestamp": "2020-10-26T07:50:51.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2021-02-20T07:38:27.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/azure-app-service-plugin",
+  "sha1": "9LSoZ5Z8JK0NJmY3S/32vrQvcWI=",
+  "sha256": "1ebiCJPGPLaZWYvNGIvVCIIDXPeP2zMI0CsvabUpdxk=",
+  "size": 34417864,
+  "title": "Azure App Service",
+  "url": "https://updates.jenkins.io/download/plugins/azure-app-service/1.0.2/azure-app-service.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/azure-app-service"
+}

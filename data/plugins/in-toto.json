@@ -1,0 +1,46 @@
+{
+  "buildDate": "Oct 07, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.17"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "SantiagoTorres"
+    }
+  ],
+  "excerpt": "This plugin enables an in-toto BuildStep that will be used to track build information and record it as in-toto metadata.",
+  "gav": "io.jenkins.plugins:in-toto:0.3.1",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/in-toto-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/in-toto-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "in-toto",
+  "popularity": 3,
+  "previousTimestamp": "2020-02-21T22:23:03.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2020-10-07T18:21:37.00Z",
+  "requiredCore": "2.235",
+  "scm": "https://github.com/jenkinsci/in-toto-plugin",
+  "sha1": "V9722vQnl4/oMJ7VHKhsTuL/Ojs=",
+  "sha256": "EXfNJsAkMnoZrqUfveB/g4XAiYTKZrDeH6LFhevX/LI=",
+  "size": 9496946,
+  "title": "in-toto provenance agent",
+  "url": "https://updates.jenkins.io/download/plugins/in-toto/0.3.1/in-toto.hpi",
+  "version": "0.3.1",
+  "wiki": "https://plugins.jenkins.io/in-toto"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jun 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.11.0-85.v1f4e87273c33"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "railflow",
+      "name": "railflow"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with TestRail by automatically publishing test results from Jenkins to TestRail (https://www.railflow.io)",
+  "gav": "io.jenkins.plugins:railflow-testrail:73.vd5102f360906",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29524/railflow-testrail",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29524"
+    }
+  ],
+  "labels": [],
+  "name": "railflow-testrail",
+  "popularity": 16,
+  "previousTimestamp": "2024-12-27T08:26:15.00Z",
+  "previousVersion": "65.vd0b_18fa_46b_7e",
+  "releaseTimestamp": "2025-06-03T05:05:46.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/railflow-testrail-plugin",
+  "sha1": "Mcwph21BGJGtxLxbbZONhXB1w8E=",
+  "sha256": "rlQNTa3sSOUH7Kc6Urj1GkqtLRgZBWvulugqmpRWxtw=",
+  "size": 113221,
+  "title": "Railflow for TestRail",
+  "url": "https://updates.jenkins.io/download/plugins/railflow-testrail/73.vd5102f360906/railflow-testrail.hpi",
+  "version": "73.vd5102f360906",
+  "wiki": "https://plugins.jenkins.io/railflow-testrail"
+}

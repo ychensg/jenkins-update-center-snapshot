@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 16, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1026.ve06dfa_cf31c3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    }
+  ],
+  "excerpt": "Add the &#34;Disable Project&#34; button to job main pages (removed from Jenkins 2.460&#43;).",
+  "gav": "io.jenkins.plugins:disable-job-button:1.3.vf55949267366",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/disable-job-button-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/disable-job-button-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "disable-job-button",
+  "popularity": 1957,
+  "previousTimestamp": "2024-07-22T14:06:29.00Z",
+  "previousVersion": "1.v9db_352414f90",
+  "releaseTimestamp": "2025-08-16T13:00:57.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/disable-job-button-plugin",
+  "sha1": "NlH+djMxQR3Vjini94dbuwNaci0=",
+  "sha256": "X3TgJIvdPmyFoXlVL27Ad8hO3ft6K3fF/hTs5VIs9z0=",
+  "size": 8995,
+  "title": "Disable Job Button",
+  "url": "https://updates.jenkins.io/download/plugins/disable-job-button/1.3.vf55949267366/disable-job-button.hpi",
+  "version": "1.3.vf55949267366",
+  "wiki": "https://plugins.jenkins.io/disable-job-button"
+}

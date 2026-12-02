@@ -1,0 +1,32 @@
+{
+  "buildDate": "Oct 20, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:started-by-envvar:1.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16048/started-by-envvar",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16048"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "started-by-envvar",
+  "popularity": 294,
+  "releaseTimestamp": "2011-10-20T20:08:04.00Z",
+  "requiredCore": "1.409.2",
+  "scm": "https://github.com/jenkinsci/started-by-envvar-plugin",
+  "sha1": "QOvQ8y1L4z1lgH2QvYRUnYJnEco=",
+  "sha256": "KbmjZd799/UttOJlsk/JKxk1BlXL6JZ0FcAkQ+qmZq0=",
+  "size": 5105,
+  "title": "Started-By Environment Variable",
+  "url": "https://updates.jenkins.io/download/plugins/started-by-envvar/1.0/started-by-envvar.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/started-by-envvar"
+}

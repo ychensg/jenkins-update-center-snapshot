@@ -1,0 +1,29 @@
+{
+  "buildDate": "Dec 27, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kickroot",
+      "name": "Jason Nichols"
+    }
+  ],
+  "excerpt": "",
+  "gav": "com.srcclr.jenkins:srcclr-installer:1.0.2",
+  "health": 68,
+  "labels": [],
+  "name": "srcclr-installer",
+  "popularity": 15,
+  "previousTimestamp": "2016-05-09T00:18:20.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2016-12-27T12:45:54.00Z",
+  "requiredCore": "1.609.2",
+  "scm": "https://github.com/jenkinsci/srcclr-installer-plugin",
+  "sha1": "stWCaGIZSqCP/Me+PUFRYJqWfXQ=",
+  "sha256": "AdVRSUHeWg6OpKo8k/VtRhZ9UHBP0IJhmDplkl/Pvz0=",
+  "size": 11725,
+  "title": "The SourceClear Installer",
+  "url": "https://updates.jenkins.io/download/plugins/srcclr-installer/1.0.2/srcclr-installer.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/srcclr-installer"
+}

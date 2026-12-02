@@ -1,0 +1,64 @@
+{
+  "buildDate": "Aug 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "promoted-builds",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "build-flow-plugin",
+      "optional": true,
+      "version": "0.19"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": false,
+      "version": "2.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    }
+  ],
+  "excerpt": "This plugin visualize builds relations as a graph.",
+  "gav": "org.jenkins-ci.plugins:buildgraph-view:1.8",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18031/buildgraph-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18031"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/buildgraph-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buildgraph-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "buildgraph-view",
+  "popularity": 954,
+  "previousTimestamp": "2017-06-26T11:43:02.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2017-08-05T04:29:48.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/buildgraph-view-plugin",
+  "sha1": "Vsgj7OWtbXF7vk2B/+ziWy4UIRY=",
+  "sha256": "tv0dMSFU+OjYK0J4W2FXemd6n7gHWvEHjdGS0yFURGg=",
+  "size": 3079542,
+  "title": "buildgraph-view",
+  "url": "https://updates.jenkins.io/download/plugins/buildgraph-view/1.8/buildgraph-view.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/buildgraph-view"
+}

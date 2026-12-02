@@ -1,0 +1,72 @@
+{
+  "buildDate": "Sep 24, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "emoji-symbols-api",
+      "optional": false,
+      "version": "17.0-57.v8d44b_9a_b_d5ea_"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1412.v7737b_3405f86"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bakito",
+      "name": "Marc Brugger"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "strangelookingnerd",
+      "name": "Daniel Krämer"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Add Badges for a build and extend the build summary",
+  "gav": "org.jenkins-ci.plugins:badge:3.615.vb_ed967ca_b_e93",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/badge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/badge-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "ui"
+  ],
+  "name": "badge",
+  "popularity": 17242,
+  "previousTimestamp": "2026-07-21T13:49:00.00Z",
+  "previousVersion": "3.605.v7a_3387b_97a_b_6",
+  "releaseTimestamp": "2026-09-24T11:52:43.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/badge-plugin",
+  "sha1": "Awo26PQbp6++HskoxtiXYcrxxXU=",
+  "sha256": "HX6bD3+5lDwptw3zpKmNW/R57DvcGQ1X0J4MWH3nasg=",
+  "size": 57419,
+  "title": "Badge",
+  "url": "https://updates.jenkins.io/download/plugins/badge/3.615.vb_ed967ca_b_e93/badge.hpi",
+  "version": "3.615.vb_ed967ca_b_e93",
+  "wiki": "https://plugins.jenkins.io/badge"
+}

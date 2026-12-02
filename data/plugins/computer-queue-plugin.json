@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    },
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "Adds a widget to computers showing queued items that the computer can take.",
+  "gav": "jenkins.ci.plugins.computerqueue:computer-queue-plugin:54.v2ede89b_dd741",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17463/computer-queue-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17463"
+    }
+  ],
+  "labels": [],
+  "name": "computer-queue-plugin",
+  "popularity": 62,
+  "previousTimestamp": "2021-10-31T13:19:52.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2026-04-08T22:12:02.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/computer-queue-plugin",
+  "sha1": "mAlE4j9L6a2ayKSUnBK/6g4Fe8Y=",
+  "sha256": "46nAV4tBApPW7k3lzxSp64oGy+KknBkUeY0kns+xys8=",
+  "size": 6863,
+  "title": "Computer Queue",
+  "url": "https://updates.jenkins.io/download/plugins/computer-queue-plugin/54.v2ede89b_dd741/computer-queue-plugin.hpi",
+  "version": "54.v2ede89b_dd741",
+  "wiki": "https://plugins.jenkins.io/computer-queue-plugin"
+}

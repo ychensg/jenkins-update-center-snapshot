@@ -1,0 +1,145 @@
+{
+  "buildDate": "Apr 07, 2026",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.10.0-202.va_9cc16c1e476"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-143.v93b_c004f89de"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.8.1"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "1.335.ve6de40e2db_18"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "craigbarber",
+      "name": "Craig Barber"
+    },
+    {
+      "developerId": "evanbrown",
+      "name": "Evan Brown"
+    },
+    {
+      "developerId": "stephenshank",
+      "name": "Stephen Shank"
+    },
+    {
+      "developerId": "donmccasland",
+      "name": "Don McCasland"
+    },
+    {
+      "developerId": "tarahernandez",
+      "name": "Tara Hernandez"
+    },
+    {
+      "developerId": "vishalapatel",
+      "name": "Vishal Patel"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to deploy build artifacts to a Kubernetes cluster running on GKE.",
+  "gav": "org.jenkins-ci.plugins:google-kubernetes-engine:0.456.vb_ea_ee7d94048",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-kubernetes-engine-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-kubernetes-engine-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24658/google-kubernetes-engine",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24658"
+    }
+  ],
+  "labels": [
+    "google-cloud",
+    "kubernetes"
+  ],
+  "name": "google-kubernetes-engine",
+  "popularity": 851,
+  "previousTimestamp": "2026-01-05T12:31:30.00Z",
+  "previousVersion": "0.446.v6a_dd8b_0f678b_",
+  "releaseTimestamp": "2026-04-07T16:26:21.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/google-kubernetes-engine-plugin",
+  "sha1": "TpOCebZ/hWCuMRxgPFOUC6F6DcU=",
+  "sha256": "LU14pCwTfSjCcw6azZLN+rBu++U9UktbdiFaPj+m7VM=",
+  "size": 4851110,
+  "title": "Google Kubernetes Engine",
+  "url": "https://updates.jenkins.io/download/plugins/google-kubernetes-engine/0.456.vb_ea_ee7d94048/google-kubernetes-engine.hpi",
+  "version": "0.456.vb_ea_ee7d94048",
+  "wiki": "https://plugins.jenkins.io/google-kubernetes-engine"
+}

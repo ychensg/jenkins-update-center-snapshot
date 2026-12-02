@@ -1,0 +1,37 @@
+{
+  "buildDate": "May 07, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rodrigc",
+      "name": "Craig Rodrigues"
+    }
+  ],
+  "excerpt": "This plugin provides an new type of build-step and a publisher which can be used together to have an XCode project statically analyzed using the Clang Static Analyzer.",
+  "gav": "org.jenkins-ci.plugins:clang-scanbuild:1.8",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16011/clang-scanbuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16011"
+    }
+  ],
+  "labels": [
+    "ios",
+    "report"
+  ],
+  "name": "clang-scanbuild",
+  "popularity": 264,
+  "releaseTimestamp": "2016-05-07T02:37:44.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/clang-scanbuild-plugin",
+  "sha1": "/6hhYOfZYEd6w88MQU3sRvx1HS8=",
+  "sha256": "g+gNLPavwThD8536QEfQFCA3hHXXcSkbKdJYgPriVqg=",
+  "size": 69578,
+  "title": "Clang Scan-Build",
+  "url": "https://updates.jenkins.io/download/plugins/clang-scanbuild/1.8/clang-scanbuild.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/clang-scanbuild"
+}

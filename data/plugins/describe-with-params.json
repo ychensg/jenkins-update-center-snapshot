@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 16, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "liumazi",
+      "name": "liu liu"
+    }
+  ],
+  "excerpt": "Set the build description with parameters and starter.",
+  "gav": "io.jenkins.plugins:describe-with-params:1.0",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28223/describe-with-params",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28223"
+    }
+  ],
+  "labels": [],
+  "name": "describe-with-params",
+  "popularity": 290,
+  "releaseTimestamp": "2020-10-16T08:36:17.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/describe-with-params-plugin",
+  "sha1": "IPACi9OOvgRulf77QwURldRWRxQ=",
+  "sha256": "hwn8exTg6qs1FXDAJUYbjT7crEOezfcQi2CxpNWtiDE=",
+  "size": 9371,
+  "title": "Describe With Params",
+  "url": "https://updates.jenkins.io/download/plugins/describe-with-params/1.0/describe-with-params.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/describe-with-params"
+}

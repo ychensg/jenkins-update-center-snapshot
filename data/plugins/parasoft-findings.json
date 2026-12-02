@@ -1,0 +1,133 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.2-3"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.11.0-95.v22a_d30ee5d36"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "1.13.8-2"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "5.4.3-2"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "6.5.1-2"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "git-forensics",
+      "optional": false,
+      "version": "2.1.0"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "56.v1b_1c8c49374e"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-1"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "4.1.0"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.29.0-10"
+    },
+    {
+      "name": "warnings-ng",
+      "optional": false,
+      "version": "11.0.0"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1291.v51fd2a_625da_7"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "415.v434365564324"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "657.v03b_e8115821b_"
+    },
+    {
+      "name": "xunit",
+      "optional": false,
+      "version": "3.1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jacekmarzecparasoft",
+      "name": "Jacek Marzec"
+    },
+    {
+      "developerId": "benken_parasoft",
+      "name": "Joseph Benken"
+    },
+    {
+      "developerId": "yshiparasoft",
+      "name": "Yuqian Shi"
+    }
+  ],
+  "excerpt": "This plug-in collects and displays static analysis, code coverage, and test results gathered from the <a href=\"http://www.parasoft.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Parasoft</a> report XML files.",
+  "gav": "com.parasoft:parasoft-findings:10.7.8",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21627/parasoft-findings",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21627"
+    }
+  ],
+  "labels": [
+    "maven",
+    "report"
+  ],
+  "name": "parasoft-findings",
+  "popularity": 428,
+  "previousTimestamp": "2026-04-13T22:38:31.00Z",
+  "previousVersion": "10.7.7",
+  "releaseTimestamp": "2026-11-06T12:45:28.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/parasoft-findings-plugin",
+  "sha1": "CPDdYIaPJEKa6/m0k1Gk9HkWmo8=",
+  "sha256": "vtAWRyemiJpWksBVT9v7ZdVn/eMRYUHQstb9qDjAoio=",
+  "size": 7691234,
+  "title": "Parasoft Findings",
+  "url": "https://updates.jenkins.io/download/plugins/parasoft-findings/10.7.8/parasoft-findings.hpi",
+  "version": "10.7.8",
+  "wiki": "https://plugins.jenkins.io/parasoft-findings"
+}

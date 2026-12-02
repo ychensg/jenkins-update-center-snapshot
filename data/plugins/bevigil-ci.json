@@ -1,0 +1,46 @@
+{
+  "buildDate": "Feb 20, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.4.20221013-295.v8e29ea_354141"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ashikka",
+      "name": "Ashikka"
+    },
+    {
+      "developerId": "bevigil",
+      "name": "Bevigil"
+    }
+  ],
+  "excerpt": "A plugin to scan Android and ioS applications in your jenkins pipelines using CloudSek BeVigil to analyze security vulnerabilities. BeVigil can analyze code at scale and easily search for API keys, regexes, etc to see the matches in different files of an application.",
+  "gav": "io.jenkins.plugins:bevigil-ci:1.29.v3ff4d38b_843f",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bevigil-ci-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bevigil-ci-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "bevigil-ci",
+  "popularity": 2,
+  "previousTimestamp": "2023-01-10T17:45:41.00Z",
+  "previousVersion": "1.27.v800c51a_e782b",
+  "releaseTimestamp": "2025-02-20T09:02:45.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/bevigil-ci-plugin",
+  "sha1": "ImEa2AEdNytTAz0v+pt5fTXYkbM=",
+  "sha256": "Ck2/geUqx5/ug7ztM4NhVmtew1tYDQOVxB/j0HOA5iw=",
+  "size": 19569,
+  "title": "BeVigil CI",
+  "url": "https://updates.jenkins.io/download/plugins/bevigil-ci/1.29.v3ff4d38b_843f/bevigil-ci.hpi",
+  "version": "1.29.v3ff4d38b_843f",
+  "wiki": "https://plugins.jenkins.io/bevigil-ci"
+}

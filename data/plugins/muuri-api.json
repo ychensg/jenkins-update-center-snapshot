@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jul 11, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "simonsymhoven",
+      "name": "Simon Symhoven"
+    }
+  ],
+  "excerpt": "Jenkins plug-in that provides Muuri.js (https://muuri.dev).",
+  "gav": "io.jenkins.plugins:muuri-api:0.9.5-3",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/muuri-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/muuri-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "muuri-api",
+  "popularity": 245,
+  "previousTimestamp": "2021-07-19T06:01:27.00Z",
+  "previousVersion": "0.9.5-1",
+  "releaseTimestamp": "2022-07-11T09:47:55.00Z",
+  "requiredCore": "2.332.4",
+  "scm": "https://github.com/jenkinsci/muuri-api-plugin",
+  "sha1": "k9tNjzAnXTfvuFkAnzZjW2LKhKQ=",
+  "sha256": "kcF7BvtKMW74yhZTwnjngfQtZsqw3nELmCisQzFEMlQ=",
+  "size": 143309,
+  "title": "Muuri.js API",
+  "url": "https://updates.jenkins.io/download/plugins/muuri-api/0.9.5-3/muuri-api.hpi",
+  "version": "0.9.5-3",
+  "wiki": "https://plugins.jenkins.io/muuri-api"
+}

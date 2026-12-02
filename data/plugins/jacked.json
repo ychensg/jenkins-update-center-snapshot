@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 20, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sairen_carbonetes",
+      "name": "Sairen Christian"
+    }
+  ],
+  "excerpt": "Jenkins Plugin for Jacked - Vulnerability Scanner, see https://github.com/carbonetes/jacked.",
+  "gav": "io.jenkins.plugins:jacked:1.5.1",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jacked-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jacked-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jacked",
+  "popularity": 7,
+  "previousTimestamp": "2025-05-14T06:50:38.00Z",
+  "previousVersion": "1.5.0",
+  "releaseTimestamp": "2025-05-20T14:42:37.00Z",
+  "requiredCore": "2.375.4",
+  "scm": "https://github.com/jenkinsci/jacked-plugin",
+  "sha1": "uha7U1lpmYSq39FMp7Jc7XDFczM=",
+  "sha256": "4Pa8/cJkBJ8dggxmDYQWkzU4w8arwATL8+DFUSZUMq8=",
+  "size": 4019037,
+  "title": "Jacked",
+  "url": "https://updates.jenkins.io/download/plugins/jacked/1.5.1/jacked.hpi",
+  "version": "1.5.1",
+  "wiki": "https://plugins.jenkins.io/jacked"
+}

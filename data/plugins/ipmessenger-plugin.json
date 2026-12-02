@@ -1,0 +1,40 @@
+{
+  "buildDate": "May 12, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "1.5.1"
+    }
+  ],
+  "developers": [],
+  "excerpt": "send build notification to <a href=\"http://ipmsg.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">IPMessenger</a> .",
+  "gav": "org.jenkins-ci.plugins:ipmessenger-plugin:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17587/ipmessenger-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17587"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "ipmessenger-plugin",
+  "popularity": 23,
+  "previousTimestamp": "2012-05-07T14:20:51.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2012-05-12T14:59:47.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/ipmessenger-plugin",
+  "sha1": "S2J4Kjc2YI1xXbYWHpZ/guOmTjw=",
+  "sha256": "oxIwjrxBQBWrhZUnmsxkANZGGlXEpsWCjAkV6+2rgjE=",
+  "size": 11419,
+  "title": "IPMessenger",
+  "url": "https://updates.jenkins.io/download/plugins/ipmessenger-plugin/1.2/ipmessenger-plugin.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ipmessenger-plugin"
+}

@@ -1,0 +1,90 @@
+{
+  "buildDate": "Sep 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.19.0-192.v2b_a_7b_2c1dc71"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "372.va_250881b_08cd"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    },
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pratikbin",
+      "name": "pratik"
+    }
+  ],
+  "excerpt": "Provision ephemeral CreateOS Sandbox microVMs as Jenkins build agents.",
+  "gav": "io.jenkins.plugins:createos-sandbox:24.vfe318c36a_db_8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/createos-sandbox-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/createos-sandbox-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "createos-sandbox",
+  "popularity": 0,
+  "releaseTimestamp": "2026-09-30T12:16:01.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/createos-sandbox-plugin",
+  "sha1": "TEFDgvCxbChP7+TAkGBvWbITkDA=",
+  "sha256": "5lWK25asvuTty/uiEEdoEEG5h/k1HLR9ZlF3Gs5uOPo=",
+  "size": 99601,
+  "title": "CreateOS Sandbox",
+  "url": "https://updates.jenkins.io/download/plugins/createos-sandbox/24.vfe318c36a_db_8/createos-sandbox.hpi",
+  "version": "24.vfe318c36a_db_8",
+  "wiki": "https://plugins.jenkins.io/createos-sandbox"
+}

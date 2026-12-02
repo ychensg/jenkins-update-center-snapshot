@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jan 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.8-135.vb_2239d08ee90"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mc1arke",
+      "name": "Michael Clarke"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with CVS version control system using a modified version of the Netbeans cvsclient.",
+  "gav": "org.jenkins-ci.plugins:cvs:502.v02d5a_0c6b_9a_3",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15486/cvs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15486"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "cvs",
+  "popularity": 11788,
+  "previousTimestamp": "2025-05-07T11:10:12.00Z",
+  "previousVersion": "483.v69a_98dfd973b_",
+  "releaseTimestamp": "2026-01-19T14:09:37.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/cvs-plugin",
+  "sha1": "1gVGYXoD7y6Cfxy70tk4PEdG+94=",
+  "sha256": "VCG1CBTCMvmIk9ntJ1bzkE+89ZAovdZS0n10HY6hZhQ=",
+  "size": 1339860,
+  "title": "CVS",
+  "url": "https://updates.jenkins.io/download/plugins/cvs/502.v02d5a_0c6b_9a_3/cvs.hpi",
+  "version": "502.v02d5a_0c6b_9a_3",
+  "wiki": "https://plugins.jenkins.io/cvs"
+}

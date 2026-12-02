@@ -1,0 +1,66 @@
+{
+  "buildDate": "May 25, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.0.2"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.1-344.v6eb_55303dc3e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "erwyn",
+      "name": "Martin Goyot"
+    },
+    {
+      "developerId": "crobinson",
+      "name": "Clarck Robinson"
+    }
+  ],
+  "excerpt": "API Client for <a href=\"https://tuleap.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tuleap</a>.",
+  "gav": "io.jenkins.plugins:tuleap-api:2.5.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27220/tuleap-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27220"
+    }
+  ],
+  "labels": [],
+  "name": "tuleap-api",
+  "popularity": 102,
+  "previousTimestamp": "2023-03-03T11:36:46.00Z",
+  "previousVersion": "2.5.1",
+  "releaseTimestamp": "2023-05-25T12:40:22.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/tuleap-api-plugin",
+  "sha1": "nWjh9X+eNdK9BFhynasW9OB+lgU=",
+  "sha256": "3AqyxfxcZfLj4+dM0dCjP5rcETcMVWboJGRRpbtaCYw=",
+  "size": 4122318,
+  "title": "Tuleap API",
+  "url": "https://updates.jenkins.io/download/plugins/tuleap-api/2.5.2/tuleap-api.hpi",
+  "version": "2.5.2",
+  "wiki": "https://plugins.jenkins.io/tuleap-api"
+}

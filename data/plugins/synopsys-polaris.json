@@ -1,0 +1,82 @@
+{
+  "buildDate": "Apr 09, 2024",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1139.veb_9579fca_33b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "2729.2732.vda_e3f07b_5a_f8"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.83"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1203.v7b_7023424efe"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "622.vb_8e7c15b_c95a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gkillough",
+      "name": "Inactive Account"
+    },
+    {
+      "developerId": "jrichard",
+      "name": "James Richard"
+    },
+    {
+      "developerId": "akamen",
+      "name": "Ari Kamen"
+    },
+    {
+      "developerId": "bdsoss",
+      "name": "Black Duck Software"
+    }
+  ],
+  "excerpt": "Synopsys Coverity on Polaris",
+  "gav": "org.jenkins-ci.plugins:synopsys-polaris:1.4.0",
+  "health": 52,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27229/synopsys-polaris",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27229"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "synopsys-polaris",
+  "popularity": 130,
+  "previousTimestamp": "2023-06-28T13:30:53.00Z",
+  "previousVersion": "1.3.4",
+  "releaseTimestamp": "2024-04-09T14:49:23.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/synopsys-polaris-plugin",
+  "sha1": "XppmtOdjIgv+7eqmsltmM2j/UQk=",
+  "sha256": "WdeYwkSgTGwIiJ3yof1ITsSlcZraiECA+g1MyYr8xfM=",
+  "size": 6221276,
+  "title": "Synopsys Coverity on Polaris",
+  "url": "https://updates.jenkins.io/download/plugins/synopsys-polaris/1.4.0/synopsys-polaris.hpi",
+  "version": "1.4.0",
+  "wiki": "https://plugins.jenkins.io/synopsys-polaris"
+}

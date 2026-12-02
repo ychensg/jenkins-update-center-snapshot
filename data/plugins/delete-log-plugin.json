@@ -1,0 +1,31 @@
+{
+  "buildDate": "Apr 30, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin add action delete log to build page. If the build is build of matrix job, the action delete log for all its configurations too.",
+  "gav": "org.jenkins-ci.plugins:delete-log-plugin:1.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17494/delete-log-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17494"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "delete-log-plugin",
+  "popularity": 152,
+  "releaseTimestamp": "2012-04-30T03:19:11.00Z",
+  "requiredCore": "1.461",
+  "scm": "https://github.com/jenkinsci/delete-log-plugin",
+  "sha1": "LpyHRmwF80Ok48m9xkvd7vF1bps=",
+  "sha256": "M5ZJHPAOTfDO3SQ9wVUWzdpzUiYUEHKTjH/TzHCAfrs=",
+  "size": 8126,
+  "title": "Delete log",
+  "url": "https://updates.jenkins.io/download/plugins/delete-log-plugin/1.0/delete-log-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/delete-log-plugin"
+}

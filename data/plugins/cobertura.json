@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 08, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "code-coverage-api",
+      "optional": false,
+      "version": "1.1.0"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.10"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tamini",
+      "name": "Tristan Amini"
+    },
+    {
+      "developerId": "mbarrien",
+      "name": "Michael Barrientos"
+    },
+    {
+      "developerId": "schristou",
+      "name": "Steven Christou"
+    },
+    {
+      "developerId": "jeffpearce",
+      "name": "Jeff Pearce"
+    },
+    {
+      "developerId": "cizezsy",
+      "name": "Shenyu Zheng"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://cobertura.sf.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cobertura coverage reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:cobertura:1.17",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cobertura-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cobertura-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "maven",
+    "report"
+  ],
+  "name": "cobertura",
+  "popularity": 11870,
+  "previousTimestamp": "2020-03-03T04:01:32.00Z",
+  "previousVersion": "1.16",
+  "releaseTimestamp": "2021-11-08T18:59:47.00Z",
+  "requiredCore": "2.204.1",
+  "scm": "https://github.com/jenkinsci/cobertura-plugin",
+  "sha1": "OLFj1TC+sVbrIIV95f71lgKr0YE=",
+  "sha256": "JpWHo2zhqmh7KiykRutWnlU03/cUEyl+YA35sNkuRxE=",
+  "size": 2412469,
+  "title": "Cobertura",
+  "url": "https://updates.jenkins.io/download/plugins/cobertura/1.17/cobertura.hpi",
+  "version": "1.17",
+  "wiki": "https://plugins.jenkins.io/cobertura"
+}

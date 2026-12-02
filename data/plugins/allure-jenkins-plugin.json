@@ -1,0 +1,88 @@
+{
+  "buildDate": "Sep 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.84-291.v9f17b_21896e2"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.83"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "905.vcc6831e8760a_"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1412.v7737b_3405f86"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "eroshenkoam",
+      "name": "Artem Eroshenko"
+    },
+    {
+      "developerId": "baev",
+      "name": "Dmitry"
+    }
+  ],
+  "excerpt": "Generate and publish Allure reports from Jenkins builds.",
+  "gav": "org.allurereport.jenkins:allure-jenkins-plugin:3.0.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/allure-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/allure-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "allure-jenkins-plugin",
+  "popularity": 15040,
+  "previousTimestamp": "2026-08-28T16:54:41.00Z",
+  "previousVersion": "2.37.0",
+  "releaseTimestamp": "2026-09-07T16:11:14.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/allure-plugin",
+  "sha1": "h3E7iosrEn5HAUREjGXjkbYnHbU=",
+  "sha256": "nVs2AcDPXOT+hurofj7YdSi2IYhXZ2pAiISaXBderCQ=",
+  "size": 24495309,
+  "title": "Allure",
+  "url": "https://updates.jenkins.io/download/plugins/allure-jenkins-plugin/3.0.0/allure-jenkins-plugin.hpi",
+  "version": "3.0.0",
+  "wiki": "https://plugins.jenkins.io/allure-jenkins-plugin"
+}

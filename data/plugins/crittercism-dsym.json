@@ -1,0 +1,33 @@
+{
+  "buildDate": "Mar 20, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin uploads dSYM files to Crittercism.",
+  "gav": "org.jenkins-ci.plugins:crittercism-dsym:1.1",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17562/crittercism-dsym",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17562"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload",
+    "adopt-this-plugin"
+  ],
+  "name": "crittercism-dsym",
+  "popularity": 24,
+  "releaseTimestamp": "2013-03-20T19:59:24.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/crittercism-dsym-plugin",
+  "sha1": "wfruWwlBHpcURQ1++Vk5q2VLDlg=",
+  "sha256": "6qi2H37zX4Wgrv/wivHRZre/Yl71Gv+5svg1UAiMcAE=",
+  "size": 884176,
+  "title": "crittercism-dsym",
+  "url": "https://updates.jenkins.io/download/plugins/crittercism-dsym/1.1/crittercism-dsym.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/crittercism-dsym"
+}

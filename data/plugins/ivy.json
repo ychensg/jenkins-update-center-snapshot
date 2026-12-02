@@ -1,0 +1,75 @@
+{
+  "buildDate": "Aug 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "ant",
+      "optional": false,
+      "version": "513.vde9e7b_a_0da_0f"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "nant",
+      "optional": true,
+      "version": "248.vcc8a_3eec8db_a"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to automatically configure project dependencies using the <a href=\"http://ant.apache.org/ivy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ivy</a> dependency management system.",
+  "gav": "org.jenkins-ci.plugins:ivy:609.v66779e68503d",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ivy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ivy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "trigger"
+  ],
+  "name": "ivy",
+  "popularity": 11938,
+  "previousTimestamp": "2026-01-15T17:00:01.00Z",
+  "previousVersion": "604.v6dd214d04ef3",
+  "releaseTimestamp": "2026-08-01T11:05:49.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ivy-plugin",
+  "sha1": "apqslekMjw+h5t8Eg8Kdf+1b5MQ=",
+  "sha256": "oNBqYtGR+qxibchnGI3cn+zKqnFMJdE1U1SYhqHI160=",
+  "size": 2033231,
+  "title": "Ivy",
+  "url": "https://updates.jenkins.io/download/plugins/ivy/609.v66779e68503d/ivy.hpi",
+  "version": "609.v66779e68503d",
+  "wiki": "https://plugins.jenkins.io/ivy"
+}

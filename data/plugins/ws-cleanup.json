@@ -1,0 +1,63 @@
+{
+  "buildDate": "Aug 11, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "resource-disposer",
+      "optional": false,
+      "version": "0.25"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    },
+    {
+      "developerId": "pajasoft",
+      "name": "Pavel Janoušek"
+    }
+  ],
+  "excerpt": "This plugin deletes the project workspace when invoked.",
+  "gav": "org.jenkins-ci.plugins:ws-cleanup:0.49",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15930/ws-cleanup",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15930"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "post-build"
+  ],
+  "name": "ws-cleanup",
+  "popularity": 200486,
+  "previousTimestamp": "2024-10-30T18:48:32.00Z",
+  "previousVersion": "0.48",
+  "releaseTimestamp": "2025-08-11T18:43:16.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ws-cleanup-plugin",
+  "sha1": "ekpauBGfkSRooE88dU0vkbAXapc=",
+  "sha256": "O/X7xLby9er4v017AlQlc+pTejo4Ajo9U80kUg2+zQU=",
+  "size": 44505,
+  "title": "Workspace Cleanup",
+  "url": "https://updates.jenkins.io/download/plugins/ws-cleanup/0.49/ws-cleanup.hpi",
+  "version": "0.49",
+  "wiki": "https://plugins.jenkins.io/ws-cleanup"
+}

@@ -1,0 +1,118 @@
+{
+  "buildDate": "May 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.3-2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://eclipse-ee4j.github.io/jaxb-ri/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta XML Binding</a> API for other plugins.",
+  "gav": "io.jenkins.plugins:jakarta-xml-bind-api:4.0.9-19.v2b_a_5b_44d9a_1c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jakarta-xml-bind-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jakarta-xml-bind-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jakarta-xml-bind-api",
+  "popularity": 104646,
+  "previousTimestamp": "2025-12-31T13:32:49.00Z",
+  "previousVersion": "4.0.6-12.vb_1833c1231d3",
+  "releaseTimestamp": "2026-05-30T18:06:08.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/jakarta-xml-bind-api-plugin",
+  "sha1": "O0x1Tj//ZIOYKqKwIfNnrkbSTmw=",
+  "sha256": "L1kieTZofsAPfqYrVQ56bpyGzaNCPzVn/+ZrvfI1/7U=",
+  "size": 1134466,
+  "title": "Jakarta XML Binding API",
+  "url": "https://updates.jenkins.io/download/plugins/jakarta-xml-bind-api/4.0.9-19.v2b_a_5b_44d9a_1c/jakarta-xml-bind-api.hpi",
+  "version": "4.0.9-19.v2b_a_5b_44d9a_1c",
+  "wiki": "https://plugins.jenkins.io/jakarta-xml-bind-api"
+}

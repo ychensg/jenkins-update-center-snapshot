@@ -1,0 +1,60 @@
+{
+  "buildDate": "Mar 24, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "0.2.11"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "azsf_msft",
+      "name": "Azure ServiceFabric"
+    }
+  ],
+  "excerpt": "Plugin for deploying <a href=\"https://azure.microsoft.com/en-us/services/service-fabric/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> Azure Service Fabric </a> applications.",
+  "gav": "org.jenkins-ci.plugins:service-fabric:1.6",
+  "health": 15,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/service-fabric-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/service-fabric-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "service-fabric",
+  "popularity": 66,
+  "previousTimestamp": "2019-04-18T07:00:47.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2021-03-24T13:08:30.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/service-fabric-plugin",
+  "sha1": "Hz8duU4gLtGi+hWb8Cotfc15lZY=",
+  "sha256": "1Ecvo7U79lYRAhBQ1FK3Fa1Ur8hBsVHZy7vWiaRBMLA=",
+  "size": 27620138,
+  "title": "Azure Service Fabric",
+  "url": "https://updates.jenkins.io/download/plugins/service-fabric/1.6/service-fabric.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/service-fabric"
+}

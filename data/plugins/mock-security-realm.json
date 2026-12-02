@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    }
+  ],
+  "excerpt": "Installs a dummy security realm with no actual security. Useless in a production server; only useful for evaluating the Jenkins UI elements related to user management and authorization.",
+  "gav": "org.jenkins-ci.plugins:mock-security-realm:134.v31b_1cc496b_43",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mock-security-realm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mock-security-realm-plugin/issues"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "mock-security-realm",
+  "popularity": 124,
+  "previousTimestamp": "2025-03-03T17:11:48.00Z",
+  "previousVersion": "106.va_5286004db_2e",
+  "releaseTimestamp": "2026-04-28T23:09:06.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mock-security-realm-plugin",
+  "sha1": "ar/P+GP9aCfXp8rassGL43VSBEw=",
+  "sha256": "A6LJJ9UZ0Xw/dt9iV1j4eDOq7HUaYRqxx/UpA3r+ry4=",
+  "size": 14503,
+  "title": "Mock Security Realm",
+  "url": "https://updates.jenkins.io/download/plugins/mock-security-realm/134.v31b_1cc496b_43/mock-security-realm.hpi",
+  "version": "134.v31b_1cc496b_43",
+  "wiki": "https://plugins.jenkins.io/mock-security-realm"
+}

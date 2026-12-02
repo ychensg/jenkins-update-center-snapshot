@@ -1,0 +1,33 @@
+{
+  "buildDate": "Feb 14, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin analyzes tasks (displayed on tabpanel) and sends string &#34;accomplished&#34; or &#34;failed&#34; to target server via UDP.",
+  "gav": "org.jenkins-ci.plugins:nis-notification-lamp:1.131",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nis-notification-lamp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nis-notification-lamp-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "nis-notification-lamp",
+  "popularity": 8,
+  "previousTimestamp": "2013-02-07T14:37:42.00Z",
+  "previousVersion": "1.130",
+  "releaseTimestamp": "2013-02-14T18:36:18.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/nis-notification-lamp-plugin",
+  "sha1": "+wJpQzjvtuOS+wAHlif0Mm8uf3A=",
+  "sha256": "YosC0t//9D1rqJhjvs/q+Wg6RceLBajXEerlET11La4=",
+  "size": 604390,
+  "title": "NIS notification lamp",
+  "url": "https://updates.jenkins.io/download/plugins/nis-notification-lamp/1.131/nis-notification-lamp.hpi",
+  "version": "1.131",
+  "wiki": "https://plugins.jenkins.io/nis-notification-lamp"
+}

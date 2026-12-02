@@ -1,0 +1,50 @@
+{
+  "buildDate": "Mar 10, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.10-2.0"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bksaville",
+      "name": "Brian Saville"
+    }
+  ],
+  "excerpt": "Adds the ability to publish run results to Cortex directly using the Prometheus push endpoint.",
+  "gav": "io.jenkins.plugins:cortex-metrics:1.0.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cortex-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cortex-metrics-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cortex-metrics",
+  "popularity": 93,
+  "releaseTimestamp": "2021-03-10T04:29:30.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/cortex-metrics-plugin",
+  "sha1": "xd/cv967yxaHMpUPlX6aJEuy6H4=",
+  "sha256": "1N0nBQitJrDso3T4ZJIu41xyog/hUOmLYACDnsTR34c=",
+  "size": 4109147,
+  "title": "Cortex Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/cortex-metrics/1.0.1/cortex-metrics.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/cortex-metrics"
+}

@@ -1,0 +1,133 @@
+{
+  "buildDate": "Dec 08, 2025",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.1.8-133.v17b_1ff2e0599"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "2.0.2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.10.0-78.v3e7b_ea_d5a_fe1"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "5.4.0-7"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "6.4.2-1"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-1"
+    },
+    {
+      "name": "localization-support",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "3.8.0"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "201.vd2a_b_5a_468a_a_6"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "865.v43e78cc44e0d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1319.v7eb_51b_3a_c97b_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1304.vc85a_b_ca_96613"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "822.824.v14451b_c0fd42"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "179.vc5cb_98f6db_38"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ganeshborle",
+      "name": "Ganesh Borle"
+    },
+    {
+      "developerId": "al3xanndru",
+      "name": "Alexandru"
+    },
+    {
+      "developerId": "cristiancotovanu",
+      "name": "Cristian"
+    },
+    {
+      "developerId": "andreidinca",
+      "name": "Andrei"
+    },
+    {
+      "developerId": "leonard_apostoaie",
+      "name": "Leonard"
+    }
+  ],
+  "excerpt": "This plugin allows you to build and deploy UiPath automation processes.",
+  "gav": "org.jenkins-ci.plugins:uipath-automation-package:6.1.340.v334e605fb_d20",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/uipath-automation-package-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/uipath-automation-package-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25125/uipath-automation-package",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25125"
+    }
+  ],
+  "labels": [],
+  "name": "uipath-automation-package",
+  "popularity": 463,
+  "previousTimestamp": "2025-11-06T10:02:38.00Z",
+  "previousVersion": "6.0.332.v34005c6b_9c7a_",
+  "releaseTimestamp": "2025-12-08T13:01:44.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/uipath-automation-package-plugin",
+  "sha1": "j9GZgIKW03UcpGCeWSVtmzZeqXA=",
+  "sha256": "mTt7BUPwWYlapen+q2Pfj9+UOF1dvhkLKlrXyMlGwPE=",
+  "size": 113922161,
+  "title": "UiPath",
+  "url": "https://updates.jenkins.io/download/plugins/uipath-automation-package/6.1.340.v334e605fb_d20/uipath-automation-package.hpi",
+  "version": "6.1.340.v334e605fb_d20",
+  "wiki": "https://plugins.jenkins.io/uipath-automation-package"
+}

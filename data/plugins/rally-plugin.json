@@ -1,0 +1,53 @@
+{
+  "buildDate": "Nov 15, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.9.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mikerogers_",
+      "name": "Mike Rogers"
+    },
+    {
+      "developerId": "tushar686",
+      "name": "Tushar Shine"
+    }
+  ],
+  "excerpt": "Updates Rally Task and ChangeSet data based on your commit messages",
+  "gav": "org.jenkins-ci.plugins:rally-plugin:2.2.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rally-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rally-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18734/rally-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18734"
+    }
+  ],
+  "labels": [
+    "scm-related"
+  ],
+  "name": "rally-plugin",
+  "popularity": 64,
+  "previousTimestamp": "2015-11-24T12:42:48.00Z",
+  "previousVersion": "2.2.1",
+  "releaseTimestamp": "2016-11-15T21:02:41.00Z",
+  "requiredCore": "1.565.3",
+  "scm": "https://github.com/jenkinsci/rally-plugin",
+  "sha1": "mTTW4HeOsN+JQpgbN3uOM+CVKxU=",
+  "sha256": "19RTKQ0EfMQSDrOx0AwBP3bKCa/1kxeeZ1esJ4Aimyg=",
+  "size": 2368281,
+  "title": "Rally",
+  "url": "https://updates.jenkins.io/download/plugins/rally-plugin/2.2.2/rally-plugin.hpi",
+  "version": "2.2.2",
+  "wiki": "https://plugins.jenkins.io/rally-plugin"
+}

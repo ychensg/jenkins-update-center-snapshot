@@ -1,0 +1,126 @@
+{
+  "buildDate": "Mar 04, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Adds Unix Pluggable Authentication Module (PAM) support to Jenkins",
+  "gav": "org.jenkins-ci.plugins:pam-auth:1.12",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17502/pam-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17502"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "pam-auth",
+  "popularity": 145802,
+  "previousTimestamp": "2024-05-30T11:51:34.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2025-03-04T14:17:26.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/pam-auth-plugin",
+  "sha1": "6G8qS9FoyOyFBnfM7fIVjD795UI=",
+  "sha256": "4Q9l6TO1Uek/JA1bw0B2zQgduSZrGGYdSGL/1slmDoU=",
+  "size": 39567,
+  "title": "PAM Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/pam-auth/1.12/pam-auth.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/pam-auth"
+}

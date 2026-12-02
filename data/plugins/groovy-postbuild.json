@@ -1,0 +1,69 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "badge",
+      "optional": false,
+      "version": "3.605.v7a_3387b_97a_b_6"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "905.vcc6831e8760a_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1412.v7737b_3405f86"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "sekator778",
+      "name": "Oleksandr"
+    }
+  ],
+  "excerpt": "Groovy postbuild task.",
+  "gav": "org.jvnet.hudson.plugins:groovy-postbuild:335.vf10eb_c1b_5e14",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/groovy-postbuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/groovy-postbuild-plugin/issues"
+    }
+  ],
+  "labels": [
+    "groovy-related",
+    "post-build"
+  ],
+  "name": "groovy-postbuild",
+  "popularity": 15006,
+  "previousTimestamp": "2026-10-01T06:21:10.00Z",
+  "previousVersion": "332.v2d57689332e2",
+  "releaseTimestamp": "2026-10-14T05:54:49.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/groovy-postbuild-plugin",
+  "sha1": "tIB2NPZNMYpJD2yh8eBLxwKJ1rQ=",
+  "sha256": "q3Athp8m/0RJL64FU11Fw0PFdMoMCxDSYUBpuKrfrpw=",
+  "size": 36911,
+  "title": "Groovy Postbuild",
+  "url": "https://updates.jenkins.io/download/plugins/groovy-postbuild/335.vf10eb_c1b_5e14/groovy-postbuild.hpi",
+  "version": "335.vf10eb_c1b_5e14",
+  "wiki": "https://plugins.jenkins.io/groovy-postbuild"
+}

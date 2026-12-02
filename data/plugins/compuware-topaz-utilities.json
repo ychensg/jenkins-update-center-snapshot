@@ -1,0 +1,57 @@
+{
+  "buildDate": "May 19, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.12"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin provides access to various Compuware Topaz utilities, such as submitting Jobs on the mainframe.",
+  "gav": "com.compuware.jenkins:compuware-topaz-utilities:1.0.9",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24220/compuware-topaz-utilities",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24220"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-topaz-utilities",
+  "popularity": 34,
+  "previousTimestamp": "2021-07-16T15:27:16.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2022-05-19T17:11:09.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/compuware-topaz-utilities-plugin",
+  "sha1": "HF/HkicOXSbCfR3ralIojbSw4g8=",
+  "sha256": "sGs0SlSniWo4QW30vD+nuAxM7fh+i2qt7yxpyolg4/o=",
+  "size": 23094,
+  "title": "Compuware Topaz Utilities",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-topaz-utilities/1.0.9/compuware-topaz-utilities.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/compuware-topaz-utilities"
+}

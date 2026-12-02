@@ -1,0 +1,57 @@
+{
+  "buildDate": "Oct 17, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "osf-builder-suite-for-sfcc-credentials",
+      "optional": false,
+      "version": "1.0.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danechitoaie",
+      "name": "Daniel Anechitoaie"
+    }
+  ],
+  "excerpt": "Run a Salesforce Commerce Cloud job",
+  "gav": "io.jenkins.plugins:osf-builder-suite-for-sfcc-run-job:1.0.5",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-run-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-run-job-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "osf-builder-suite-for-sfcc-run-job",
+  "popularity": 38,
+  "previousTimestamp": "2022-04-07T14:45:20.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2022-10-17T08:01:37.00Z",
+  "requiredCore": "2.263.4",
+  "scm": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-run-job-plugin",
+  "sha1": "iYbneESbol8x/xEnoU/MGEjFgsI=",
+  "sha256": "e8/CzXBl1/TbHYRUv2h5zviB77oB9zgGvtrNJvc+qyQ=",
+  "size": 8113906,
+  "title": "OSF Builder Suite For Salesforce Commerce Cloud :: Run Job",
+  "url": "https://updates.jenkins.io/download/plugins/osf-builder-suite-for-sfcc-run-job/1.0.5/osf-builder-suite-for-sfcc-run-job.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/osf-builder-suite-for-sfcc-run-job"
+}

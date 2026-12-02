@@ -1,0 +1,58 @@
+{
+  "buildDate": "Aug 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1053.vd62fb_b_f7367b_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ffromm",
+      "name": "Frederik Fromm"
+    },
+    {
+      "developerId": "dmone",
+      "name": "Denis Mone"
+    }
+  ],
+  "excerpt": "This plugin blocks a build if one of the given jobs is running. The blocking behaviour can be configured to block builds on node or global level and to scan the queue and block if blocking jobs are about to run.",
+  "gav": "org.jenkins-ci.plugins:build-blocker-plugin:177.ve433d85b_3fd7",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17470/build-blocker-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17470"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "build-blocker-plugin",
+  "popularity": 9797,
+  "previousTimestamp": "2026-03-25T17:22:06.00Z",
+  "previousVersion": "175.vc57a_d7dff5b_4",
+  "releaseTimestamp": "2026-08-26T06:35:07.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/build-blocker-plugin",
+  "sha1": "vjDSCydlkVTbO4mFblFFhckNrjs=",
+  "sha256": "R+ZfnqVDxek75d9onMqZRH5NMJA4qn0ayuNEwxXWM8k=",
+  "size": 31585,
+  "title": "Build Blocker",
+  "url": "https://updates.jenkins.io/download/plugins/build-blocker-plugin/177.ve433d85b_3fd7/build-blocker-plugin.hpi",
+  "version": "177.ve433d85b_3fd7",
+  "wiki": "https://plugins.jenkins.io/build-blocker-plugin"
+}

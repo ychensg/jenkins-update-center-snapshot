@@ -1,0 +1,32 @@
+{
+  "buildDate": "Oct 02, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Supported browsersAll available browsersCurrent release of all major browsersBrowsers currently supported in Yahoo&#39;s Graded Browser SupportUpcoming alphas/betas of popular browsersPopular browsers and their upcoming alphas/betas <br />",
+  "gav": "com.javaclimber.jenkins.testswarmplugin:jenkins-testswarm-plugin:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17605/jenkins-testswarm-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17605"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "jenkins-testswarm-plugin",
+  "popularity": 18,
+  "releaseTimestamp": "2012-10-02T07:14:19.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/testswarm-plugin",
+  "sha1": "il4+Q/8yWZO1vDD5pxU/4kwKAiA=",
+  "sha256": "7Vf7j5/QhbSp/5XWRTM6MxJPzHjWRLTW/G6rPuq+nEI=",
+  "size": 2937098,
+  "title": "jenkins-testswarm-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-testswarm-plugin/1.2/jenkins-testswarm-plugin.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/jenkins-testswarm-plugin"
+}

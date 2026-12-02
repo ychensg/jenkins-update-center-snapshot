@@ -1,0 +1,36 @@
+{
+  "buildDate": "Apr 18, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "agovindaraju",
+      "name": "Agila Govindaraju"
+    }
+  ],
+  "excerpt": "This plugin adds vRealize Orchestrator support to Jenkins. It supports both basic auth and SSO auth.",
+  "gav": "org.jenkins-ci.plugins:vmware-vrealize-orchestrator:3.0",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21137/vmware-vrealize-orchestrator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21137"
+    }
+  ],
+  "labels": [],
+  "name": "vmware-vrealize-orchestrator",
+  "popularity": 25,
+  "previousTimestamp": "2016-04-06T03:57:12.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2016-04-18T15:44:02.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/vmware-vrealize-orchestrator-plugin",
+  "sha1": "Op+D+OMMpwzt/cKdOCc+C5LiJj0=",
+  "sha256": "h+MPu5ozoMlgqweNoUew90qCkjxDB4KCYRp/Lejo9qw=",
+  "size": 2244167,
+  "title": "vRealize Orchestrator",
+  "url": "https://updates.jenkins.io/download/plugins/vmware-vrealize-orchestrator/3.0/vmware-vrealize-orchestrator.hpi",
+  "version": "3.0",
+  "wiki": "https://plugins.jenkins.io/vmware-vrealize-orchestrator"
+}

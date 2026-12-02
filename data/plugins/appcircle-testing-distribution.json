@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jul 27, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-41.v94e11e6de726"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "appcircle",
+      "name": "appcircle"
+    }
+  ],
+  "excerpt": "Appcircle Testing Distribution enables the binary distribution of Android (.apk, .aab) and iOS (.ipa) files, allowing teams to create test groups and share builds using enterprise authentication methods such as SSO and LDAP.",
+  "gav": "io.jenkins.plugins:appcircle-testing-distribution:93.v4da_e73a_ef94d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appcircle-testing-distribution-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appcircle-testing-distribution-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "ios",
+    "test"
+  ],
+  "name": "appcircle-testing-distribution",
+  "popularity": 5,
+  "previousTimestamp": "2026-06-29T13:54:04.00Z",
+  "previousVersion": "2.0.0-rc87.0a_72542fc721",
+  "releaseTimestamp": "2026-07-27T15:44:39.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/appcircle-testing-distribution-plugin",
+  "sha1": "rX6Z3ZzGDgyvSnGGea4gYCnC8FI=",
+  "sha256": "9t570KTtrg9eKLkyqCZScHDGghI/NkjDljJrOphiKNo=",
+  "size": 25422,
+  "title": "Appcircle Testing Distribution",
+  "url": "https://updates.jenkins.io/download/plugins/appcircle-testing-distribution/93.v4da_e73a_ef94d/appcircle-testing-distribution.hpi",
+  "version": "93.v4da_e73a_ef94d",
+  "wiki": "https://plugins.jenkins.io/appcircle-testing-distribution"
+}

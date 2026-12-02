@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 18, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rpetti",
+      "name": "Rob Petti"
+    }
+  ],
+  "excerpt": "Display upstream changes plugin.",
+  "gav": "org.jvnet.hudson.plugins:display-upstream-changes:0.3.2",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16531/display-upstream-changes",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16531"
+    }
+  ],
+  "labels": [],
+  "name": "display-upstream-changes",
+  "popularity": 379,
+  "previousTimestamp": "2012-03-29T20:06:54.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2016-10-18T22:06:47.00Z",
+  "requiredCore": "1.565",
+  "scm": "https://github.com/jenkinsci/display-upstream-changes-plugin",
+  "sha1": "gtDiRHCvBf5Z2hrwfOIUNdM7Wmg=",
+  "sha256": "8XDuZUXJ9BmvrkOW/U323ty+7gtjpPduShJyxypz+kQ=",
+  "size": 12616,
+  "title": "Display Upstream Changes",
+  "url": "https://updates.jenkins.io/download/plugins/display-upstream-changes/0.3.2/display-upstream-changes.hpi",
+  "version": "0.3.2",
+  "wiki": "https://plugins.jenkins.io/display-upstream-changes"
+}

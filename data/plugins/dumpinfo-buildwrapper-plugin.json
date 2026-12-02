@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jan 30, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.hudson-ci.org/display/HUDSON/DumpInfo&#43;BuildWrapper&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dump Info BuildWrapper Plugin</a> allows jobs to automatically dump some important Hudson-specific information into the job log.",
+  "gav": "org.jvnet.hudson.plugins:dumpinfo-buildwrapper-plugin:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15782/dumpinfo-buildwrapper-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15782"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "dumpinfo-buildwrapper-plugin",
+  "popularity": 62,
+  "previousTimestamp": "2011-01-28T01:02:28.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2011-01-30T14:41:18.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/dumpinfo-buildwrapper-plugin",
+  "sha1": "92iZEr3drLGGGRUKgrRjVdExraQ=",
+  "sha256": "v/IhCVrDedpxCUJBfBzHYYBW8UhyBXTb4yZNjk2hJoQ=",
+  "size": 22524,
+  "title": "Dump Info BuildWrapper",
+  "url": "https://updates.jenkins.io/download/plugins/dumpinfo-buildwrapper-plugin/1.1/dumpinfo-buildwrapper-plugin.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/dumpinfo-buildwrapper-plugin"
+}

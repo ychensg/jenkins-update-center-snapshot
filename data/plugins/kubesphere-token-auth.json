@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 17, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "shaowenchen",
+      "name": "shaowen chen"
+    },
+    {
+      "developerId": "zhuxiaoyang",
+      "name": "zhu xiaoyang"
+    },
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    }
+  ],
+  "excerpt": "Kubesphere auth use token with kubesphere API-Gateway",
+  "gav": "io.jenkins.plugins:kubesphere-token-auth:1.7",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28420/kubesphere-token-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28420"
+    }
+  ],
+  "labels": [],
+  "name": "kubesphere-token-auth",
+  "popularity": 44,
+  "releaseTimestamp": "2020-11-17T01:58:26.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/kubesphere-token-auth-plugin",
+  "sha1": "h4jw8n7h8YFfNmk9VfOEr9gdw3g=",
+  "sha256": "V/Ye6Hr8kvtM+u/dg+N+gOdB0KwyMJ7sP9i3drYGjhA=",
+  "size": 352432,
+  "title": "Kubesphere Token Auth",
+  "url": "https://updates.jenkins.io/download/plugins/kubesphere-token-auth/1.7/kubesphere-token-auth.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/kubesphere-token-auth"
+}

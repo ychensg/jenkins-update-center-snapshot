@@ -1,0 +1,54 @@
+{
+  "buildDate": "Apr 12, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joe99000",
+      "name": "Joe Offenberg"
+    },
+    {
+      "developerId": "emizell",
+      "name": "Eric Mizell"
+    },
+    {
+      "developerId": "daverted",
+      "name": "Dave Snyder"
+    },
+    {
+      "developerId": "ccaspanello",
+      "name": "Chris Caspanello"
+    }
+  ],
+  "excerpt": "Provides a mechanism for determining if a new build has generated errors in OverOps.",
+  "gav": "org.overops.plugins:overops-query:3.0.3",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/overops-query-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/overops-query-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "overops-query",
+  "popularity": 12,
+  "previousTimestamp": "2021-03-19T14:59:24.00Z",
+  "previousVersion": "3.0.2",
+  "releaseTimestamp": "2021-04-12T19:40:19.00Z",
+  "requiredCore": "2.46.3",
+  "scm": "https://github.com/jenkinsci/overops-query-plugin",
+  "sha1": "tlFsrSIqvei5krCz1wupkhEg4s4=",
+  "sha256": "oP3vtNMcd+oyF6tcWNpz0mOr/y2Qil3Af6KEoVhYu8g=",
+  "size": 3219710,
+  "title": "OverOps Query",
+  "url": "https://updates.jenkins.io/download/plugins/overops-query/3.0.3/overops-query.hpi",
+  "version": "3.0.3",
+  "wiki": "https://plugins.jenkins.io/overops-query"
+}

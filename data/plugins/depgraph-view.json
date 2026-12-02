@@ -1,0 +1,95 @@
+{
+  "buildDate": "Dec 18, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "2.18"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "copyartifact",
+      "optional": true,
+      "version": "1.37"
+    },
+    {
+      "name": "job-fan-in",
+      "optional": true,
+      "version": "1.1.4"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.8"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.17"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": true,
+      "version": "2.7"
+    },
+    {
+      "name": "pipeline-maven",
+      "optional": true,
+      "version": "3.5.6"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "1.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "ggrazioli",
+      "name": "Guido Grazioli"
+    }
+  ],
+  "excerpt": "This plugin shows a dependency graph of the projects. It uses dot (from graphviz) or jsPlumb for drawing.",
+  "gav": "org.jenkins-ci.plugins:depgraph-view:1.0.5",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15772/depgraph-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15772"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/depgraph-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/depgraph-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "report",
+    "ui"
+  ],
+  "name": "depgraph-view",
+  "popularity": 2083,
+  "previousTimestamp": "2020-06-25T09:36:11.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2020-12-18T20:35:33.00Z",
+  "requiredCore": "2.100",
+  "scm": "https://github.com/jenkinsci/depgraph-view-plugin",
+  "sha1": "hNBK+IOTW8KIgLeVrJfE8Gn0tFk=",
+  "sha256": "Jg48WyYvihkuB60jnLwgvjzApDPjLFqoXCt8aTANoTI=",
+  "size": 4847238,
+  "title": "Dependency Graph Viewer",
+  "url": "https://updates.jenkins.io/download/plugins/depgraph-view/1.0.5/depgraph-view.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/depgraph-view"
+}

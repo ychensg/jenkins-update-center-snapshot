@@ -1,0 +1,66 @@
+{
+  "buildDate": "Apr 26, 2026",
+  "compatibleSinceVersion": "2.1.4",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject-api",
+      "optional": false,
+      "version": "1.236.v35fd4d7eb_515"
+    },
+    {
+      "name": "ivy",
+      "optional": true,
+      "version": "604.v6dd214d04ef3"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to set an environment for the builds.",
+  "gav": "org.jenkins-ci.plugins:envinject:2.941.v351a_20c0a_3ca_",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/envinject-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/envinject-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "buildwrapper"
+  ],
+  "name": "envinject",
+  "popularity": 43277,
+  "previousTimestamp": "2025-12-31T19:59:28.00Z",
+  "previousVersion": "2.934.vc674e76cf954",
+  "releaseTimestamp": "2026-04-26T08:52:02.00Z",
+  "requiredCore": "2.528.1",
+  "scm": "https://github.com/jenkinsci/envinject-plugin",
+  "sha1": "sw1S5OTvBVcTn9rsdNFm0vjkQpk=",
+  "sha256": "bmw9U6m4ia+WoQ8bXRncqS94/oVv78gsdRs13xeS66Q=",
+  "size": 164511,
+  "title": "Environment Injector",
+  "url": "https://updates.jenkins.io/download/plugins/envinject/2.941.v351a_20c0a_3ca_/envinject.hpi",
+  "version": "2.941.v351a_20c0a_3ca_",
+  "wiki": "https://plugins.jenkins.io/envinject"
+}

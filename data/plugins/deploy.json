@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "compatibleSinceVersion": "1.13",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jansohn",
+      "name": "Robin Jansohn"
+    }
+  ],
+  "excerpt": "This plugin allows you to deploy a war to a container after a successful build. <br /> Glassfish 3.x remote deployment",
+  "gav": "org.jenkins-ci.plugins:deploy:329.vd9ec45431fb_e",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15520/deploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15520"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "deploy",
+  "popularity": 7707,
+  "previousTimestamp": "2025-05-13T07:21:26.00Z",
+  "previousVersion": "1.17",
+  "releaseTimestamp": "2026-08-04T17:36:44.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/deploy-plugin",
+  "sha1": "KwpQtzlP/NJgEijwaMxoZ6BXKYk=",
+  "sha256": "q+31Q8/c6nesUm5i/wDBenBvLay5IqZ47ASn1sAKMdI=",
+  "size": 20539426,
+  "title": "Deploy to container",
+  "url": "https://updates.jenkins.io/download/plugins/deploy/329.vd9ec45431fb_e/deploy.hpi",
+  "version": "329.vd9ec45431fb_e",
+  "wiki": "https://plugins.jenkins.io/deploy"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Dec 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "1.509.4"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "2.1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cxadmin",
+      "name": "Checkmarx Administrator"
+    }
+  ],
+  "excerpt": "This plugin allows scanning the source code in Checkmarx static code analysis engine. See <a href=\"https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://checkmarx.atlassian.net/wiki/spaces/SD/pages/1339130110/Jenkins&#43;Plugin</a>.",
+  "gav": "com.checkmarx.jenkins:checkmarx:2025.4.1",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21122/checkmarx",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21122"
+    }
+  ],
+  "labels": [
+    "external",
+    "report"
+  ],
+  "name": "checkmarx",
+  "popularity": 3941,
+  "previousTimestamp": "2025-07-21T14:18:29.00Z",
+  "previousVersion": "2025.3.1",
+  "releaseTimestamp": "2025-12-26T05:40:55.00Z",
+  "requiredCore": "2.77",
+  "scm": "https://github.com/jenkinsci/checkmarx-plugin",
+  "sha1": "nzAo6UUDUbOvjSvk3nZxOtA34zY=",
+  "sha256": "gMjJaRVSuWPk1QMUafzWVI/c9M4s9uML7PW92Ja2c/M=",
+  "size": 49611077,
+  "title": "Checkmarx",
+  "url": "https://updates.jenkins.io/download/plugins/checkmarx/2025.4.1/checkmarx.hpi",
+  "version": "2025.4.1",
+  "wiki": "https://plugins.jenkins.io/checkmarx"
+}

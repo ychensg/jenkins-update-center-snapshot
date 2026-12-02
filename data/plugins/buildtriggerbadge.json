@@ -1,0 +1,52 @@
+{
+  "buildDate": "Feb 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "kylecronin",
+      "name": "Kyle Cronin"
+    }
+  ],
+  "excerpt": "This plugin displays an icon representing the cause of a build.",
+  "gav": "org.jenkins-ci.plugins:buildtriggerbadge:343.vb_693d3ceda_44",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/buildtriggerbadge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buildtriggerbadge-plugin/issues"
+    },
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16924"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "buildtriggerbadge",
+  "popularity": 3128,
+  "previousTimestamp": "2026-02-02T23:29:14.00Z",
+  "previousVersion": "341.vcd7e3b_7e7612",
+  "releaseTimestamp": "2026-02-04T18:08:09.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/buildtriggerbadge-plugin",
+  "sha1": "dQnD69ul3fVUi2ZD0OxvQRsgvdg=",
+  "sha256": "Yanxq5H2a/wbFZccQ7//9pdmgdCNQSBc3bwRUK8k/po=",
+  "size": 22277,
+  "title": "Build Trigger Badge",
+  "url": "https://updates.jenkins.io/download/plugins/buildtriggerbadge/343.vb_693d3ceda_44/buildtriggerbadge.hpi",
+  "version": "343.vb_693d3ceda_44",
+  "wiki": "https://plugins.jenkins.io/buildtriggerbadge"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 24, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cteyton",
+      "name": "Cédric Teyton"
+    }
+  ],
+  "excerpt": "Launch Themis as a post-build step.",
+  "gav": "org.jenkins-ci.plugins:themis:1.4.1",
+  "health": 21,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23181/themis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23181"
+    }
+  ],
+  "labels": [],
+  "name": "themis",
+  "popularity": 3,
+  "previousTimestamp": "2017-12-18T10:56:46.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2018-01-24T09:36:32.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/themis-plugin",
+  "sha1": "YH8Er2y7SZ6RZSG2M4rR1ttA/50=",
+  "sha256": "XzGqB9EqudCKTmlm+nSUpUEkDNMNg6O3BWLY49mXEgk=",
+  "size": 1330880,
+  "title": "Themis",
+  "url": "https://updates.jenkins.io/download/plugins/themis/1.4.1/themis.hpi",
+  "version": "1.4.1",
+  "wiki": "https://plugins.jenkins.io/themis"
+}

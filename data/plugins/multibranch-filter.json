@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ollehu",
+      "name": "Olle"
+    }
+  ],
+  "excerpt": "Multibranch Filter Plugin adds a trait that can exclude inactive branches and old tags.",
+  "gav": "io.jenkins.plugins:multibranch-filter:63.v88b_ff338c77d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/multibranch-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multibranch-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "multibranch-filter",
+  "popularity": 12,
+  "previousTimestamp": "2026-08-21T07:39:02.00Z",
+  "previousVersion": "60.vea_460b_53de35",
+  "releaseTimestamp": "2026-10-14T09:45:48.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/multibranch-filter-plugin",
+  "sha1": "+kKjuJe8Q5PYzWhUk3/Kr0eNb5M=",
+  "sha256": "yXA9pQeLz6fOgYvrjBBhmhXBtk8+NQz728hC2eqKcQM=",
+  "size": 14246,
+  "title": "Multibranch Filter",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-filter/63.v88b_ff338c77d/multibranch-filter.hpi",
+  "version": "63.v88b_ff338c77d",
+  "wiki": "https://plugins.jenkins.io/multibranch-filter"
+}

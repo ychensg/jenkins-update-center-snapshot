@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 18, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds a new parameter type called Global Variable Parameter which supports using ${GLOBAL_VARIABLES} in string parameters.",
+  "gav": "org.jenkins-ci.plugins:global-variable-string-parameter:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17603/global-variable-string-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17603"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "adopt-this-plugin"
+  ],
+  "name": "global-variable-string-parameter",
+  "popularity": 1637,
+  "previousTimestamp": "2012-11-02T08:21:46.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2013-09-18T05:00:02.00Z",
+  "requiredCore": "1.525",
+  "scm": "https://github.com/jenkinsci/global-variable-string-parameter-plugin",
+  "sha1": "9+lB7G/wV7APbZF+iPn/kc6d5jw=",
+  "sha256": "+DJLSFOxed0H09ldRhXZj99PH7NsDgXz06esfA1sFoQ=",
+  "size": 290085,
+  "title": "Global Variable String Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/global-variable-string-parameter/1.2/global-variable-string-parameter.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/global-variable-string-parameter"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "May 19, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.12"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin extracts, downloads, encrypts, and uploads zAdviser data",
+  "gav": "com.compuware.jenkins:compuware-zadviser-api:1.0.4",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27225/compuware-zadviser-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27225"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-zadviser-api",
+  "popularity": 6,
+  "previousTimestamp": "2021-07-23T12:20:34.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2022-05-19T19:12:45.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/compuware-zadviser-api-plugin",
+  "sha1": "axOZaZFM7fWnboz55Xd9ctplObE=",
+  "sha256": "qGRl6j6lP/BEGFXUgx0bA8rvxW7y/ntgaSstY0T1u/s=",
+  "size": 499443,
+  "title": "Compuware zAdviser API",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-zadviser-api/1.0.4/compuware-zadviser-api.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/compuware-zadviser-api"
+}

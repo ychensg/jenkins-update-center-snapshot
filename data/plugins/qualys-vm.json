@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 07, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qualys",
+      "name": "Qualys Plugins"
+    }
+  ],
+  "excerpt": "Provides a post-deploy step to run a vulnerability scan using the Qualys Vulnerability Management (VM) service.",
+  "gav": "com.qualys.plugins:qualys-vm:1.2.1",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26420/qualys-vm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26420"
+    }
+  ],
+  "labels": [],
+  "name": "qualys-vm",
+  "popularity": 77,
+  "previousTimestamp": "2021-12-07T06:54:13.00Z",
+  "previousVersion": "1.2.0",
+  "releaseTimestamp": "2022-10-07T07:51:53.00Z",
+  "requiredCore": "2.289.3",
+  "scm": "https://github.com/jenkinsci/qualys-vm-plugin",
+  "sha1": "dm1JvsP8GRq6ShTTEHx+Yo0LFy0=",
+  "sha256": "lOJRx8qv052H0QyDZ6VK30FB6cPKGSmtx7oQjR7vwEU=",
+  "size": 2433158,
+  "title": "Qualys Host Scanning Connector",
+  "url": "https://updates.jenkins.io/download/plugins/qualys-vm/1.2.1/qualys-vm.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/qualys-vm"
+}

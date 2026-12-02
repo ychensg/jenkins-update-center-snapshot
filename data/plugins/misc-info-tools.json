@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 10, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "akalinux",
+      "name": "Michael"
+    }
+  ],
+  "excerpt": "Miscellaneous Information pipeline steps for Jenkins",
+  "gav": "io.jenkins.plugins:misc-info-tools:1.116.vc62c5b_55b_d93",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29731/misc-info-tools",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29731"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline",
+    "test",
+    "trigger"
+  ],
+  "name": "misc-info-tools",
+  "popularity": 0,
+  "previousTimestamp": "2025-09-10T14:13:55.00Z",
+  "previousVersion": "1.114.vc62d486a_e5b_0",
+  "releaseTimestamp": "2025-09-10T15:05:07.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/misc-info-tools-plugin",
+  "sha1": "JZJQ4G9HFxRrOtnLr9PoWe6Zcjw=",
+  "sha256": "bi4JCcj8vidPBZktvplaMbQQiQWRH/x6FlJD16m249I=",
+  "size": 24562,
+  "title": "misc-info-tools",
+  "url": "https://updates.jenkins.io/download/plugins/misc-info-tools/1.116.vc62c5b_55b_d93/misc-info-tools.hpi",
+  "version": "1.116.vc62c5b_55b_d93",
+  "wiki": "https://plugins.jenkins.io/misc-info-tools"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jul 15, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "<a href=\"http://www.jslint.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSLint</a> plugin that allows you to run a sensible subset of jslint rules against your project. You can include and exclude files and specify an output file. Outputs in the <a href=\"http://checkstyle.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CheckStyle</a> format so you can integrate the JSLint results right into your build! You should probably use the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Checkstyle&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Checkstyle plugin</a> to include the jslint results in your Jenkins project, Produced by <a href=\"http://www.boxuk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Box UK</a>",
+  "gav": "org.jenkins-ci.plugins:jslint:0.8.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17320/jslint",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17320"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "jslint",
+  "popularity": 220,
+  "previousTimestamp": "2013-04-19T12:23:32.00Z",
+  "previousVersion": "0.8.0",
+  "releaseTimestamp": "2013-07-15T15:44:27.00Z",
+  "requiredCore": "1.523",
+  "scm": "https://github.com/jenkinsci/jslint-jenkins-plugin",
+  "sha1": "TJHg3tCXeHwRnRnMkUYLFZ7at+k=",
+  "sha256": "SD8q5TA4PZIa/ixYCC+APt8YFk9j8MpaJdVr3YPINqg=",
+  "size": 2551079,
+  "title": "Box UK - JSLint",
+  "url": "https://updates.jenkins.io/download/plugins/jslint/0.8.2/jslint.hpi",
+  "version": "0.8.2",
+  "wiki": "https://plugins.jenkins.io/jslint"
+}

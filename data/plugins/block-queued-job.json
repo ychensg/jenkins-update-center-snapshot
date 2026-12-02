@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 21, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    }
+  ],
+  "excerpt": "Blocks/unblocks job in queue with matched conditions scope",
+  "gav": "org.jenkins-ci.plugins:block-queued-job:0.2.0",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20420/block-queued-job",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20420"
+    }
+  ],
+  "labels": [
+    "queue"
+  ],
+  "name": "block-queued-job",
+  "popularity": 702,
+  "previousTimestamp": "2015-04-28T14:20:08.00Z",
+  "previousVersion": "0.1.1",
+  "releaseTimestamp": "2016-01-21T20:29:02.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/block-queued-job-plugin",
+  "sha1": "n3CQ8i9lO/JUEvVgpg1/Z5yY0TA=",
+  "sha256": "FG+S31p0fXe+sJni+e2+vzKSIwPdCXDx0sgK2MR0DQE=",
+  "size": 21489,
+  "title": "Block Queued Job",
+  "url": "https://updates.jenkins.io/download/plugins/block-queued-job/0.2.0/block-queued-job.hpi",
+  "version": "0.2.0",
+  "wiki": "https://plugins.jenkins.io/block-queued-job"
+}

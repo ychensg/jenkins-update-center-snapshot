@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 04, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.5.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rodrigc",
+      "name": "Craig Rodrigues"
+    },
+    {
+      "developerId": "palacgui",
+      "name": "Guillermo Palacio"
+    }
+  ],
+  "excerpt": "This plugin allows you to synchronize your hudson configuration files with an SCM, allowing you to specify a commit message every time a config file is modified.",
+  "gav": "org.jenkins-ci.plugins:scm-sync-configuration:0.0.10",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15757/scm-sync-configuration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15757"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/scm-sync-configuration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-sync-configuration-plugin/issues"
+    }
+  ],
+  "labels": [
+    "configuration-as-code",
+    "deprecated",
+    "misc"
+  ],
+  "name": "scm-sync-configuration",
+  "popularity": 1148,
+  "previousTimestamp": "2015-12-12T04:18:13.00Z",
+  "previousVersion": "0.0.9",
+  "releaseTimestamp": "2016-08-04T01:16:49.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/scm-sync-configuration-plugin",
+  "sha1": "NvDkIX8aawunxOhwVhM2xAHM7h4=",
+  "sha256": "hGBu0htykYpWM8+OQ4EWq5rz2QELJlEzavks6EdOCHA=",
+  "size": 2764246,
+  "title": "SCM Sync Configuration",
+  "url": "https://updates.jenkins.io/download/plugins/scm-sync-configuration/0.0.10/scm-sync-configuration.hpi",
+  "version": "0.0.10",
+  "wiki": "https://plugins.jenkins.io/scm-sync-configuration"
+}

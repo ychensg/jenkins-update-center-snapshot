@@ -1,0 +1,68 @@
+{
+  "buildDate": "Jun 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sogabe",
+      "name": "sogabe"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://atlassian.com/clover/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Clover code coverage reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:cloverphp:0.6",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15851/cloverphp",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15851"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "cloverphp",
+  "popularity": 607,
+  "previousTimestamp": "2015-11-20T19:43:25.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2021-06-01T10:40:51.00Z",
+  "requiredCore": "1.596.2",
+  "scm": "https://github.com/jenkinsci/cloverphp-plugin",
+  "sha1": "Bz/cLexngcD3XMoteKAO0QwN4b0=",
+  "sha256": "KBAluVbeWYOG8VbVOQ8gz1dda2eIFY+pOg59+PxQ63E=",
+  "size": 838864,
+  "title": "Clover PHP",
+  "url": "https://updates.jenkins.io/download/plugins/cloverphp/0.6/cloverphp.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/cloverphp"
+}

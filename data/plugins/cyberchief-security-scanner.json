@@ -1,0 +1,47 @@
+{
+  "buildDate": "Feb 14, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ziontavera",
+      "name": "Zion"
+    }
+  ],
+  "excerpt": "Cyber Chief Security Scanner",
+  "gav": "io.jenkins.plugins:cyberchief-security-scanner:15.v5c44b_d62d042",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29321/cyberchief-security-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29321"
+    }
+  ],
+  "labels": [],
+  "name": "cyberchief-security-scanner",
+  "popularity": 1,
+  "previousTimestamp": "2024-01-16T13:10:43.00Z",
+  "previousVersion": "13.vb_26e2fb_e467b_",
+  "releaseTimestamp": "2024-02-14T04:43:27.00Z",
+  "requiredCore": "2.426.2",
+  "scm": "https://github.com/jenkinsci/cyberchief-security-scanner-plugin",
+  "sha1": "q7SLfgDd6+OKZvyZnIrQrU+aF5U=",
+  "sha256": "Mvvw9xheVgxG8vg+3he0CfEtDJreYtGUjodv9areIQk=",
+  "size": 102503,
+  "title": "Cyber Chief Security Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/cyberchief-security-scanner/15.v5c44b_d62d042/cyberchief-security-scanner.hpi",
+  "version": "15.v5c44b_d62d042",
+  "wiki": "https://plugins.jenkins.io/cyberchief-security-scanner"
+}

@@ -1,0 +1,89 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.15.0-212.v085f60a_8093b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alfredlandrum",
+      "name": "Alfred Landrum"
+    },
+    {
+      "developerId": "sysdig",
+      "name": "Sysdig Inc"
+    },
+    {
+      "developerId": "jequals5",
+      "name": "Marky Jackson"
+    },
+    {
+      "developerId": "sethmccombs",
+      "name": "Seth McCombs"
+    },
+    {
+      "developerId": "nestorsalceda",
+      "name": "Nestor Salceda Alonso"
+    },
+    {
+      "developerId": "airadier",
+      "name": "Álvaro Iradier"
+    },
+    {
+      "developerId": "ndsistsys",
+      "name": "Nicolas Sist"
+    },
+    {
+      "developerId": "marcuzzuu",
+      "name": "Marco Simone Mancuso"
+    },
+    {
+      "developerId": "denz",
+      "name": "Daniel Cottini"
+    },
+    {
+      "developerId": "tembleking",
+      "name": "Fede"
+    }
+  ],
+  "excerpt": "This plugin provides container image scanning using Sysdig Secure Engine",
+  "gav": "org.jenkins-ci.plugins:sysdig-secure:3.7.1",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24121/sysdig-secure",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24121"
+    }
+  ],
+  "labels": [],
+  "name": "sysdig-secure",
+  "popularity": 128,
+  "previousTimestamp": "2026-10-14T11:57:49.00Z",
+  "previousVersion": "3.7.0",
+  "releaseTimestamp": "2026-11-18T12:08:15.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/sysdig-secure-plugin",
+  "sha1": "0zgaatJrFPByG6EjzGZNHMplDp4=",
+  "sha256": "BAmTuwt98MLPlIKmg66/OKMwsxt5eBVMALM2/Wd9V3M=",
+  "size": 393616,
+  "title": "Sysdig Secure Container Image Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/sysdig-secure/3.7.1/sysdig-secure.hpi",
+  "version": "3.7.1",
+  "wiki": "https://plugins.jenkins.io/sysdig-secure"
+}

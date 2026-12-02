@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 03, 2015",
+  "dependencies": [
+    {
+      "name": "patch-parameter",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yardena",
+      "name": "Yardena Meymann"
+    }
+  ],
+  "excerpt": "This plugin picks up a Reviewboard request, builds the diff using Patch Plugin and reports the results back to reviewboard.",
+  "gav": "org.jenkins-ci.plugins:jenkins-reviewbot:2.4.6",
+  "health": 0,
+  "labels": [
+    "notifier",
+    "parameter"
+  ],
+  "name": "jenkins-reviewbot",
+  "popularity": 86,
+  "previousTimestamp": "2015-04-30T18:25:02.00Z",
+  "previousVersion": "2.4",
+  "releaseTimestamp": "2015-05-03T14:09:18.00Z",
+  "requiredCore": "1.528",
+  "sha1": "hRia7U29kLyjKusxGLw/Bapb7so=",
+  "sha256": "7zX01CxeMJz9b+tSv8s+3lzzwm4n3r1Y4l1zae24UGg=",
+  "size": 66398,
+  "title": "jenkins-reviewbot",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-reviewbot/2.4.6/jenkins-reviewbot.hpi",
+  "version": "2.4.6",
+  "wiki": "https://plugins.jenkins.io/jenkins-reviewbot"
+}

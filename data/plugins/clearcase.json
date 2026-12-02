@@ -1,0 +1,52 @@
+{
+  "buildDate": "May 06, 2021",
+  "compatibleSinceVersion": "1.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    },
+    {
+      "developerId": "atombrella",
+      "name": "Mads Jensen"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to retrieve files from a ClearCase SCM using a configspec.",
+  "gav": "org.jenkins-ci.plugins:clearcase:1.6.8",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15503/clearcase",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15503"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "clearcase",
+  "popularity": 1341,
+  "previousTimestamp": "2021-01-27T11:58:32.00Z",
+  "previousVersion": "1.6.6",
+  "releaseTimestamp": "2021-05-06T12:01:49.00Z",
+  "requiredCore": "1.625.1",
+  "scm": "https://github.com/jenkinsci/clearcase-plugin",
+  "sha1": "TbItAeikDhPub85eEyR/2TDtCSI=",
+  "sha256": "at41ldUPHiv05orTVgcJs+W7lu+XsyuV3kzhRjzD0EQ=",
+  "size": 1145985,
+  "title": "ClearCase",
+  "url": "https://updates.jenkins.io/download/plugins/clearcase/1.6.8/clearcase.hpi",
+  "version": "1.6.8",
+  "wiki": "https://plugins.jenkins.io/clearcase"
+}

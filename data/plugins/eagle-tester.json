@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 23, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mobileenerlytics",
+      "name": "Mobile Enerlytics"
+    }
+  ],
+  "excerpt": "Eagle tester plugin for Jenkins. Eagle tester allows Android app developers to test battery drain of their apps.",
+  "gav": "com.mobileenerlytics.eagle.tester:eagle-tester:1.0.9",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23234/eagle-tester",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23234"
+    }
+  ],
+  "labels": [],
+  "name": "eagle-tester",
+  "popularity": 4,
+  "previousTimestamp": "2018-05-10T00:46:09.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2018-05-23T00:46:34.00Z",
+  "requiredCore": "2.54",
+  "scm": "https://github.com/jenkinsci/eagle-tester-plugin",
+  "sha1": "xMla7FXV8onzZ5OUI8KJzshgMzY=",
+  "sha256": "ZfpixKmSGRQNvDca2Jg7UkfoYeu0Seq5bYRaYk0FkSs=",
+  "size": 1561974,
+  "title": "Eagle Tester",
+  "url": "https://updates.jenkins.io/download/plugins/eagle-tester/1.0.9/eagle-tester.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/eagle-tester"
+}

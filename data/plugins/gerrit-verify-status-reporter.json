@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 06, 2016",
+  "compatibleSinceVersion": "1.0",
+  "dependencies": [
+    {
+      "name": "gerrit-trigger",
+      "optional": false,
+      "version": "2.22.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zaro0508",
+      "name": "Khai Do"
+    }
+  ],
+  "excerpt": "This plugin allows posting test results to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> when using the <a href=\"https://gerrit.googlesource.com/plugins/verify-status\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit Verify Status plugin</a>.",
+  "gav": "org.jenkins-ci.plugins:gerrit-verify-status-reporter:0.0.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gerrit-verify-status-reporter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gerrit-verify-status-reporter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build"
+  ],
+  "name": "gerrit-verify-status-reporter",
+  "popularity": 518,
+  "previousTimestamp": "2016-09-29T17:31:20.00Z",
+  "previousVersion": "0.0.2",
+  "releaseTimestamp": "2016-10-06T06:30:12.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/gerrit-verify-status-reporter",
+  "sha1": "+XvE87ohPBph6SvK6kVg1fCatjY=",
+  "sha256": "51OTb+CcIcw0vn1mR16Df1J51AV9ynPjoxjV/D+m+jk=",
+  "size": 3396864,
+  "title": "Gerrit Verify Status Reporter",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-verify-status-reporter/0.0.3/gerrit-verify-status-reporter.hpi",
+  "version": "0.0.3",
+  "wiki": "https://plugins.jenkins.io/gerrit-verify-status-reporter"
+}

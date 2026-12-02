@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 25, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dpires",
+      "name": "David Pires"
+    }
+  ],
+  "excerpt": "This plugin provides a build wrapper for <a href=\"http://terraform.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Terraform</a> to launch and destroy infrastructure.",
+  "gav": "org.jenkins-ci.plugins:terraform:1.0.10",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21028/terraform",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21028"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "terraform",
+  "popularity": 3670,
+  "previousTimestamp": "2016-11-07T20:34:11.00Z",
+  "previousVersion": "1.0.9",
+  "releaseTimestamp": "2020-02-25T00:48:28.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/terraform-plugin",
+  "sha1": "KXSppTaR4pTjC9nSqaEdiqcp+e4=",
+  "sha256": "dO58+blBAkF+fcDoRt2qXUE86go0SKz25xgiZqmhBKU=",
+  "size": 1248021,
+  "title": "Terraform",
+  "url": "https://updates.jenkins.io/download/plugins/terraform/1.0.10/terraform.hpi",
+  "version": "1.0.10",
+  "wiki": "https://plugins.jenkins.io/terraform"
+}

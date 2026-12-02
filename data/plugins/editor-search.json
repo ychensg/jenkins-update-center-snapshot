@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "amarkdotdev",
+      "name": "Aaron"
+    }
+  ],
+  "excerpt": "Adds a modern find widget to Jenkins code editors, including Pipeline Replay, Script Console, and other CodeMirror, Ace, or large textarea-based editor surfaces.",
+  "gav": "io.jenkins.plugins:editor-search:1.14.va_da_f1195699b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/editor-search-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/editor-search-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "editor-search",
+  "popularity": 0,
+  "previousTimestamp": "2026-06-01T13:00:16.00Z",
+  "previousVersion": "1.11.va_00a_e1b_b_219a_",
+  "releaseTimestamp": "2026-09-07T14:40:58.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/editor-search-plugin",
+  "sha1": "DnyjBrNviK0LwfMIDth//7GRAlI=",
+  "sha256": "RWqY+dzWikHS4yIIXNTsSkM696VYUJqwRzS6o8evIKY=",
+  "size": 16941,
+  "title": "Editor Search",
+  "url": "https://updates.jenkins.io/download/plugins/editor-search/1.14.va_da_f1195699b_/editor-search.hpi",
+  "version": "1.14.va_da_f1195699b_",
+  "wiki": "https://plugins.jenkins.io/editor-search"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jimmyleo",
+      "name": "Jimmy Leo"
+    }
+  ],
+  "excerpt": "Copies data from JENKINS_HOME/userContent directory to workspace for each project build. Files can be made executable and optionally deleted after build completion.",
+  "gav": "org.jvnet.hudson.plugins:copy-data-to-workspace-plugin:107.v046c5a_b_25c1e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15957/copy-data-to-workspace-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15957"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "copy-data-to-workspace-plugin",
+  "popularity": 782,
+  "previousTimestamp": "2026-08-01T06:57:31.00Z",
+  "previousVersion": "101.vf8b_8a_f7229a_2",
+  "releaseTimestamp": "2026-10-01T08:59:47.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/copy-data-to-workspace-plugin",
+  "sha1": "ODFz9+CGo8tWytFoXZYMeHveJTk=",
+  "sha256": "A6kEHz0/vu5ihmor4hZtJchL4Ia+FoSvfYJxIKkP9JM=",
+  "size": 13662,
+  "title": "Copy data to workspace",
+  "url": "https://updates.jenkins.io/download/plugins/copy-data-to-workspace-plugin/107.v046c5a_b_25c1e/copy-data-to-workspace-plugin.hpi",
+  "version": "107.v046c5a_b_25c1e",
+  "wiki": "https://plugins.jenkins.io/copy-data-to-workspace-plugin"
+}

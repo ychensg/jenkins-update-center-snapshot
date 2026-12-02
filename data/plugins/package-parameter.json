@@ -1,0 +1,27 @@
+{
+  "buildDate": "Nov 03, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "d3clan",
+      "name": "Declan Newman"
+    }
+  ],
+  "excerpt": "A plugin that searches an S3 Yum repository and presents the results as a persistent dropdown parameter.",
+  "gav": "com.viviquity.jenkins:package-parameter:1.7",
+  "health": 25,
+  "labels": [],
+  "name": "package-parameter",
+  "popularity": 171,
+  "previousTimestamp": "2015-05-11T21:35:54.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2015-11-03T22:38:20.00Z",
+  "requiredCore": "1.596.1",
+  "sha1": "w1u1T3DvB6+jWa6JTbld5/FgyOo=",
+  "sha256": "UdFKTM4RBnra6Hou2T6Q5qJgdDDxLIPvJPZ+XRz5VgA=",
+  "size": 23452589,
+  "title": "S3 package parameter",
+  "url": "https://updates.jenkins.io/download/plugins/package-parameter/1.7/package-parameter.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/package-parameter"
+}

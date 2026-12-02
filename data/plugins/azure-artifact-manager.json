@@ -1,0 +1,58 @@
+{
+  "buildDate": "Aug 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "windows-azure-storage",
+      "optional": false,
+      "version": "469.v75a_3db_ea_d2b_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Jenkins Azure Artifact Manager plugin enables keeping artifacts and Pipeline stashes in Azure Blob storage.",
+  "gav": "org.jenkins-ci.plugins:azure-artifact-manager:256.v6fd858b_dd8f9",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-artifact-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-artifact-manager-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure"
+  ],
+  "name": "azure-artifact-manager",
+  "popularity": 284,
+  "previousTimestamp": "2025-07-24T11:43:52.00Z",
+  "previousVersion": "216.ve6d6d465e371",
+  "releaseTimestamp": "2026-08-03T20:38:46.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/azure-artifact-manager-plugin",
+  "sha1": "ANa8xBXus39xFNY6p5U/JIowGy0=",
+  "sha256": "UfICNDz2g2ACCrFYgaHX38estYp19BRm3iWUj7GiAE4=",
+  "size": 44742,
+  "title": "Azure Artifact Manager",
+  "url": "https://updates.jenkins.io/download/plugins/azure-artifact-manager/256.v6fd858b_dd8f9/azure-artifact-manager.hpi",
+  "version": "256.v6fd858b_dd8f9",
+  "wiki": "https://plugins.jenkins.io/azure-artifact-manager"
+}

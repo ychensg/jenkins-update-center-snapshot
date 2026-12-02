@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1399.ve6a_66547f6e1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mcohen",
+      "name": "Marit Cohen"
+    }
+  ],
+  "excerpt": "BMC AMI DevOps for Change Manager for IMS TM provides the capability of manipulating IMS resources online.",
+  "gav": "com.bmc.ims:bmc-change-manager-imstm:113.v47fc813df436",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bmc-change-manager-imstm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bmc-change-manager-imstm-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "bmc-change-manager-imstm",
+  "popularity": 0,
+  "previousTimestamp": "2025-11-18T15:08:39.00Z",
+  "previousVersion": "83.v761069998a_34",
+  "releaseTimestamp": "2026-08-07T21:05:14.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/bmc-change-manager-imstm-plugin",
+  "sha1": "XsHZfOGvSTCG09FfZyfeQIEjbeg=",
+  "sha256": "6E7Ja3DVz4nzA8HhTr7s90STaIW1tL7TG8m8kxChqoM=",
+  "size": 809874,
+  "title": "BMC AMI DevOps for Change Manager for IMS TM",
+  "url": "https://updates.jenkins.io/download/plugins/bmc-change-manager-imstm/113.v47fc813df436/bmc-change-manager-imstm.hpi",
+  "version": "113.v47fc813df436",
+  "wiki": "https://plugins.jenkins.io/bmc-change-manager-imstm"
+}

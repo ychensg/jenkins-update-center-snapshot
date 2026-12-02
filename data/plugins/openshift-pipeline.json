@@ -1,0 +1,88 @@
+{
+  "buildDate": "Mar 24, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "openshift-sync",
+      "optional": false,
+      "version": "0.0.11"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.11"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "apoorvaj4",
+      "name": "Apoorva"
+    },
+    {
+      "developerId": "ayushsatyam146",
+      "name": "Ayush "
+    },
+    {
+      "developerId": "coreydaley",
+      "name": "Corey Daley"
+    },
+    {
+      "developerId": "divyanshu42",
+      "name": "Divyanshu Agrawal"
+    },
+    {
+      "developerId": "jkhelil",
+      "name": "jawed khelil"
+    },
+    {
+      "developerId": "kevy",
+      "name": "Vinu"
+    },
+    {
+      "developerId": "prdhamdh",
+      "name": "Prashant"
+    },
+    {
+      "developerId": "sayan_biswas",
+      "name": "Sayan"
+    }
+  ],
+  "excerpt": "This plugin facilitates the construction of jobs, pipelines, and workflows that operate on a Kubernetes based OpenShift server.",
+  "gav": "com.openshift.jenkins:openshift-pipeline:1.0.57",
+  "health": 20,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21023/openshift-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21023"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "misc",
+    "openshift",
+    "pipeline",
+    "post-build",
+    "scm-related"
+  ],
+  "name": "openshift-pipeline",
+  "popularity": 423,
+  "previousTimestamp": "2019-06-11T19:49:26.00Z",
+  "previousVersion": "1.0.56",
+  "releaseTimestamp": "2020-03-24T08:14:32.00Z",
+  "requiredCore": "1.651",
+  "scm": "https://github.com/jenkinsci/openshift-pipeline-plugin",
+  "sha1": "mnrPGfkXW4/DaT6LIAPg1DUbl68=",
+  "sha256": "i8r/ZfLHqUcv1AOamxVMzBOyW2D5amsUZRkfvfdebEQ=",
+  "size": 2729979,
+  "title": "OpenShift Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/openshift-pipeline/1.0.57/openshift-pipeline.hpi",
+  "version": "1.0.57",
+  "wiki": "https://plugins.jenkins.io/openshift-pipeline"
+}

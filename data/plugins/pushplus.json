@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "pcstx",
+      "name": "chen daren"
+    }
+  ],
+  "excerpt": "pushplus Jenkins Plugin <a href=\"http://www.pushplus.plus/doc/extend/jenkins.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Documentation</a>",
+  "gav": "io.jenkins.plugins:pushplus:39.v97b_6df7fd069",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pushplus-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pushplus-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pushplus",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-26T08:23:22.00Z",
+  "previousVersion": "37.v5b_3c44975d2f",
+  "releaseTimestamp": "2026-09-14T10:00:19.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/pushplus-plugin",
+  "sha1": "R6Tooy6EcAU3hjsCTuZIjC4WEKM=",
+  "sha256": "k4gKDGxFUrP8ZTH+hBGQ8v3UGVBcBQAUs8/17BhuREc=",
+  "size": 20065,
+  "title": "pushplus Notification",
+  "url": "https://updates.jenkins.io/download/plugins/pushplus/39.v97b_6df7fd069/pushplus.hpi",
+  "version": "39.v97b_6df7fd069",
+  "wiki": "https://plugins.jenkins.io/pushplus"
+}

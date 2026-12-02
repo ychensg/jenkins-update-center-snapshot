@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "346.v06cca_64c6a_37"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Indulge your Jenkins in rich, dark tones with golden highlights for a refined, elegant developer experience.",
+  "gav": "io.jenkins.plugins:chocolate-theme:23.ve559a_e749379",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/chocolate-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chocolate-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme"
+  ],
+  "name": "chocolate-theme",
+  "popularity": 1145,
+  "previousTimestamp": "2026-03-23T16:20:03.00Z",
+  "previousVersion": "10.vb_1b_05a_02e2b_d",
+  "releaseTimestamp": "2026-11-30T11:50:03.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/chocolate-theme-plugin",
+  "sha1": "zOoeBgfNAi5jt5oPAyIeYBUlMwM=",
+  "sha256": "2bgSIXZuxx2PNTYH0da5KjCIdJWjgK2tYigcP0ZSc9M=",
+  "size": 12001,
+  "title": "Chocolate Theme",
+  "url": "https://updates.jenkins.io/download/plugins/chocolate-theme/23.ve559a_e749379/chocolate-theme.hpi",
+  "version": "23.ve559a_e749379",
+  "wiki": "https://plugins.jenkins.io/chocolate-theme"
+}

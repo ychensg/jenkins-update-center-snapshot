@@ -1,0 +1,32 @@
+{
+  "buildDate": "Oct 07, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Plugin for running <a href=\"http://thucydides.wakaleo.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Thucydides</a> web tests.",
+  "gav": "net.thucydides.jenkins:thucydides:0.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17607/thucydides",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17607"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "thucydides",
+  "popularity": 202,
+  "releaseTimestamp": "2012-10-07T21:41:03.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/thucydides-plugin",
+  "sha1": "5+nhQAxBWEC8y/q0gEHKHzmrpIY=",
+  "sha256": "F13kwa5le4OkWle3e+j7LHJCcOqUVY7hEsR0xjPJDKI=",
+  "size": 18712,
+  "title": "Thucydides",
+  "url": "https://updates.jenkins.io/download/plugins/thucydides/0.1/thucydides.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/thucydides"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Nov 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.0-83.vfb_04cee1ea_0f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/flyway/flyway\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flyway</a> APIs (v13.13.0) for other plugins.",
+  "gav": "io.jenkins.plugins:flyway-api:13.13.0-505.v1a_6d142821a_8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/flyway-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flyway-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "database"
+  ],
+  "name": "flyway-api",
+  "popularity": 653,
+  "previousTimestamp": "2026-11-13T07:52:32.00Z",
+  "previousVersion": "13.12.2-501.v32e3b_34c139c",
+  "releaseTimestamp": "2026-11-20T05:41:13.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/flyway-api-plugin",
+  "sha1": "75XGEhSvEJzKHQcwSvPedoBKzhI=",
+  "sha256": "HIvkNM1vGsWqKblOuU33kpqS5zS5jXsp1Y58Ei92KrQ=",
+  "size": 885859,
+  "title": "Flyway API",
+  "url": "https://updates.jenkins.io/download/plugins/flyway-api/13.13.0-505.v1a_6d142821a_8/flyway-api.hpi",
+  "version": "13.13.0-505.v1a_6d142821a_8",
+  "wiki": "https://plugins.jenkins.io/flyway-api"
+}

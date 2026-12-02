@@ -1,0 +1,35 @@
+{
+  "buildDate": "Nov 08, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin performs Cygpath path conversion on Windows slaves so that the path of tools in the cluster remains the consistent across platforms.",
+  "gav": "org.jenkins-ci.plugins:cygpath:1.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15987/cygpath",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15987"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc",
+    "windows"
+  ],
+  "name": "cygpath",
+  "popularity": 371,
+  "previousTimestamp": "2011-11-08T06:05:35.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2011-11-08T06:33:38.00Z",
+  "requiredCore": "1.418",
+  "scm": "https://github.com/jenkinsci/cygpath-plugin",
+  "sha1": "OvtjQn0IRxNBlg+kG9XXc3Io2Is=",
+  "sha256": "yCTVRpGlURwdVxVRMAdSNo4qjLPdVjK7wFbu8M5xRzo=",
+  "size": 8014,
+  "title": "Cygpath",
+  "url": "https://updates.jenkins.io/download/plugins/cygpath/1.5/cygpath.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/cygpath"
+}

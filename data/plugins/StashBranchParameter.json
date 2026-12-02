@@ -1,0 +1,36 @@
+{
+  "buildDate": "Feb 11, 2017",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "eernie",
+      "name": "Erwin Oldenkamp"
+    }
+  ],
+  "excerpt": "This plugin lets the user to select a branch or tag. The plugin uses the rest-api off your local stash server.",
+  "gav": "org.jenkins-ci.plugins:StashBranchParameter:0.3.0",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18747/StashBranchParameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18747"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "StashBranchParameter",
+  "popularity": 269,
+  "previousTimestamp": "2015-12-01T23:42:26.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2017-02-11T14:45:23.00Z",
+  "requiredCore": "1.639",
+  "sha1": "RIGt9ld1bcH907P94jfMpRJFypA=",
+  "sha256": "HfosFz9r2Shhu8oXrGZW5BwYxjX7D94iXy1PibQwwXY=",
+  "size": 1206570,
+  "title": "Stash Branch Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/StashBranchParameter/0.3.0/StashBranchParameter.hpi",
+  "version": "0.3.0",
+  "wiki": "https://plugins.jenkins.io/StashBranchParameter"
+}

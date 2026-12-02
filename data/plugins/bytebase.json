@@ -1,0 +1,53 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "longhn0710",
+      "name": "Ho"
+    }
+  ],
+  "excerpt": "Native Bytebase SQL review and staged rollout for Jenkins Pipeline and Freestyle jobs.",
+  "gav": "io.jenkins.plugins:bytebase:17.v8c6d3fa_b_6f17",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bytebase-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bytebase-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "deployment"
+  ],
+  "name": "bytebase",
+  "popularity": 0,
+  "releaseTimestamp": "2026-11-29T15:25:25.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/bytebase-plugin",
+  "sha1": "RBWn2HyHR0DeJT0OcxEh4Jxr2vE=",
+  "sha256": "FPsT5fQ1Qx5tn8+DAulV+z3Yp0zYUHe8iFgqPl6uqD0=",
+  "size": 49656,
+  "title": "Bytebase",
+  "url": "https://updates.jenkins.io/download/plugins/bytebase/17.v8c6d3fa_b_6f17/bytebase.hpi",
+  "version": "17.v8c6d3fa_b_6f17",
+  "wiki": "https://plugins.jenkins.io/bytebase"
+}

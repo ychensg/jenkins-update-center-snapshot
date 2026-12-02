@@ -1,0 +1,78 @@
+{
+  "buildDate": "Nov 21, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "docker-slaves",
+      "optional": false,
+      "version": "1.0.7"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "2.33"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "2.16"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "2.22"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.28"
+    },
+    {
+      "name": "hyper-commons",
+      "optional": false,
+      "version": "0.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xjimmyshcn",
+      "name": "Jimmy Xu"
+    },
+    {
+      "developerId": "xlgao",
+      "name": "Xianglin Gao"
+    }
+  ],
+  "excerpt": "This plugin uses Hyper.sh Containers to setup a Jenkins executor.",
+  "gav": "sh.hyper.plugins:hyper-slaves:0.1.11",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21726/hyper-slaves",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21726"
+    }
+  ],
+  "labels": [
+    "slaves"
+  ],
+  "name": "hyper-slaves",
+  "popularity": 16,
+  "previousTimestamp": "2018-11-21T09:43:32.00Z",
+  "previousVersion": "0.1.10",
+  "releaseTimestamp": "2018-11-21T10:41:25.00Z",
+  "requiredCore": "2.138.3",
+  "scm": "https://github.com/jenkinsci/hyper-slaves-plugin",
+  "sha1": "nVgkKao7lO13CYmGWc15KR8tF4w=",
+  "sha256": "/rgpktJeP7fbzMI0xVW1cfmSq9iXIPEIPsft6pfdo/o=",
+  "size": 800255,
+  "title": "Hyper.sh Slaves",
+  "url": "https://updates.jenkins.io/download/plugins/hyper-slaves/0.1.11/hyper-slaves.hpi",
+  "version": "0.1.11",
+  "wiki": "https://plugins.jenkins.io/hyper-slaves"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jun 19, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a Twitter Plugin.",
+  "gav": "org.jenkins-ci.plugins:twitter:0.7",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15584/twitter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15584"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "twitter",
+  "popularity": 17,
+  "releaseTimestamp": "2013-06-19T12:09:47.00Z",
+  "requiredCore": "1.445",
+  "scm": "https://github.com/jenkinsci/twitter-plugin",
+  "sha1": "ttreo92QdIL/UYixYZIloTRBhxQ=",
+  "sha256": "fCExwksDgbX/niD4P3Xo/z3/Tnifs02bROhdvOh8af4=",
+  "size": 990325,
+  "title": "Twitter",
+  "url": "https://updates.jenkins.io/download/plugins/twitter/0.7/twitter.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/twitter"
+}

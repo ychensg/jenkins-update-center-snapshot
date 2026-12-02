@@ -1,0 +1,49 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bluersw",
+      "name": "Sun WeiSheng"
+    }
+  ],
+  "excerpt": "Select agent server before Jenkins build.",
+  "gav": "io.jenkins.plugins:agent-server-parameter:1.27.v9b_b_b_a_421189b_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27422/agent-server-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27422"
+    }
+  ],
+  "labels": [
+    "agent"
+  ],
+  "name": "agent-server-parameter",
+  "popularity": 122,
+  "previousTimestamp": "2026-08-22T23:39:10.00Z",
+  "previousVersion": "1.25.v248c2a_003060",
+  "releaseTimestamp": "2026-08-24T12:05:53.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/agent-server-parameter-plugin",
+  "sha1": "NLOv9dkYvIB7Y9/TQlI4CY7T3fM=",
+  "sha256": "MHTIcy6u8qIfey2MGFni9vYJNXG+FClFIAx1mWJGOGU=",
+  "size": 19295,
+  "title": "Agent Server Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/agent-server-parameter/1.27.v9b_b_b_a_421189b_/agent-server-parameter.hpi",
+  "version": "1.27.v9b_b_b_a_421189b_",
+  "wiki": "https://plugins.jenkins.io/agent-server-parameter"
+}

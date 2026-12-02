@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jun 15, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sameerelance",
+      "name": "sameer shah"
+    }
+  ],
+  "excerpt": "This plugin from <a href=\"http://www.tikalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tikal Knowledge</a> allows sending running Jobs status notifications.",
+  "gav": "jenkins.plugins.elanceodesk:workplace-notifier:1.16",
+  "health": 70,
+  "labels": [
+    "notifier"
+  ],
+  "name": "workplace-notifier",
+  "popularity": 14,
+  "previousTimestamp": "2015-05-13T23:41:40.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2015-06-15T18:45:35.00Z",
+  "requiredCore": "1.576",
+  "scm": "https://github.com/jenkinsci/workplace-plugin",
+  "sha1": "6yKHLNljxTiJvrkZkt8Bf6AP6Hs=",
+  "sha256": "mClf+3ctdrjXDrkS8qkJNA70kRQf7KFKG8ZL/QjrKBE=",
+  "size": 1819055,
+  "title": "workplace-notifier",
+  "url": "https://updates.jenkins.io/download/plugins/workplace-notifier/1.16/workplace-notifier.hpi",
+  "version": "1.16",
+  "wiki": "https://plugins.jenkins.io/workplace-notifier"
+}

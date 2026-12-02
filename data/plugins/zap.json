@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jul 10, 2017",
+  "defaultBranch": "development",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.9.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jordangs",
+      "name": "Goran Sarenkapa"
+    }
+  ],
+  "excerpt": "The <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/zap&#43;plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Official OWASP ZAP Jenkins Plugin</a> extends the functionality of the <a href=\"https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ZAP</a> security tool into a CI Environment.",
+  "gav": "org.jenkins-ci.plugins:zap:1.1.0",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21935/zap",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21935"
+    }
+  ],
+  "labels": [],
+  "name": "zap",
+  "popularity": 760,
+  "previousTimestamp": "2017-03-19T05:36:09.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2017-07-10T20:59:50.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/zap-plugin",
+  "sha1": "KeZ4ElsAiw1Ouoj7QOEeSfbdoJg=",
+  "sha256": "AUIWsfDtXps9I+IW9Um7EtSndaGYlqOZwal//qhSSDI=",
+  "size": 324332,
+  "title": "Official OWASP ZAP",
+  "url": "https://updates.jenkins.io/download/plugins/zap/1.1.0/zap.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/zap"
+}

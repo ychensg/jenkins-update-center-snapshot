@@ -1,0 +1,90 @@
+{
+  "buildDate": "Apr 02, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.0.4"
+    },
+    {
+      "name": "depgraph-view",
+      "optional": false,
+      "version": "0.11"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "m2release",
+      "optional": false,
+      "version": "0.9.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "1.3.0"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "jquery-ui",
+      "optional": false,
+      "version": "1.0.2"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.45"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.503"
+    },
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.7.2-1"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Configure and perform maven release cascade",
+  "gav": "com.barchart.jenkins:maven-release-cascade:1.3.2",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17332/maven-release-cascade",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17332"
+    }
+  ],
+  "labels": [
+    "maven",
+    "adopt-this-plugin"
+  ],
+  "name": "maven-release-cascade",
+  "popularity": 348,
+  "previousTimestamp": "2013-03-25T03:56:52.00Z",
+  "previousVersion": "1.3.1",
+  "releaseTimestamp": "2013-04-02T04:00:31.00Z",
+  "requiredCore": "1.503",
+  "scm": "https://github.com/jenkinsci/maven-release-cascade-plugin",
+  "sha1": "6AgOeKjN5lbFlVorB7s4rUTdL+g=",
+  "sha256": "hDlgIeLEAq8IB3vpsqfRmtD4gihSkhpTrm5u7tD/uec=",
+  "size": 529284,
+  "title": "Maven Cascade Release",
+  "url": "https://updates.jenkins.io/download/plugins/maven-release-cascade/1.3.2/maven-release-cascade.hpi",
+  "version": "1.3.2",
+  "wiki": "https://plugins.jenkins.io/maven-release-cascade"
+}

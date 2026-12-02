@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jun 11, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin creates an HTTP proxy for the master to reach to hosts that can be only reached from specific set of slaves.",
+  "gav": "org.jenkins-ci.plugins:slave-proxy:1.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17602/slave-proxy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17602"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "slave-proxy",
+  "popularity": 143,
+  "previousTimestamp": "2013-01-16T15:16:44.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-06-11T08:12:16.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/slave-proxy-plugin",
+  "sha1": "cApK+DKNB8mSeDGr8MhZUK1X7p0=",
+  "sha256": "ur+4tQAgSQOvXwblXiGK+h6ebNflo4Dr3o/LBkTlMXk=",
+  "size": 4578516,
+  "title": "slave-proxy",
+  "url": "https://updates.jenkins.io/download/plugins/slave-proxy/1.1/slave-proxy.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/slave-proxy"
+}

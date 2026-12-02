@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 13, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.2"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1789.v5b_0c0cea_18c3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tgr",
+      "name": "Tobias Gruetzmacher"
+    }
+  ],
+  "excerpt": "Adds a filtering trait according to a ref date to an existing GitHub Branch Source Plugin configuration.",
+  "gav": "org.jenkins-ci.plugins:github-scm-filter-aged-refs:59.vc6b_39c26988c",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "github",
+    "pipeline"
+  ],
+  "name": "github-scm-filter-aged-refs",
+  "popularity": 384,
+  "previousTimestamp": "2024-10-24T14:49:44.00Z",
+  "previousVersion": "58.v2ca_09cc16938",
+  "releaseTimestamp": "2024-11-13T23:58:34.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin",
+  "sha1": "z8UFl4ukfcmqT/NN8wWsgePLl8g=",
+  "sha256": "Gj2yl671rGoJ/0c9KIb/OBYAZ6dQxn7o9KIkmo8hSbw=",
+  "size": 27601,
+  "title": "GitHub Aged References SCM Filter",
+  "url": "https://updates.jenkins.io/download/plugins/github-scm-filter-aged-refs/59.vc6b_39c26988c/github-scm-filter-aged-refs.hpi",
+  "version": "59.vc6b_39c26988c",
+  "wiki": "https://plugins.jenkins.io/github-scm-filter-aged-refs"
+}

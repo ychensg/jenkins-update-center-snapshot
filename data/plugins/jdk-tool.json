@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    }
+  ],
+  "excerpt": "Allows the Oracle Java SE Development Kit (JDK) to be installed via download from Oracle&#39;s website.",
+  "gav": "org.jenkins-ci.plugins:jdk-tool:105.v6cc391d48d4c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jdk-tool-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jdk-tool-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jdk-tool",
+  "popularity": 148317,
+  "previousTimestamp": "2025-01-22T01:00:26.00Z",
+  "previousVersion": "83.v417146707a_3d",
+  "releaseTimestamp": "2026-11-28T17:24:44.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jdk-tool-plugin",
+  "sha1": "7eDRDBcUk3j8XjTPtr4cPFgr5Cg=",
+  "sha256": "4hqcH8ajiUiRpmoABUl2FczWo+30+5CSCz3v6npkk94=",
+  "size": 70974,
+  "title": "Oracle Java SE Development Kit Installer",
+  "url": "https://updates.jenkins.io/download/plugins/jdk-tool/105.v6cc391d48d4c/jdk-tool.hpi",
+  "version": "105.v6cc391d48d4c",
+  "wiki": "https://plugins.jenkins.io/jdk-tool"
+}

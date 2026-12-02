@@ -1,0 +1,43 @@
+{
+  "buildDate": "Oct 13, 2022",
+  "dependencies": [
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "318.va_f3ccb_729b_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "portshift",
+      "name": "Naor Shmuel"
+    },
+    {
+      "developerId": "d_neduva",
+      "name": "Dan Neduva"
+    }
+  ],
+  "excerpt": "Enables scan docker images for vulnerabilities in Jenkins, push images to registries, and report results to the Panoptica server.",
+  "gav": "io.jenkins.plugins:portshift-scanner:49.v106d3c954452",
+  "health": 89,
+  "labels": [],
+  "name": "portshift-scanner",
+  "popularity": 14,
+  "previousTimestamp": "2022-10-12T15:59:45.00Z",
+  "previousVersion": "36.v9eb_b_943ea_0d6",
+  "releaseTimestamp": "2022-10-13T17:36:26.00Z",
+  "requiredCore": "2.332.4",
+  "scm": "https://github.com/jenkinsci/portshift-scanner-plugin",
+  "sha1": "7RDR9sXSo/pwW3dlvf1iDbRKYrM=",
+  "sha256": "jrkH+7KV4V1IW6Q0YQYtir0qtAxGSlljjt1U+yHq9os=",
+  "size": 25368,
+  "title": "Panoptica Vulnerability Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/portshift-scanner/49.v106d3c954452/portshift-scanner.hpi",
+  "version": "49.v106d3c954452",
+  "wiki": "https://plugins.jenkins.io/portshift-scanner"
+}

@@ -1,0 +1,95 @@
+{
+  "buildDate": "Sep 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-cloudwatchlogs",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-codebuild",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-java-sdk2-s3",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1412.v7737b_3405f86"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "subinataws",
+      "name": "Subin Mathew"
+    },
+    {
+      "developerId": "johnhankataw",
+      "name": "john hanks"
+    },
+    {
+      "developerId": "taoyong",
+      "name": "Yong Tao"
+    },
+    {
+      "developerId": "leobaran_aws",
+      "name": "Leo Herran"
+    },
+    {
+      "developerId": "ahmedwalid05",
+      "name": "Ahmad"
+    }
+  ],
+  "excerpt": "Build your project on AWS CodeBuild.",
+  "gav": "com.amazonaws:aws-codebuild:0.61",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21955/aws-codebuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21955"
+    }
+  ],
+  "labels": [
+    "codebuild"
+  ],
+  "name": "aws-codebuild",
+  "popularity": 1146,
+  "previousTimestamp": "2026-09-21T10:47:57.00Z",
+  "previousVersion": "0.60",
+  "releaseTimestamp": "2026-09-22T10:38:50.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/aws-codebuild-plugin",
+  "sha1": "LoENgqumdt9agiGgLohhtjEIqAQ=",
+  "sha256": "Wc6odJKXjThZU+QmQonSjUvnS7Wmra7w5m5egAwoqe0=",
+  "size": 8763306,
+  "title": "AWS CodeBuild",
+  "url": "https://updates.jenkins.io/download/plugins/aws-codebuild/0.61/aws-codebuild.hpi",
+  "version": "0.61",
+  "wiki": "https://plugins.jenkins.io/aws-codebuild"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "victor_yousician",
+      "name": "Victor Balakine"
+    }
+  ],
+  "excerpt": "This plugin will allow you to manage global hudson build stats concerning build failures",
+  "gav": "org.jenkins-ci.plugins:global-build-stats:360.vd08338d06c53",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15746/global-build-stats",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15746"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "global-build-stats",
+  "popularity": 4756,
+  "previousTimestamp": "2025-09-02T08:41:21.00Z",
+  "previousVersion": "347.v32a_eb_0493c4f",
+  "releaseTimestamp": "2026-08-09T06:27:19.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/global-build-stats-plugin",
+  "sha1": "UrMQ05FyrrlF3mx6gPYs6dlvlrw=",
+  "sha256": "j1IrVrL4mUmbM7RhGK0w72l/xCnhtNIeE7/LjxgIK7g=",
+  "size": 149344,
+  "title": "global-build-stats",
+  "url": "https://updates.jenkins.io/download/plugins/global-build-stats/360.vd08338d06c53/global-build-stats.hpi",
+  "version": "360.vd08338d06c53",
+  "wiki": "https://plugins.jenkins.io/global-build-stats"
+}

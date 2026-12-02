@@ -1,0 +1,52 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.26"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mhoffrog",
+      "name": "Markus Hoffrogge"
+    }
+  ],
+  "excerpt": "Provides Maven release functionality using the Unleash Maven Plugin.",
+  "gav": "io.jenkins.plugins:unleash:134.v0e569f25b_fdc",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21681/unleash",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21681"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "listview-column",
+    "maven",
+    "trigger"
+  ],
+  "name": "unleash",
+  "popularity": 622,
+  "previousTimestamp": "2026-05-03T16:28:29.00Z",
+  "previousVersion": "131.v4b_705a_9b_c22f",
+  "releaseTimestamp": "2026-08-24T13:50:33.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/unleash-plugin",
+  "sha1": "nOXiFEjnOUCBl/lZDYTlTnDJqMM=",
+  "sha256": "T3br75W7zNCnN3fx3D4nzVSxlcioTYcAaYqmXUr0njA=",
+  "size": 103528,
+  "title": "Unleash Maven",
+  "url": "https://updates.jenkins.io/download/plugins/unleash/134.v0e569f25b_fdc/unleash.hpi",
+  "version": "134.v0e569f25b_fdc",
+  "wiki": "https://plugins.jenkins.io/unleash"
+}

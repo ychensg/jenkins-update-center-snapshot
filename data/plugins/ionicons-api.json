@@ -1,0 +1,68 @@
+{
+  "buildDate": "Jul 30, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "fqueiruga",
+      "name": "Félix Queiruga Balado"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "janfaracik",
+      "name": "Jan Faracik"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://ionic.io/ionicons\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ionicons</a> for Jenkins Plugins, internally known as &#34;symbols&#34;. <br /> Check out the <a href=\"https://weekly.ci.jenkins.io/design-library/Symbols/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">design-library</a> how to use ionicons in your plugin.",
+  "gav": "io.jenkins.plugins:ionicons-api:94.vcc3065403257",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ionicons-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ionicons-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "ionicons-api",
+  "popularity": 199364,
+  "previousTimestamp": "2025-05-05T21:50:37.00Z",
+  "previousVersion": "88.va_4187cb_eddf1",
+  "releaseTimestamp": "2025-07-30T17:31:44.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/ionicons-api-plugin",
+  "sha1": "594kBrMGiuhTjBe53vJ8P9/9AcY=",
+  "sha256": "lfNQQ3XWKNiHQlzN8y1WBqIwJh7kLcaD8TlY2OlzrD8=",
+  "size": 516540,
+  "title": "Ionicons API",
+  "url": "https://updates.jenkins.io/download/plugins/ionicons-api/94.vcc3065403257/ionicons-api.hpi",
+  "version": "94.vcc3065403257",
+  "wiki": "https://plugins.jenkins.io/ionicons-api"
+}

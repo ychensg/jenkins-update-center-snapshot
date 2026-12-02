@@ -1,0 +1,33 @@
+{
+  "buildDate": "Feb 15, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows you to define regions of Jelly to profile.",
+  "gav": "org.jenkins-ci.plugins:tag-profiler:0.2",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tag-profiler-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tag-profiler-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "tag-profiler",
+  "popularity": 17,
+  "previousTimestamp": "2013-02-15T12:21:25.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2013-02-15T15:30:19.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/tag-profiler-plugin",
+  "sha1": "kyIDJIJGvYm7WvYayml9LCvwihA=",
+  "sha256": "GmWB/yVVe4aZTVPZ6g1mySsG8wpF1fY/Hi5FKNodgb0=",
+  "size": 69503,
+  "title": "Tag Profiler",
+  "url": "https://updates.jenkins.io/download/plugins/tag-profiler/0.2/tag-profiler.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/tag-profiler"
+}

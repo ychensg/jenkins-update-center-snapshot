@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 14, 2016",
+  "dependencies": [
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "0.4"
+    },
+    {
+      "name": "google-source-plugin",
+      "optional": false,
+      "version": "0.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reprogrammer",
+      "name": "Mohsen Vakilian"
+    }
+  ],
+  "excerpt": "This plugin provides a create and delete Google Cloud Platform resources using Google Cloud Deployment Manager from within Jenkins jobs.",
+  "gav": "org.jenkins-ci.plugins:google-deployment-manager:0.1",
+  "health": 25,
+  "labels": [
+    "deployment"
+  ],
+  "name": "google-deployment-manager",
+  "popularity": 98,
+  "releaseTimestamp": "2016-04-14T17:32:28.00Z",
+  "requiredCore": "1.596.1",
+  "scm": "https://github.com/jenkinsci/${project.gitProjectId}",
+  "sha1": "wsLt24Jm+U/zA3SsS9S1HdC3U6c=",
+  "sha256": "AwtSNKurwpu3vas1aLwpuVkKVCw4ekUIg4GJsOp6ioQ=",
+  "size": 1295575,
+  "title": "Google Deployment Manager",
+  "url": "https://updates.jenkins.io/download/plugins/google-deployment-manager/0.1/google-deployment-manager.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/google-deployment-manager"
+}

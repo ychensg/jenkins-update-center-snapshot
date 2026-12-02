@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 20, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "astroilov",
+      "name": "Andrey Stroilov"
+    }
+  ],
+  "excerpt": "Allows local and cloud-storage backups and automatic restores.",
+  "gav": "org.jenkins-ci.plugins:google-cloud-backup:0.6",
+  "health": 38,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20831/google-cloud-backup",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20831"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "google-cloud-backup",
+  "popularity": 131,
+  "previousTimestamp": "2015-12-11T18:35:53.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2016-01-20T23:58:08.00Z",
+  "requiredCore": "1.626",
+  "scm": "https://github.com/jenkinsci/google-cloud-backup-plugin",
+  "sha1": "ZFdoGBYTrbNw7m4IlkcBTLtHdYU=",
+  "sha256": "38rkfLGyQjowUaV2FGXMJjIOm69poppdBHWrI8rHN68=",
+  "size": 20319672,
+  "title": "Google Cloud Backup",
+  "url": "https://updates.jenkins.io/download/plugins/google-cloud-backup/0.6/google-cloud-backup.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/google-cloud-backup"
+}

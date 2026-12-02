@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jun 11, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.413"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://www.kclee.de/clemens/java/javancss/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaNCSS reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:javancss:1.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15552/javancss",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15552"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report"
+  ],
+  "name": "javancss",
+  "popularity": 223,
+  "releaseTimestamp": "2011-06-11T10:01:52.00Z",
+  "requiredCore": "1.413",
+  "scm": "https://github.com/jenkinsci/javancss-plugin",
+  "sha1": "0jV7Ovyi4H4L5Wryc42Qh2k5wL8=",
+  "sha256": "7DCbJ/8wge3+8IihdSXoDpTKb+YcIKHa9eQBNenEbNg=",
+  "size": 71537,
+  "title": "JavaNCSS",
+  "url": "https://updates.jenkins.io/download/plugins/javancss/1.1/javancss.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/javancss"
+}

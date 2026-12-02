@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 01, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vimil",
+      "name": "vimil"
+    }
+  ],
+  "excerpt": "HTMLResurce plugin allows you to make javascript and css libraries available to jenkins",
+  "gav": "org.jenkins-ci.plugins:htmlresource:1.02",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21461/htmlresource",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21461"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "htmlresource",
+  "popularity": 326,
+  "releaseTimestamp": "2016-05-01T19:41:06.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/htmlresource-plugin",
+  "sha1": "5H0gz6VEd5ImCxFXHLJP1G6LRsM=",
+  "sha256": "lKUEh7Zoio5Lys+G6BOgp4LsqlPQ2J0b59eTtdKPMEI=",
+  "size": 40007,
+  "title": "HTMLResource",
+  "url": "https://updates.jenkins.io/download/plugins/htmlresource/1.02/htmlresource.hpi",
+  "version": "1.02",
+  "wiki": "https://plugins.jenkins.io/htmlresource"
+}

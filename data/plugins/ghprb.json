@@ -1,0 +1,123 @@
+{
+  "buildDate": "Feb 13, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "build-flow-plugin",
+      "optional": true,
+      "version": "0.20"
+    },
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.27.0"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.16.1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.14"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.3.1"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.92"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.63"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.1.0"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.25"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.9"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bpatterson",
+      "name": "ben patterson"
+    },
+    {
+      "developerId": "jpwku",
+      "name": "Jeremy Phelps"
+    },
+    {
+      "developerId": "papajulio",
+      "name": "Julio Garcia"
+    },
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:ghprb:1.42.2",
+  "health": 11,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ghprb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ghprb-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17227/ghprb",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17227"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "github",
+    "trigger"
+  ],
+  "name": "ghprb",
+  "popularity": 5161,
+  "previousTimestamp": "2020-04-22T03:49:12.00Z",
+  "previousVersion": "1.42.1",
+  "releaseTimestamp": "2021-02-13T14:44:07.00Z",
+  "requiredCore": "2.7",
+  "scm": "https://github.com/jenkinsci/ghprb-plugin",
+  "sha1": "xXcauJhrAoEanj+lh+ILbJkGjrE=",
+  "sha256": "WvwYWwzGdnYizKiPzecNVGnQefybd/ZXKk7CwCco9x4=",
+  "size": 8599672,
+  "title": "GitHub Pull Request Builder",
+  "url": "https://updates.jenkins.io/download/plugins/ghprb/1.42.2/ghprb.hpi",
+  "version": "1.42.2",
+  "wiki": "https://plugins.jenkins.io/ghprb"
+}

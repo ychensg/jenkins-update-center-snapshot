@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "asm-api",
+      "optional": false,
+      "version": "9.8-135.vb_2239d08ee90"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mparfianowicz",
+      "name": "Marek Parfianowicz"
+    },
+    {
+      "developerId": "marekparf",
+      "name": "Marek Parfianowicz"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://openclover.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OpenClover</a> code coverage reports to Jenkins. OpenClover is free and open source tool based on sources of Atlassian Clover (R).",
+  "gav": "org.jenkins-ci.plugins:clover:5.1.1.723.vdffa_55a_07878",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15532/clover",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15532"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "clover",
+  "popularity": 2419,
+  "previousTimestamp": "2026-08-03T21:03:47.00Z",
+  "previousVersion": "5.1.0.715.v2881708f7744",
+  "releaseTimestamp": "2026-10-01T20:50:40.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/clover-plugin",
+  "sha1": "f6BRL3sCYoD3H33FoTKQNc6mZ3g=",
+  "sha256": "akN0KtRtSyZWSyMlw+CsyEZpK46mr0rASwF/ByXozEM=",
+  "size": 10141383,
+  "title": "Clover",
+  "url": "https://updates.jenkins.io/download/plugins/clover/5.1.1.723.vdffa_55a_07878/clover.hpi",
+  "version": "5.1.1.723.vdffa_55a_07878",
+  "wiki": "https://plugins.jenkins.io/clover"
+}

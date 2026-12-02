@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jul 09, 2019",
+  "compatibleSinceVersion": "2.0",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bsedat",
+      "name": "Ben Sedat"
+    },
+    {
+      "developerId": "shanewilton",
+      "name": "shane wilton"
+    }
+  ],
+  "excerpt": "This plugin allows you to run web security tests from the cloud or on-prem using <a href=\"https://www.tinfoilsecurity.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tinfoil Security</a>.",
+  "gav": "com.tinfoilsecurity.plugins:tinfoil-scan:3.0",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tinfoil-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tinfoil-scan-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "tinfoil-scan",
+  "popularity": 11,
+  "previousTimestamp": "2018-07-25T23:38:51.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2019-07-09T20:33:45.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/tinfoil-security-plugin",
+  "sha1": "JBeIYdf9q+5zH4uyqWFE2TQgvD0=",
+  "sha256": "cqmgkEgZAGr3DLJQsuTRnwLQ2SZTNtf4ZMVaAIPOjTE=",
+  "size": 1384229,
+  "title": "Tinfoil Security",
+  "url": "https://updates.jenkins.io/download/plugins/tinfoil-scan/3.0/tinfoil-scan.hpi",
+  "version": "3.0",
+  "wiki": "https://plugins.jenkins.io/tinfoil-scan"
+}

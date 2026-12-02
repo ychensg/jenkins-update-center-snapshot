@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 24, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "gquerret",
+      "name": "gquerret"
+    }
+  ],
+  "excerpt": "Adds OpenEdge ABL support to Jenkins",
+  "gav": "io.jenkins.plugins:openedge:0.23",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25432/openedge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25432"
+    }
+  ],
+  "labels": [],
+  "name": "openedge",
+  "popularity": 28,
+  "previousTimestamp": "2024-09-23T20:17:55.00Z",
+  "previousVersion": "0.22",
+  "releaseTimestamp": "2024-09-24T08:21:55.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/openedge-plugin",
+  "sha1": "CTpKI7lh0eqpR++GHTO1sTkLsjE=",
+  "sha256": "uU7LntBH5vUVazhLhOMd8/Q6Pl/wN4lvviw8maws1O4=",
+  "size": 618928,
+  "title": "OpenEdge (Progress ABL)",
+  "url": "https://updates.jenkins.io/download/plugins/openedge/0.23/openedge.hpi",
+  "version": "0.23",
+  "wiki": "https://plugins.jenkins.io/openedge"
+}

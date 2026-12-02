@@ -1,0 +1,43 @@
+{
+  "buildDate": "Oct 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "atozzi_dev",
+      "name": "Alessandro Tozzi"
+    }
+  ],
+  "excerpt": "Query, read, edit and validate XML files from Pipeline and Freestyle jobs. Edits are lossless: formatting, comments and everything you did not change stay byte-for-byte identical.",
+  "gav": "io.jenkins.plugins:xml-editor:9.vd72c2a_8b_3f6c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xml-editor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xml-editor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline"
+  ],
+  "name": "xml-editor",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-06T20:12:34.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/xml-editor-plugin",
+  "sha1": "BvEjWlMor9CZ7Qawz4k13Wz/pbc=",
+  "sha256": "VwvGvb8TZ1zNpQ43ETGC9QKSe3TeuCf0BdhUtVlPqeg=",
+  "size": 174241,
+  "title": "XML Editor",
+  "url": "https://updates.jenkins.io/download/plugins/xml-editor/9.vd72c2a_8b_3f6c/xml-editor.hpi",
+  "version": "9.vd72c2a_8b_3f6c",
+  "wiki": "https://plugins.jenkins.io/xml-editor"
+}

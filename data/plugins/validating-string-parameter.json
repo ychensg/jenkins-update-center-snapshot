@@ -1,0 +1,43 @@
+{
+  "buildDate": "Mar 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "raihaan",
+      "name": "Raihaan Shouhell"
+    }
+  ],
+  "excerpt": "Adds a new parameter type called Validating String Parameter which supports <a href=\"http://download.oracle.com/javase/1.4.2/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">regular expression</a> validation of a user entered parameter.",
+  "gav": "org.jenkins-ci.plugins:validating-string-parameter:345.v0f4330488a_f6",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15707/validating-string-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15707"
+    }
+  ],
+  "labels": [
+    "misc",
+    "parameter"
+  ],
+  "name": "validating-string-parameter",
+  "popularity": 7290,
+  "previousTimestamp": "2025-03-03T17:11:38.00Z",
+  "previousVersion": "255.v31e2e6d0d273",
+  "releaseTimestamp": "2026-03-14T11:45:13.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/validating-string-parameter-plugin",
+  "sha1": "5W3Qw2MHNgpHlTF/VXFUvqcWLkw=",
+  "sha256": "JTT6MtmwepQ7Uy+5B6dtnMau0hK48DO7dkC+4hptClA=",
+  "size": 16069,
+  "title": "Validating String Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/validating-string-parameter/345.v0f4330488a_f6/validating-string-parameter.hpi",
+  "version": "345.v0f4330488a_f6",
+  "wiki": "https://plugins.jenkins.io/validating-string-parameter"
+}

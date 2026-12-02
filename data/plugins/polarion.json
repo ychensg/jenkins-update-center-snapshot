@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 03, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.0.1"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://www.polarion.com/products/svn/svn_webclient.php\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Polarion WebClient for SVN</a> with Hudson. Entries in change logs will be hyperlinked to the specified WebClient site.",
+  "gav": "org.jvnet.hudson.plugins:polarion:1.3",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15565/polarion",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15565"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "polarion",
+  "popularity": 115,
+  "releaseTimestamp": "2011-11-03T17:48:20.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/polarion-plugin",
+  "sha1": "yqnoigUhQZdM/7CiGFtDJzekqOk=",
+  "sha256": "m36RWLCBvMTgckeJ8w8P82H7i8T6VVKLgncSUvHCqRw=",
+  "size": 10366,
+  "title": "Polarion Webclient for SVN",
+  "url": "https://updates.jenkins.io/download/plugins/polarion/1.3/polarion.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/polarion"
+}

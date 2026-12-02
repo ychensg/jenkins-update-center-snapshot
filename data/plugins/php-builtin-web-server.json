@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 07, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "fengtan",
+      "name": "Feng Tan"
+    }
+  ],
+  "excerpt": "Run a PHP built-in web server for each project build.",
+  "gav": "org.jenkins-ci.plugins:php-builtin-web-server:0.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20721/php-builtin-web-server",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20721"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "php-builtin-web-server",
+  "popularity": 114,
+  "releaseTimestamp": "2015-08-07T22:43:38.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/php-builtin-web-server-plugin",
+  "sha1": "VOw3zB2LdYv0KJJtvvhFiMc6Iys=",
+  "sha256": "Nr+nm51zvoV9NYiJHi1nC3eqggMK2vwlKgOJn/SQ8cw=",
+  "size": 15058,
+  "title": "PHP Built-in Web Server",
+  "url": "https://updates.jenkins.io/download/plugins/php-builtin-web-server/0.1/php-builtin-web-server.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/php-builtin-web-server"
+}

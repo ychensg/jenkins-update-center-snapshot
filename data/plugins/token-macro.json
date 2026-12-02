@@ -1,0 +1,80 @@
+{
+  "buildDate": "Jul 30, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.9.0-148.v22a_7ffe323ce"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    },
+    {
+      "developerId": "sekator778",
+      "name": "Oleksandr"
+    }
+  ],
+  "excerpt": "This plug-in adds reusable macro expansion capability for other plug-ins to use.",
+  "gav": "org.jenkins-ci.plugins:token-macro:477.vd4f0dc3cb_cf1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/token-macro-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/token-macro-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "token-macro",
+  "popularity": 223777,
+  "previousTimestamp": "2025-02-04T18:00:25.00Z",
+  "previousVersion": "444.v52de7e9c573d",
+  "releaseTimestamp": "2025-07-30T18:18:39.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/token-macro-plugin",
+  "sha1": "CzxyhrEgK3Mwx9NW6J5YaYt3GR0=",
+  "sha256": "75jke0Z1ceeWiSWs4cQNEQO67+Iw9dTPRCUHabe2tCs=",
+  "size": 105591,
+  "title": "Token Macro",
+  "url": "https://updates.jenkins.io/download/plugins/token-macro/477.vd4f0dc3cb_cf1/token-macro.hpi",
+  "version": "477.vd4f0dc3cb_cf1",
+  "wiki": "https://plugins.jenkins.io/token-macro"
+}

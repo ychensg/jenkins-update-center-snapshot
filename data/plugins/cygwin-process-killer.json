@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 22, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Plugin implements termination of Cygwin processes on Jenkins nodes.",
+  "gav": "org.jenkins-ci.plugins:cygwin-process-killer:0.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18147/cygwin-process-killer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18147"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "windows"
+  ],
+  "name": "cygwin-process-killer",
+  "popularity": 73,
+  "previousTimestamp": "2013-10-25T19:53:53.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2018-02-22T16:25:05.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/cygwin-process-killer-plugin",
+  "sha1": "fPi23nOvgCtaakxh80YzYdc+RRQ=",
+  "sha256": "F/ydxJISAMSZDkGB+PoeU+0e9a/1sJ/aG66zgfVO1o0=",
+  "size": 25295,
+  "title": "Cygwin Process Killer",
+  "url": "https://updates.jenkins.io/download/plugins/cygwin-process-killer/0.2/cygwin-process-killer.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/cygwin-process-killer"
+}

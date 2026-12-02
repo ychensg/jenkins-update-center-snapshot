@@ -1,0 +1,73 @@
+{
+  "buildDate": "Aug 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-cloudwatchlogs",
+      "optional": false,
+      "version": "2.33.4-62.vc1a_8df64b_4c9"
+    },
+    {
+      "name": "aws-global-configuration",
+      "optional": false,
+      "version": "152.ve13a_2a_c319a_9"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "254.v978a_5e206a_d7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to send Pipeline build logs to CloudWatch Logs.",
+  "gav": "io.jenkins.plugins:pipeline-cloudwatch-logs:215.v93a_0b_a_f844fc",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-cloudwatch-logs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-cloudwatch-logs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "logging",
+    "pipeline"
+  ],
+  "name": "pipeline-cloudwatch-logs",
+  "popularity": 18,
+  "previousTimestamp": "2025-05-17T00:47:51.00Z",
+  "previousVersion": "195.va_a_dcfa_e6e78d",
+  "releaseTimestamp": "2026-08-12T20:28:58.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/pipeline-cloudwatch-logs-plugin",
+  "sha1": "Cy5It0HlR7/crFDHnBUg5Y6lO8M=",
+  "sha256": "pi7OZs4FCNTSs9yHVn+7O8wJXH5WLAMmoUr1/ULaHwo=",
+  "size": 49505,
+  "title": "Pipeline Logging over CloudWatch",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-cloudwatch-logs/215.v93a_0b_a_f844fc/pipeline-cloudwatch-logs.hpi",
+  "version": "215.v93a_0b_a_f844fc",
+  "wiki": "https://plugins.jenkins.io/pipeline-cloudwatch-logs"
+}

@@ -1,0 +1,62 @@
+{
+  "buildDate": "Apr 07, 2017",
+  "compatibleSinceVersion": "0.5",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "2.12.1"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.5"
+    },
+    {
+      "name": "ivy",
+      "optional": true,
+      "version": "1.22"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mjdetullio",
+      "name": "Matthew DeTullio"
+    }
+  ],
+  "excerpt": "This plugin is deprecated. Please move to the <a href=\"https://plugins.jenkins.io/workflow-multibranch\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Multibranch Pipeline</a> job type. <br /><br /> Important: Read the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Multi-Branch&#43;Project&#43;Plugin#Multi-BranchProjectPlugin-UpgradeNotes\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">upgrade notes</a> before proceeding with any upgrade! Migration from versions prior to 0.5.x are not supported.",
+  "gav": "com.github.mjdetullio.jenkins.plugins:multi-branch-project-plugin:0.7",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21127/multi-branch-project-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21127"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "misc",
+    "scm-related"
+  ],
+  "name": "multi-branch-project-plugin",
+  "popularity": 1710,
+  "previousTimestamp": "2017-02-23T05:11:51.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2017-04-07T09:58:02.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/multi-branch-project-plugin",
+  "sha1": "hR/kTOyaKVMv0MZ3McUeHlhN5S4=",
+  "sha256": "+XZGUvlYe4iKnDzCEJ2lF7w+Ah90ExVkNWM50L83Zms=",
+  "size": 125624,
+  "title": "Multi-Branch Project Plugin (DEPRECATED)",
+  "url": "https://updates.jenkins.io/download/plugins/multi-branch-project-plugin/0.7/multi-branch-project-plugin.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/multi-branch-project-plugin"
+}

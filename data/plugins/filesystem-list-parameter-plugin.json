@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jan 19, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aendter",
+      "name": "Alexander Endter"
+    }
+  ],
+  "excerpt": "Plugin lists file system objects to choose as build parameter",
+  "gav": "aendter.jenkins.plugins:filesystem-list-parameter-plugin:0.0.18",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18823/filesystem-list-parameter-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18823"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "filesystem-list-parameter-plugin",
+  "popularity": 1558,
+  "previousTimestamp": "2025-02-19T20:37:00.00Z",
+  "previousVersion": "0.0.17",
+  "releaseTimestamp": "2026-01-19T20:09:58.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/filesystem-list-parameter-plugin",
+  "sha1": "mJtBJax12jWpKCrB94HR6+WhBRY=",
+  "sha256": "WiTpLkNna6kzJYvPzqvdi/YdIj41sHlE+XkyMDjZVw8=",
+  "size": 32246,
+  "title": "Filesystem List Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/filesystem-list-parameter-plugin/0.0.18/filesystem-list-parameter-plugin.hpi",
+  "version": "0.0.18",
+  "wiki": "https://plugins.jenkins.io/filesystem-list-parameter-plugin"
+}

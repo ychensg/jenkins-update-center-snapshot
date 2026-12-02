@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 29, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.37.3"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-157.v6852a_a_fa_ec11"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1326.ve643e00e9220"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1271.v54b_1c2c6388a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zaycev",
+      "name": "Vladimir"
+    }
+  ],
+  "excerpt": "Trunk Jenkins Plugin",
+  "gav": "io.jenkins.plugins:trunk-io:1.5.0",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/trunk-io-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/trunk-io-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "trunk-io",
+  "popularity": 0,
+  "previousTimestamp": "2023-09-26T21:20:19.00Z",
+  "previousVersion": "1.4.0",
+  "releaseTimestamp": "2023-09-29T14:10:23.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/trunk-io-plugin",
+  "sha1": "8rlBAoFbLLq12Oj1o88MuZPn6SE=",
+  "sha256": "t8w6ZssZINOwQWAsyjCRbOqxYGKeqrg52RpT2FRwsNY=",
+  "size": 631418,
+  "title": "Trunk",
+  "url": "https://updates.jenkins.io/download/plugins/trunk-io/1.5.0/trunk-io.hpi",
+  "version": "1.5.0",
+  "wiki": "https://plugins.jenkins.io/trunk-io"
+}

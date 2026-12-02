@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 01, 2013",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:archived-artifact-url-viewer:1.1",
+  "health": 30,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/archived-artifact-url-viewer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/archived-artifact-url-viewer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "archived-artifact-url-viewer",
+  "popularity": 278,
+  "previousTimestamp": "2013-07-29T22:52:39.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-08-01T17:39:11.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/archived-artifact-url-viewer",
+  "sha1": "F8oQYsdzRtSa9amq+58TimTPoB4=",
+  "sha256": "m7Ns2cZRQtht/OW+rDjhdWrF/8OAwAjllLpt/SNHmL4=",
+  "size": 6424,
+  "title": "Archived Artifact Url Viewer",
+  "url": "https://updates.jenkins.io/download/plugins/archived-artifact-url-viewer/1.1/archived-artifact-url-viewer.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/archived-artifact-url-viewer"
+}

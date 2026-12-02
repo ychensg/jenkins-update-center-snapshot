@@ -1,0 +1,51 @@
+{
+  "buildDate": "Feb 01, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tophat",
+      "name": "Top Hat Open Source"
+    },
+    {
+      "developerId": "mcataford",
+      "name": "Marc Cataford"
+    }
+  ],
+  "excerpt": "An interactive build timeline to help you visualize your build pipeline and identify bottlenecks.",
+  "gav": "io.jenkins.plugins:pipeline-timeline:1.0.3",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24637/pipeline-timeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24637"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-timeline",
+  "popularity": 2343,
+  "previousTimestamp": "2019-01-25T02:13:55.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2019-02-01T20:18:03.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/pipeline-timeline-plugin",
+  "sha1": "NqTOz79W9A2L/i9s/la4gXZIjx8=",
+  "sha256": "5T8hbQFQp8A8f4B+bqWc9jqjnyzL8N7jsw186FUzeMU=",
+  "size": 385609,
+  "title": "Pipeline timeline",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-timeline/1.0.3/pipeline-timeline.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/pipeline-timeline"
+}

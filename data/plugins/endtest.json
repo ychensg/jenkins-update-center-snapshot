@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "liviulupei",
+      "name": "Liviu"
+    }
+  ],
+  "excerpt": "Run Endtest automated tests from Jenkins Pipeline jobs and wait for single or multiple execution results.",
+  "gav": "io.jenkins.plugins:endtest:11.v533f126fc817",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/endtest-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/endtest-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "endtest",
+  "popularity": 0,
+  "releaseTimestamp": "2026-07-06T20:23:58.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/endtest-plugin",
+  "sha1": "lqpkwxUPWFvbUkzj25MMIHhNc/U=",
+  "sha256": "162j6VkLP6xFhQHKphaN5uTpFx1gstTd4QSod5uvwgk=",
+  "size": 26470,
+  "title": "Endtest",
+  "url": "https://updates.jenkins.io/download/plugins/endtest/11.v533f126fc817/endtest.hpi",
+  "version": "11.v533f126fc817",
+  "wiki": "https://plugins.jenkins.io/endtest"
+}

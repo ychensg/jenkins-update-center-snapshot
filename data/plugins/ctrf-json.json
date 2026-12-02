@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 04, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1240.vf9529b_881428"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "325.vcb_307d2a_2782"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ma11hewthomas",
+      "name": "Matthew"
+    }
+  ],
+  "excerpt": "Allows CTRF JSON test results to be published.",
+  "gav": "io.jenkins.plugins:ctrf-json:36.vb_8c67b_f1dc07",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ctrf-json-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ctrf-json-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "ctrf-json",
+  "popularity": 14,
+  "previousTimestamp": "2024-07-04T17:53:43.00Z",
+  "previousVersion": "34.vf5da_7002e1a_5",
+  "releaseTimestamp": "2024-07-04T18:19:26.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/ctrf-json-plugin",
+  "sha1": "GHTTSerQghLey0dP1dT+2Iw8gHs=",
+  "sha256": "aliho2c6rGAogBm4pAZp7qG05mPmnm5yGYmfUAl6FSE=",
+  "size": 15205,
+  "title": "CTRF",
+  "url": "https://updates.jenkins.io/download/plugins/ctrf-json/36.vb_8c67b_f1dc07/ctrf-json.hpi",
+  "version": "36.vb_8c67b_f1dc07",
+  "wiki": "https://plugins.jenkins.io/ctrf-json"
+}

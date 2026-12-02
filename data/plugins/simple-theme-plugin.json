@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jan 14, 2026",
+  "compatibleSinceVersion": "0.5",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tgr",
+      "name": "Tobias Gruetzmacher"
+    }
+  ],
+  "excerpt": "This plugin allows to customize Jenkins&#39; appearance with custom CSS and JavaScript. It also allows to replace the Favicon.",
+  "gav": "org.jenkins-ci.plugins:simple-theme-plugin:230.v8b_fd91b_b_800c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/simple-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/simple-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "simple-theme-plugin",
+  "popularity": 20163,
+  "previousTimestamp": "2025-04-02T21:20:49.00Z",
+  "previousVersion": "211.v5424a_5510e47",
+  "releaseTimestamp": "2026-01-14T18:41:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/simple-theme-plugin",
+  "sha1": "EPxBA4HHiZMWKVuOAYAS7Ty6sik=",
+  "sha256": "xQ7AZAPJ0tyWHJ50+Vr6ATbzi0Gy7QrLKyefjSbia3w=",
+  "size": 18191,
+  "title": "Simple Theme",
+  "url": "https://updates.jenkins.io/download/plugins/simple-theme-plugin/230.v8b_fd91b_b_800c/simple-theme-plugin.hpi",
+  "version": "230.v8b_fd91b_b_800c",
+  "wiki": "https://plugins.jenkins.io/simple-theme-plugin"
+}

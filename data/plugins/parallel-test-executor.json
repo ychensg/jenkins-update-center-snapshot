@@ -1,0 +1,87 @@
+{
+  "buildDate": "Dec 05, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "859.vb_e3907a_07a_16"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    }
+  ],
+  "excerpt": "Adds a system for automatically running tests in multiple parallel branches of approximately equal duration.",
+  "gav": "org.jenkins-ci.plugins:parallel-test-executor:611.va_92b_d1852e52",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17650/parallel-test-executor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17650"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/parallel-test-executor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parallel-test-executor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "test"
+  ],
+  "name": "parallel-test-executor",
+  "popularity": 844,
+  "previousTimestamp": "2025-02-25T20:08:50.00Z",
+  "previousVersion": "535.v0343a_314327b_",
+  "releaseTimestamp": "2025-12-05T14:44:56.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/parallel-test-executor-plugin",
+  "sha1": "/i+luTi+KSmmNagvHzh2QlkW5SA=",
+  "sha256": "0qroR1DODAg4Hps8brhgIz8OpIpvVI1+8Hzvi2C+fhk=",
+  "size": 60486,
+  "title": "Parallel Test Executor",
+  "url": "https://updates.jenkins.io/download/plugins/parallel-test-executor/611.va_92b_d1852e52/parallel-test-executor.hpi",
+  "version": "611.va_92b_d1852e52",
+  "wiki": "https://plugins.jenkins.io/parallel-test-executor"
+}

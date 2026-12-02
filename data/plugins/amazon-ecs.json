@@ -1,0 +1,130 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "aws-java-sdk-ecs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-efs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "248.v78a_dcfc9db_ff"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "696.v256688029804"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "587.v84b_877235b_45"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": true,
+      "version": "2.2254.v2a_978de46f35"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "webrat",
+      "name": "Andreas Sieferlinger"
+    },
+    {
+      "developerId": "pgarbe",
+      "name": "Philipp Garbe"
+    },
+    {
+      "developerId": "jequals5",
+      "name": "Marky Jackson"
+    },
+    {
+      "developerId": "gokhanoner",
+      "name": "Gokhan Oner"
+    },
+    {
+      "developerId": "carlosrodf",
+      "name": "Carlos "
+    },
+    {
+      "developerId": "stericson",
+      "name": "Stephen Erickson"
+    },
+    {
+      "developerId": "ugurkany",
+      "name": "Ugurkan Yenigun"
+    }
+  ],
+  "excerpt": "Use Amazon EC2 Container Service to provide elastic agents.",
+  "gav": "com.cloudbees.jenkins.plugins:amazon-ecs:1.50",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/amazon-ecs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/amazon-ecs-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20840/amazon-ecs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20840"
+    }
+  ],
+  "labels": [
+    "aws",
+    "cluster",
+    "slaves"
+  ],
+  "name": "amazon-ecs",
+  "popularity": 3263,
+  "previousTimestamp": "2024-01-27T15:54:49.00Z",
+  "previousVersion": "1.49",
+  "releaseTimestamp": "2026-09-03T01:55:12.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/amazon-ecs-plugin",
+  "sha1": "aVv2ZiPpG0Ch9GvFlO3C3w5Y6VQ=",
+  "sha256": "Tp7jUUIxq+xGysGbm/U79MASPWkNSatSKvzKPmoyjbQ=",
+  "size": 156182,
+  "title": "Amazon Elastic Container Service (ECS) / Fargate",
+  "url": "https://updates.jenkins.io/download/plugins/amazon-ecs/1.50/amazon-ecs.hpi",
+  "version": "1.50",
+  "wiki": "https://plugins.jenkins.io/amazon-ecs"
+}

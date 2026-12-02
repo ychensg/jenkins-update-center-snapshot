@@ -1,0 +1,128 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-200.vedb_720a_cf1f8"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": true,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "377.vd8a_6c953e98e"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "1006.vc7366c201f57"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1499.va_f0e811253a_6"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.1-428.vf8dd988fa_d8d"
+    },
+    {
+      "name": "jdk-tool",
+      "optional": false,
+      "version": "83.v417146707a_3d"
+    },
+    {
+      "name": "resource-disposer",
+      "optional": false,
+      "version": "0.25"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1399.ve6a_66547f6e1"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    },
+    {
+      "developerId": "simonelbaz",
+      "name": "Simon"
+    },
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    }
+  ],
+  "excerpt": "Allows Jenkins to build using Cloud Servers via JClouds.",
+  "gav": "org.jenkins-ci.plugins:openstack-cloud:1510.vc74311c35291",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/openstack-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openstack-cloud-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20631/openstack-cloud",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20631"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "slaves"
+  ],
+  "name": "openstack-cloud",
+  "popularity": 600,
+  "previousTimestamp": "2026-11-12T08:24:32.00Z",
+  "previousVersion": "1497.vc6d281a_595c9",
+  "releaseTimestamp": "2026-11-21T05:03:22.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/openstack-cloud-plugin",
+  "sha1": "RVLjWq6u2YhUqesIh1UfSnbtywY=",
+  "sha256": "2W4YGi5t0XS0bGErUtM9z/SPF5SSwXR/81qPOb/V4lw=",
+  "size": 2098964,
+  "title": "Openstack Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/openstack-cloud/1510.vc74311c35291/openstack-cloud.hpi",
+  "version": "1510.vc74311c35291",
+  "wiki": "https://plugins.jenkins.io/openstack-cloud"
+}

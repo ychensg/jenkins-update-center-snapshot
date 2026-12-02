@@ -1,0 +1,115 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "415.vf022234a_931d"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4362.v9b_991749898e"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1418.v67a_81935603c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "testingbot",
+      "name": "jochen delabie"
+    },
+    {
+      "developerId": "jochen_testingbot",
+      "name": "Jochen"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://testingbot.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestingBot</a> into Jenkins: it can set up and tear down a TestingBot Tunnel around a build, inject TestingBot credentials as environment variables, and embed TestingBot session reports (screenshots and video) into your JUnit test results. It supports both freestyle jobs and Pipeline (the <code>testingbot</code>, <code>testingbotTunnel</code> and <code>testingbotPublisher</code> steps).",
+  "gav": "testingbot:testingbot:2.170.v2441608eb_03e",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17570/testingbot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17570"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "post-build",
+    "report"
+  ],
+  "name": "testingbot",
+  "popularity": 74,
+  "previousTimestamp": "2026-08-14T17:15:54.00Z",
+  "previousVersion": "2.164.v55c70b_57084e",
+  "releaseTimestamp": "2026-08-15T06:46:19.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/testingbot-plugin",
+  "sha1": "5E50/xPRNp9TwIzM4Vt98N9/RGo=",
+  "sha256": "nWq39rcnY+wME5gYT/7oCTfaXUD3j1/ecxpteLEJWfc=",
+  "size": 8131715,
+  "title": "TestingBot",
+  "url": "https://updates.jenkins.io/download/plugins/testingbot/2.170.v2441608eb_03e/testingbot.hpi",
+  "version": "2.170.v2441608eb_03e",
+  "wiki": "https://plugins.jenkins.io/testingbot"
+}

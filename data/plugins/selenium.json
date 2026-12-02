@@ -1,0 +1,48 @@
+{
+  "buildDate": "May 09, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "darkrift",
+      "name": "Richard Lavoie"
+    },
+    {
+      "developerId": "mobrockers",
+      "name": "Rouke Broersma"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:selenium:3.141.59",
+  "health": 34,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/selenium-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/selenium-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15660/selenium",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15660"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "cluster"
+  ],
+  "name": "selenium",
+  "popularity": 857,
+  "previousTimestamp": "2018-06-05T08:47:37.00Z",
+  "previousVersion": "3.12.0",
+  "releaseTimestamp": "2019-05-09T06:32:21.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/selenium-plugin",
+  "sha1": "z12ZV1u1BxEEMNclJo8gil3x72A=",
+  "sha256": "NVt04cCyFCTVFBtjnsfmzpD7MRnFDWyj8a7N2i18HDs=",
+  "size": 29891866,
+  "title": "Selenium",
+  "url": "https://updates.jenkins.io/download/plugins/selenium/3.141.59/selenium.hpi",
+  "version": "3.141.59",
+  "wiki": "https://plugins.jenkins.io/selenium"
+}

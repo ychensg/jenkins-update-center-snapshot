@@ -1,0 +1,74 @@
+{
+  "buildDate": "Nov 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://datatables.net\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jQuery DataTables</a> for Jenkins Plugins. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds several advanced features to any HTML table.",
+  "gav": "io.jenkins.plugins:data-tables-api:2.3.8-1647.vb_492e141cc87",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/data-tables-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/data-tables-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "data-tables-api",
+  "popularity": 60165,
+  "previousTimestamp": "2026-05-05T13:34:44.00Z",
+  "previousVersion": "2.3.8-1570.v1cb_1cd2a_0fb_c",
+  "releaseTimestamp": "2026-11-04T21:01:02.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/data-tables-api-plugin",
+  "sha1": "n4wmyuIiBtEiO7Ramo1/yXmeJ28=",
+  "sha256": "boKL9R2Twt5cLhoL4cLUco54NPR/6NwriZuFnusVa4Q=",
+  "size": 590830,
+  "title": "DataTables.net API",
+  "url": "https://updates.jenkins.io/download/plugins/data-tables-api/2.3.8-1647.vb_492e141cc87/data-tables-api.hpi",
+  "version": "2.3.8-1647.vb_492e141cc87",
+  "wiki": "https://plugins.jenkins.io/data-tables-api"
+}

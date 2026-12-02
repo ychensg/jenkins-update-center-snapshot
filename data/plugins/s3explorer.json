@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jan 20, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ngocson2vn",
+      "name": "Son Nguyen"
+    }
+  ],
+  "excerpt": "The Jenkins plugin for working with an Amazon S3 bucket.",
+  "gav": "io.jenkins.plugins:s3explorer:1.0.8",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/s3explorer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/s3explorer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "s3explorer",
+  "popularity": 114,
+  "previousTimestamp": "2020-01-20T03:19:49.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2020-01-20T03:50:24.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/s3explorer-plugin",
+  "sha1": "Fq/E6tI1/EeDZ29759VJL4mDvLE=",
+  "sha256": "Eie5H2TjIvkjoQOIDLmyUiCB6vXN/Kh5TGn3B+zr6wo=",
+  "size": 1110266,
+  "title": "S3 Explorer",
+  "url": "https://updates.jenkins.io/download/plugins/s3explorer/1.0.8/s3explorer.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/s3explorer"
+}

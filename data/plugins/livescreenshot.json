@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 28, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin shows a live screenshot of a job&#39;s virtual machine.",
+  "gav": "org.jenkins-ci.plugins:livescreenshot:1.4.5",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17567/livescreenshot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17567"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "listview-column",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "livescreenshot",
+  "popularity": 96,
+  "previousTimestamp": "2013-02-05T08:02:47.00Z",
+  "previousVersion": "1.4.4",
+  "releaseTimestamp": "2013-11-28T17:00:27.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/livescreenshot-plugin",
+  "sha1": "DyB+3eHz9RilkEu9LDvTY2Z9j+U=",
+  "sha256": "Pxt4HXJNzAPvbicCpcYeAfCVvDC0+ItdxcrgYacgfuM=",
+  "size": 16949,
+  "title": "Live Screenshot",
+  "url": "https://updates.jenkins.io/download/plugins/livescreenshot/1.4.5/livescreenshot.hpi",
+  "version": "1.4.5",
+  "wiki": "https://plugins.jenkins.io/livescreenshot"
+}

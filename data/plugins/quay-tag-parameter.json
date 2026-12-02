@@ -1,0 +1,61 @@
+{
+  "buildDate": "Feb 21, 2026",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mohitsalvi",
+      "name": "Mohit"
+    }
+  ],
+  "excerpt": "Quay Tag Parameter plugin for Jenkins. Provides a build parameter type that displays a dropdown of available image tags from a specified Quay.io repository, making it easy to select which container image version to use in your builds.",
+  "gav": "io.jenkins.plugins:quay-tag-parameter:1.0.123.ved40a_a_e1fcd7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/quay-tag-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/quay-tag-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "quay-tag-parameter",
+  "popularity": 1,
+  "releaseTimestamp": "2026-02-21T22:12:36.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/quay-tag-parameter-plugin",
+  "sha1": "5GVLimz8bYOYjwQyemi+8sD/bu0=",
+  "sha256": "d/oadNvN5xxkCv7xIbJ3OU0Z4r289unoo1DDw6DxFus=",
+  "size": 33328,
+  "title": "Quay Tag Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/quay-tag-parameter/1.0.123.ved40a_a_e1fcd7/quay-tag-parameter.hpi",
+  "version": "1.0.123.ved40a_a_e1fcd7",
+  "wiki": "https://plugins.jenkins.io/quay-tag-parameter"
+}

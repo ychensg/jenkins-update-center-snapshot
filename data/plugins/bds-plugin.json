@@ -1,0 +1,29 @@
+{
+  "buildDate": "Nov 28, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kazssym",
+      "name": "Kaz Nishimura"
+    }
+  ],
+  "excerpt": "This plugin allows users to build RAD Studio projects or project groups.",
+  "gav": "org.jenkins-ci.plugins:bds-plugin:3.1",
+  "health": 25,
+  "labels": [
+    "builder"
+  ],
+  "name": "bds-plugin",
+  "popularity": 66,
+  "previousTimestamp": "2014-11-22T04:52:49.00Z",
+  "previousVersion": "3.0",
+  "releaseTimestamp": "2014-11-28T04:41:50.00Z",
+  "requiredCore": "1.532",
+  "sha1": "A949WebezNq6wprKxl/M0S+LRRY=",
+  "sha256": "3si4YTYWvehmaUmMSaW1u9RvI4YkZrfhNuh6BVXGJpc=",
+  "size": 21069,
+  "title": "RAD Studio",
+  "url": "https://updates.jenkins.io/download/plugins/bds-plugin/3.1/bds-plugin.hpi",
+  "version": "3.1",
+  "wiki": "https://plugins.jenkins.io/bds-plugin"
+}

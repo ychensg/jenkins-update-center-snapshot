@@ -1,0 +1,35 @@
+{
+  "buildDate": "Mar 20, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin simply add a button to display a fullscreen buildwall on each view.",
+  "gav": "org.jenkins-ci.plugins:ezwall:0.3",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17519/ezwall",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17519"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "ezwall",
+  "popularity": 98,
+  "previousTimestamp": "2012-02-26T04:30:29.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2015-03-20T08:30:51.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/ezwall-plugin",
+  "sha1": "yRAPE/3WV+TLTHmaQIKAh01POsA=",
+  "sha256": "LcVQetkGvbOyqXh6EVfIo36hT4oGfilAwxEP1lcqlVg=",
+  "size": 161614,
+  "title": "EzWall",
+  "url": "https://updates.jenkins.io/download/plugins/ezwall/0.3/ezwall.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/ezwall"
+}

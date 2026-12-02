@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 29, 2017",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.19.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "gradle",
+      "optional": true,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "marcrohlfs",
+      "name": "Marc Rohlfs"
+    }
+  ],
+  "excerpt": "Perform Gitflow actions from Jenkins",
+  "gav": "de.silpion.jenkins.plugins:gitflow:1.0.1",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23131/gitflow",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23131"
+    }
+  ],
+  "labels": [],
+  "name": "gitflow",
+  "popularity": 215,
+  "previousTimestamp": "2017-09-25T13:06:32.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2017-09-29T11:33:48.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/gitflow-plugin",
+  "sha1": "npapVOnTs8lC1W/U1rpK/zcI9oY=",
+  "sha256": "51UoZzpYMS84OsZhY58f8CJsjOoiKB12zWtnUw0LBaM=",
+  "size": 701476,
+  "title": "Gitflow",
+  "url": "https://updates.jenkins.io/download/plugins/gitflow/1.0.1/gitflow.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/gitflow"
+}

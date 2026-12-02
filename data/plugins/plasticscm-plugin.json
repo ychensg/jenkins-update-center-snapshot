@@ -1,0 +1,75 @@
+{
+  "buildDate": "Aug 07, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.19"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mig42",
+      "name": "Miguel González"
+    },
+    {
+      "developerId": "fernando_de_francisco",
+      "name": "Fernando de Francisco"
+    },
+    {
+      "developerId": "juliomaqueda",
+      "name": "Julio Maqueda"
+    },
+    {
+      "developerId": "danhomp",
+      "name": "Daniel Hompanera"
+    },
+    {
+      "developerId": "pbayarri",
+      "name": "Pablo"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.plasticscm.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Plastic SCM</a> with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:plasticscm-plugin:4.4",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/plasticscm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/plasticscm-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16103/plasticscm-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16103"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "plasticscm-plugin",
+  "popularity": 261,
+  "previousTimestamp": "2023-08-02T15:09:14.00Z",
+  "previousVersion": "4.3",
+  "releaseTimestamp": "2023-08-07T15:38:06.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/plasticscm-plugin",
+  "sha1": "cXzX5HzkH7RgDAcTJDtCwTQ3njo=",
+  "sha256": "5CQnXi4ojqetV9sK2Odlvw1IsB/6llXbgs7W2fyoNwc=",
+  "size": 879106,
+  "title": "PlasticSCM",
+  "url": "https://updates.jenkins.io/download/plugins/plasticscm-plugin/4.4/plasticscm-plugin.hpi",
+  "version": "4.4",
+  "wiki": "https://plugins.jenkins.io/plasticscm-plugin"
+}

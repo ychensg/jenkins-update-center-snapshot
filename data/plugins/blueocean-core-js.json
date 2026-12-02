@@ -1,0 +1,88 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jenkins-design-language",
+      "optional": false,
+      "version": "1.27.26"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "Blue Ocean Core JS Plugin. This plugin is a part of the Blue Ocean Plugin set.",
+  "gav": "io.jenkins.blueocean:blueocean-core-js:1.27.26",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "blueocean-core-js",
+  "popularity": 55958,
+  "previousTimestamp": "2025-11-26T05:36:58.00Z",
+  "previousVersion": "1.27.25",
+  "releaseTimestamp": "2026-08-08T08:17:45.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/blueocean-plugin",
+  "sha1": "dcI+Eec3Pf0cMIuodWbGfJz0Gy8=",
+  "sha256": "WNdXGkuBCqG3+qM22KCQpEC4v7s2hzSE+AVrHa42Mws=",
+  "size": 1297906,
+  "title": "Blue Ocean Core JS",
+  "url": "https://updates.jenkins.io/download/plugins/blueocean-core-js/1.27.26/blueocean-core-js.hpi",
+  "version": "1.27.26",
+  "wiki": "https://plugins.jenkins.io/blueocean-core-js"
+}

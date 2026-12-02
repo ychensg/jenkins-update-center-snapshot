@@ -1,0 +1,90 @@
+{
+  "buildDate": "Feb 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pubsub-light",
+      "optional": false,
+      "version": "1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    },
+    {
+      "developerId": "jamesdumay",
+      "name": "James Dumay"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Server Sent Events (SSE) Gateway.",
+  "gav": "org.jenkins-ci.plugins:sse-gateway:1.29",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21477/sse-gateway",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21477"
+    }
+  ],
+  "labels": [],
+  "name": "sse-gateway",
+  "popularity": 55071,
+  "previousTimestamp": "2025-03-03T23:05:21.00Z",
+  "previousVersion": "1.28",
+  "releaseTimestamp": "2026-02-01T01:23:34.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/sse-gateway-plugin",
+  "sha1": "79LpGjZxwQgIiwlL2Zk6Cn04iJs=",
+  "sha256": "nlxOCftFDfsDACkj8swi6pPVXqqtuOWHsXWrQ4YwU7Q=",
+  "size": 45159,
+  "title": "Server Sent Events (SSE) Gateway",
+  "url": "https://updates.jenkins.io/download/plugins/sse-gateway/1.29/sse-gateway.hpi",
+  "version": "1.29",
+  "wiki": "https://plugins.jenkins.io/sse-gateway"
+}

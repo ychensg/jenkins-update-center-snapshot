@@ -1,0 +1,51 @@
+{
+  "buildDate": "Oct 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin provides a shared dependency on the <a href=\"https://github.com/AsyncHttpClient/async-http-client\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">async-http-client</a> library so that other plugins can co-operate when using this library.",
+  "gav": "org.jenkins-ci.plugins:async-http-client:1.9.40.0",
+  "health": 43,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16535/async-http-client",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16535"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "library"
+  ],
+  "name": "async-http-client",
+  "popularity": 2498,
+  "previousTimestamp": "2019-12-17T13:00:26.00Z",
+  "previousVersion": "1.7.24.3",
+  "releaseTimestamp": "2017-10-05T09:02:46.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/async-http-client-plugin",
+  "sha1": "ZYtBsOA88wz6rKK0ZlDrSx4qmOs=",
+  "sha256": "sUE6G2d+eGpTrb8sPnKqbmvxMLqlKvouzGnQ/XvI670=",
+  "size": 1832625,
+  "title": "Async Http Client",
+  "url": "https://updates.jenkins.io/download/plugins/async-http-client/1.9.40.0/async-http-client.hpi",
+  "version": "1.9.40.0",
+  "wiki": "https://plugins.jenkins.io/async-http-client"
+}

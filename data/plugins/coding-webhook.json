@@ -1,0 +1,68 @@
+{
+  "buildDate": "Feb 21, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.1"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.19.0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.18"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tsl0922",
+      "name": "ShuangLei Tao"
+    },
+    {
+      "developerId": "wusisu",
+      "name": "Sisu Wu"
+    }
+  ],
+  "excerpt": "This plugin integrates <a target=\"_blank\" href=\"https://coding.net/\" rel=\"noreferrer nofollow noopener\">Coding</a> with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:coding-webhook:1.4.3",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/coding-webhook-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/coding-webhook-plugin/issues"
+    }
+  ],
+  "labels": [
+    "webhook"
+  ],
+  "name": "coding-webhook",
+  "popularity": 44,
+  "previousTimestamp": "2018-09-14T01:57:28.00Z",
+  "previousVersion": "1.4.2",
+  "releaseTimestamp": "2019-02-21T05:49:16.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/coding-webhook-plugin",
+  "sha1": "Z8SF2AX/bO1grxDW1R/LiCMr8mA=",
+  "sha256": "TtjG9c/9Ac8444hdyRZcmsqeU+9NM4en7SowSB5buX0=",
+  "size": 5451355,
+  "title": "Coding Webhook",
+  "url": "https://updates.jenkins.io/download/plugins/coding-webhook/1.4.3/coding-webhook.hpi",
+  "version": "1.4.3",
+  "wiki": "https://plugins.jenkins.io/coding-webhook"
+}

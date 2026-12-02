@@ -1,0 +1,48 @@
+{
+  "buildDate": "May 24, 2019",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "intland_support",
+      "name": "Support Intland"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://intland.com/codebeamer-alm-software/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">codeBeamer</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:codebeamer-coverage-publisher:1.4",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21704/codebeamer-coverage-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21704"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "codebeamer-coverage-publisher",
+  "popularity": 27,
+  "previousTimestamp": "2019-03-11T15:05:33.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2019-05-24T14:00:58.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/codebeamer-coverage-publisher",
+  "sha1": "YHqMEZaqjSYmd5L++bGCQDJOgig=",
+  "sha256": "QVH+2Vn4knSEXF0RPwX6SFY1mMfjy4EwLdSJaHsSIyc=",
+  "size": 2901732,
+  "title": "Codebeamer Coverage Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/codebeamer-coverage-publisher/1.4/codebeamer-coverage-publisher.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/codebeamer-coverage-publisher"
+}

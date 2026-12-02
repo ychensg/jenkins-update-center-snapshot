@@ -1,0 +1,157 @@
+{
+  "buildDate": "Sep 04, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "jjwt-api",
+      "optional": true,
+      "version": "0.11.5-120.v0268cf544b_89"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-189.v976fa_d3379d6"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    },
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "ohtake_tomohiro",
+      "name": "OHTAKE Tomohiro"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "surya548",
+      "name": "surya gaddipati"
+    }
+  ],
+  "excerpt": "This plugin provides <a href=\"http://github-api.kohsuke.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub API</a> for other plugins.",
+  "gav": "org.jenkins-ci.plugins:github-api:1.330-492.v3941a_032db_2a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17496/github-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17496"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "github",
+    "library"
+  ],
+  "name": "github-api",
+  "popularity": 201290,
+  "previousTimestamp": "2025-03-28T15:14:15.00Z",
+  "previousVersion": "1.321-488.v9b_c0da_9533f8",
+  "releaseTimestamp": "2025-09-04T23:12:03.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/github-api-plugin",
+  "sha1": "+osQmwi9VIkYRk+t8IytlKGctMc=",
+  "sha256": "H4FTQkEABrv8Za20oCe+kb+01+p0YNWawyePZ4GSYbo=",
+  "size": 649770,
+  "title": "GitHub API",
+  "url": "https://updates.jenkins.io/download/plugins/github-api/1.330-492.v3941a_032db_2a_/github-api.hpi",
+  "version": "1.330-492.v3941a_032db_2a_",
+  "wiki": "https://plugins.jenkins.io/github-api"
+}

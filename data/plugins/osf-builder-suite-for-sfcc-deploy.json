@@ -1,0 +1,59 @@
+{
+  "buildDate": "Sep 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1381.v2c3a_12074da_b_"
+    },
+    {
+      "name": "osf-builder-suite-for-sfcc-credentials",
+      "optional": false,
+      "version": "1.0.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danechitoaie",
+      "name": "Daniel Anechitoaie"
+    }
+  ],
+  "excerpt": "Deploy your build to a Salesforce Commerce Cloud instance",
+  "gav": "org.jenkins-ci.plugins:osf-builder-suite-for-sfcc-deploy:1.2.0",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-deploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-deploy-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deployment"
+  ],
+  "name": "osf-builder-suite-for-sfcc-deploy",
+  "popularity": 78,
+  "previousTimestamp": "2024-09-10T14:19:38.00Z",
+  "previousVersion": "1.1.13",
+  "releaseTimestamp": "2026-09-21T19:08:41.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-deploy-plugin",
+  "sha1": "rel5pm3rLd5o6XJ3AwVnWyYBF4s=",
+  "sha256": "cqktrEJGB+AxfoHdXHtn7hB+hhaiWXRVhacWdWaMAJQ=",
+  "size": 9068307,
+  "title": "OSF Builder Suite For Salesforce Commerce Cloud :: Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/osf-builder-suite-for-sfcc-deploy/1.2.0/osf-builder-suite-for-sfcc-deploy.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/osf-builder-suite-for-sfcc-deploy"
+}

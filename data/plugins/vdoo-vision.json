@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jun 28, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "meirvdoo",
+      "name": "Meir"
+    },
+    {
+      "developerId": "vdoo_oper",
+      "name": "Vdoo"
+    }
+  ],
+  "excerpt": "",
+  "gav": "io.jenkins.plugins:vdoo-vision:1.9",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28524/vdoo-vision",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28524"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "security"
+  ],
+  "name": "vdoo-vision",
+  "popularity": 4,
+  "previousTimestamp": "2021-09-09T06:43:48.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2023-06-28T05:12:38.00Z",
+  "requiredCore": "2.222.1",
+  "scm": "https://github.com/jenkinsci/vdoo-vision-plugin",
+  "sha1": "vFq4UZmXEcPZ8vwxqt4s07p+v/M=",
+  "sha256": "h3UMNPnjQrL6c/W9uYIrJ4fYooszLzHlqPlOWQesjEU=",
+  "size": 1719076,
+  "title": "Vdoo Vision Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/vdoo-vision/1.9/vdoo-vision.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/vdoo-vision"
+}

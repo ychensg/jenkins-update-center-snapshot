@@ -1,0 +1,89 @@
+{
+  "buildDate": "May 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "conditional-buildstep",
+      "optional": true,
+      "version": "1.5.0"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "992.va_00888f21b_74"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1287.vd2d507146906"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kwhetstone",
+      "name": "Kristin Whetstone"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "jondaley",
+      "name": "Jon"
+    }
+  ],
+  "excerpt": "This plugin lets you trigger new builds when your build has completed, with various ways of specifying parameters for the new build.",
+  "gav": "org.jenkins-ci.plugins:parameterized-trigger:893.va_383a_9b_a_4c11",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/parameterized-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parameterized-trigger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "trigger"
+  ],
+  "name": "parameterized-trigger",
+  "popularity": 56565,
+  "previousTimestamp": "2026-02-25T05:33:34.00Z",
+  "previousVersion": "890.vc240a_a_e1217f",
+  "releaseTimestamp": "2026-05-06T21:19:47.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/parameterized-trigger-plugin",
+  "sha1": "AUGT4y0Vw8joBQkjDYO0TlW4gQg=",
+  "sha256": "ohEJfUemnLIYou4ZFg911dB/IVnfac/X7a5elrM0s70=",
+  "size": 131930,
+  "title": "Parameterized Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/parameterized-trigger/893.va_383a_9b_a_4c11/parameterized-trigger.hpi",
+  "version": "893.va_383a_9b_a_4c11",
+  "wiki": "https://plugins.jenkins.io/parameterized-trigger"
+}

@@ -1,0 +1,48 @@
+{
+  "buildDate": "Oct 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Allows agents to be launched using a specified command.",
+  "gav": "org.jenkins-ci.plugins:command-launcher:144.vb_6cb_566c6c04",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/command-launcher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/command-launcher-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent"
+  ],
+  "name": "command-launcher",
+  "popularity": 148998,
+  "previousTimestamp": "2026-09-04T21:02:13.00Z",
+  "previousVersion": "141.v9578cf36b_311",
+  "releaseTimestamp": "2026-10-28T17:27:16.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/command-launcher-plugin",
+  "sha1": "cVGv+qKwit3hH8GOYAnOqNKgL+Q=",
+  "sha256": "Hfw4dLYG0lGWHjsHFafeMBWEWkjGYo259H/xg300w0c=",
+  "size": 42892,
+  "title": "Command Agent Launcher",
+  "url": "https://updates.jenkins.io/download/plugins/command-launcher/144.vb_6cb_566c6c04/command-launcher.hpi",
+  "version": "144.vb_6cb_566c6c04",
+  "wiki": "https://plugins.jenkins.io/command-launcher"
+}

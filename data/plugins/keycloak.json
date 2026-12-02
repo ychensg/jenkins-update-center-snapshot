@@ -1,0 +1,53 @@
+{
+  "buildDate": "Sep 19, 2026",
+  "compatibleSinceVersion": "2.3.1",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.84-291.v9f17b_21896e2"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mrmateo",
+      "name": "Matt R"
+    }
+  ],
+  "excerpt": "This is the authentication plugin using keycloak OAuth.",
+  "gav": "org.jenkins-ci.plugins:keycloak:2.4.3",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22128/keycloak",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22128"
+    }
+  ],
+  "labels": [],
+  "name": "keycloak",
+  "popularity": 1671,
+  "previousTimestamp": "2026-09-14T04:36:33.00Z",
+  "previousVersion": "2.4.2",
+  "releaseTimestamp": "2026-09-19T06:19:06.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/keycloak-plugin",
+  "sha1": "DjdxBR65L6XYnFyq0aThCr2ZIo8=",
+  "sha256": "ZluMKvefs3Dq4XUObkVxjGdHTx0l67Y46+RpuV59Rlc=",
+  "size": 2827324,
+  "title": "Keycloak Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/keycloak/2.4.3/keycloak.hpi",
+  "version": "2.4.3",
+  "wiki": "https://plugins.jenkins.io/keycloak"
+}

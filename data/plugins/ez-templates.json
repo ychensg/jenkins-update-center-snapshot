@@ -1,0 +1,49 @@
+{
+  "buildDate": "May 01, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "2.21"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "2.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drekbour",
+      "name": "Marc Carter"
+    }
+  ],
+  "excerpt": "Allows you to use any job as a template for another job.",
+  "gav": "org.jenkins-ci.plugins:ez-templates:1.3.5",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20651/ez-templates",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20651"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "ez-templates",
+  "popularity": 1409,
+  "previousTimestamp": "2021-02-25T16:13:21.00Z",
+  "previousVersion": "1.3.4",
+  "releaseTimestamp": "2022-05-01T15:23:02.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/ez-templates-plugin",
+  "sha1": "HEPtwWQLVvAY38B0Jql8Dqr/74A=",
+  "sha256": "n1Ao5JZl9F1IwebRabTQOSVYuCDcs/GZbPB+/mVMI0M=",
+  "size": 51429,
+  "title": "EZ Templates",
+  "url": "https://updates.jenkins.io/download/plugins/ez-templates/1.3.5/ez-templates.hpi",
+  "version": "1.3.5",
+  "wiki": "https://plugins.jenkins.io/ez-templates"
+}

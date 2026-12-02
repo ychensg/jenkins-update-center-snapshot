@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 01, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gating-core",
+      "optional": false,
+      "version": "1.1"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.10-2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "The Jenkins Plugins Parent POM Project",
+  "gav": "io.jenkins.plugins:statuspage-gating:1.1",
+  "health": 71,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "statuspage-gating",
+  "popularity": 1,
+  "previousTimestamp": "2021-01-27T22:25:05.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2021-02-01T13:58:08.00Z",
+  "requiredCore": "2.190.3",
+  "scm": "https://github.com/jenkinsci/statuspage-gating-plugin",
+  "sha1": "zMN3nRUpkzI6FvxLs6rFr32Z5w4=",
+  "sha256": "KeYLnxiitbkBJ/cd4EfaqYcal3eQrVAv9ch8xzIa8fI=",
+  "size": 1709299,
+  "title": "StatusPage Gating",
+  "url": "https://updates.jenkins.io/download/plugins/statuspage-gating/1.1/statuspage-gating.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/statuspage-gating"
+}

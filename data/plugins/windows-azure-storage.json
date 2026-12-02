@@ -1,0 +1,85 @@
+{
+  "buildDate": "Feb 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-rest",
+      "optional": true,
+      "version": "1.27.19"
+    },
+    {
+      "name": "azure-sdk",
+      "optional": false,
+      "version": "259.vf079c96088a_f"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "copyartifact",
+      "optional": false,
+      "version": "757.v05365583a_455"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "696.v256688029804"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Azure Blob Storage Plugin enables uploading build artifacts and downloading blob files from Azure Blob storage.",
+  "gav": "org.jenkins-ci.plugins:windows-azure-storage:535.v20d12167fa_70",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-storage-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure",
+    "post-build",
+    "upload"
+  ],
+  "name": "windows-azure-storage",
+  "popularity": 1227,
+  "previousTimestamp": "2026-02-03T23:02:47.00Z",
+  "previousVersion": "534.v3964f6b_f4338",
+  "releaseTimestamp": "2026-02-11T09:28:01.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/azure-storage-plugin",
+  "sha1": "O96KVaAh2h46TmpdNVIRV/UoLk8=",
+  "sha256": "PVv4ShKfWNS7Sephs+DfcHveEBCuW9PIufxS2Xyth/w=",
+  "size": 1793729,
+  "title": "Azure Storage",
+  "url": "https://updates.jenkins.io/download/plugins/windows-azure-storage/535.v20d12167fa_70/windows-azure-storage.hpi",
+  "version": "535.v20d12167fa_70",
+  "wiki": "https://plugins.jenkins.io/windows-azure-storage"
+}

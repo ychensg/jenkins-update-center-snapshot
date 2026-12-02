@@ -1,0 +1,29 @@
+{
+  "buildDate": "May 01, 2015",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kazssym",
+      "name": "Kaz Nishimura"
+    }
+  ],
+  "excerpt": "This plugin provides the Google APIs Client Library for Java to other plugins.",
+  "gav": "org.jenkins-ci.plugins:google-api-client-plugin:2.0-1.20.0",
+  "health": 25,
+  "labels": [
+    "external"
+  ],
+  "name": "google-api-client-plugin",
+  "popularity": 80,
+  "previousTimestamp": "2015-01-05T01:26:58.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-05-01T02:47:14.00Z",
+  "requiredCore": "1.532",
+  "sha1": "CUqDEC+IF1Edu1+MVvX9kxdNDig=",
+  "sha256": "ddf4r3NJEpjVvRIeBN22nSrkNO62E3Bu831PQnV5wxU=",
+  "size": 1305184,
+  "title": "Google APIs Client Library",
+  "url": "https://updates.jenkins.io/download/plugins/google-api-client-plugin/2.0-1.20.0/google-api-client-plugin.hpi",
+  "version": "2.0-1.20.0",
+  "wiki": "https://plugins.jenkins.io/google-api-client-plugin"
+}

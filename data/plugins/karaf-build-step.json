@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 30, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jgalego",
+      "name": "João Galego"
+    }
+  ],
+  "excerpt": "Execute Karaf commands from a file or a script",
+  "gav": "org.jenkins-ci.plugins:karaf-build-step:1.2",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23226/karaf-build-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23226"
+    }
+  ],
+  "labels": [],
+  "name": "karaf-build-step",
+  "popularity": 8,
+  "previousTimestamp": "2017-11-30T08:50:44.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-11-30T10:33:35.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/karaf-build-step-plugin",
+  "sha1": "fOvJrdG2qM8070X9bfpNLipracM=",
+  "sha256": "TS/7SBddKLl8DYs4DbAeUop6tv29lxrBpi8e5ApZ6tw=",
+  "size": 417835,
+  "title": "Karaf Build Step",
+  "url": "https://updates.jenkins.io/download/plugins/karaf-build-step/1.2/karaf-build-step.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/karaf-build-step"
+}

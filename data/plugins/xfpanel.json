@@ -1,0 +1,49 @@
+{
+  "buildDate": "Sep 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "claim",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tblue468",
+      "name": "Tilman Blumenbach"
+    },
+    {
+      "developerId": "tomaszbech",
+      "name": "Tomasz Bech"
+    }
+  ],
+  "excerpt": "Adds an eXtreme Feedback View intended to be used on large panels to monitor the status of the selected jobs.",
+  "gav": "org.jenkins-ci.plugins:xfpanel:2.0.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15638/xfpanel",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15638"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui"
+  ],
+  "name": "xfpanel",
+  "popularity": 218,
+  "previousTimestamp": "2015-07-21T10:47:35.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2015-09-18T07:56:22.00Z",
+  "requiredCore": "1.475",
+  "scm": "https://github.com/jenkinsci/xfpanel-plugin",
+  "sha1": "eQRRd42X16KarZZq9I7S7WB2UVo=",
+  "sha256": "1GVW0wwLnjoSWgmkR2DN+CukvpgTNxq8mdAYE5UrGE0=",
+  "size": 924597,
+  "title": "eXtreme Feedback Panel",
+  "url": "https://updates.jenkins.io/download/plugins/xfpanel/2.0.1/xfpanel.hpi",
+  "version": "2.0.1",
+  "wiki": "https://plugins.jenkins.io/xfpanel"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Shared authentication and authorization functionality, such as searching the security realm for users and groups.",
+  "gav": "io.jenkins.plugins:auth-commons:4.v3a_81b_3693e3d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/auth-commons-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/auth-commons-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "auth-commons",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-20T20:40:11.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/auth-commons-plugin",
+  "sha1": "t7j8jqkydzVAXFTwlifvlP2ehRI=",
+  "sha256": "LL1R+Wo/XOKmQPUHFD3MCqcrFo0Sb6sqWisfo63OhfE=",
+  "size": 20694,
+  "title": "Authentication and Authorization Commons",
+  "url": "https://updates.jenkins.io/download/plugins/auth-commons/4.v3a_81b_3693e3d/auth-commons.hpi",
+  "version": "4.v3a_81b_3693e3d",
+  "wiki": "https://plugins.jenkins.io/auth-commons"
+}

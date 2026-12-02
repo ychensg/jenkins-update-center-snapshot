@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 28, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.2-436.v29efdb_7418ff"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "parallels_devops",
+      "name": "Parallels"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with Parallels Desktop to dynamically provision macOS, Linux, or Windows virtual machines on demand.",
+  "gav": "io.jenkins.plugins:parallels-devops:0.1.75.116.vce508edb_5569",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/parallels-devops-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parallels-devops-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devops",
+    "windows"
+  ],
+  "name": "parallels-devops",
+  "popularity": 0,
+  "previousTimestamp": "2026-08-19T15:01:21.00Z",
+  "previousVersion": "0.1.74.114.v65b_54f53d6e6",
+  "releaseTimestamp": "2026-08-28T11:02:35.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/parallels-devops-plugin",
+  "sha1": "8kgtW3YKNXcTgbrvExOggcs9rsA=",
+  "sha256": "gvd0W7MGKcQufQtjaNxh5nyP1FC/cXxcY91z4WUg7UQ=",
+  "size": 76274,
+  "title": "Parallels DevOps",
+  "url": "https://updates.jenkins.io/download/plugins/parallels-devops/0.1.75.116.vce508edb_5569/parallels-devops.hpi",
+  "version": "0.1.75.116.vce508edb_5569",
+  "wiki": "https://plugins.jenkins.io/parallels-devops"
+}

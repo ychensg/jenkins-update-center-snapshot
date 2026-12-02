@@ -1,0 +1,133 @@
+{
+  "buildDate": "Jan 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.0-420.v8a_08b_d57ca_05"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "sbadger",
+      "name": "Stephen Badger"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin exposes the Metrics API to Jenkins plugins.",
+  "gav": "org.jenkins-ci.plugins:metrics:4.2.37-494.v06f9a_939d33a_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18751/metrics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18751"
+    }
+  ],
+  "labels": [],
+  "name": "metrics",
+  "popularity": 131359,
+  "previousTimestamp": "2025-10-17T10:49:40.00Z",
+  "previousVersion": "4.2.37-489.vb_6db_69b_ce753",
+  "releaseTimestamp": "2026-01-10T16:59:48.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/metrics-plugin",
+  "sha1": "eQSsiXCuC0gJqdKqwh6fW78al18=",
+  "sha256": "aNILZQJm+xzRvCEjgTVyMS765sUF0hSr2IOPsy1yavs=",
+  "size": 365994,
+  "title": "Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/metrics/4.2.37-494.v06f9a_939d33a_/metrics.hpi",
+  "version": "4.2.37-494.v06f9a_939d33a_",
+  "wiki": "https://plugins.jenkins.io/metrics"
+}

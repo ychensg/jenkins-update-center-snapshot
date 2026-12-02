@@ -1,0 +1,50 @@
+{
+  "buildDate": "Dec 03, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nicodeur",
+      "name": "Nicolas Deblock"
+    },
+    {
+      "developerId": "vertigo17",
+      "name": "Benoit Dumont"
+    },
+    {
+      "developerId": "gotier",
+      "name": "Gautier Houck"
+    }
+  ],
+  "excerpt": "This plugin allow to launch a test campaign on cerberus",
+  "gav": "org.jenkins-ci.plugins:cerberus-testing:1.6.5",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cerberus-testing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cerberus-testing-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cerberus-testing",
+  "popularity": 9,
+  "previousTimestamp": "2019-09-30T14:00:02.00Z",
+  "previousVersion": "1.6.4",
+  "releaseTimestamp": "2020-12-03T17:33:45.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/cerberus-testing-plugin",
+  "sha1": "jVdDWU84nMEkKi+vlXM+ZiGT6Kw=",
+  "sha256": "hUj/lVC48naPzgVrppZwdjpQHlqi0za6tXAHoRO+G30=",
+  "size": 28271888,
+  "title": "Cerberus Testing",
+  "url": "https://updates.jenkins.io/download/plugins/cerberus-testing/1.6.5/cerberus-testing.hpi",
+  "version": "1.6.5",
+  "wiki": "https://plugins.jenkins.io/cerberus-testing"
+}

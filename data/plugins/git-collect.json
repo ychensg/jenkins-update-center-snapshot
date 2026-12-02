@@ -1,0 +1,55 @@
+{
+  "buildDate": "Sep 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.5.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.9.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "Allows registering existing local Git repositories into the Jenkins build data without performing a fetch or clone.",
+  "gav": "io.jenkins.plugins:git-collect:43.v818f50274523",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-collect-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-collect-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git",
+    "scm-related"
+  ],
+  "name": "git-collect",
+  "popularity": 2,
+  "previousTimestamp": "2026-09-24T16:17:11.00Z",
+  "previousVersion": "42.v3d1e67f6c542",
+  "releaseTimestamp": "2026-09-24T17:10:23.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/git-collect-plugin",
+  "sha1": "9reMHTz+8fwMmqhZiIyLu93NG0Q=",
+  "sha256": "5E+oy8+RSRnLPtbGfyDaiH5GNA2UUh+ZJS3TSeTGsIs=",
+  "size": 23363,
+  "title": "Git Collect",
+  "url": "https://updates.jenkins.io/download/plugins/git-collect/43.v818f50274523/git-collect.hpi",
+  "version": "43.v818f50274523",
+  "wiki": "https://plugins.jenkins.io/git-collect"
+}

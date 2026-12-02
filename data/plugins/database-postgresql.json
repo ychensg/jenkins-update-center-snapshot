@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "postgresql-api",
+      "optional": false,
+      "version": "42.7.2-40.v76d376d65c77"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "273.vc4781cc27e67"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Adds PostgreSQL connectivity to the database plugin",
+  "gav": "org.jenkins-ci.plugins:database-postgresql:146.vd1a_f70b_56e0e",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-postgresql-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-postgresql-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "library"
+  ],
+  "name": "database-postgresql",
+  "popularity": 1229,
+  "previousTimestamp": "2023-11-13T20:48:34.00Z",
+  "previousVersion": "100.v2418e0a_c6909",
+  "releaseTimestamp": "2025-02-25T20:57:46.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/database-postgresql-plugin",
+  "sha1": "LAbhtzZoaxlSQ2AtsFRWCkg4eBQ=",
+  "sha256": "JG08AWKBsVttR9jzT67NyCKNgHxGJcs7NcbXOjZDd1Q=",
+  "size": 8326,
+  "title": "PostgreSQL Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-postgresql/146.vd1a_f70b_56e0e/database-postgresql.hpi",
+  "version": "146.vd1a_f70b_56e0e",
+  "wiki": "https://plugins.jenkins.io/database-postgresql"
+}

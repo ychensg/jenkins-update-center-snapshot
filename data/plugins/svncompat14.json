@@ -1,0 +1,39 @@
+{
+  "buildDate": "Nov 19, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.3"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin forces the built-in SVNKit library to use the Subversion 1.4 working copy format.",
+  "gav": "org.jvnet.hudson.plugins:svncompat14:1.1",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15581/svncompat14",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15581"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "scm-related",
+    "adopt-this-plugin"
+  ],
+  "name": "svncompat14",
+  "popularity": 1568,
+  "releaseTimestamp": "2011-11-19T23:29:55.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/svncompat14-plugin",
+  "sha1": "nORj9bJ8VRMi1UXP+7PqT4DspYk=",
+  "sha256": "Kduo0mi9ZcKsNQicCnSLXUoUVfJweTZsqyKHVPZozbc=",
+  "size": 7715,
+  "title": "SVN 1.4 Compatibility",
+  "url": "https://updates.jenkins.io/download/plugins/svncompat14/1.1/svncompat14.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/svncompat14"
+}

@@ -1,0 +1,101 @@
+{
+  "buildDate": "Jan 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6-183.ve5a_8a_b_e71e59"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4238.va_6fb_65c1f699"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1010.vb_b_39488a_9841"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "702.vfe613e537e88"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1460.v48765a_c7d849"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "724.v7d839074eb_5c"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "julienduchesne",
+      "name": "Julien Duchesne"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "pipeline-cps-http",
+  "gav": "io.jenkins.plugins:pipeline-cps-http:201.v59370c7cf0ec",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-cps-http-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-cps-http-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-cps-http",
+  "popularity": 1521,
+  "previousTimestamp": "2025-07-27T11:17:03.00Z",
+  "previousVersion": "171.v419323d0e4b_c",
+  "releaseTimestamp": "2026-01-04T11:32:37.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/pipeline-cps-http-plugin",
+  "sha1": "z8vz8MSvXBZkOj9VRe3XB/3mbUc=",
+  "sha256": "WKoOHvDorWFh9qLeOVCE3yy7ozzzjZxalM/zS9BcvGU=",
+  "size": 27087,
+  "title": "Pipeline: Groovy HTTP",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-cps-http/201.v59370c7cf0ec/pipeline-cps-http.hpi",
+  "version": "201.v59370c7cf0ec",
+  "wiki": "https://plugins.jenkins.io/pipeline-cps-http"
+}

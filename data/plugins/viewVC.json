@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jan 23, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mirumpf",
+      "name": "Michael Rumpf"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.viewvc.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ViewVC browser interface for CVS and Subversion</a> to Hudson. Entries in change logs will by hyperlinked to the specified files/diffs in ViewVC.",
+  "gav": "org.jenkins-ci.plugins:viewVC:1.7",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15586/viewVC",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15586"
+    }
+  ],
+  "labels": [
+    "scm-related"
+  ],
+  "name": "viewVC",
+  "popularity": 294,
+  "previousTimestamp": "2013-05-21T19:35:59.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2014-01-23T12:26:06.00Z",
+  "requiredCore": "1.484",
+  "scm": "https://github.com/jenkinsci/viewVC-plugin",
+  "sha1": "bQa855Xox11YiLwsqRVNsXaDgd8=",
+  "sha256": "k9dqZDR41uC7PDWMk0Q+oTzT3n3T1lQ7niq2K6yr9qU=",
+  "size": 9202,
+  "title": "ViewVC",
+  "url": "https://updates.jenkins.io/download/plugins/viewVC/1.7/viewVC.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/viewVC"
+}

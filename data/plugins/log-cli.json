@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 18, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "Adds a CLI command to tail a Jenkins logger, and a way to stream logs to system standard error.",
+  "gav": "org.jenkins-ci.plugins:log-cli:183.v28b_9a_3e48061",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/log-cli-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/log-cli-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "log-cli",
+  "popularity": 66,
+  "previousTimestamp": "2024-05-10T14:46:31.00Z",
+  "previousVersion": "166.vc4cd06b_8384e",
+  "releaseTimestamp": "2024-10-18T23:30:41.00Z",
+  "requiredCore": "2.479",
+  "scm": "https://github.com/jenkinsci/log-cli-plugin",
+  "sha1": "jT1C9QbyIIVobhsHvy1gOGpUCmo=",
+  "sha256": "vmyCynsBnU35jhPLgfzMjQ2eFPIklFp9TYFE/6NRxoI=",
+  "size": 27894,
+  "title": "Log CLI",
+  "url": "https://updates.jenkins.io/download/plugins/log-cli/183.v28b_9a_3e48061/log-cli.hpi",
+  "version": "183.v28b_9a_3e48061",
+  "wiki": "https://plugins.jenkins.io/log-cli"
+}

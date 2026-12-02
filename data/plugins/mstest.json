@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 27, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1240.vf9529b_881428"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nilleb",
+      "name": "Ivo Bellin Salarin"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "ipdev",
+      "name": "Ivan Pavlovic"
+    }
+  ],
+  "excerpt": "This plugin converts <a href=\"http://msdn.microsoft.com/en-us/library/ms182486.aspx\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MSTest</a> TRX test reports into JUnit XML reports so it can be integrated with Hudson&#39;s JUnit features.",
+  "gav": "org.jvnet.hudson.plugins:mstest:1.0.5",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15619/mstest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15619"
+    }
+  ],
+  "labels": [
+    "dotnet",
+    "report"
+  ],
+  "name": "mstest",
+  "popularity": 3707,
+  "previousTimestamp": "2023-10-25T09:16:41.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2023-10-27T10:26:01.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/mstest-plugin",
+  "sha1": "b9HguwUgXH0xCneeAEsVAuRJ7YA=",
+  "sha256": "e3umOfJdrnGpCkQWddc4ZWyyyiGUF/hHJzbcPB7mswQ=",
+  "size": 53866,
+  "title": "MSTest",
+  "url": "https://updates.jenkins.io/download/plugins/mstest/1.0.5/mstest.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/mstest"
+}

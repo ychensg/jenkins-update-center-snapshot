@@ -1,0 +1,48 @@
+{
+  "buildDate": "Apr 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-math3-api",
+      "optional": false,
+      "version": "3.6.1-104.vc3227d955289"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mcgin",
+      "name": "Aidan McGinley"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin is used to provide reliability metrics for a job",
+  "gav": "org.jenkins-ci.plugins:build-history-metrics-plugin:217.vf34ff6a_b_41ca_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-history-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-history-metrics-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "build-history-metrics-plugin",
+  "popularity": 1612,
+  "previousTimestamp": "2025-10-31T15:31:30.00Z",
+  "previousVersion": "183.vb_9c822e0943e",
+  "releaseTimestamp": "2026-04-26T06:53:50.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/build-history-metrics-plugin",
+  "sha1": "Z9K54T4euFF9IoB3i2u0MmIhIqU=",
+  "sha256": "S+5gs0Lc6jSDqUy1B4qC+JgIa+EqGVFFzloZOH/Deus=",
+  "size": 33733,
+  "title": "Build History Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/build-history-metrics-plugin/217.vf34ff6a_b_41ca_/build-history-metrics-plugin.hpi",
+  "version": "217.vf34ff6a_b_41ca_",
+  "wiki": "https://plugins.jenkins.io/build-history-metrics-plugin"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jun 24, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin adds authentication via user-defined script, in additon to the orignal script-realm, this one also supports groups.",
+  "gav": "org.jvnet.hudson.plugins:script-realm:1.5",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15762/script-realm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15762"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "user"
+  ],
+  "name": "script-realm",
+  "popularity": 157,
+  "previousTimestamp": "2011-07-29T17:42:12.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2012-06-24T16:57:55.00Z",
+  "requiredCore": "1.330",
+  "scm": "https://github.com/jenkinsci/script-realm-plugin",
+  "sha1": "d4ee6ZzSh4OhfkcyY80ZB+0BAR0=",
+  "sha256": "tC7Z4xydhvWptBkIV1qX0odcRh5iR43OAzK90RBZbro=",
+  "size": 12782,
+  "title": "Security Realm by custom script",
+  "url": "https://updates.jenkins.io/download/plugins/script-realm/1.5/script-realm.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/script-realm"
+}

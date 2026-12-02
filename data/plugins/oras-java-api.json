@@ -1,0 +1,69 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "commons-compress-api",
+      "optional": false,
+      "version": "1.28.0-93.v26f0a_316f7d4"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.3-101.v69fc84453a_8e"
+    },
+    {
+      "name": "jspecify-api",
+      "optional": false,
+      "version": "1.0.0-1.ve7231e6d0d15"
+    },
+    {
+      "name": "micrometer-core-api",
+      "optional": false,
+      "version": "1.17.1-20.v6981459953d8"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.85.2-304.v4b_5b_62e59a_a_7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/oras-project/oras-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ORAS Java</a> SDK (v0.9.5) for other plugins.",
+  "gav": "io.jenkins.plugins:oras-java-api:0.9.5-239.v02f52d6d60fa_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oras-java-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oras-java-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "oras-java-api",
+  "popularity": 21,
+  "previousTimestamp": "2026-11-25T16:30:27.00Z",
+  "previousVersion": "0.9.4-237.v256758868421",
+  "releaseTimestamp": "2026-11-30T08:20:20.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/oras-java-api-plugin",
+  "sha1": "s+Tn4M5cXsgVEDGS9VyG2KIA1Xk=",
+  "sha256": "vd4MPRzqoHHau46/BY2L6ADVkzpwYgwG+L1tuuFhMeE=",
+  "size": 233352,
+  "title": "ORAS Java API",
+  "url": "https://updates.jenkins.io/download/plugins/oras-java-api/0.9.5-239.v02f52d6d60fa_/oras-java-api.hpi",
+  "version": "0.9.5-239.v02f52d6d60fa_",
+  "wiki": "https://plugins.jenkins.io/oras-java-api"
+}

@@ -1,0 +1,56 @@
+{
+  "buildDate": "Jun 19, 2020",
+  "compatibleSinceVersion": "0.0.4",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.341"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aldrinleal",
+      "name": "Aldrin Leal"
+    }
+  ],
+  "excerpt": "This Plugin allows you to deploy into one or many AWS Elastic Beanstalk environments.",
+  "gav": "br.com.ingenieux.jenkins.plugins:awseb-deployment-plugin:0.3.21",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18152/awseb-deployment-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18152"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "awseb-deployment-plugin",
+  "popularity": 789,
+  "previousTimestamp": "2020-04-02T10:31:22.00Z",
+  "previousVersion": "0.3.20",
+  "releaseTimestamp": "2020-06-19T12:32:56.00Z",
+  "requiredCore": "2.121.3",
+  "scm": "https://github.com/jenkinsci/awseb-deployment-plugin",
+  "sha1": "4NCkTCdozL6YWEUa1o1kCYvDcYA=",
+  "sha256": "Wo5JgtubF2Z7igPqMQGOQWRIsHBRjTUX9U6b6uhZXYU=",
+  "size": 67762,
+  "title": "AWSEB Deployment",
+  "url": "https://updates.jenkins.io/download/plugins/awseb-deployment-plugin/0.3.21/awseb-deployment-plugin.hpi",
+  "version": "0.3.21",
+  "wiki": "https://plugins.jenkins.io/awseb-deployment-plugin"
+}

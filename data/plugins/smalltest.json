@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 29, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "smalltest",
+      "name": "SmallTest Inc."
+    }
+  ],
+  "excerpt": "This plugin uploads Jenkins test results to SmallTest.",
+  "gav": "com.smalltest:smalltest:1.0.4",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23125/smalltest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23125"
+    }
+  ],
+  "labels": [],
+  "name": "smalltest",
+  "popularity": 3,
+  "previousTimestamp": "2017-09-26T16:44:50.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2017-09-29T17:50:10.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/smalltest-plugin",
+  "sha1": "E13Nxpz3LsUjhiVyjrmkiTRf6PE=",
+  "sha256": "mxubNvb72kBKZIzIFhObxR/Bn9ZPr0T8wiqdAZfo/Ps=",
+  "size": 2776096,
+  "title": "SmallTest",
+  "url": "https://updates.jenkins.io/download/plugins/smalltest/1.0.4/smalltest.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/smalltest"
+}

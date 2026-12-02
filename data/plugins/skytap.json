@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jul 24, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jchenry",
+      "name": "Colin Henry"
+    },
+    {
+      "developerId": "hanalee_skytap",
+      "name": "Hana Lee"
+    }
+  ],
+  "excerpt": "Skytap Cloud CI Plugin",
+  "gav": "org.jenkins-ci.plugins:skytap:2.07",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18132/skytap",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18132"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "skytap",
+  "popularity": 34,
+  "previousTimestamp": "2019-07-03T16:03:25.00Z",
+  "previousVersion": "2.06",
+  "releaseTimestamp": "2019-07-24T18:11:02.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/skytap-cloud-plugin",
+  "sha1": "aR0ko8Xg6KuU5vtxz0iJ/rk6Goc=",
+  "sha256": "k+NY0Y/ibH/C0/f5GlmNrnjRfS+/knCI/UgdBPln9uo=",
+  "size": 1119897,
+  "title": "Skytap Cloud CI",
+  "url": "https://updates.jenkins.io/download/plugins/skytap/2.07/skytap.hpi",
+  "version": "2.07",
+  "wiki": "https://plugins.jenkins.io/skytap"
+}

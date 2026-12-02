@@ -1,0 +1,67 @@
+{
+  "buildDate": "Oct 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-189.v976fa_d3379d6"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1413.va_51c53703df1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-389.va_5c7e45cd806"
+    },
+    {
+      "name": "xtrigger-api",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "itfsw",
+      "name": "He Wei"
+    }
+  ],
+  "excerpt": "This plugin triggers a job on a remote Jenkins build result",
+  "gav": "io.jenkins.plugins:remote-result-trigger:3.200.vb_989325edd9c",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/remote-result-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remote-result-trigger-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "remote-result-trigger",
+  "popularity": 30,
+  "previousTimestamp": "2026-09-23T03:07:31.00Z",
+  "previousVersion": "3.181.vb_223c0876510",
+  "releaseTimestamp": "2026-10-04T12:07:48.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/remote-result-trigger-plugin",
+  "sha1": "6kv5l5HEF890B/Y61CNH+VS/rkg=",
+  "sha256": "TquWmfgId4kcRtEeB6sO4pjlKcYLet5ki5QY6bexE2Q=",
+  "size": 75849,
+  "title": "Remote Result Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/remote-result-trigger/3.200.vb_989325edd9c/remote-result-trigger.hpi",
+  "version": "3.200.vb_989325edd9c",
+  "wiki": "https://plugins.jenkins.io/remote-result-trigger"
+}

@@ -1,0 +1,65 @@
+{
+  "buildDate": "Nov 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "0if0",
+      "name": "if"
+    }
+  ],
+  "excerpt": "Jenkins JTM Testmanagement (JTM) — Production-grade test case management, test run tracking, quality gates, and pipeline integration for Jenkins.",
+  "gav": "io.jenkins.plugins:jtm:1.29.v01e57755f044",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jtm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jtm-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jtm",
+  "popularity": 0,
+  "releaseTimestamp": "2026-11-18T15:19:09.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/jtm-plugin",
+  "sha1": "ahBza+uoUgFV034e/QBcXClB8xA=",
+  "sha256": "1fSKy0iancrctJ2VHVRcG9f602YV4i81gEjODCZT07E=",
+  "size": 3714756,
+  "title": "Test Management (JTM)",
+  "url": "https://updates.jenkins.io/download/plugins/jtm/1.29.v01e57755f044/jtm.hpi",
+  "version": "1.29.v01e57755f044",
+  "wiki": "https://plugins.jenkins.io/jtm"
+}

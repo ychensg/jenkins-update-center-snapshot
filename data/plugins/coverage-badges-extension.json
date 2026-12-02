@@ -1,0 +1,49 @@
+{
+  "buildDate": "Apr 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "coverage",
+      "optional": false,
+      "version": "2.3139.v731d2e83ea_8a_"
+    },
+    {
+      "name": "embeddable-build-status",
+      "optional": false,
+      "version": "637.vd878e68178f8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin is an extension of the <a href=\"https://plugins.jenkins.io/embeddable-build-status/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">embeddable-build-status</a>. It adds the ability to display coverage metrics badges for jobs and pipeline recording coverage using <a href=\"https://plugins.jenkins.io/coverage/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">coverage plugin</a>",
+  "gav": "io.jenkins.plugins:coverage-badges-extension:234.v43c3ef3878b_c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/coverage-badges-extension-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/coverage-badges-extension-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "coverage-badges-extension",
+  "popularity": 82,
+  "previousTimestamp": "2025-10-31T15:43:39.00Z",
+  "previousVersion": "197.vb_390173d00ec",
+  "releaseTimestamp": "2026-04-26T06:59:06.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/coverage-badges-extension-plugin",
+  "sha1": "VXPEeuutbr8OgBaeApIJjoYRYiA=",
+  "sha256": "/Co/xAVfqil1gkiOcODLl+517pEFhxJWqm1m+zFRqIM=",
+  "size": 8863,
+  "title": "Coverage Badges Extension",
+  "url": "https://updates.jenkins.io/download/plugins/coverage-badges-extension/234.v43c3ef3878b_c/coverage-badges-extension.hpi",
+  "version": "234.v43c3ef3878b_c",
+  "wiki": "https://plugins.jenkins.io/coverage-badges-extension"
+}

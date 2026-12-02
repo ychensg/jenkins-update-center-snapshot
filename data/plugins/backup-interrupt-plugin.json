@@ -1,0 +1,44 @@
+{
+  "buildDate": "Dec 04, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "31.v4757b_6987003"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "785.v06b_7f47b_c631"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Back up and restore running jobs.",
+  "gav": "jenkins.ci.plugins.backup:backup-interrupt-plugin:17.va_b_50ca_9df8d0",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17528/backup-interrupt-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17528"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "backup-interrupt-plugin",
+  "popularity": 320,
+  "previousTimestamp": "2022-11-11T14:01:32.00Z",
+  "previousVersion": "12.vb_120b_0e8f558",
+  "releaseTimestamp": "2022-12-04T19:04:05.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/backup-jobs-plugin",
+  "sha1": "zrCISZkRTVcEpAFjIaXbstvZVEw=",
+  "sha256": "tb4CxiuDPHbPtxy4aDpmFepFK3R6ZRtOTvUhhZsKCZE=",
+  "size": 11548,
+  "title": "Backup and interrupt job",
+  "url": "https://updates.jenkins.io/download/plugins/backup-interrupt-plugin/17.va_b_50ca_9df8d0/backup-interrupt-plugin.hpi",
+  "version": "17.va_b_50ca_9df8d0",
+  "wiki": "https://plugins.jenkins.io/backup-interrupt-plugin"
+}

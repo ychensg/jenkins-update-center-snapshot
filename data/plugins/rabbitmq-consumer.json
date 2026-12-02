@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 24, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rin_ne",
+      "name": "rin_ne"
+    }
+  ],
+  "excerpt": "This plugin connects RabbitMQ service, receive application message in queue, then deliver to listeners.",
+  "gav": "org.jenkins-ci.plugins:rabbitmq-consumer:2.8",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17497/rabbitmq-consumer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17497"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "rabbitmq-consumer",
+  "popularity": 536,
+  "previousTimestamp": "2014-11-06T05:53:47.00Z",
+  "previousVersion": "2.7",
+  "releaseTimestamp": "2018-01-24T09:27:18.00Z",
+  "requiredCore": "2.7.1",
+  "scm": "https://github.com/jenkinsci/rabbitmq-consumer-plugin",
+  "sha1": "yzH9qrzMUsc5hU76k9cmGq3BStw=",
+  "sha256": "XiszxkzwDG4AoVok6v30yRhhR9HKVYORJB8f0/92z2c=",
+  "size": 1972730,
+  "title": "RabbitMQ Consumer",
+  "url": "https://updates.jenkins.io/download/plugins/rabbitmq-consumer/2.8/rabbitmq-consumer.hpi",
+  "version": "2.8",
+  "wiki": "https://plugins.jenkins.io/rabbitmq-consumer"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 15, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.8.1"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reda_alaoui",
+      "name": "Réda Housni Alaoui"
+    }
+  ],
+  "excerpt": "This plugin allows to perform a git push as a post build step via <a href=\"https://plugins.jenkins.io/git/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Git Plugin</a>",
+  "gav": "io.jenkins.plugins:git-push:34.vd474e0fe7b_ec",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-push-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-push-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git",
+    "scm"
+  ],
+  "name": "git-push",
+  "popularity": 3581,
+  "previousTimestamp": "2022-02-10T19:07:55.00Z",
+  "previousVersion": "33.v0130343b_94fe",
+  "releaseTimestamp": "2022-02-15T09:11:45.00Z",
+  "requiredCore": "2.263.1",
+  "scm": "https://github.com/jenkinsci/git-push-plugin",
+  "sha1": "+Gw9hDQDqx9is1iBsR+kIFUB/SA=",
+  "sha256": "QtKffZexKShp+0sUb/aN+8XILoaKB/50Y/feQMu2R0w=",
+  "size": 16395,
+  "title": "Git Push",
+  "url": "https://updates.jenkins.io/download/plugins/git-push/34.vd474e0fe7b_ec/git-push.hpi",
+  "version": "34.vd474e0fe7b_ec",
+  "wiki": "https://plugins.jenkins.io/git-push"
+}

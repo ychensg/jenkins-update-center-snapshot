@@ -1,0 +1,35 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"https://plugins.jenkins.io/hsts-filter-plugin/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HSTS Filter Plugin</a> provides a very simple filter which adds a response header indicating that <a href=\"https://datatracker.ietf.org/doc/html/draft-hodges-strict-transport-sec-02\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">HTTP Strict Transport Security</a> (HSTS) response headers should be utilized.",
+  "gav": "org.jenkins-ci.plugins:hsts-filter-plugin:10.v6e229055329a",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15944/hsts-filter-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15944"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc",
+    "page-decorator"
+  ],
+  "name": "hsts-filter-plugin",
+  "popularity": 226,
+  "previousTimestamp": "2011-09-27T02:05:41.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2022-12-21T10:23:51.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/hsts-filter-plugin",
+  "sha1": "+mOSmlTq/y2QuUDFhg/88/eSp78=",
+  "sha256": "dVdxr6HbCwwtVwI1ic5EfSTV5e+NgrYYM/4+hRdk+m8=",
+  "size": 16236,
+  "title": "HSTS Filter",
+  "url": "https://updates.jenkins.io/download/plugins/hsts-filter-plugin/10.v6e229055329a/hsts-filter-plugin.hpi",
+  "version": "10.v6e229055329a",
+  "wiki": "https://plugins.jenkins.io/hsts-filter-plugin"
+}

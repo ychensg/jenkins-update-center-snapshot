@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "role-strategy",
+      "optional": false,
+      "version": "867.vd09254229f9b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "joppino",
+      "name": "Jean pierre"
+    }
+  ],
+  "excerpt": "Provides various macro types to let users dynamically associate permission templates to users by claims.",
+  "gav": "io.jenkins.plugins:rolestrategy-patternmacros:5.v7545b_6439631",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rolestrategy-patternmacros-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rolestrategy-patternmacros-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "rolestrategy-patternmacros",
+  "popularity": 0,
+  "releaseTimestamp": "2026-06-14T16:05:30.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/rolestrategy-patternmacros-plugin",
+  "sha1": "0I10ZEpujpO8J5HhpUaiyeBEfrM=",
+  "sha256": "4jDtcItiqOMyWBoXmnTx6N3wyn8w8JKCm4wFWoGgkIU=",
+  "size": 11203,
+  "title": "Role Strategy Pattern Macros extensions",
+  "url": "https://updates.jenkins.io/download/plugins/rolestrategy-patternmacros/5.v7545b_6439631/rolestrategy-patternmacros.hpi",
+  "version": "5.v7545b_6439631",
+  "wiki": "https://plugins.jenkins.io/rolestrategy-patternmacros"
+}

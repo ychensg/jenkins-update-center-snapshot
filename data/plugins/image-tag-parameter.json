@@ -1,0 +1,48 @@
+{
+  "buildDate": "Sep 12, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1419.v2337d1ceceef"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "maduma",
+      "name": "Stéphane Nsakala"
+    },
+    {
+      "developerId": "dodo920306",
+      "name": "Kirin Chu"
+    }
+  ],
+  "excerpt": "Lets you specify a set of (container) image tag that can be picked from as a build parameter.<br /> Use Docker Registry HTTP API V2 to retrieve tags.",
+  "gav": "org.jenkins-ci.plugins:image-tag-parameter:3.1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26531/image-tag-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26531"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "image-tag-parameter",
+  "popularity": 1720,
+  "previousTimestamp": "2025-06-20T02:18:39.00Z",
+  "previousVersion": "3.0",
+  "releaseTimestamp": "2025-09-12T02:05:14.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/image-tag-parameter-plugin",
+  "sha1": "aFfbkfhLmdpvFAsbzr9+oFJj9gU=",
+  "sha256": "lVH8w/qBCWdwXkDMJu1kjP22X8UMCzbOcJ+2WwjJvow=",
+  "size": 2329496,
+  "title": "Image Tag Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/image-tag-parameter/3.1/image-tag-parameter.hpi",
+  "version": "3.1",
+  "wiki": "https://plugins.jenkins.io/image-tag-parameter"
+}

@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jan 05, 2026",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.0-149.v1c3ce991d1b_9"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Provides a basic framework for steps in a build’s lifecycle to attach JSON-serializable metadata to a build (as an invisible action).",
+  "gav": "org.jenkins-ci.plugins:google-metadata-plugin:0.6.72.v02c1c0e892df",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-metadata-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-metadata-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "google-metadata-plugin",
+  "popularity": 1806,
+  "previousTimestamp": "2025-02-26T21:37:51.00Z",
+  "previousVersion": "0.6.70.v87a_e90994a_32",
+  "releaseTimestamp": "2026-01-05T12:28:31.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/google-metadata-plugin",
+  "sha1": "jtblUzgPxcQAUuEvDcVaqs8A4Yw=",
+  "sha256": "C4VX2rvTwBg9GRnX9t3H9Jm+XmpdQo6t9eR/rbufw28=",
+  "size": 11074,
+  "title": "Google Metadata",
+  "url": "https://updates.jenkins.io/download/plugins/google-metadata-plugin/0.6.72.v02c1c0e892df/google-metadata-plugin.hpi",
+  "version": "0.6.72.v02c1c0e892df",
+  "wiki": "https://plugins.jenkins.io/google-metadata-plugin"
+}

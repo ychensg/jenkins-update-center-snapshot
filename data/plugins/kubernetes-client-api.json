@@ -1,0 +1,136 @@
+{
+  "buildDate": "Jul 01, 2025",
+  "compatibleSinceVersion": "6.8.1",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-189.v976fa_d3379d6"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.19.0-404.vb_b_0fd2fea_e10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "agentgonzo",
+      "name": "Steve Arch"
+    },
+    {
+      "developerId": "kylecronin",
+      "name": "Kyle Cronin"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Kubernetes Client API plugin for use by other Jenkins plugins.",
+  "gav": "org.jenkins-ci.plugins:kubernetes-client-api:7.3.1-256.v788a_0b_787114",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25921/kubernetes-client-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25921"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "kubernetes"
+  ],
+  "name": "kubernetes-client-api",
+  "popularity": 36317,
+  "previousTimestamp": "2025-06-27T08:57:42.00Z",
+  "previousVersion": "6.14.0-255.v44e4b_386fb_a_e",
+  "releaseTimestamp": "2025-07-01T11:10:36.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/kubernetes-client-api-plugin",
+  "sha1": "cZ2tD0DVDdXXgL3nF37/baEwqa8=",
+  "sha256": "srwibjV/g2rkZoMBTI3loIG1SVf5h3oxk1swu6BYt3Q=",
+  "size": 35879316,
+  "title": "Kubernetes Client API",
+  "url": "https://updates.jenkins.io/download/plugins/kubernetes-client-api/7.3.1-256.v788a_0b_787114/kubernetes-client-api.hpi",
+  "version": "7.3.1-256.v788a_0b_787114",
+  "wiki": "https://plugins.jenkins.io/kubernetes-client-api"
+}

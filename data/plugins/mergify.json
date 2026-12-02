@@ -1,0 +1,72 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "opentelemetry-api",
+      "optional": false,
+      "version": "1.49.0.77.va_c69ec2472c0"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1229.ve86b_d02b_5e56"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1824.v046257273408"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "571.v08a_fffd4b_0ce"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2265.v140e610fe9d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sileht",
+      "name": "Mehdi"
+    }
+  ],
+  "excerpt": "Jenkins plugin to send job events to Mergify CI Insights",
+  "gav": "io.jenkins.plugins:mergify:1.104.v0c2624a_e2a_f5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mergify-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mergify-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "mergify",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-12T14:30:17.00Z",
+  "previousVersion": "1.102.v99f0e6a_b_ee56",
+  "releaseTimestamp": "2026-12-01T06:45:05.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/mergify-plugin",
+  "sha1": "ghBaRfeWLvtDW+Z0bctDukkF0Us=",
+  "sha256": "ufs2ajdk3yzFH1WP3OQwNvVKKFqW+duhZp2CiGhc7Ro=",
+  "size": 62076,
+  "title": "Mergify",
+  "url": "https://updates.jenkins.io/download/plugins/mergify/1.104.v0c2624a_e2a_f5/mergify.hpi",
+  "version": "1.104.v0c2624a_e2a_f5",
+  "wiki": "https://plugins.jenkins.io/mergify"
+}

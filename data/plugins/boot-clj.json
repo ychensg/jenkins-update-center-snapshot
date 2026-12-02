@@ -1,0 +1,36 @@
+{
+  "buildDate": "Apr 20, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "joelws",
+      "name": "Joel Whittaker-Smith"
+    }
+  ],
+  "excerpt": "This plugin allows projects to be built by boot within Jenkins",
+  "gav": "org.jenkins-ci.plugins:boot-clj:1.0.0",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21451/boot-clj",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21451"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "boot-clj",
+  "popularity": 7,
+  "releaseTimestamp": "2016-04-20T21:49:11.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/boot-clj-plugin",
+  "sha1": "jFWLa0YcxCm+kqicF8RwXVSSIIo=",
+  "sha256": "AucRhqLxVo4P9e3byXDzAzaJWb4gtZRsJ1lE7jE01eo=",
+  "size": 10351,
+  "title": "Boot build tool for Clojure",
+  "url": "https://updates.jenkins.io/download/plugins/boot-clj/1.0.0/boot-clj.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/boot-clj"
+}

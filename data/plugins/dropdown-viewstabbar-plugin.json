@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 16, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "michael1010",
+      "name": "Michael R"
+    }
+  ],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/DropDown&#43;ViewsTabBar&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Drop Down ViewsTabBar Plugin</a> provides an alternate rendering of the Views bar which runs along the top of all views. This plugin is useful for instances which have a very large number of views and want a compact rendering.",
+  "gav": "org.jenkins-ci.plugins:dropdown-viewstabbar-plugin:1.7",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15776/dropdown-viewstabbar-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15776"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "dropdown-viewstabbar-plugin",
+  "popularity": 465,
+  "previousTimestamp": "2012-07-22T22:19:10.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2015-10-16T18:55:05.00Z",
+  "requiredCore": "1.546",
+  "scm": "https://github.com/jenkinsci/dropdown-viewstabbar-plugin",
+  "sha1": "JGVb1+mjI1ltk2E/8jio0gvh59M=",
+  "sha256": "UM3inXDUwBL/Hr/Kyg6b1RjQVIGt/36cWFd+AgYabqo=",
+  "size": 15743,
+  "title": "Drop Down ViewsTabBar",
+  "url": "https://updates.jenkins.io/download/plugins/dropdown-viewstabbar-plugin/1.7/dropdown-viewstabbar-plugin.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/dropdown-viewstabbar-plugin"
+}

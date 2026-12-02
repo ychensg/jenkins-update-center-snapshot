@@ -1,0 +1,47 @@
+{
+  "buildDate": "May 06, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qualys",
+      "name": "Qualys Plugins"
+    }
+  ],
+  "excerpt": "Provides a post-deploy step to run a PC scan using the Qualys Policy Compliance (PC) service.",
+  "gav": "com.qualys.plugins:qualys-pc:1.0.8",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28023/qualys-pc",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28023"
+    }
+  ],
+  "labels": [],
+  "name": "qualys-pc",
+  "popularity": 67,
+  "previousTimestamp": "2024-02-01T12:26:28.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2024-05-06T10:22:20.00Z",
+  "requiredCore": "2.426.2",
+  "scm": "https://github.com/jenkinsci/qualys-pc-plugin",
+  "sha1": "MxGxS8libMWFQDgmEI40z7GOQ2o=",
+  "sha256": "rM8xVXKxrbeeo29nshBpMvoI1eybe2iKNpmw1krICMc=",
+  "size": 6191239,
+  "title": "Qualys Policy Compliance Scanning Connector",
+  "url": "https://updates.jenkins.io/download/plugins/qualys-pc/1.0.8/qualys-pc.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/qualys-pc"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Feb 25, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "772.v494f19991984"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Copy a job in build steps.",
+  "gav": "jp.ikedam.jenkins.plugins:jobcopy-builder:1.5.0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17506/jobcopy-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17506"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "jobcopy-builder",
+  "popularity": 855,
+  "previousTimestamp": "2021-01-23T07:49:18.00Z",
+  "previousVersion": "1.4.2",
+  "releaseTimestamp": "2023-02-25T03:18:43.00Z",
+  "requiredCore": "2.346.3",
+  "scm": "https://github.com/jenkinsci/jobcopy-builder-plugin",
+  "sha1": "axvwSWqPF7uUax7Y3Ak0NTuMCKo=",
+  "sha256": "4O9s2LEgUuxVj+BLFL5ThGZHOmQxsrRvFubB0RkxGL4=",
+  "size": 44689,
+  "title": "Jobcopy Builder",
+  "url": "https://updates.jenkins.io/download/plugins/jobcopy-builder/1.5.0/jobcopy-builder.hpi",
+  "version": "1.5.0",
+  "wiki": "https://plugins.jenkins.io/jobcopy-builder"
+}

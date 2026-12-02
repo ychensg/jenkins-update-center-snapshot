@@ -1,0 +1,56 @@
+{
+  "buildDate": "Jan 16, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "1.648.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cheshi",
+      "name": "chenghao shi"
+    },
+    {
+      "developerId": "yimwu",
+      "name": "Yiming Wu"
+    },
+    {
+      "developerId": "hhuliu",
+      "name": "hui liu"
+    },
+    {
+      "developerId": "line",
+      "name": "lin wei"
+    },
+    {
+      "developerId": "zxx",
+      "name": "xiaoxi zheng"
+    }
+  ],
+  "excerpt": "Please refer to <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Oracle&#43;Cloud&#43;Infrastructure&#43;Compute&#43;Classic&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Oracle Cloud Infrastructure Compute Classic Plugin</a> for tutorial and license info.",
+  "gav": "org.jenkins-ci.plugins:oracle-cloud-infrastructure-compute-classic:1.0.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23430/oracle-cloud-infrastructure-compute-classic",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23430"
+    }
+  ],
+  "labels": [],
+  "name": "oracle-cloud-infrastructure-compute-classic",
+  "popularity": 10,
+  "releaseTimestamp": "2018-01-16T17:46:07.00Z",
+  "requiredCore": "1.648",
+  "scm": "https://github.com/jenkinsci/oracle-cloud-infrastructure-compute-classic-plugin",
+  "sha1": "WqqmRFochY30RIZOf2A33zgQZk4=",
+  "sha256": "LwNJj/qfRXCbQPqd1ai7+b9V1lPT0etQM2/N6lyhbAE=",
+  "size": 3135485,
+  "title": "Oracle Cloud Infrastructure Compute Classic",
+  "url": "https://updates.jenkins.io/download/plugins/oracle-cloud-infrastructure-compute-classic/1.0.0/oracle-cloud-infrastructure-compute-classic.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/oracle-cloud-infrastructure-compute-classic"
+}

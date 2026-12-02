@@ -1,0 +1,67 @@
+{
+  "buildDate": "Sep 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.6.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "372.va_250881b_08cd"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "liujicheng",
+      "name": "liu"
+    }
+  ],
+  "excerpt": "Adds a build parameter that lists Git branches from a configured repository, ordered by recent commit activity so the branches your team is working on come first. Supports regex filtering, a configurable limit, rules to always show or to disable specific branches, and Jenkins credentials for private repositories.",
+  "gav": "io.jenkins.plugins:active-git-branches:40.v03a_a_419251f8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/active-git-branches-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/active-git-branches-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "active-git-branches",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-20T07:13:23.00Z",
+  "previousVersion": "38.vd3a_5eb_8a_8d7f",
+  "releaseTimestamp": "2026-09-22T07:56:58.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/active-git-branches-plugin",
+  "sha1": "KTP6jkxxAYrOtpRE3UBmrh0/hVc=",
+  "sha256": "1y+QxUCBPoYWqklpGLYpyJ3slxcDJG3hkFYhdSUBVXw=",
+  "size": 33134,
+  "title": "Active Git Branches Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/active-git-branches/40.v03a_a_419251f8/active-git-branches.hpi",
+  "version": "40.v03a_a_419251f8",
+  "wiki": "https://plugins.jenkins.io/active-git-branches"
+}

@@ -1,0 +1,131 @@
+{
+  "buildDate": "Oct 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.14.2"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.14.2"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "1.14.2"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "1.14.2"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.11"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.14"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.7.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.5.1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.18"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.7.1"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.33"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "2.27"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.6"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "1.12.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lucamilanesio",
+      "name": "Luca Domenico Milanesio"
+    },
+    {
+      "developerId": "ssbarnea",
+      "name": "Sorin Sbarnea"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://gerritcodereview.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit Code Review</a> with Jenkins.",
+  "gav": "org.jenkins-ci.plugins:gerrit-code-review:0.7.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23427/gerrit-code-review",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23427"
+    }
+  ],
+  "labels": [],
+  "name": "gerrit-code-review",
+  "popularity": 1222,
+  "previousTimestamp": "2026-09-13T15:22:22.00Z",
+  "previousVersion": "0.6.0",
+  "releaseTimestamp": "2026-10-09T22:34:15.00Z",
+  "requiredCore": "2.54",
+  "scm": "https://github.com/jenkinsci/gerrit-code-review-plugin",
+  "sha1": "KdCnunNb302wXJhbVKs1hhhAbRk=",
+  "sha256": "FwdEIuYnbFVP82yvHKpJZzcsYbP3iTb/fFnUuw43Bjw=",
+  "size": 5478881,
+  "title": "Gerrit Code Review",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-code-review/0.7.0/gerrit-code-review.hpi",
+  "version": "0.7.0",
+  "wiki": "https://plugins.jenkins.io/gerrit-code-review"
+}

@@ -1,0 +1,77 @@
+{
+  "buildDate": "Oct 02, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "2.9.3-65.v6a_47d0f4d1fe"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.20"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.2"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.18.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1166.va_436e268e972"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rmkeeble",
+      "name": "Richard Keeble"
+    },
+    {
+      "developerId": "chris_overend",
+      "name": "Christian Overend"
+    },
+    {
+      "developerId": "nbelliot",
+      "name": "Nicholas Elliot"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.vectorcast.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">VectorCAST</a> with Jenkins to display coverage",
+  "gav": "org.jenkins-ci.plugins:vectorcast-coverage:0.22",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21936/vectorcast-coverage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21936"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "vectorcast-coverage",
+  "popularity": 207,
+  "previousTimestamp": "2023-02-13T19:09:17.00Z",
+  "previousVersion": "0.21",
+  "releaseTimestamp": "2023-10-02T18:15:39.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/vectorcast-coverage-plugin",
+  "sha1": "FE3Z0RzEU4jB4j8lxk0GnbTIlN4=",
+  "sha256": "dch6Vd6gS3wF4YfcA9Lri3o14+4IwC+7ZOhe/k48YPA=",
+  "size": 7585153,
+  "title": "VectorCAST Coverage",
+  "url": "https://updates.jenkins.io/download/plugins/vectorcast-coverage/0.22/vectorcast-coverage.hpi",
+  "version": "0.22",
+  "wiki": "https://plugins.jenkins.io/vectorcast-coverage"
+}

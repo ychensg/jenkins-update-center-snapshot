@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "pipeline-utility-steps",
+      "optional": false,
+      "version": "1.1.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "priankashah",
+      "name": "priyanka shah"
+    }
+  ],
+  "excerpt": "Ship high quality products, faster by linking automated test results from Jenkins to QMetry Test Management for Jira.",
+  "gav": "org.jenkins-ci.plugins:qmetry-for-jira-test-management:1.27",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23032/qmetry-for-jira-test-management",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23032"
+    }
+  ],
+  "labels": [],
+  "name": "qmetry-for-jira-test-management",
+  "popularity": 74,
+  "previousTimestamp": "2025-09-16T13:07:25.00Z",
+  "previousVersion": "1.26",
+  "releaseTimestamp": "2026-09-28T06:24:27.00Z",
+  "requiredCore": "2.0",
+  "scm": "https://github.com/jenkinsci/qmetry-for-jira-test-management-plugin",
+  "sha1": "tMfrvEqoc40TEVK5Jh75WGB7GiI=",
+  "sha256": "wnvrF/kJqVvGRY6sevnFZRq/wS7d6e0YT59dzNt7A2w=",
+  "size": 2396800,
+  "title": "QMetry for JIRA - Test Management",
+  "url": "https://updates.jenkins.io/download/plugins/qmetry-for-jira-test-management/1.27/qmetry-for-jira-test-management.hpi",
+  "version": "1.27",
+  "wiki": "https://plugins.jenkins.io/qmetry-for-jira-test-management"
+}

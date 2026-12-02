@@ -1,0 +1,38 @@
+{
+  "buildDate": "Sep 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "This plugin adds a column to the Nodes overview page reporting the &#34;busy/total/configured&#34; executor counts of each node. It does not define any threshold and never takes a node offline.",
+  "gav": "io.jenkins.plugins:executors-monitor:42.vd14b_3705c335",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/executors-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/executors-monitor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring"
+  ],
+  "name": "executors-monitor",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-10T10:41:26.00Z",
+  "previousVersion": "39.v4c24edfd00fe",
+  "releaseTimestamp": "2026-09-19T13:26:47.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/executors-monitor-plugin",
+  "sha1": "60W+7JqHSelwG9CHdiv30+JyN2I=",
+  "sha256": "yO90j3+HRwOAVu/vljJYhbZRAVZEVsS3mXpU48/b3Gc=",
+  "size": 14026,
+  "title": "Executors Monitor",
+  "url": "https://updates.jenkins.io/download/plugins/executors-monitor/42.vd14b_3705c335/executors-monitor.hpi",
+  "version": "42.vd14b_3705c335",
+  "wiki": "https://plugins.jenkins.io/executors-monitor"
+}

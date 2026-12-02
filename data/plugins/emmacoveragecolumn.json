@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 10, 2011",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "emma",
+      "optional": false,
+      "version": "1.25"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Provides a column to display line coverage based on EMMA.",
+  "gav": "org.jenkins-ci.plugins:emmacoveragecolumn:0.0.4",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16014/emmacoveragecolumn",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16014"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "emmacoveragecolumn",
+  "popularity": 45,
+  "previousTimestamp": "2011-10-07T23:51:49.00Z",
+  "previousVersion": "0.0.3",
+  "releaseTimestamp": "2011-10-10T20:39:28.00Z",
+  "requiredCore": "1.434",
+  "scm": "https://github.com/jenkinsci/emmacoveragecolumn-plugin",
+  "sha1": "2fbw7e2SKaDM3AwyM+vqQ9Vczmc=",
+  "sha256": "NNNzUyq6K8L59w9nqk2FYwkCssBRC00lcH8h8gZVRtU=",
+  "size": 376251,
+  "title": "Emma Line Coverage Column",
+  "url": "https://updates.jenkins.io/download/plugins/emmacoveragecolumn/0.0.4/emmacoveragecolumn.hpi",
+  "version": "0.0.4",
+  "wiki": "https://plugins.jenkins.io/emmacoveragecolumn"
+}

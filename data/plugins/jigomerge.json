@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 04, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "smrutimo",
+      "name": "Smruti Mohapatra"
+    }
+  ],
+  "excerpt": "This plug-in integrates <a href=\"http://code.google.com/p/jigomerge/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jigomerge</a> to handle merge between SVN(Subversion) branches.",
+  "gav": "org.jenkins-ci.plugins:jigomerge:0.9",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16081/jigomerge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16081"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "jigomerge",
+  "popularity": 89,
+  "previousTimestamp": "2015-08-18T18:29:30.00Z",
+  "previousVersion": "0.8",
+  "releaseTimestamp": "2016-08-04T04:45:41.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/jigomerge-plugin",
+  "sha1": "P5dm3uPnRNoRoDGtpuV1/P9uW9k=",
+  "sha256": "XEVbV9rAfcTU+WUd8Aom5iA9A4u5HjbQASMeu+dncP8=",
+  "size": 74650,
+  "title": "Jigomerge",
+  "url": "https://updates.jenkins.io/download/plugins/jigomerge/0.9/jigomerge.hpi",
+  "version": "0.9",
+  "wiki": "https://plugins.jenkins.io/jigomerge"
+}

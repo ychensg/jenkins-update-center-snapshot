@@ -1,0 +1,79 @@
+{
+  "buildDate": "Jan 27, 2026",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.131.v7199556c3004"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "kubernetes-credentials",
+      "optional": false,
+      "version": "192.v4d5b_1c429d17"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "max_laverse",
+      "name": "Max Laverse"
+    },
+    {
+      "developerId": "sirstrahd",
+      "name": "Marc Salles Navarro"
+    }
+  ],
+  "excerpt": "Configure kubectl for Kubernetes",
+  "gav": "org.jenkins-ci.plugins:kubernetes-cli:1.375.v8001982544ba",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/kubernetes-cli-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kubernetes-cli-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23233/kubernetes-cli",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23233"
+    }
+  ],
+  "labels": [
+    "kubernetes"
+  ],
+  "name": "kubernetes-cli",
+  "popularity": 10275,
+  "previousTimestamp": "2025-03-21T16:19:51.00Z",
+  "previousVersion": "1.364.vadef8cb8b823",
+  "releaseTimestamp": "2026-01-27T07:19:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/kubernetes-cli-plugin",
+  "sha1": "rlOWuxjTMzYLldlGUtpzfVqRWps=",
+  "sha256": "B/vEzPzHuKQEIv/d/WP7P+Zpk2hWOlrMlCgjNAXu18Q=",
+  "size": 31224,
+  "title": "Kubernetes CLI",
+  "url": "https://updates.jenkins.io/download/plugins/kubernetes-cli/1.375.v8001982544ba/kubernetes-cli.hpi",
+  "version": "1.375.v8001982544ba",
+  "wiki": "https://plugins.jenkins.io/kubernetes-cli"
+}

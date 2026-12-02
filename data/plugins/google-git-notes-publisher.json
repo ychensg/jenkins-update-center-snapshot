@@ -1,0 +1,48 @@
+{
+  "buildDate": "Oct 16, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.3.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "astroilov",
+      "name": "Andrey Stroilov"
+    },
+    {
+      "developerId": "wzheng2310",
+      "name": "Wei Z"
+    }
+  ],
+  "excerpt": "This plugin provides automatic recording of Jenkins build actions to Git Notes.",
+  "gav": "org.jenkins-ci.plugins:google-git-notes-publisher:0.3",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21027/google-git-notes-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21027"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "google-git-notes-publisher",
+  "popularity": 61,
+  "previousTimestamp": "2015-09-29T22:40:23.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2015-10-16T02:35:09.00Z",
+  "requiredCore": "1.626",
+  "scm": "https://github.com/jenkinsci/google-git-notes-publisher-plugin",
+  "sha1": "NuKPbCvyNRT5LelqmU+A+5kh4J8=",
+  "sha256": "wSuHwJOBdnkYwWKgHEYRl6fKps/fOeZ9lce0lgbH+ug=",
+  "size": 414866,
+  "title": "Google Git Notes Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/google-git-notes-publisher/0.3/google-git-notes-publisher.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/google-git-notes-publisher"
+}

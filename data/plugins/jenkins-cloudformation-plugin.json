@@ -1,0 +1,59 @@
+{
+  "buildDate": "Dec 26, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-cloudformation",
+      "optional": false,
+      "version": "1.12.610-428.v849169a_01b_a_5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "edovale",
+      "name": "edovale"
+    },
+    {
+      "developerId": "nathanagood",
+      "name": "Nathan Good"
+    },
+    {
+      "developerId": "bitle0",
+      "name": "Damir Suleymanov"
+    }
+  ],
+  "excerpt": "Adds a build wrapper that can spawn an AWS Cloud Formation recipe at the start of the build and take it down at the end.",
+  "gav": "org.jenkins-ci.plugins:jenkins-cloudformation-plugin:231.v3b_84a_7a_074ec",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16015/jenkins-cloudformation-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16015"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15898/jenkins-cloudformation-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15898"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "external",
+    "notifier"
+  ],
+  "name": "jenkins-cloudformation-plugin",
+  "popularity": 344,
+  "previousTimestamp": "2022-11-13T09:30:24.00Z",
+  "previousVersion": "201.vd58a_a_f4a_b_75f",
+  "releaseTimestamp": "2024-12-26T14:32:55.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/jenkins-cloudformation-plugin",
+  "sha1": "TyCP15xWeOJsJCUEVAoexKxRfKU=",
+  "sha256": "CB9WS3smCZGKuB4vdlieXLRaY1fs4l5h3BqQCMxUL8Y=",
+  "size": 46923,
+  "title": "CloudFormation",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-cloudformation-plugin/231.v3b_84a_7a_074ec/jenkins-cloudformation-plugin.hpi",
+  "version": "231.v3b_84a_7a_074ec",
+  "wiki": "https://plugins.jenkins.io/jenkins-cloudformation-plugin"
+}

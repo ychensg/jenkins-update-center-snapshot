@@ -1,0 +1,62 @@
+{
+  "buildDate": "Apr 28, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    },
+    {
+      "developerId": "smorita",
+      "name": "Shin-ichi Morita"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin transforms <a href=\"http://www.nunit.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">NUnit</a> test reports so they can be recorded by Jenkins&#39; JUnit features.",
+  "gav": "org.jenkins-ci.plugins:nunit:648.vdc8c6431f464",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nunit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nunit-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "nunit",
+  "popularity": 3814,
+  "previousTimestamp": "2025-11-02T11:53:41.00Z",
+  "previousVersion": "617.vb_152b_0a_7d168",
+  "releaseTimestamp": "2026-04-28T03:51:24.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/nunit-plugin",
+  "sha1": "fUpf1Np3it1+BADczswtOcrh4UE=",
+  "sha256": "32DNbP4bGT7wggixCVdm3DFD5PxvnMqUL1+kug6rqbM=",
+  "size": 26453,
+  "title": "NUnit",
+  "url": "https://updates.jenkins.io/download/plugins/nunit/648.vdc8c6431f464/nunit.hpi",
+  "version": "648.vdc8c6431f464",
+  "wiki": "https://plugins.jenkins.io/nunit"
+}

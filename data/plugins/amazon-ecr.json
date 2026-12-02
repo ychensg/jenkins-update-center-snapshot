@@ -1,0 +1,65 @@
+{
+  "buildDate": "Aug 03, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-ecr",
+      "optional": false,
+      "version": "2.31.63-54.vcf1e5a_c56c49"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "248.v78a_dcfc9db_ff"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "457.v0f62a_94f11a_3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas"
+    }
+  ],
+  "excerpt": "This plugin generates Docker authentication token from Amazon Credentials to access Amazon ECR.",
+  "gav": "com.cloudbees.jenkins.plugins:amazon-ecr:1.175.ve233e80e56fd",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/amazon-ecr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/amazon-ecr-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "aws"
+  ],
+  "name": "amazon-ecr",
+  "popularity": 6910,
+  "previousTimestamp": "2025-08-22T21:35:56.00Z",
+  "previousVersion": "1.161.v1a_1e8df852d6",
+  "releaseTimestamp": "2026-08-03T10:33:19.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/amazon-ecr-plugin",
+  "sha1": "JeCQNXm1u/rVGjYjEZfziNmzTd4=",
+  "sha256": "+3BpCEUGntRRry1WXZL9lpZBbIQYsy7o+LBxu0Z/Das=",
+  "size": 14797,
+  "title": "Amazon ECR",
+  "url": "https://updates.jenkins.io/download/plugins/amazon-ecr/1.175.ve233e80e56fd/amazon-ecr.hpi",
+  "version": "1.175.ve233e80e56fd",
+  "wiki": "https://plugins.jenkins.io/amazon-ecr"
+}

@@ -1,0 +1,76 @@
+{
+  "buildDate": "Aug 27, 2026",
+  "compatibleSinceVersion": "12.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1139.veb_9579fca_33b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "2746.v0da_83a_332669"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.83"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1207.ve6191ff089f8"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "639.v6eca_cd8c04a_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dmamidibd",
+      "name": "Dheeraj"
+    },
+    {
+      "developerId": "devmehtabd",
+      "name": "Dev"
+    },
+    {
+      "developerId": "bdsoss",
+      "name": "Black Duck Software"
+    }
+  ],
+  "excerpt": "Black Duck Detect",
+  "gav": "com.blackducksoftware.integration:blackduck-detect:12.0.0",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23145/blackduck-detect",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23145"
+    }
+  ],
+  "labels": [],
+  "name": "blackduck-detect",
+  "popularity": 2372,
+  "previousTimestamp": "2025-11-25T17:00:44.00Z",
+  "previousVersion": "11.0.0",
+  "releaseTimestamp": "2026-08-27T19:00:40.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/blackduck-detect-plugin",
+  "sha1": "p2ofirByTdyVBjt+gKjqIvwBvVE=",
+  "sha256": "rJuBOzvyaNbb38vway570NBlnvNkoZ8tGiFcf2KiTdA=",
+  "size": 22950377,
+  "title": "Black Duck Detect",
+  "url": "https://updates.jenkins.io/download/plugins/blackduck-detect/12.0.0/blackduck-detect.hpi",
+  "version": "12.0.0",
+  "wiki": "https://plugins.jenkins.io/blackduck-detect"
+}

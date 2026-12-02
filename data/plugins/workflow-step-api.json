@@ -1,0 +1,77 @@
+{
+  "buildDate": "Apr 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "API for asynchronous build step primitive.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-step-api:724.v538c2362b_dfb_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-step-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-step-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "misc"
+  ],
+  "name": "workflow-step-api",
+  "popularity": 231528,
+  "previousTimestamp": "2025-09-25T20:34:26.00Z",
+  "previousVersion": "710.v3e456cc85233",
+  "releaseTimestamp": "2026-04-06T16:33:21.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/workflow-step-api-plugin",
+  "sha1": "djh5j50sMD7Wf01pTKvp6xm94KA=",
+  "sha256": "iHSR3kRBdCKEcZk7Cy25WNsuf7V3hXyFFsWOlhgEmJY=",
+  "size": 86911,
+  "title": "Pipeline: Step API",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-step-api/724.v538c2362b_dfb_/workflow-step-api.hpi",
+  "version": "724.v538c2362b_dfb_",
+  "wiki": "https://plugins.jenkins.io/workflow-step-api"
+}

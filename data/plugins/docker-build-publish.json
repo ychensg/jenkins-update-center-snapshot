@@ -1,0 +1,62 @@
+{
+  "buildDate": "Aug 23, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.19"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin enables building Dockerfile based projects, as well as publishing of the built images/repos to the docker registry.",
+  "gav": "org.jenkins-ci.plugins:docker-build-publish:1.4.0",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18624/docker-build-publish",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18624"
+    }
+  ],
+  "labels": [
+    "builder",
+    "docker"
+  ],
+  "name": "docker-build-publish",
+  "popularity": 5935,
+  "previousTimestamp": "2021-02-22T12:17:37.00Z",
+  "previousVersion": "1.3.3",
+  "releaseTimestamp": "2022-08-23T11:23:11.00Z",
+  "requiredCore": "2.263.4",
+  "scm": "https://github.com/jenkinsci/docker-build-publish-plugin",
+  "sha1": "qpLE5ID4G9Hgr6dgn58YWqhHFGE=",
+  "sha256": "Pi+6EXv3nnUd/lMwyNP83J0vMQuXbPIU1S2VPNbeUVA=",
+  "size": 22485,
+  "title": "CloudBees Docker Build and Publish",
+  "url": "https://updates.jenkins.io/download/plugins/docker-build-publish/1.4.0/docker-build-publish.hpi",
+  "version": "1.4.0",
+  "wiki": "https://plugins.jenkins.io/docker-build-publish"
+}

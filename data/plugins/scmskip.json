@@ -1,0 +1,76 @@
+{
+  "buildDate": "Jan 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-87.v5cf526e63b_8b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4106.v7a_8a_8176d450"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1532.va_9a_d244074a_3"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.7.0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "plavc",
+      "name": "Gregor Plavčak"
+    },
+    {
+      "developerId": "zbynek",
+      "name": "Zbynek Konecny"
+    }
+  ],
+  "excerpt": "Plugin adds functionality of preventing a Job to be built when a specific pattern ([ci skip]) in SCM commit message is detected.",
+  "gav": "net.plavcak.jenkins:scmskip:84.v50575d32b_23f",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25120/scmskip",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25120"
+    }
+  ],
+  "labels": [],
+  "name": "scmskip",
+  "popularity": 1365,
+  "previousTimestamp": "2025-09-09T21:22:24.00Z",
+  "previousVersion": "82.v24fc1c6f381b_",
+  "releaseTimestamp": "2026-01-16T16:53:14.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/scmskip-plugin",
+  "sha1": "cBy/QDhT7B2e6dAgmu3l+YUgWIE=",
+  "sha256": "sx/1TTnvOGznX81iKuW8eAUfNK0Qj7TnScr7jaPyq8o=",
+  "size": 23465,
+  "title": "SCM Skip",
+  "url": "https://updates.jenkins.io/download/plugins/scmskip/84.v50575d32b_23f/scmskip.hpi",
+  "version": "84.v50575d32b_23f",
+  "wiki": "https://plugins.jenkins.io/scmskip"
+}

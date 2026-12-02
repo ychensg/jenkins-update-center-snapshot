@@ -1,0 +1,38 @@
+{
+  "buildDate": "Apr 07, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "msrb",
+      "name": "Michal Srb"
+    }
+  ],
+  "excerpt": "This plugin allows building RPM packages in Copr.",
+  "gav": "org.fedoraproject.jenkins.plugins:copr:0.6.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18759/copr",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18759"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "copr",
+  "popularity": 4,
+  "previousTimestamp": "2014-04-15T19:41:06.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2020-04-07T14:14:54.00Z",
+  "requiredCore": "1.651.1",
+  "scm": "https://github.com/jenkinsci/copr-plugin",
+  "sha1": "rw9GCMz7pVujB4zyxoUHAIlhwCo=",
+  "sha256": "qy/wY56YrA89Forrb0qya5BFazdm2iSCjUml/wW54hY=",
+  "size": 1458083,
+  "title": "Copr",
+  "url": "https://updates.jenkins.io/download/plugins/copr/0.6.1/copr.hpi",
+  "version": "0.6.1",
+  "wiki": "https://plugins.jenkins.io/copr"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Feb 19, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.42"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xiaoj313",
+      "name": "Lucas Lai"
+    }
+  ],
+  "excerpt": "This plugin is a bot that can publish build statuses and send messages to qy wechat.",
+  "gav": "org.jenkins-ci.plugins:qy-wechat-notification:1.1.3",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25634/qy-wechat-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25634"
+    }
+  ],
+  "labels": [],
+  "name": "qy-wechat-notification",
+  "popularity": 2745,
+  "previousTimestamp": "2023-01-04T06:14:00.00Z",
+  "previousVersion": "1.1.2",
+  "releaseTimestamp": "2023-02-19T07:58:55.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/qy-wechat-notification-plugin",
+  "sha1": "qaEFdOci4TQ7zQZ/Z2A8Q+Z95Xc=",
+  "sha256": "N6xLCjGJkJeNXGi17j3q0kViJC88sRxsjRmDyKYVYmU=",
+  "size": 2001548,
+  "title": "Qy Wechat Notification",
+  "url": "https://updates.jenkins.io/download/plugins/qy-wechat-notification/1.1.3/qy-wechat-notification.hpi",
+  "version": "1.1.3",
+  "wiki": "https://plugins.jenkins.io/qy-wechat-notification"
+}

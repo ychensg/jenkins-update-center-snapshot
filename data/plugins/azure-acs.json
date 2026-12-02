@@ -1,0 +1,60 @@
+{
+  "buildDate": "Feb 20, 2021",
+  "defaultBranch": "dev",
+  "dependencies": [
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "1.0.4"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.1"
+    },
+    {
+      "name": "kubernetes-cd",
+      "optional": false,
+      "version": "2.3.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    }
+  ],
+  "excerpt": "Deploy Kubernetes, DC/OS, Docker Swarm application configurations to Azure Container Service cluster.",
+  "gav": "org.jenkins-ci.plugins:azure-acs:1.0.4",
+  "health": 41,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-acs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-acs-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23150/azure-acs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23150"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "azure-acs",
+  "popularity": 154,
+  "previousTimestamp": "2020-10-26T09:05:24.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2021-02-20T09:12:21.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/azure-acs-plugin",
+  "sha1": "GrdA3FhRNW3FO3kQLTinNoc1pcA=",
+  "sha256": "nTs4SotK/5qSatFpBWQ0Dl/OATvfGfO1sc7b8DNbegI=",
+  "size": 24612190,
+  "title": "Azure Container Service",
+  "url": "https://updates.jenkins.io/download/plugins/azure-acs/1.0.4/azure-acs.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/azure-acs"
+}

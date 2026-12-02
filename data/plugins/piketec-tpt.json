@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 27, 2025",
+  "compatibleSinceVersion": "9.5",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "piketec",
+      "name": "PikeTec GmbH"
+    }
+  ],
+  "excerpt": "Executes TPT tests and generates a report for Jenkins.",
+  "gav": "com.piketec.jenkins.plugins:piketec-tpt:9.7",
+  "health": 91,
+  "labels": [
+    "builder",
+    "external"
+  ],
+  "name": "piketec-tpt",
+  "popularity": 52,
+  "previousTimestamp": "2025-07-30T08:28:17.00Z",
+  "previousVersion": "9.6",
+  "releaseTimestamp": "2025-08-27T12:21:10.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/piketec-tpt-plugin",
+  "sha1": "/9IPHZDpcfXOhQKSHoNqm8giuEs=",
+  "sha256": "zVrF8/jAa9lVVlFLqCcJhaMy4lPMuft0LTvGCYeUEfs=",
+  "size": 518156,
+  "title": "piketec-tpt",
+  "url": "https://updates.jenkins.io/download/plugins/piketec-tpt/9.7/piketec-tpt.hpi",
+  "version": "9.7",
+  "wiki": "https://plugins.jenkins.io/piketec-tpt"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jan 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "aiotcms",
+      "name": "Navarambh"
+    }
+  ],
+  "excerpt": "Publish your test results to AIO Tests - Jira as a post build action from Jenkins",
+  "gav": "io.jenkins.plugins:aio-tests:1.16",
+  "health": 91,
+  "labels": [
+    "jira",
+    "test"
+  ],
+  "name": "aio-tests",
+  "popularity": 161,
+  "previousTimestamp": "2025-06-18T09:46:09.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2026-01-14T14:08:28.00Z",
+  "requiredCore": "2.289.2",
+  "scm": "https://github.com/jenkinsci/aio-tests-plugin",
+  "sha1": "z6zUMuAfunCdLSEGQkoDgI5Zi7o=",
+  "sha256": "dwLMXlUrvgkejCuqYY7IvPnrhSWdwpmyGBTUBp1yINQ=",
+  "size": 4032114,
+  "title": "AIO Tests",
+  "url": "https://updates.jenkins.io/download/plugins/aio-tests/1.16/aio-tests.hpi",
+  "version": "1.16",
+  "wiki": "https://plugins.jenkins.io/aio-tests"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 19, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "trevorlinton",
+      "name": "Trevor Linton"
+    }
+  ],
+  "excerpt": "Distributes Build Logs to Kafka Servers",
+  "gav": "org.jenkins-ci.plugins:kafkalogs:0.1.8",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23432/kafkalogs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23432"
+    }
+  ],
+  "labels": [
+    "logging"
+  ],
+  "name": "kafkalogs",
+  "popularity": 159,
+  "previousTimestamp": "2018-01-18T20:42:44.00Z",
+  "previousVersion": "0.1.6",
+  "releaseTimestamp": "2021-11-19T02:52:51.00Z",
+  "requiredCore": "2.89.2",
+  "scm": "https://github.com/jenkinsci/kafkalogs-plugin",
+  "sha1": "rmGxiLIqdrS73QWbWq34ztiCP7E=",
+  "sha256": "JVfqJXN/mt7bYd5LZkLAMuDQ0n1KyOVrawQ3sPG/Kik=",
+  "size": 3314845,
+  "title": "Kafka Logs",
+  "url": "https://updates.jenkins.io/download/plugins/kafkalogs/0.1.8/kafkalogs.hpi",
+  "version": "0.1.8",
+  "wiki": "https://plugins.jenkins.io/kafkalogs"
+}

@@ -1,0 +1,70 @@
+{
+  "buildDate": "May 04, 2026",
+  "compatibleSinceVersion": "2.8",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin to upload the artifact to Nexus Repository.",
+  "gav": "sp.sd:nexus-artifact-uploader:2.16",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nexus-artifact-uploader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nexus-artifact-uploader-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "upload"
+  ],
+  "name": "nexus-artifact-uploader",
+  "popularity": 6117,
+  "previousTimestamp": "2025-11-15T17:02:37.00Z",
+  "previousVersion": "2.15",
+  "releaseTimestamp": "2026-05-04T10:31:13.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/nexus-artifact-uploader-plugin",
+  "sha1": "P5+p4vESoLOIbyJ6/nb/JtFMrAA=",
+  "sha256": "PsQK5pZUUyadYVeZupyHbAqW8WKNw0Fwh4kGAGriqtI=",
+  "size": 2818700,
+  "title": "Nexus Artifact Uploader",
+  "url": "https://updates.jenkins.io/download/plugins/nexus-artifact-uploader/2.16/nexus-artifact-uploader.hpi",
+  "version": "2.16",
+  "wiki": "https://plugins.jenkins.io/nexus-artifact-uploader"
+}

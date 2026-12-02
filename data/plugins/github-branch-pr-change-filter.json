@@ -1,0 +1,72 @@
+{
+  "buildDate": "Oct 15, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.6.0"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "3.5.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.4.4"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.116"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.9.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mmcculloh",
+      "name": "Mark McCulloh"
+    }
+  ],
+  "excerpt": "This plugin provides addition configuration to prevent multi branch projects from creating new builds based on paths provided.",
+  "gav": "io.jenkins.plugins:github-branch-pr-change-filter:1.2.4",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28122/github-branch-pr-change-filter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28122"
+    }
+  ],
+  "labels": [],
+  "name": "github-branch-pr-change-filter",
+  "popularity": 638,
+  "previousTimestamp": "2020-10-15T21:40:30.00Z",
+  "previousVersion": "1.2.3",
+  "releaseTimestamp": "2020-10-15T22:59:08.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/github-branch-pr-change-filter-plugin",
+  "sha1": "mJJ9UfCqBZp0nnU8JDTYfjVWdhY=",
+  "sha256": "WbBfJI+sbB6TffENf+X5qdu0G6a0i1XxAlYLnLCsLVA=",
+  "size": 12352,
+  "title": "GitHub Branch Source Pull Request Change Filter",
+  "url": "https://updates.jenkins.io/download/plugins/github-branch-pr-change-filter/1.2.4/github-branch-pr-change-filter.hpi",
+  "version": "1.2.4",
+  "wiki": "https://plugins.jenkins.io/github-branch-pr-change-filter"
+}

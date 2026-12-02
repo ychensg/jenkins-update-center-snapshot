@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 29, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "v2v",
+      "name": "Victor Martinez"
+    }
+  ],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/JenkinsLint&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JenkinsLint Plugin</a> detects whether your Jenkins configuration follows some best practices.",
+  "gav": "org.jenkins-ci.plugins:jenkinslint:0.14.0",
+  "health": 66,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20644/jenkinslint",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20644"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "jenkinslint",
+  "popularity": 359,
+  "previousTimestamp": "2017-08-24T21:19:59.00Z",
+  "previousVersion": "0.13.0",
+  "releaseTimestamp": "2017-08-29T19:08:51.00Z",
+  "requiredCore": "1.607",
+  "scm": "https://github.com/jenkinsci/jenkinslint-plugin",
+  "sha1": "+AZxYjo/toYcKGREQ8eSggNDQ9o=",
+  "sha256": "YJjlmVmVNVDOkuJEe7u5ULv4h7ZdeZECnIl2U2+5LSs=",
+  "size": 88410,
+  "title": "JenkinsLint",
+  "url": "https://updates.jenkins.io/download/plugins/jenkinslint/0.14.0/jenkinslint.hpi",
+  "version": "0.14.0",
+  "wiki": "https://plugins.jenkins.io/jenkinslint"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 25, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ias_developer",
+      "name": "IAS Developer"
+    }
+  ],
+  "excerpt": "Allows users to scan their applications via Rapid7 Application Security (InsightAppSec)",
+  "gav": "io.jenkins.plugins:insightappsec:1.0.8",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24722/insightappsec",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24722"
+    }
+  ],
+  "labels": [],
+  "name": "insightappsec",
+  "popularity": 180,
+  "previousTimestamp": "2025-11-06T15:15:15.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2025-11-25T11:40:42.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/insightappsec-plugin",
+  "sha1": "K10saG5eBl5G9DdRslJxgwj96fY=",
+  "sha256": "intuVYLZAEqsZx3vJmxscVfHymklkeMndBpyzdhvt5A=",
+  "size": 5712976,
+  "title": "Rapid7 Application Security (InsightAppSec)",
+  "url": "https://updates.jenkins.io/download/plugins/insightappsec/1.0.8/insightappsec.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/insightappsec"
+}

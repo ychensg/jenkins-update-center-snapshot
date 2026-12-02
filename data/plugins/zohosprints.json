@@ -1,0 +1,47 @@
+{
+  "buildDate": "May 20, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zohosprints",
+      "name": "Zoho Sprints"
+    }
+  ],
+  "excerpt": "Sprints Plugin",
+  "gav": "io.jenkins.plugins:zohosprints:2.1",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26725/zohosprints",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26725"
+    }
+  ],
+  "labels": [],
+  "name": "zohosprints",
+  "popularity": 26,
+  "previousTimestamp": "2024-05-10T09:52:38.00Z",
+  "previousVersion": "2.0",
+  "releaseTimestamp": "2024-05-20T12:35:29.00Z",
+  "requiredCore": "2.357",
+  "scm": "https://github.com/jenkinsci/zohosprints-plugin",
+  "sha1": "rWPkhs7fclrjwKXVq1nlgnnZ+bI=",
+  "sha256": "6Isit4EDv/ImCbZvAjmfpsgf/kCTYMXOx+znHIWTzsU=",
+  "size": 194129,
+  "title": "Zoho Sprints",
+  "url": "https://updates.jenkins.io/download/plugins/zohosprints/2.1/zohosprints.hpi",
+  "version": "2.1",
+  "wiki": "https://plugins.jenkins.io/zohosprints"
+}

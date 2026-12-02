@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 30, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    }
+  ],
+  "excerpt": "This plug-in reads a job workspace and collects images to produce an image gallery using <a href=\"http://www.jacklmoore.com/colorbox\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> colorbox</a> lightbox Javascript library.",
+  "gav": "com.tupilabs.image_gallery:image-gallery:2.0.2",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17464/image-gallery",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17464"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "image-gallery",
+  "popularity": 490,
+  "previousTimestamp": "2019-11-30T22:47:22.00Z",
+  "previousVersion": "2.0.1",
+  "releaseTimestamp": "2019-11-30T22:56:44.00Z",
+  "requiredCore": "2.176.1",
+  "scm": "https://github.com/jenkinsci/image-gallery-plugin",
+  "sha1": "T70Srtzd3ZNsyn/J+mILXiL0JzM=",
+  "sha256": "MQGUCCmT9nm0LZqEkSVqyH7JthXr8rS4CAmbPR5H87o=",
+  "size": 1120535,
+  "title": "Image Gallery",
+  "url": "https://updates.jenkins.io/download/plugins/image-gallery/2.0.2/image-gallery.hpi",
+  "version": "2.0.2",
+  "wiki": "https://plugins.jenkins.io/image-gallery"
+}

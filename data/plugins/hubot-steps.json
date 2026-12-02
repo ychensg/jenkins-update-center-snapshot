@@ -1,0 +1,62 @@
+{
+  "buildDate": "Apr 14, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1026.ve06dfa_cf31c3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "527.vd61b_1d3c5078"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nrayapati",
+      "name": "Naresh Rayapati"
+    }
+  ],
+  "excerpt": "Jenkins Pipeline Steps for integration with the Hubot Chat Bot and with human approval.",
+  "gav": "org.jenkins-ci.plugins:hubot-steps:114.v47a_c69b_c409d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21960/hubot-steps",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21960"
+    }
+  ],
+  "labels": [
+    "devops",
+    "pipeline",
+    "slack"
+  ],
+  "name": "hubot-steps",
+  "popularity": 227,
+  "previousTimestamp": "2025-12-16T20:40:23.00Z",
+  "previousVersion": "108.v38c2a_4d70a_da_",
+  "releaseTimestamp": "2026-04-14T16:53:05.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/hubot-steps-plugin",
+  "sha1": "NXHfl7cXlBoUiiwjC9/CNo/s+B0=",
+  "sha256": "zgwYACGJgiRxoCJVBQ807ipsIbmmS+atsHbWBmn4Onc=",
+  "size": 1740687,
+  "title": "Hubot Pipeline Steps",
+  "url": "https://updates.jenkins.io/download/plugins/hubot-steps/114.v47a_c69b_c409d/hubot-steps.hpi",
+  "version": "114.v47a_c69b_c409d",
+  "wiki": "https://plugins.jenkins.io/hubot-steps"
+}

@@ -1,0 +1,62 @@
+{
+  "buildDate": "Feb 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "repolevedavaj",
+      "name": "Jonas Bamberger"
+    }
+  ],
+  "excerpt": "This plugin allows you to use Project-Env within Jenkins pipelines. See <a href=\"https://project-env.github.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Project-Env</a> for more details.",
+  "gav": "io.jenkins.plugins:pipeline-project-env:147.v1b_7c8a_f5eea_2",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-project-env-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-project-env-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-project-env",
+  "popularity": 30,
+  "previousTimestamp": "2025-09-16T12:53:03.00Z",
+  "previousVersion": "143.v701f8fb_6cf41",
+  "releaseTimestamp": "2026-02-17T20:28:17.00Z",
+  "requiredCore": "2.541.1",
+  "scm": "https://github.com/jenkinsci/pipeline-project-env-plugin",
+  "sha1": "AK27B8n8ij6B2rW6qTklq34r3ls=",
+  "sha256": "tK/tLvIfFiBaRyYJQIRCky1zmfg//x9gm/SVMyCqXhU=",
+  "size": 33498,
+  "title": "Pipeline Project-Env",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-project-env/147.v1b_7c8a_f5eea_2/pipeline-project-env.hpi",
+  "version": "147.v1b_7c8a_f5eea_2",
+  "wiki": "https://plugins.jenkins.io/pipeline-project-env"
+}

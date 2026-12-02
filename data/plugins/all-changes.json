@@ -1,0 +1,55 @@
+{
+  "buildDate": "Apr 23, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.30"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": false,
+      "version": "2.9.9"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    }
+  ],
+  "excerpt": "This plugin shows all changes (also from dependent projects, sub-projects, ...) for a project",
+  "gav": "org.jenkins-ci.plugins:all-changes:1.5",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15911/all-changes",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15911"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui"
+  ],
+  "name": "all-changes",
+  "popularity": 1088,
+  "previousTimestamp": "2016-06-06T03:52:09.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2017-04-23T16:13:37.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/all-changes-plugin",
+  "sha1": "AO85gLtqcUxak3V1hncvdj4mrz0=",
+  "sha256": "RVDLddS4iqcz32pbR82ln2GIJoUtOdWk8tr3FvNYpDU=",
+  "size": 1329562,
+  "title": "All changes",
+  "url": "https://updates.jenkins.io/download/plugins/all-changes/1.5/all-changes.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/all-changes"
+}

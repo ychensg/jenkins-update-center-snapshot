@@ -1,0 +1,50 @@
+{
+  "buildDate": "Dec 08, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "alibabacloud-credentials",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "job-dsl",
+      "optional": false,
+      "version": "1.77"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jungle",
+      "name": "Li Weijun"
+    }
+  ],
+  "excerpt": "This Plugin allows you to deploy into Alicloud EDAS",
+  "gav": "io.jenkins.plugins:alibabacloud-edas:1.0.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28425/alibabacloud-edas",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28425"
+    }
+  ],
+  "labels": [],
+  "name": "alibabacloud-edas",
+  "popularity": 13,
+  "releaseTimestamp": "2020-12-08T02:52:57.00Z",
+  "requiredCore": "2.190.1",
+  "scm": "https://github.com/jenkinsci/alibabacloud-edas-plugin",
+  "sha1": "dal/cx38IVOJaYXbBoQbYUs1P5M=",
+  "sha256": "tpQ1ljXyuEAAB9AiVPD5GBkxe14W6a5/e+z5L/ZFWhY=",
+  "size": 14326228,
+  "title": "EDAS",
+  "url": "https://updates.jenkins.io/download/plugins/alibabacloud-edas/1.0.0/alibabacloud-edas.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/alibabacloud-edas"
+}

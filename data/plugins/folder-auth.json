@@ -1,0 +1,57 @@
+{
+  "buildDate": "Nov 23, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1897.v79281e066ea_7"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.959.v4ed5cc9e2dd4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abhyudaya",
+      "name": "Abhyudaya Sharma"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "runzexia",
+      "name": "runze xia"
+    }
+  ],
+  "excerpt": "Allows configuring users&#39; permissions to projects organized in folders from the Cloudbees Folder plugin.",
+  "gav": "io.jenkins.plugins:folder-auth:217.vd5b_18537403e",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25627/folder-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25627"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "folder-auth",
+  "popularity": 2953,
+  "previousTimestamp": "2022-03-14T11:38:27.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2024-11-23T17:42:54.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/folder-auth-plugin",
+  "sha1": "Sp0GqGZRxC3B+VeYR2F0FY7NtNg=",
+  "sha256": "R26vc32Qk73oHNJ6SEhLLa1cJoTL7adqfkofBMV6RTg=",
+  "size": 47140,
+  "title": "Folder-based Authorization Strategy",
+  "url": "https://updates.jenkins.io/download/plugins/folder-auth/217.vd5b_18537403e/folder-auth.hpi",
+  "version": "217.vd5b_18537403e",
+  "wiki": "https://plugins.jenkins.io/folder-auth"
+}

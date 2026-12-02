@@ -1,0 +1,58 @@
+{
+  "buildDate": "Aug 17, 2026",
+  "compatibleSinceVersion": "2.5",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "edmund_wagner",
+      "name": "edmund_wagner"
+    },
+    {
+      "developerId": "ljader",
+      "name": "Łukasz Jąder"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin executes shell commands remotely using SSH protocol.",
+  "gav": "org.jenkins-ci.plugins:ssh:159.v496ca_25e5e82",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16049/ssh",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16049"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "ssh",
+  "popularity": 25562,
+  "previousTimestamp": "2024-11-18T23:32:25.00Z",
+  "previousVersion": "158.ve2a_e90fb_7319",
+  "releaseTimestamp": "2026-08-17T21:34:29.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/ssh-plugin",
+  "sha1": "OQup9hJmGvnvaphdjmwIQFHQ8WQ=",
+  "sha256": "ZMv6dxeyWmfNzVA27P3iGXNpGMqjj+saj6ttwZ9BUtg=",
+  "size": 35497,
+  "title": "SSH",
+  "url": "https://updates.jenkins.io/download/plugins/ssh/159.v496ca_25e5e82/ssh.hpi",
+  "version": "159.v496ca_25e5e82",
+  "wiki": "https://plugins.jenkins.io/ssh"
+}

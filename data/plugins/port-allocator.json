@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 02, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin allocates free ports as environment variables.",
+  "gav": "org.jenkins-ci.plugins:port-allocator:351.v7a_94cf6e4677",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/port-allocator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/port-allocator-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "port-allocator",
+  "popularity": 1780,
+  "previousTimestamp": "2025-02-04T03:10:26.00Z",
+  "previousVersion": "1.12",
+  "releaseTimestamp": "2025-04-02T16:31:24.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/port-allocator-plugin",
+  "sha1": "m4I9qtavdtxRmPc4TfZs0t0ebq0=",
+  "sha256": "e1N1G3PgcYnZEB+wSQOAOoNFtM3126X/KaDcD8anxt8=",
+  "size": 41883,
+  "title": "Port Allocator",
+  "url": "https://updates.jenkins.io/download/plugins/port-allocator/351.v7a_94cf6e4677/port-allocator.hpi",
+  "version": "351.v7a_94cf6e4677",
+  "wiki": "https://plugins.jenkins.io/port-allocator"
+}

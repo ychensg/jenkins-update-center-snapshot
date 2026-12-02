@@ -1,0 +1,67 @@
+{
+  "buildDate": "Feb 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.9"
+    },
+    {
+      "name": "docker-java-api",
+      "optional": false,
+      "version": "3.0.14"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.16"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "surya548",
+      "name": "surya gaddipati"
+    },
+    {
+      "developerId": "roemer",
+      "name": "Roman Bäriswyl"
+    },
+    {
+      "developerId": "mbSmaga"
+    }
+  ],
+  "excerpt": "Docker swarm cloud plugin.",
+  "gav": "org.jenkins-ci.plugins:docker-swarm:1.11",
+  "health": 15,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/docker-swarm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-swarm-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23450/docker-swarm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23450"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "docker"
+  ],
+  "name": "docker-swarm",
+  "popularity": 520,
+  "previousTimestamp": "2021-02-24T13:09:26.00Z",
+  "previousVersion": "1.10",
+  "releaseTimestamp": "2021-02-25T21:51:20.00Z",
+  "requiredCore": "2.78",
+  "scm": "https://github.com/jenkinsci/docker-swarm-plugin",
+  "sha1": "+Bo2PqRjO/KzBqM3TtwPDNSPolk=",
+  "sha256": "F/FWxuE2VaN+MNCZUGXK2bfk40vxd9b3NspCSwT4TgE=",
+  "size": 11933599,
+  "title": "Docker Swarm",
+  "url": "https://updates.jenkins.io/download/plugins/docker-swarm/1.11/docker-swarm.hpi",
+  "version": "1.11",
+  "wiki": "https://plugins.jenkins.io/docker-swarm"
+}

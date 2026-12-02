@@ -1,0 +1,50 @@
+{
+  "buildDate": "Dec 31, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-594.vb_3864f326cf0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "paul8620",
+      "name": "Paul Horvath"
+    }
+  ],
+  "excerpt": "Full screen dashboard to view stages of the pipeline as a build history.",
+  "gav": "com.paul8620.jenkins.plugins:pipeline-aggregator-view:122.v3fe0b_415385e",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21821/pipeline-aggregator-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21821"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "ui"
+  ],
+  "name": "pipeline-aggregator-view",
+  "popularity": 3220,
+  "previousTimestamp": "2025-12-31T19:10:31.00Z",
+  "previousVersion": "121.v23de4a_f2420f",
+  "releaseTimestamp": "2025-12-31T20:30:02.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-aggregator-view-plugin",
+  "sha1": "yBbAx6Oxw7GKaXWN+Ft2pLctU/w=",
+  "sha256": "cqHa83GJ8VLxjhhqCdu7+uY2T9IedvHrBraApsJ8W6M=",
+  "size": 161118,
+  "title": "Pipeline Aggregator View",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-aggregator-view/122.v3fe0b_415385e/pipeline-aggregator-view.hpi",
+  "version": "122.v3fe0b_415385e",
+  "wiki": "https://plugins.jenkins.io/pipeline-aggregator-view"
+}

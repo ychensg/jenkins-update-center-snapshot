@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 03, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "chosen",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "This plugin provides mechanism to export/import a set of Jenkins model objects between different Jenkins instances.",
+  "gav": "org.jenkins-ci.plugins:recipe:1.2",
+  "health": 20,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17474/recipe",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17474"
+    }
+  ],
+  "labels": [],
+  "name": "recipe",
+  "popularity": 40,
+  "previousTimestamp": "2013-11-22T15:25:05.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-06-03T17:43:24.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/recipe-plugin",
+  "sha1": "dhKbs7HQACas4+7UWb9cbZn7HOc=",
+  "sha256": "R3cCJLtFeV7jBNP8N04XU4JSBuwzmfGV4ZRQtQTPdqg=",
+  "size": 96829,
+  "title": "Recipe",
+  "url": "https://updates.jenkins.io/download/plugins/recipe/1.2/recipe.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/recipe"
+}

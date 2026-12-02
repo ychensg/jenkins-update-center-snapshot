@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jan 13, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "1.5.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Set the project description from a file in the workspace",
+  "gav": "org.jenkins-ci.plugins:project-description-setter:1.2",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15903/project-description-setter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15903"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "project-description-setter",
+  "popularity": 1637,
+  "previousTimestamp": "2012-06-12T20:30:50.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2018-01-13T11:15:41.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/project-description-setter-plugin",
+  "sha1": "ywSidU8rlDk0wr2ELy8CGc3Bjac=",
+  "sha256": "nPHTSw2dqpPpkPkkCw5Op+O1zBuq2fxaMGr7DZ+of0c=",
+  "size": 22330,
+  "title": "Project Description Setter",
+  "url": "https://updates.jenkins.io/download/plugins/project-description-setter/1.2/project-description-setter.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/project-description-setter"
+}

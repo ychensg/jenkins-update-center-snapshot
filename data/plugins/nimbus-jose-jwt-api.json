@@ -1,0 +1,38 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://bitbucket.org/connect2id/nimbus-jose-jwt/src/master/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Nimbus JOSE JWT </a> APIs (v10.11) for other plugins.",
+  "gav": "io.jenkins.plugins:nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nimbus-jose-jwt-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nimbus-jose-jwt-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "nimbus-jose-jwt-api",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-19T14:17:50.00Z",
+  "previousVersion": "10.10-12.vd4e6d651b_7f7",
+  "releaseTimestamp": "2026-11-30T05:42:57.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/nimbus-jose-jwt-api-plugin",
+  "sha1": "hzOyQXWu0ZfQ6XAmVMdUPQQyrTQ=",
+  "sha256": "+dY1AXkmBXvw0HfV2bVdIOcPVvoDXGVk4Ndg5KxbYu4=",
+  "size": 752281,
+  "title": "Nimbus JOSE JWT API",
+  "url": "https://updates.jenkins.io/download/plugins/nimbus-jose-jwt-api/10.11-15.v24b_c5b_fddeb_d/nimbus-jose-jwt-api.hpi",
+  "version": "10.11-15.v24b_c5b_fddeb_d",
+  "wiki": "https://plugins.jenkins.io/nimbus-jose-jwt-api"
+}

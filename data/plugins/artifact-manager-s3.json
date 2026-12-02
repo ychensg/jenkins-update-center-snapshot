@@ -1,0 +1,155 @@
+{
+  "buildDate": "Sep 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-s3",
+      "optional": false,
+      "version": "2.42.33-70.vd69c0763fa_60"
+    },
+    {
+      "name": "aws-global-configuration",
+      "optional": false,
+      "version": "159.v882a_ecd03fe6"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-143.v5979df3304e6"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "262.v0efb_28f71f94"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "csanchez",
+      "name": "Carlos Sanchez"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to keep artifacts and Pipeline stashes in Amazon S3.",
+  "gav": "io.jenkins.plugins:artifact-manager-s3:1002.v005e958510dd",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifact-manager-s3-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifact-manager-s3-plugin/issues"
+    }
+  ],
+  "labels": [
+    "aws"
+  ],
+  "name": "artifact-manager-s3",
+  "popularity": 2181,
+  "previousTimestamp": "2026-09-15T17:59:37.00Z",
+  "previousVersion": "998.v95a_357538dfa_",
+  "releaseTimestamp": "2026-09-25T11:18:27.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/artifact-manager-s3-plugin",
+  "sha1": "2yE/8/fHLdyNTn9RYEYb2pW/lbU=",
+  "sha256": "7GtdL2thrUgLXwY40jyj1ZF4QK79Y3pvDoazeMGkT9Q=",
+  "size": 2057763,
+  "title": "Artifact Manager on S3",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-manager-s3/1002.v005e958510dd/artifact-manager-s3.hpi",
+  "version": "1002.v005e958510dd",
+  "wiki": "https://plugins.jenkins.io/artifact-manager-s3"
+}

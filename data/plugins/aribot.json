@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jul 14, 2023",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "191.vcb_f183ce58b_9"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "254.v64da_8176c83a"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tejs",
+      "name": "Tej"
+    }
+  ],
+  "excerpt": "Aristiun Aribot (powered by AI) provides security and compliance insights into your code supply chain (pipelines) and cloud infrastructure against standards and automatically creates traceable security requirements based on the design.",
+  "gav": "io.jenkins.plugins:aribot:76.vf71346f9ea_d8",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29129/aribot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29129"
+    }
+  ],
+  "labels": [],
+  "name": "aribot",
+  "popularity": 3,
+  "previousTimestamp": "2023-07-14T07:31:42.00Z",
+  "previousVersion": "74.va_4f36b_a_2c79e",
+  "releaseTimestamp": "2023-07-14T08:36:41.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/aribot-plugin",
+  "sha1": "PS/QMl99cBTqR3+V98yzrKmhhN0=",
+  "sha256": "dhwysXYCQuQ5DsdAcct6LPN25p/CzKxXu2ir4CJMz8w=",
+  "size": 42017,
+  "title": "Aristiun Aribot",
+  "url": "https://updates.jenkins.io/download/plugins/aribot/76.vf71346f9ea_d8/aribot.hpi",
+  "version": "76.vf71346f9ea_d8",
+  "wiki": "https://plugins.jenkins.io/aribot"
+}

@@ -1,0 +1,46 @@
+{
+  "buildDate": "May 10, 2023",
+  "dependencies": [
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.9.11"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cavissonsystems",
+      "name": "Cavisson Systems"
+    }
+  ],
+  "excerpt": "This plugin is used to configure netstrom test.",
+  "gav": "io.jenkins.plugins:cavisson-ns-nd-integration:4.11.0.48",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26621/cavisson-ns-nd-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26621"
+    }
+  ],
+  "labels": [],
+  "name": "cavisson-ns-nd-integration",
+  "popularity": 3,
+  "previousTimestamp": "2023-01-05T07:02:43.00Z",
+  "previousVersion": "4.8.0.149",
+  "releaseTimestamp": "2023-05-10T08:55:12.00Z",
+  "requiredCore": "2.54",
+  "scm": "https://github.com/jenkinsci/cavisson-ns-nd-integration-Plugin",
+  "sha1": "M+HIJsfwWD3SaITNNlUELhQYy7U=",
+  "sha256": "0IEknqdMpVwCoSmeQpERlTqeq3Qwo0Sxuy8aFOEZ/Es=",
+  "size": 3261213,
+  "title": "NS-ND Integration Performance Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/cavisson-ns-nd-integration/4.11.0.48/cavisson-ns-nd-integration.hpi",
+  "version": "4.11.0.48",
+  "wiki": "https://plugins.jenkins.io/cavisson-ns-nd-integration"
+}

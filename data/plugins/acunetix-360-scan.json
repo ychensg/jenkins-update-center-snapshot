@@ -1,0 +1,107 @@
+{
+  "buildDate": "Oct 14, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.2.1-1.0"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.3-2"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.3-3"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "706.v518c5dcb_24c0"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "976.vb_d9493c2eb_09"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1037.v4cb_8573b_72a_a_"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "123.v37cfdc92ef67"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1419.v2337d1ceceef"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1378.vf25626395f49"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "acunetix360",
+      "name": "acunetix360 acunetix360"
+    }
+  ],
+  "excerpt": "Plugin for starting Acunetix 360 Scans.",
+  "gav": "org.jenkins-ci.plugins:acunetix-360-scan:2.1.19",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25621/acunetix-360-scan",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25621"
+    }
+  ],
+  "labels": [],
+  "name": "acunetix-360-scan",
+  "popularity": 91,
+  "previousTimestamp": "2025-07-02T13:31:17.00Z",
+  "previousVersion": "2.1.18",
+  "releaseTimestamp": "2025-10-14T12:15:29.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/acunetix-360-scan-plugin",
+  "sha1": "sHZ8oPGHrJE7gjHyZLN4AVJY4mM=",
+  "sha256": "Fnu0Nlyge+pFMsSLIbyUBIXEVteVwMkcvQLFsMZ94JU=",
+  "size": 3921157,
+  "title": "Acunetix 360 Scan",
+  "url": "https://updates.jenkins.io/download/plugins/acunetix-360-scan/2.1.19/acunetix-360-scan.hpi",
+  "version": "2.1.19",
+  "wiki": "https://plugins.jenkins.io/acunetix-360-scan"
+}

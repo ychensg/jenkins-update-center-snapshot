@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlinops",
+      "name": "Lina"
+    }
+  ],
+  "excerpt": "Connect Jenkins to Rancher Manager via the Rancher API (Bearer token). Global configuration under Manage Jenkins → System (<b>Rancher Manager</b>). Freestyle/Pipeline steps: <b>Rancher Manifest Deployment</b> (<code>rancherManifest</code>) and <b>Rancher Helm Deployment</b> (<code>rancherHelm</code>).",
+  "gav": "io.jenkins.plugins:rancher-manager:18.vc56cdb_800920",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rancher-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rancher-manager-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "rancher-manager",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-14T15:42:56.00Z",
+  "previousVersion": "17.v55b_7b_67b_e7b_6",
+  "releaseTimestamp": "2026-09-18T08:20:30.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/rancher-manager-plugin",
+  "sha1": "75Yl+06Udtb9+ingXW7yI6T3mBA=",
+  "sha256": "1uboppref3+q9WS5vOljw4YElYRBU74eVqVyarSJC1s=",
+  "size": 151612,
+  "title": "Rancher Manager",
+  "url": "https://updates.jenkins.io/download/plugins/rancher-manager/18.vc56cdb_800920/rancher-manager.hpi",
+  "version": "18.vc56cdb_800920",
+  "wiki": "https://plugins.jenkins.io/rancher-manager"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Feb 13, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "johnlayton",
+      "name": "john layton"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.lilicurroad.jenkins:packageversion:1.0.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21976/packageversion",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21976"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "packageversion",
+  "popularity": 8,
+  "releaseTimestamp": "2017-02-13T08:25:06.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/packageversion-plugin",
+  "sha1": "qP5o1K/xBI95uuoEJnYRstJsMfE=",
+  "sha256": "2uq4Reh6HxPFA2PLeLlbkGk947dB5+9AR0HLqvmCTiA=",
+  "size": 26901,
+  "title": "Package Version",
+  "url": "https://updates.jenkins.io/download/plugins/packageversion/1.0.1/packageversion.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/packageversion"
+}

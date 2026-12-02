@@ -1,0 +1,59 @@
+{
+  "buildDate": "Oct 24, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.5"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.9.8"
+    },
+    {
+      "name": "metrics",
+      "optional": false,
+      "version": "3.1.2.9"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "justinharringa",
+      "name": "Justin Harringa"
+    }
+  ],
+  "excerpt": "Send build and system metrics to an <a href=\"https://github.com/salesforce/Argus\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Argus</a> server.",
+  "gav": "org.jenkins-ci.plugins:argus-notifier:1.1",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23130/argus-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23130"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "argus-notifier",
+  "popularity": 6,
+  "previousTimestamp": "2019-08-30T16:39:02.00Z",
+  "previousVersion": "1.0.6",
+  "releaseTimestamp": "2019-10-24T17:07:34.00Z",
+  "requiredCore": "2.164.2",
+  "scm": "https://github.com/jenkinsci/argus-notifier-plugin",
+  "sha1": "nxfzJPySsFFq4ZVabF71kxohPKU=",
+  "sha256": "0glOEwzXK9564M/x3k3bbP6JIOeAYA+5hVxeCc+qPvY=",
+  "size": 8464920,
+  "title": "Argus Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/argus-notifier/1.1/argus-notifier.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/argus-notifier"
+}

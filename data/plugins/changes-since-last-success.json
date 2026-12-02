@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 16, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "Generate changelog for a range of jenkins builds.",
+  "gav": "org.jenkins-ci.plugins:changes-since-last-success:0.6",
+  "health": 78,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17324/changes-since-last-success",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17324"
+    }
+  ],
+  "labels": [],
+  "name": "changes-since-last-success",
+  "popularity": 1028,
+  "previousTimestamp": "2013-01-17T13:51:26.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2019-05-16T20:52:04.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/changes-since-last-success-plugin",
+  "sha1": "GL1TLIJRTJVj+HDylEZWw0Z2kRs=",
+  "sha256": "8QFZcXR43BIkPW3UdgONI50Ea6wkTnm/W1KfuyqSiXQ=",
+  "size": 11545,
+  "title": "Changes since last successful build",
+  "url": "https://updates.jenkins.io/download/plugins/changes-since-last-success/0.6/changes-since-last-success.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/changes-since-last-success"
+}

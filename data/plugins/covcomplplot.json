@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 13, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is coverage/complexity scatter plot graph plugin. It supports clover and cobertura results.",
+  "gav": "org.jenkins-ci.plugins:covcomplplot:1.1.1",
+  "health": 6,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16099/covcomplplot",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16099"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "covcomplplot",
+  "popularity": 257,
+  "releaseTimestamp": "2011-08-13T17:21:18.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/covcomplplot-plugin",
+  "sha1": "CboIlIImnrdoYnYhXgihm8zyL6o=",
+  "sha256": "v9VeYESAiKdN+jEvRF/eYqMg9uAatNXMac39L7dthgM=",
+  "size": 64707,
+  "title": "Coverage/Complexity Scatter Plot",
+  "url": "https://updates.jenkins.io/download/plugins/covcomplplot/1.1.1/covcomplplot.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/covcomplplot"
+}

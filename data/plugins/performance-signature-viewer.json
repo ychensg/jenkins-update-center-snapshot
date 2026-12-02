@@ -1,0 +1,67 @@
+{
+  "buildDate": "Jun 07, 2021",
+  "compatibleSinceVersion": "2.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "performance-signature-ui",
+      "optional": false,
+      "version": "3.2.2"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "Parameterized-Remote-Trigger",
+      "optional": false,
+      "version": "3.0.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rpionke",
+      "name": "Raphael Pionke"
+    },
+    {
+      "developerId": "robkuehn",
+      "name": "Robert Kühn"
+    }
+  ],
+  "excerpt": "This plugin collects Dynatrace Performance Signature Reports and stores them locally.",
+  "gav": "de.tsystems.mms.apm:performance-signature-viewer:3.2.2",
+  "health": 39,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21420/performance-signature-viewer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21420"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated",
+    "post-build",
+    "report"
+  ],
+  "name": "performance-signature-viewer",
+  "popularity": 68,
+  "previousTimestamp": "2021-04-15T13:55:25.00Z",
+  "previousVersion": "3.2.1",
+  "releaseTimestamp": "2021-06-07T18:01:29.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/performance-signature-dynatrace-plugin",
+  "sha1": "XLiFRye/frJCZRLaTcM/j3Ykl38=",
+  "sha256": "ZG6PBuoju958+IXo8Rjiy8cQA+mhHN+LSf2IpLjX1MM=",
+  "size": 30936,
+  "title": "Performance Signature: Viewer",
+  "url": "https://updates.jenkins.io/download/plugins/performance-signature-viewer/3.2.2/performance-signature-viewer.hpi",
+  "version": "3.2.2",
+  "wiki": "https://plugins.jenkins.io/performance-signature-viewer"
+}

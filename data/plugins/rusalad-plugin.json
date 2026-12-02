@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jun 10, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates Russian Salad test reports with Hudson",
+  "gav": "org.jenkins-ci.plugins:rusalad-plugin:1.0.8",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17645/rusalad-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17645"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "rusalad-plugin",
+  "popularity": 4,
+  "previousTimestamp": "2013-05-29T20:33:46.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2013-06-10T23:50:10.00Z",
+  "requiredCore": "1.514",
+  "scm": "https://github.com/jenkinsci/rusalad-plugin",
+  "sha1": "BSB7sMCFzprmJwrhjWtGNYPT5sY=",
+  "sha256": "huuz2eaAZXgMcvJAHWLYlsLQX3z3keD4Fiq+y14FHEo=",
+  "size": 286226,
+  "title": "RuSalad",
+  "url": "https://updates.jenkins.io/download/plugins/rusalad-plugin/1.0.8/rusalad-plugin.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/rusalad-plugin"
+}

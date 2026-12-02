@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 04, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jordanglassman",
+      "name": "Jordan Glassman"
+    }
+  ],
+  "excerpt": "Makes CloudBees DevOptics components available in Jenkins.",
+  "gav": "org.jenkins-ci.plugins:cloudbees-devoptics-enabler:0.4",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23436/cloudbees-devoptics-enabler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23436"
+    }
+  ],
+  "labels": [],
+  "name": "cloudbees-devoptics-enabler",
+  "popularity": 61,
+  "previousTimestamp": "2018-01-31T16:01:12.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2018-12-04T15:21:28.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/cloudbees-devoptics-enabler-plugin",
+  "sha1": "o8WJlYF2IhB0zSuyDAY1rvSXtYc=",
+  "sha256": "iWRYIfZLShUHxReh4fRz0HE9ATuYsA1fGpFHKJ3zgD8=",
+  "size": 11093,
+  "title": "Cloudbees DevOptics Installation",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-devoptics-enabler/0.4/cloudbees-devoptics-enabler.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/cloudbees-devoptics-enabler"
+}

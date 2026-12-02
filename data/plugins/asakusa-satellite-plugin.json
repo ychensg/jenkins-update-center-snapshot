@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 23, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "AsakusaSatellite Notifier",
+  "gav": "org.codefirst.jenkins.asakusasatellite:asakusa-satellite-plugin:0.1.1",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17442/asakusa-satellite-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17442"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "asakusa-satellite-plugin",
+  "popularity": 2,
+  "previousTimestamp": "2012-10-22T15:22:36.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2012-10-23T07:35:57.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/asakusa-satellite-plugin",
+  "sha1": "UQMnOOD1ObzOU2XNOoTAExRKx3U=",
+  "sha256": "N6kOYBuW+inD3MyagHuEqwRABbGVjgHNLW1aw8W1/Gw=",
+  "size": 9694,
+  "title": "AsakusaSatellite",
+  "url": "https://updates.jenkins.io/download/plugins/asakusa-satellite-plugin/0.1.1/asakusa-satellite-plugin.hpi",
+  "version": "0.1.1",
+  "wiki": "https://plugins.jenkins.io/asakusa-satellite-plugin"
+}

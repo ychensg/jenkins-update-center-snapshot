@@ -1,0 +1,61 @@
+{
+  "buildDate": "Aug 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "332.va_1ee476d8f6d"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-2"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "huangsuoyuan",
+      "name": "huang suoyuan"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Adds ability to choose from git repository revisions or tags",
+  "gav": "org.jenkins-ci.plugins:list-git-branches-parameter:76.v7a_a_7a_5065278",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24641/list-git-branches-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24641"
+    }
+  ],
+  "labels": [],
+  "name": "list-git-branches-parameter",
+  "popularity": 3600,
+  "previousTimestamp": "2023-01-05T05:22:48.00Z",
+  "previousVersion": "0.0.13",
+  "releaseTimestamp": "2026-08-13T12:27:39.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/list-git-branches-parameter-plugin",
+  "sha1": "1DIUeFfRfrKCY1pjW9bQvQAB1Ms=",
+  "sha256": "CjrgXTduUMsulrxprSDyVnn90SInAuDCLM1p5LFnXbs=",
+  "size": 31614,
+  "title": "List Git Branches Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/list-git-branches-parameter/76.v7a_a_7a_5065278/list-git-branches-parameter.hpi",
+  "version": "76.v7a_a_7a_5065278",
+  "wiki": "https://plugins.jenkins.io/list-git-branches-parameter"
+}

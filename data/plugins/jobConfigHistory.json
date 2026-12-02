@@ -1,0 +1,60 @@
+{
+  "buildDate": "Aug 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.9-19.v2b_a_5b_44d9a_1c"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stefan_spieker",
+      "name": "Stefan Spieker"
+    }
+  ],
+  "excerpt": "Job history plugin for Jenkins.",
+  "gav": "org.jenkins-ci.plugins:jobConfigHistory:1380.v762185b_9a_793",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/job-config-history-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-config-history-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "jobConfigHistory",
+  "popularity": 30715,
+  "previousTimestamp": "2026-06-19T09:45:32.00Z",
+  "previousVersion": "1367.vc8fa_b_15101dc",
+  "releaseTimestamp": "2026-08-29T00:07:20.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/job-config-history-plugin",
+  "sha1": "tfvjyulUWEvghVDpBL8QAiGxEuQ=",
+  "sha256": "QQ0mlb0Gne3DQBFYmejED2g+mDl0GwIPqbBSkGIvrS4=",
+  "size": 454415,
+  "title": "Job Configuration History",
+  "url": "https://updates.jenkins.io/download/plugins/jobConfigHistory/1380.v762185b_9a_793/jobConfigHistory.hpi",
+  "version": "1380.v762185b_9a_793",
+  "wiki": "https://plugins.jenkins.io/jobConfigHistory"
+}

@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 07, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin enables you to describe your build, release and test plans to be executed by jBPM business processes based on the BPMN 2.0 standard. Business processes can be used to launch and evaluate Jenkins jobs and to interact with a Jenkins user.",
+  "gav": "jenkins.plugins.jbpm:jbpm-embedded-plugin:0.2",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17487/jbpm-embedded-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17487"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "jbpm-embedded-plugin",
+  "popularity": 6,
+  "releaseTimestamp": "2013-02-07T15:42:58.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/jbpm-workflow-plugin",
+  "sha1": "YS3rYn4ilojUPRELnHx8VFIotq8=",
+  "sha256": "UfqZOdFQjX/u7/0jsYRiH7cLud+uG/NvjBvpeAIbJ/s=",
+  "size": 27713617,
+  "title": "jBPM embedded",
+  "url": "https://updates.jenkins.io/download/plugins/jbpm-embedded-plugin/0.2/jbpm-embedded-plugin.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/jbpm-embedded-plugin"
+}

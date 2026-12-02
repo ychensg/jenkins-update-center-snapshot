@@ -1,0 +1,95 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "compatibleSinceVersion": "1.9",
+  "defaultBranch": "release/1.x",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.209.v582ed814ff2f"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gruetter",
+      "name": "Georg Gruetter"
+    },
+    {
+      "developerId": "scaytrase",
+      "name": "Pavel Batanov"
+    },
+    {
+      "developerId": "sghill",
+      "name": "Steve Hill"
+    }
+  ],
+  "excerpt": "This plugin notifies a Bitbucket server of build results.",
+  "gav": "org.jenkins-ci.plugins:stashNotifier:1.573.v4e7a_47642171",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/stashnotifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stashnotifier-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17535/stashNotifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17535"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "notifier",
+    "stash"
+  ],
+  "name": "stashNotifier",
+  "popularity": 6217,
+  "previousTimestamp": "2026-08-07T15:09:58.00Z",
+  "previousVersion": "1.557.vb_d02a_d29f87f",
+  "releaseTimestamp": "2026-11-15T17:20:52.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/stashnotifier-plugin",
+  "sha1": "Tajyp6AzE2ySmVpGwJQsj5o6lOc=",
+  "sha256": "u9DespR+BF1BAgM+k6kK37XESvMVCREEHACGaZ+SpZw=",
+  "size": 43796,
+  "title": "Bitbucket Server Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/stashNotifier/1.573.v4e7a_47642171/stashNotifier.hpi",
+  "version": "1.573.v4e7a_47642171",
+  "wiki": "https://plugins.jenkins.io/stashNotifier"
+}

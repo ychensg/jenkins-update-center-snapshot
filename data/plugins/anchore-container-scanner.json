@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 27, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1381.v2c3a_12074da_b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nurmi",
+      "name": "Daniel Nurmi"
+    }
+  ],
+  "excerpt": "This plugin provides container image scanning using Anchore Enterprise",
+  "gav": "org.jenkins-ci.plugins:anchore-container-scanner:3.3.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21824/anchore-container-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21824"
+    }
+  ],
+  "labels": [
+    "builder",
+    "scm",
+    "security"
+  ],
+  "name": "anchore-container-scanner",
+  "popularity": 806,
+  "previousTimestamp": "2024-08-06T16:02:35.00Z",
+  "previousVersion": "3.2.0",
+  "releaseTimestamp": "2024-11-27T15:52:34.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/anchore-container-scanner-plugin",
+  "sha1": "3EEIqKB0rg7euSjRnUZD87KjVuM=",
+  "sha256": "VFSJ55NAOIo1QeQVnCZt9aT/5tBxqPOtF3tvz7SBOzo=",
+  "size": 1598796,
+  "title": "Anchore Container Image Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/anchore-container-scanner/3.3.0/anchore-container-scanner.hpi",
+  "version": "3.3.0",
+  "wiki": "https://plugins.jenkins.io/anchore-container-scanner"
+}

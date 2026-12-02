@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 28, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jhasse",
+      "name": "Jan Niklas Hasse"
+    }
+  ],
+  "excerpt": "Adds the ability to execute python scripts as build steps.",
+  "gav": "org.jenkins-ci.plugins:python:1.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16018/python",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16018"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deprecated"
+  ],
+  "name": "python",
+  "popularity": 7875,
+  "previousTimestamp": "2011-11-16T20:19:17.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2015-10-28T09:58:19.00Z",
+  "requiredCore": "1.565.1",
+  "scm": "https://github.com/jenkinsci/scp-plugin",
+  "sha1": "P08OgUrgQHTwSmqZK+Tb2WeJY98=",
+  "sha256": "gZVYRO0RsjUKn/KePMdfZrCTmk1FvyBdXUgITyDSM2M=",
+  "size": 6824,
+  "title": "Python",
+  "url": "https://updates.jenkins.io/download/plugins/python/1.3/python.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/python"
+}

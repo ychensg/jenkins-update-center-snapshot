@@ -1,0 +1,57 @@
+{
+  "buildDate": "Oct 30, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.3-2.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.1"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.3.5"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.0.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "richchen",
+      "name": "rich chen"
+    }
+  ],
+  "excerpt": "This plugin reads the job build message which is used to trigger other service.",
+  "gav": "com.meowlomo.jenkins:scm-httpclient:1.5",
+  "health": 29,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24925/scm-httpclient",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24925"
+    }
+  ],
+  "labels": [],
+  "name": "scm-httpclient",
+  "popularity": 31,
+  "previousTimestamp": "2019-07-02T02:48:46.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2019-10-30T04:19:11.00Z",
+  "requiredCore": "2.121.1",
+  "scm": "https://github.com/jenkinsci/scm-httpclient-plugin",
+  "sha1": "3coucvaMy8+rd0A7u+670GIKmXw=",
+  "sha256": "QQ4fYtcDr+QcIGgyWlBjF98/osAm8rJY0yQcmjUQCZI=",
+  "size": 963070,
+  "title": "SCM HttpClient",
+  "url": "https://updates.jenkins.io/download/plugins/scm-httpclient/1.5/scm-httpclient.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/scm-httpclient"
+}

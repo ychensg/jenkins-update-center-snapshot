@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "notmyfault",
+      "name": "Alexander Brandes"
+    }
+  ],
+  "excerpt": "Stores shared logic for Environment Injection management in Jenkins. It is being used in plugins like <a href=\"https://plugins.jenkins.io/envinject\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EnvInject Plugin</a>.",
+  "gav": "org.jenkins-ci.plugins:envinject-api:1.241.vdd714803b_403",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/envinject-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/envinject-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "envinject-api",
+  "popularity": 46101,
+  "previousTimestamp": "2026-01-16T07:36:52.00Z",
+  "previousVersion": "1.237.v82803a_511906",
+  "releaseTimestamp": "2026-04-26T08:43:44.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/envinject-api-plugin",
+  "sha1": "xkGcKVwaVHmxmRsy1bxM/wcYOU4=",
+  "sha256": "Mslr9xjg5df+Ku6TqVt2QOKMsidChz1wpKJGKQt3UGw=",
+  "size": 35753,
+  "title": "EnvInject API",
+  "url": "https://updates.jenkins.io/download/plugins/envinject-api/1.241.vdd714803b_403/envinject-api.hpi",
+  "version": "1.241.vdd714803b_403",
+  "wiki": "https://plugins.jenkins.io/envinject-api"
+}

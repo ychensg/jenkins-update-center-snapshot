@@ -1,0 +1,38 @@
+{
+  "buildDate": "Sep 29, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "garethjevans",
+      "name": "Gareth Evans"
+    }
+  ],
+  "excerpt": "This plugin sends results and duration of Jenkins jobs to a couchdb/cloudant database",
+  "gav": "org.jenkins-ci.plugins:couchdb-statistics:0.4",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21031/couchdb-statistics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21031"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "couchdb-statistics",
+  "popularity": 3,
+  "previousTimestamp": "2015-12-15T10:27:59.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2020-09-29T16:44:21.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/couchdb-statistics-plugin",
+  "sha1": "/jHsMIHEZVs4/2FMW0oSXuath/4=",
+  "sha256": "/lVoKBKlxEm+GHdJwWeB12e7MUkhaQEk0Zb7JzFuRAE=",
+  "size": 2965114,
+  "title": "couchdb-statistics",
+  "url": "https://updates.jenkins.io/download/plugins/couchdb-statistics/0.4/couchdb-statistics.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/couchdb-statistics"
+}

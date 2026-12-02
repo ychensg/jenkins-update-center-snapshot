@@ -1,0 +1,73 @@
+{
+  "buildDate": "Nov 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "tilalx",
+      "name": "Tilo"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to build a Visual Studio project (.proj) and solution files (.sln).",
+  "gav": "org.jenkins-ci.plugins:msbuild:1.47",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/msbuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/msbuild-plugin/issues"
+    },
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15559"
+    }
+  ],
+  "labels": [
+    "builder",
+    "dotnet"
+  ],
+  "name": "msbuild",
+  "popularity": 15163,
+  "previousTimestamp": "2026-10-23T14:14:49.00Z",
+  "previousVersion": "1.46",
+  "releaseTimestamp": "2026-11-21T07:28:15.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/msbuild-plugin",
+  "sha1": "JmgV/r4P6HG84XhzC2sU/N80GOo=",
+  "sha256": "QOiIWqUgAOv30Oz67RQtQjxHzTyYrmQw9QsstH+bi4w=",
+  "size": 55218,
+  "title": "MSBuild",
+  "url": "https://updates.jenkins.io/download/plugins/msbuild/1.47/msbuild.hpi",
+  "version": "1.47",
+  "wiki": "https://plugins.jenkins.io/msbuild"
+}

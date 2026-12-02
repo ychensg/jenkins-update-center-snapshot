@@ -1,0 +1,68 @@
+{
+  "buildDate": "Feb 17, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1214.v1de940103927"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "iverberk",
+      "name": "Ivo Verberk"
+    },
+    {
+      "developerId": "antweiss",
+      "name": "Anton Weiss"
+    },
+    {
+      "developerId": "phedoreanu",
+      "name": "Adrian Fedoreanu"
+    },
+    {
+      "developerId": "j3t",
+      "name": "Jens Thielscher"
+    }
+  ],
+  "excerpt": "This plugin can be used to connect Jenkins to a Nomad cluster and dynamically launch Jenkins workers based on the work load.",
+  "gav": "org.jenkins-ci.plugins:nomad:0.10.0",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nomad-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nomad-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21456/nomad",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21456"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "slaves"
+  ],
+  "name": "nomad",
+  "popularity": 237,
+  "previousTimestamp": "2022-05-13T12:29:22.00Z",
+  "previousVersion": "0.9.3",
+  "releaseTimestamp": "2023-02-17T12:58:58.00Z",
+  "requiredCore": "2.375",
+  "scm": "https://github.com/jenkinsci/nomad-plugin",
+  "sha1": "32eB+de5m3zIh5I2jEa71jKKfas=",
+  "sha256": "Hr4KkxV4T0s7D4pPdsA9WNiitcDzX/io8QX/5h0kDGU=",
+  "size": 3078033,
+  "title": "Nomad",
+  "url": "https://updates.jenkins.io/download/plugins/nomad/0.10.0/nomad.hpi",
+  "version": "0.10.0",
+  "wiki": "https://plugins.jenkins.io/nomad"
+}

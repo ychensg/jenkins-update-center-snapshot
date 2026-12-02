@@ -1,0 +1,74 @@
+{
+  "buildDate": "Apr 22, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-kinesis",
+      "optional": true,
+      "version": "1.12.633-430.vf9a_e567a_244f"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3837.v305192405b_c0"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "plowerjay_fmr",
+      "name": "Jamie"
+    },
+    {
+      "developerId": "rorybakerfmr",
+      "name": "Rory"
+    },
+    {
+      "developerId": "elmsdata",
+      "name": "Evan"
+    },
+    {
+      "developerId": "racey3542",
+      "name": "Chris"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to be configured to send CD Events to a supported Sink location",
+  "gav": "io.jenkins.plugins:cdevents:1-40.vb_3d2c94f2379",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29125/cdevents",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29125"
+    }
+  ],
+  "labels": [],
+  "name": "cdevents",
+  "popularity": 3,
+  "previousTimestamp": "2024-03-26T16:25:25.00Z",
+  "previousVersion": "1-37.v6412b_91c3799",
+  "releaseTimestamp": "2024-04-22T14:52:21.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/cdevents-plugin",
+  "sha1": "a3enO0LOkfsXq77ybuhm+vkDmBQ=",
+  "sha256": "9016sxqXDIhJNy4FL9w+kOpdtHDXrvnvFuTApzG0kak=",
+  "size": 1038341,
+  "title": "CDEvents",
+  "url": "https://updates.jenkins.io/download/plugins/cdevents/1-40.vb_3d2c94f2379/cdevents.hpi",
+  "version": "1-40.vb_3d2c94f2379",
+  "wiki": "https://plugins.jenkins.io/cdevents"
+}

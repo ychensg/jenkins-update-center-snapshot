@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jan 12, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Trigger HP Quality Center test sets from Hudson",
+  "gav": "org.jenkins-ci.plugins:qc:1.2.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15759/qc",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15759"
+    }
+  ],
+  "labels": [
+    "builder",
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "qc",
+  "popularity": 78,
+  "previousTimestamp": "2011-12-07T13:12:24.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2012-01-12T15:45:34.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/qc-plugin",
+  "sha1": "hKLzEjb829TBh0EXSHss2qq7o3M=",
+  "sha256": "oXyiSjeuzL4Pwc15aN66/kOKloV9Cpt38hzdvW7nfMc=",
+  "size": 158002,
+  "title": "Quality Center",
+  "url": "https://updates.jenkins.io/download/plugins/qc/1.2.1/qc.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/qc"
+}

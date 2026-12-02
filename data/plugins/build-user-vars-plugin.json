@@ -1,0 +1,88 @@
+{
+  "buildDate": "Feb 17, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1363.v03f731255494"
+    },
+    {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1214.v3f652804588d"
+    },
+    {
+      "name": "generic-webhook-trigger",
+      "optional": true,
+      "version": "2.3.1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "saml",
+      "optional": true,
+      "version": "4.525.v4f6a_7209447e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "clifford_jenkins",
+      "name": "Clifford Sanders"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "zedasvacas",
+      "name": "Fábio Silva"
+    }
+  ],
+  "excerpt": "This plugin is used to set user build variables: jenkins user name and id.",
+  "gav": "org.jenkins-ci.plugins:build-user-vars-plugin:214.va_eed2ed849ca_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-user-vars-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-user-vars-plugin/issues"
+    },
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17477"
+    }
+  ],
+  "labels": [
+    "email",
+    "parameter",
+    "runcondition",
+    "user"
+  ],
+  "name": "build-user-vars-plugin",
+  "popularity": 32720,
+  "previousTimestamp": "2025-12-13T14:35:41.00Z",
+  "previousVersion": "212.vd6b_e9f6d0cdb_",
+  "releaseTimestamp": "2026-02-17T11:22:49.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/build-user-vars-plugin",
+  "sha1": "GPgNogTQtD7sdSGYmZEavyvFVDs=",
+  "sha256": "89RKTr8Pnw81W0jbFsPi8yRRoklXVNt7cjzTUJTvb7U=",
+  "size": 26604,
+  "title": "build user vars",
+  "url": "https://updates.jenkins.io/download/plugins/build-user-vars-plugin/214.va_eed2ed849ca_/build-user-vars-plugin.hpi",
+  "version": "214.va_eed2ed849ca_",
+  "wiki": "https://plugins.jenkins.io/build-user-vars-plugin"
+}

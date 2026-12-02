@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 01, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lvotypkova",
+      "name": "Lucie Votypkova"
+    }
+  ],
+  "excerpt": "This add on computer page table with it&#39;s queue of jobs.",
+  "gav": "org.jenkins-ci.plugins:read-only-configurations:1.10",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16820/read-only-configurations",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16820"
+    }
+  ],
+  "labels": [],
+  "name": "read-only-configurations",
+  "popularity": 497,
+  "previousTimestamp": "2014-07-31T09:12:18.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2014-08-01T12:15:02.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/read-only-configurations-plugin",
+  "sha1": "L4Q6ysWRYVqgXo1Y/pEyqA+z0hY=",
+  "sha256": "AsiYaPMpJSQrmZ0h9yu/UJdak74roAoXY9iqOyzwVaE=",
+  "size": 22438,
+  "title": "Read-only configurations",
+  "url": "https://updates.jenkins.io/download/plugins/read-only-configurations/1.10/read-only-configurations.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/read-only-configurations"
+}

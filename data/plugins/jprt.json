@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jun 06, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin makes Hudson capable of monitoring external JPRT system as a job on Hudson.",
+  "gav": "org.jenkins-ci.plugins:jprt:1.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16128/jprt",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16128"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "jprt",
+  "popularity": 8,
+  "previousTimestamp": "2011-11-04T17:25:48.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-06-06T10:16:09.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/jprt-plugin",
+  "sha1": "MJn8gnI1OLqcJmW1O4LRDz88RAk=",
+  "sha256": "ylkdxW8EQZ6QKuurTMNCXJ/Ob2dfkfS9pTdK0GezQtk=",
+  "size": 566943,
+  "title": "JPRT",
+  "url": "https://updates.jenkins.io/download/plugins/jprt/1.1/jprt.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/jprt"
+}

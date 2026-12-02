@@ -1,0 +1,60 @@
+{
+  "buildDate": "Apr 03, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.9"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.12"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sbtaylor15",
+      "name": "Steve Taylor"
+    },
+    {
+      "developerId": "philgibbs",
+      "name": "Phil Gibbs"
+    }
+  ],
+  "excerpt": "Allows DeployHub to track builds against Components and to optionally deploy an Application",
+  "gav": "com.openmake:deployhub:8.0.14",
+  "health": 12,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23931/deployhub",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23931"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "deprecated",
+    "post-build"
+  ],
+  "name": "deployhub",
+  "popularity": 12,
+  "previousTimestamp": "2018-06-21T19:55:21.00Z",
+  "previousVersion": "8.0.13",
+  "releaseTimestamp": "2019-04-03T23:19:43.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/deployhub-plugin",
+  "sha1": "/VlUjFjRJKB8A1Er+mihmQ6bFck=",
+  "sha256": "to1T+5xM849LnclTFHboyAxZFgYnD0/X+J+5IfOlUII=",
+  "size": 291037,
+  "title": "DeployHub",
+  "url": "https://updates.jenkins.io/download/plugins/deployhub/8.0.14/deployhub.hpi",
+  "version": "8.0.14",
+  "wiki": "https://plugins.jenkins.io/deployhub"
+}

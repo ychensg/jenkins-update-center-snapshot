@@ -1,0 +1,70 @@
+{
+  "buildDate": "Nov 14, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    }
+  ],
+  "excerpt": "Library plugin for DSL plugins that need names for Jenkins objects.",
+  "gav": "org.jenkins-ci.plugins:structs:362.va_b_695ef4fdf9",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/structs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/structs-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "structs",
+  "popularity": 231828,
+  "previousTimestamp": "2025-08-04T14:29:48.00Z",
+  "previousVersion": "353.v261ea_40a_80fb_",
+  "releaseTimestamp": "2025-11-14T20:41:52.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/structs-plugin",
+  "sha1": "apcJk5M3yS2NOAWn+G2k4+Zu78E=",
+  "sha256": "oKXbRPLLCCqexlcsCINAUh8DP/+MNR/H66nvfwfbv40=",
+  "size": 44685,
+  "title": "Structs",
+  "url": "https://updates.jenkins.io/download/plugins/structs/362.va_b_695ef4fdf9/structs.hpi",
+  "version": "362.va_b_695ef4fdf9",
+  "wiki": "https://plugins.jenkins.io/structs"
+}

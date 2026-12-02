@@ -1,0 +1,64 @@
+{
+  "buildDate": "Jun 17, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "2.26"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "2.12"
+    },
+    {
+      "name": "downstream-ext",
+      "optional": true,
+      "version": "1.7"
+    },
+    {
+      "name": "flexible-publish",
+      "optional": true,
+      "version": "0.15.2"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mdonohue",
+      "name": "mdonohue"
+    }
+  ],
+  "excerpt": "Triggering a job after a group of jobs finish",
+  "gav": "org.jenkins-ci.plugins:join:1.21",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15635/join",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15635"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "join",
+  "popularity": 2730,
+  "previousTimestamp": "2016-06-10T04:17:14.00Z",
+  "previousVersion": "1.20",
+  "releaseTimestamp": "2016-06-17T05:00:11.00Z",
+  "requiredCore": "1.600",
+  "scm": "https://github.com/jenkinsci/join-plugin",
+  "sha1": "1Q91v6jo5DatFXuYNtZ4gP8NE0s=",
+  "sha256": "yD4OftbwxoDpXSkC024KyJwxNpwdf1paXFJfrKCWQ88=",
+  "size": 32832,
+  "title": "Join",
+  "url": "https://updates.jenkins.io/download/plugins/join/1.21/join.hpi",
+  "version": "1.21",
+  "wiki": "https://plugins.jenkins.io/join"
+}

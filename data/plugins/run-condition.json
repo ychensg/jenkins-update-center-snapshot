@@ -1,0 +1,61 @@
+{
+  "buildDate": "Dec 31, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "imod",
+      "name": "Dominik Bartholdi"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "zack_aayush",
+      "name": "Aayush Saini"
+    }
+  ],
+  "excerpt": "Define conditions for the execution of build steps.",
+  "gav": "org.jenkins-ci.plugins:run-condition:276.v97298f3a_cd51",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/run-condition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/run-condition-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "run-condition",
+  "popularity": 49319,
+  "previousTimestamp": "2025-01-22T09:05:08.00Z",
+  "previousVersion": "243.v3c3f94e46a_8b_",
+  "releaseTimestamp": "2025-12-31T19:58:03.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/run-condition-plugin",
+  "sha1": "pOuTBtXI3poe+S+lZJwcoLVS/xI=",
+  "sha256": "DV0ne7suePUJrBfS35iOHoxmqDmTFu9owmALRkVLiE4=",
+  "size": 158779,
+  "title": "Run Condition",
+  "url": "https://updates.jenkins.io/download/plugins/run-condition/276.v97298f3a_cd51/run-condition.hpi",
+  "version": "276.v97298f3a_cd51",
+  "wiki": "https://plugins.jenkins.io/run-condition"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 28, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "796.v6cb_1559e1673"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nuh",
+      "name": "Krzysztof Kacprzak"
+    }
+  ],
+  "excerpt": "Filter multibranch Bitbucket Pull Requests",
+  "gav": "io.jenkins.plugins:bitbucket-pullrequests-filter:13.vda_de92e841b_b_",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-pullrequests-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-pullrequests-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "bitbucket-pullrequests-filter",
+  "popularity": 451,
+  "previousTimestamp": "2023-02-28T17:38:00.00Z",
+  "previousVersion": "12.v21cd38c90f69",
+  "releaseTimestamp": "2023-02-28T18:48:49.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/bitbucket-pullrequests-filter-plugin",
+  "sha1": "DAZ8x58ryAyTT/ur5okLnIiSITE=",
+  "sha256": "yHczed4mcCEQHgLkyVvllQ1o0Vo0sIpEq4RaC2+uCbQ=",
+  "size": 28340,
+  "title": "Bitbucket Pull Requests filter",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-pullrequests-filter/13.vda_de92e841b_b_/bitbucket-pullrequests-filter.hpi",
+  "version": "13.vda_de92e841b_b_",
+  "wiki": "https://plugins.jenkins.io/bitbucket-pullrequests-filter"
+}

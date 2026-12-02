@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 16, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.58"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "Do not install unless you know what you are doing. Turns on permissive mode of Script Security Plugin. Problematic signatures will be logged but access will not be rejected.",
+  "gav": "org.jenkins-ci.plugins:permissive-script-security:0.7",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21467/permissive-script-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21467"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "permissive-script-security",
+  "popularity": 5851,
+  "previousTimestamp": "2020-01-14T12:17:57.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2021-10-16T07:36:48.00Z",
+  "requiredCore": "2.107.3",
+  "scm": "https://github.com/jenkinsci/permissive-script-security-plugin",
+  "sha1": "fbusN68LJrIgKW4N7nJfp++tANc=",
+  "sha256": "u0xPElhA+Vb95IGT6AUJrG6H5E0f2nG9pqcGYL9XzZs=",
+  "size": 27068,
+  "title": "Permissive Script Security",
+  "url": "https://updates.jenkins.io/download/plugins/permissive-script-security/0.7/permissive-script-security.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/permissive-script-security"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 02, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bpatterson",
+      "name": "ben patterson"
+    },
+    {
+      "developerId": "pierrebtz",
+      "name": "Pierre Beitz"
+    }
+  ],
+  "excerpt": "This plugin lets you shelve projects so that they can easily be resurrected.",
+  "gav": "org.jenkins-ci.plugins:shelve-project-plugin:3.3213.v857c3d43826f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15678/shelve-project-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15678"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "shelve-project-plugin",
+  "popularity": 1732,
+  "previousTimestamp": "2025-03-05T14:32:18.00Z",
+  "previousVersion": "3.3196.v0052de37a_8d3",
+  "releaseTimestamp": "2026-10-02T16:00:25.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/shelve-project-plugin",
+  "sha1": "TaguoX3lpR1+JwHmrZJSpgHvXwU=",
+  "sha256": "fhrDA96Oj314LvDtj/wwyD1kMXSfuxyERWvEtZWJst4=",
+  "size": 33024,
+  "title": "Shelve Project",
+  "url": "https://updates.jenkins.io/download/plugins/shelve-project-plugin/3.3213.v857c3d43826f/shelve-project-plugin.hpi",
+  "version": "3.3213.v857c3d43826f",
+  "wiki": "https://plugins.jenkins.io/shelve-project-plugin"
+}

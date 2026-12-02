@@ -1,0 +1,81 @@
+{
+  "buildDate": "Aug 17, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4238.va_6fb_65c1f699"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.8.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "mercurial",
+      "optional": true,
+      "version": "1323.ve69d2a_db_8a_b_d"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2277.v00573e73ddf1"
+    },
+    {
+      "name": "tap",
+      "optional": true,
+      "version": "2.4.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "meliora",
+      "name": "Marko Kanala"
+    }
+  ],
+  "excerpt": "Publishes results of automated tests to Meliora Testlab, and optionally, injects needed CORS response headers for allowing Testlab -&gt; Jenkins API calls.",
+  "gav": "org.jenkins-ci.plugins:meliora-testlab:1.27",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18128/meliora-testlab",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18128"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier",
+    "post-build"
+  ],
+  "name": "meliora-testlab",
+  "popularity": 19,
+  "previousTimestamp": "2025-12-30T12:35:47.00Z",
+  "previousVersion": "1.26",
+  "releaseTimestamp": "2026-08-17T12:54:54.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/meliora-testlab-plugin",
+  "sha1": "wNZDH+6uOrq/mD509i1RDUh506c=",
+  "sha256": "8WggLhXtthnXQF1hrfJeCcVFcYcmE6yy9zR0xkWc+Jo=",
+  "size": 2339902,
+  "title": "meliora-testlab",
+  "url": "https://updates.jenkins.io/download/plugins/meliora-testlab/1.27/meliora-testlab.hpi",
+  "version": "1.27",
+  "wiki": "https://plugins.jenkins.io/meliora-testlab"
+}

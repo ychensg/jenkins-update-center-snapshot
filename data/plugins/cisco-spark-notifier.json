@@ -1,0 +1,74 @@
+{
+  "buildDate": "Aug 23, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.25"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "envinject",
+      "optional": true,
+      "version": "1.92.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "taylorp36",
+      "name": "Taylor Patton"
+    }
+  ],
+  "excerpt": "Notify Cisco Spark spaces from build, post-build and pipeline steps using &#39;Secret text&#39; credential containing bot or user token",
+  "gav": "org.jenkins-ci.plugins:cisco-spark-notifier:1.1.1",
+  "health": 37,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cisco-spark-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cisco-spark-notifier-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21826/cisco-spark-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21826"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "cisco-spark-notifier",
+  "popularity": 283,
+  "previousTimestamp": "2017-05-08T18:35:29.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2017-08-23T20:31:52.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/cisco-spark-notifier-plugin",
+  "sha1": "yMk7W7HrnPPpSiVan4SaRIeISXs=",
+  "sha256": "/zoDVXXag1Sr2JRCCRX1N7jp9H6zFfmxi2rWxgxKgeQ=",
+  "size": 4316027,
+  "title": "Cisco Spark Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/cisco-spark-notifier/1.1.1/cisco-spark-notifier.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/cisco-spark-notifier"
+}

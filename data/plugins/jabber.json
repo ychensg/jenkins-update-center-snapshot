@@ -1,0 +1,64 @@
+{
+  "buildDate": "Mar 26, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.4"
+    },
+    {
+      "name": "instant-messaging",
+      "optional": false,
+      "version": "1.37"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kutzi",
+      "name": "kutzi"
+    },
+    {
+      "developerId": "flow",
+      "name": "Florian Schmaus"
+    }
+  ],
+  "excerpt": "Sends build notifications to jabber contacts and/or chatrooms. Also allows control of builds via a jabber &#39;bot&#39;. Note that the <b>instant-messaging plugin ${version.instant-messaging.plugin}</b> is a requirement for this plugin. <em>Please make sure that it is installed, too!</em>",
+  "gav": "org.jvnet.hudson.plugins:jabber:1.42",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15507/jabber",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15507"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "trigger"
+  ],
+  "name": "jabber",
+  "popularity": 299,
+  "previousTimestamp": "2021-03-04T21:06:08.00Z",
+  "previousVersion": "1.41",
+  "releaseTimestamp": "2021-03-26T21:03:52.00Z",
+  "requiredCore": "2.164",
+  "scm": "https://github.com/jenkinsci/jabber-plugin",
+  "sha1": "iOwmh1zov61jPoQkIsBDB+B0M9o=",
+  "sha256": "UatBsPABBfNbcmIdPUQb2Ao/Vv90vZ/1UZxQ+zlFrjw=",
+  "size": 1855605,
+  "title": "Jabber (XMPP) notifier and control",
+  "url": "https://updates.jenkins.io/download/plugins/jabber/1.42/jabber.hpi",
+  "version": "1.42",
+  "wiki": "https://plugins.jenkins.io/jabber"
+}

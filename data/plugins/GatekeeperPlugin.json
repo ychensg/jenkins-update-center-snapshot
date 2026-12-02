@@ -1,0 +1,61 @@
+{
+  "buildDate": "Aug 20, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "multiple-scms",
+      "optional": false,
+      "version": "0.5"
+    },
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.89"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1.54"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bubenkoff",
+      "name": "Anatoly Bubenkov"
+    },
+    {
+      "developerId": "maikelwever",
+      "name": "Maikel Wever"
+    }
+  ],
+  "excerpt": "Plugin to do automatic integration merging, gatekeeper style.",
+  "gav": "org.paylogic:GatekeeperPlugin:3.0.5",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gatekeeper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gatekeeper-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "GatekeeperPlugin",
+  "popularity": 4,
+  "previousTimestamp": "2015-08-20T20:43:16.00Z",
+  "previousVersion": "3.0.4",
+  "releaseTimestamp": "2015-08-20T21:07:04.00Z",
+  "requiredCore": "1.624",
+  "scm": "https://github.com/jenkinsci/gatekeeper-plugin",
+  "sha1": "AEPAq4ScnMTDnnj3AwrzKWPA3wE=",
+  "sha256": "yOnLqA3WoUtN/tnTdxB89eQt+5Gl/e/wP8JNeTTC25A=",
+  "size": 4788787,
+  "title": "Gatekeeper",
+  "url": "https://updates.jenkins.io/download/plugins/GatekeeperPlugin/3.0.5/GatekeeperPlugin.hpi",
+  "version": "3.0.5",
+  "wiki": "https://plugins.jenkins.io/GatekeeperPlugin"
+}

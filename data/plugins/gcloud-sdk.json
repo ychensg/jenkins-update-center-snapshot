@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jan 10, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "0.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jrluis",
+      "name": "João Luís"
+    },
+    {
+      "developerId": "jhansche",
+      "name": "Joe Hansche"
+    }
+  ],
+  "excerpt": "GCloud SDK Plugin allows the invocation of the gcloud CLI as a job step.",
+  "gav": "com.byclosure.jenkins.plugins:gcloud-sdk:0.0.3",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21933/gcloud-sdk",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21933"
+    }
+  ],
+  "labels": [
+    "builder",
+    "buildwrapper"
+  ],
+  "name": "gcloud-sdk",
+  "popularity": 528,
+  "previousTimestamp": "2020-01-10T22:50:31.00Z",
+  "previousVersion": "0.0.2",
+  "releaseTimestamp": "2020-01-10T23:33:21.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/gcloud-sdk-plugin",
+  "sha1": "J5WfZa5q9Onxt9Sqkr83TeNmmr0=",
+  "sha256": "W+kwTegIzyb4XZ3tU6f7MXXEQ8o0ag8UsGLp8+uL75w=",
+  "size": 1671299,
+  "title": "GCloud SDK",
+  "url": "https://updates.jenkins.io/download/plugins/gcloud-sdk/0.0.3/gcloud-sdk.hpi",
+  "version": "0.0.3",
+  "wiki": "https://plugins.jenkins.io/gcloud-sdk"
+}

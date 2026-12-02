@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 20, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin adds an &#34;IBM WebSphere Application Server 6.x/7.x&#34; builder which allows running wsadmin commands (or scripts) from a job.",
+  "gav": "org.jenkins-ci.plugins:was-builder:1.6.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15748/was-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15748"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "was-builder",
+  "popularity": 184,
+  "previousTimestamp": "2011-08-07T17:05:11.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2011-10-20T08:20:22.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/was-builder-plugin",
+  "sha1": "ZjWAGywEpaL+0rhmyGNmBS5yyVg=",
+  "sha256": "RnjMbfE8exMWdP6xTWlgl04Ma70QhZI9Lc9nFqP86sc=",
+  "size": 64360,
+  "title": "WAS Builder",
+  "url": "https://updates.jenkins.io/download/plugins/was-builder/1.6.1/was-builder.hpi",
+  "version": "1.6.1",
+  "wiki": "https://plugins.jenkins.io/was-builder"
+}

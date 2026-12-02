@@ -1,0 +1,83 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "712.v8846fdd68c88"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Adds a Pipeline step to check out or update working sources from various SCMs (version control).",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-scm-step:487.v41313a_96b_65d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-scm-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-scm-step-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "scm",
+    "scm-related"
+  ],
+  "name": "workflow-scm-step",
+  "popularity": 229711,
+  "previousTimestamp": "2025-11-03T17:24:50.00Z",
+  "previousVersion": "466.va_d69e602552b_",
+  "releaseTimestamp": "2026-09-03T16:12:38.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/workflow-scm-step-plugin",
+  "sha1": "Kt3srS1TG8xFwZ5I+2Ee7csmD/Q=",
+  "sha256": "Uy/CR8uoOEXfPH/Mqr/Dyx9jdymxRSEXKLy5dKOmdVI=",
+  "size": 21275,
+  "title": "Pipeline: SCM Step",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-scm-step/487.v41313a_96b_65d/workflow-scm-step.hpi",
+  "version": "487.v41313a_96b_65d",
+  "wiki": "https://plugins.jenkins.io/workflow-scm-step"
+}

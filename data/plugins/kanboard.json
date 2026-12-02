@@ -1,0 +1,54 @@
+{
+  "buildDate": "Sep 26, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.25"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.1"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mably",
+      "name": "Frank Mably"
+    }
+  ],
+  "excerpt": "This plugin allows to create or update a Kanboard task as a post-build action, to trigger a build when a task is created or moved, and to fetch a task and its attachments as a build step.",
+  "gav": "org.jenkins-ci.plugins:kanboard:1.5.13",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21948/kanboard",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21948"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "kanboard",
+  "popularity": 27,
+  "previousTimestamp": "2022-09-26T14:41:59.00Z",
+  "previousVersion": "1.5.12",
+  "releaseTimestamp": "2022-09-26T15:02:18.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/kanboard-plugin",
+  "sha1": "gTtIYuNF1FUL/Yb4/DrhEWqHrD4=",
+  "sha256": "nmQQh9qKyX/ruAAZYbAsDUdSvWThtpJOBjj/xmQ3eg0=",
+  "size": 167343,
+  "title": "Kanboard",
+  "url": "https://updates.jenkins.io/download/plugins/kanboard/1.5.13/kanboard.hpi",
+  "version": "1.5.13",
+  "wiki": "https://plugins.jenkins.io/kanboard"
+}

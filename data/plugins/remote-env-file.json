@@ -1,0 +1,60 @@
+{
+  "buildDate": "Mar 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1491.v6d6145e96e1c"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "thelsby",
+      "name": "Thomas"
+    }
+  ],
+  "excerpt": "Loads environment variables from one or more remote HTTPS dotenv files for Freestyle jobs and the Pipeline <code>withRemoteEnvFiles(...)</code> step.",
+  "gav": "io.jenkins.plugins:remote-env-file:14.v3ff13c12f338",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/remote-env-file-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remote-env-file-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "remote-env-file",
+  "popularity": 0,
+  "releaseTimestamp": "2026-03-17T00:19:18.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/remote-env-file-plugin",
+  "sha1": "uLMy6ysFq7taYaRgmT5qODdsT3o=",
+  "sha256": "+r6LUBexdbZ/rG7yikY2K6aKWIO3hWjqPNfXZ/5ua8c=",
+  "size": 38691,
+  "title": "Remote Env File",
+  "url": "https://updates.jenkins.io/download/plugins/remote-env-file/14.v3ff13c12f338/remote-env-file.hpi",
+  "version": "14.v3ff13c12f338",
+  "wiki": "https://plugins.jenkins.io/remote-env-file"
+}

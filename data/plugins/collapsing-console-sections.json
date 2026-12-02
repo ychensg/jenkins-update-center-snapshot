@@ -1,0 +1,45 @@
+{
+  "buildDate": "Aug 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "hashar",
+      "name": "Antoine Musso"
+    }
+  ],
+  "excerpt": "Annotations to collapse sections of the build console",
+  "gav": "org.jenkins-ci.plugins:collapsing-console-sections:1.14.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15763/collapsing-console-sections",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15763"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "collapsing-console-sections",
+  "popularity": 567,
+  "previousTimestamp": "2026-03-18T08:05:49.00Z",
+  "previousVersion": "1.13.0",
+  "releaseTimestamp": "2026-08-06T12:57:07.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/collapsing-console-sections-plugin",
+  "sha1": "A3QDzoO7OF5StueJkWjXzP7oyco=",
+  "sha256": "m4zuy8uUxlOra8FWC1Km4i2LlrXy8PxxkgqOOdkTKiE=",
+  "size": 22821,
+  "title": "Collapsing Console Sections",
+  "url": "https://updates.jenkins.io/download/plugins/collapsing-console-sections/1.14.0/collapsing-console-sections.hpi",
+  "version": "1.14.0",
+  "wiki": "https://plugins.jenkins.io/collapsing-console-sections"
+}

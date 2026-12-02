@@ -1,0 +1,51 @@
+{
+  "buildDate": "Apr 19, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.403"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jlm029",
+      "name": "Julien Lamandé"
+    }
+  ],
+  "excerpt": "AWS Lambda Cloud Plugin: Dynamic Agents Running on AWS Lambda",
+  "gav": "io.jenkins.plugins:aws-lambda-cloud:0.4",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-lambda-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-lambda-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "aws",
+    "cloud"
+  ],
+  "name": "aws-lambda-cloud",
+  "popularity": 212,
+  "previousTimestamp": "2020-04-19T09:12:28.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2020-04-19T17:41:39.00Z",
+  "requiredCore": "1.635",
+  "scm": "https://github.com/jenkinsci/aws-lambda-cloud-plugin",
+  "sha1": "pQg2DaE5aGruBRTUnELBf6SL8h0=",
+  "sha256": "tM8zZg8eP30iRbwwKp9sXyTgyBoKAM/SbuapyBNwEN8=",
+  "size": 36532,
+  "title": "AWS Lambda Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/aws-lambda-cloud/0.4/aws-lambda-cloud.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/aws-lambda-cloud"
+}

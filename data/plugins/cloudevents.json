@@ -1,0 +1,49 @@
+{
+  "buildDate": "Aug 22, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1.35"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "waveywaves",
+      "name": "Vibhav Bobade"
+    },
+    {
+      "developerId": "shruti_chaturvedi",
+      "name": "Shruti"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to be configured as a Source and a Sink to send and receive CloudEvents respectively.",
+  "gav": "io.jenkins.plugins:cloudevents:1.0.0",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudevents-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudevents-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cloudevents",
+  "popularity": 25,
+  "releaseTimestamp": "2021-08-22T11:34:38.00Z",
+  "requiredCore": "2.277.4",
+  "scm": "https://github.com/jenkinsci/cloudevents-plugin",
+  "sha1": "FQW0pHgZGJSMhZyjKa0a7M1v5+A=",
+  "sha256": "53o+MS228CbOkn0qEh7ICd/EKUTMIcExchlUCAtFuEs=",
+  "size": 3476461,
+  "title": "CloudEvents",
+  "url": "https://updates.jenkins.io/download/plugins/cloudevents/1.0.0/cloudevents.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/cloudevents"
+}

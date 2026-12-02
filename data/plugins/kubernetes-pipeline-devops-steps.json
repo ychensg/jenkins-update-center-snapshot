@@ -1,0 +1,79 @@
+{
+  "buildDate": "Jan 29, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.17"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.10"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.7"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.24"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "1.19.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "iocanel",
+      "name": "Ioannis Canellos"
+    }
+  ],
+  "excerpt": "",
+  "gav": "io.fabric8.pipeline:kubernetes-pipeline-devops-steps:1.6",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21630/kubernetes-pipeline-devops-steps",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21630"
+    }
+  ],
+  "labels": [
+    "kubernetes",
+    "pipeline"
+  ],
+  "name": "kubernetes-pipeline-devops-steps",
+  "popularity": 2606,
+  "previousTimestamp": "2017-08-24T12:55:49.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2019-01-29T10:54:48.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/kubernetes-pipeline-plugin",
+  "sha1": "gzk2r2EFb1L6pOuq/Je2DNzD0yw=",
+  "sha256": "ZOGWux6Zcgqu8tOW3zZaQjr3uQZO4IGp+vMGS1q9NsM=",
+  "size": 16890539,
+  "title": "Kubernetes :: Pipeline :: DevOps Steps",
+  "url": "https://updates.jenkins.io/download/plugins/kubernetes-pipeline-devops-steps/1.6/kubernetes-pipeline-devops-steps.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/kubernetes-pipeline-devops-steps"
+}

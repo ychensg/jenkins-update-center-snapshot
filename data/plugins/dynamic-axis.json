@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 07, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Define a matrix build axis with values dynamically populated from an environment variable at build time.",
+  "gav": "org.jenkins-ci.plugins:dynamic-axis:1.0.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17430/dynamic-axis",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17430"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "dynamic-axis",
+  "popularity": 896,
+  "previousTimestamp": "2013-10-30T02:30:46.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2014-12-07T09:43:36.00Z",
+  "requiredCore": "1.477",
+  "scm": "https://github.com/jenkinsci/dynamic-axis-plugin",
+  "sha1": "6d0Th1UYjoA+loQdZSn4KbXHcck=",
+  "sha256": "c/VnW82mAVWEt6m7/4J6xMtyQFX6I9ZdFo52obVN6NU=",
+  "size": 12801,
+  "title": "Dynamic Axis",
+  "url": "https://updates.jenkins.io/download/plugins/dynamic-axis/1.0.3/dynamic-axis.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/dynamic-axis"
+}

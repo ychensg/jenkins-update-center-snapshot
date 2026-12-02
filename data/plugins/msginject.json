@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 02, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gerrit-trigger",
+      "optional": false,
+      "version": "2.15.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zxiiro",
+      "name": "Thanh Ha"
+    }
+  ],
+  "excerpt": "This plugin the ability to inject messages into a Gerrit Trigger message.",
+  "gav": "org.jenkins-ci.plugins:msginject:0.1.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21823/msginject",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21823"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "msginject",
+  "popularity": 218,
+  "previousTimestamp": "2016-10-19T15:12:44.00Z",
+  "previousVersion": "0.1.0",
+  "releaseTimestamp": "2016-11-02T16:38:36.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/msginject-plugin",
+  "sha1": "d2Jk1wwwyRmNFC/dF6E/zQvyoRs=",
+  "sha256": "C2iER2dLFYbOdmXfQpj0fUEDoko3AuVjXKX3C1MJGgE=",
+  "size": 7892,
+  "title": "Message Injector",
+  "url": "https://updates.jenkins.io/download/plugins/msginject/0.1.1/msginject.hpi",
+  "version": "0.1.1",
+  "wiki": "https://plugins.jenkins.io/msginject"
+}

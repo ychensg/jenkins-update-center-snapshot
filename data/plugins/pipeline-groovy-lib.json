@@ -1,0 +1,111 @@
+{
+  "buildDate": "Oct 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1398.v67030756d3fb_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4275.vb_0565eb_a_3d36"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1079.vc0975c2de294"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1399.ve6a_66547f6e1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    }
+  ],
+  "excerpt": "Libraries for Pipeline scripts allowing logic to be shared across jobs.",
+  "gav": "io.jenkins.plugins:pipeline-groovy-lib:822.vc95f70dea_db_7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-groovy-lib-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-groovy-lib-plugin/issues"
+    }
+  ],
+  "labels": [
+    "library",
+    "pipeline"
+  ],
+  "name": "pipeline-groovy-lib",
+  "popularity": 195050,
+  "previousTimestamp": "2026-09-07T13:09:16.00Z",
+  "previousVersion": "806.v408277b_33d1d",
+  "releaseTimestamp": "2026-10-12T14:38:18.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/pipeline-groovy-lib-plugin",
+  "sha1": "cTTkyKUZKSrVfSLWdTrOo06eX3s=",
+  "sha256": "pjOCTaF+lf4qnwPo2VGncccKcp6Yf8UYdBRnI/O2NDs=",
+  "size": 1412196,
+  "title": "Pipeline: Groovy Libraries",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-groovy-lib/822.vc95f70dea_db_7/pipeline-groovy-lib.hpi",
+  "version": "822.vc95f70dea_db_7",
+  "wiki": "https://plugins.jenkins.io/pipeline-groovy-lib"
+}

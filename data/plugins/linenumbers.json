@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 08, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "This plugin adds line numbers.",
+  "gav": "org.jenkins-ci.plugins:linenumbers:1.3",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18929/linenumbers",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18929"
+    }
+  ],
+  "labels": [],
+  "name": "linenumbers",
+  "popularity": 259,
+  "previousTimestamp": "2017-10-18T11:43:40.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2021-09-08T15:16:51.00Z",
+  "requiredCore": "2.204",
+  "scm": "https://github.com/jenkinsci/linenumbers-plugin",
+  "sha1": "bXYQ5eVkdrKmTg2eiixqDNo59cc=",
+  "sha256": "/hJAiGIT0LefwqF0zTWnWy/rt18Asm+U4VZaIvYMkyw=",
+  "size": 8934,
+  "title": "Line Numbers",
+  "url": "https://updates.jenkins.io/download/plugins/linenumbers/1.3/linenumbers.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/linenumbers"
+}

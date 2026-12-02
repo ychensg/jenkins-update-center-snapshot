@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "asyntai",
+      "name": "Asyntai"
+    }
+  ],
+  "excerpt": "Sends your documentation files to the Asyntai AI chatbot knowledge base on every build, so the chatbot on your website always answers from the current docs.",
+  "gav": "io.jenkins.plugins:asyntai-knowledge-sync:5.v7949643f73a_a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/asyntai-knowledge-sync-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/asyntai-knowledge-sync-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "asyntai-knowledge-sync",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-14T05:08:42.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/asyntai-knowledge-sync-plugin",
+  "sha1": "ezS/oeR/2P2N9blZ04BehOB7JI0=",
+  "sha256": "8ie9w+E5pn2Vyl6eVIvVBbdtziqkRC7E7N33p/xk1Fc=",
+  "size": 32158,
+  "title": "Asyntai Knowledge Sync",
+  "url": "https://updates.jenkins.io/download/plugins/asyntai-knowledge-sync/5.v7949643f73a_a_/asyntai-knowledge-sync.hpi",
+  "version": "5.v7949643f73a_a_",
+  "wiki": "https://plugins.jenkins.io/asyntai-knowledge-sync"
+}

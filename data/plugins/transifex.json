@@ -1,0 +1,33 @@
+{
+  "buildDate": "Nov 05, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "com.gurkensalat.jenkins-ci.plugins:transifex:0.1.0",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18139/transifex",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18139"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "transifex",
+  "popularity": 13,
+  "releaseTimestamp": "2013-11-05T14:37:45.00Z",
+  "requiredCore": "1.509.3",
+  "scm": "https://github.com/jenkinsci/transifex-plugin",
+  "sha1": "S0HDveKe5Gg4BRr747R1qVPtnv8=",
+  "sha256": "b8wOaX9AOtszShIwRzfM6A4hxD8SOVPwCX1Jnu36CR0=",
+  "size": 17938,
+  "title": "transifex",
+  "url": "https://updates.jenkins.io/download/plugins/transifex/0.1.0/transifex.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/transifex"
+}

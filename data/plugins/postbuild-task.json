@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jun 13, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    },
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Allows to execute a batch/shell task depending on the build log output.",
+  "gav": "org.jvnet.hudson.plugins:postbuild-task:78.v24529f1f5cdb_",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/postbuild-task-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/postbuild-task-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "post-build"
+  ],
+  "name": "postbuild-task",
+  "popularity": 14182,
+  "previousTimestamp": "2025-02-21T20:17:15.00Z",
+  "previousVersion": "72.v75dc459e4747",
+  "releaseTimestamp": "2025-06-13T21:50:55.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/postbuild-task-plugin",
+  "sha1": "5c8Ej0+ZvRaEZmdU02RbHjDu00U=",
+  "sha256": "gwvGMGdw5iSZ3tUMYjdBOAIjF+9P6gP9W7h7Y3yVk5g=",
+  "size": 23174,
+  "title": "Post build task",
+  "url": "https://updates.jenkins.io/download/plugins/postbuild-task/78.v24529f1f5cdb_/postbuild-task.hpi",
+  "version": "78.v24529f1f5cdb_",
+  "wiki": "https://plugins.jenkins.io/postbuild-task"
+}

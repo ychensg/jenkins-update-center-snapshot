@@ -1,0 +1,60 @@
+{
+  "buildDate": "Jul 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "ydubreuil",
+      "name": "Yoann Dubreuil"
+    },
+    {
+      "developerId": "pierrebtz",
+      "name": "Pierre Beitz"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Alternative to disk-usage plugin, to compute in the background per job disk usage on the Jenkins controller",
+  "gav": "org.jenkins-ci.plugins:cloudbees-disk-usage-simple:275.v56e74c9dd0d3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudbees-disk-usage-simple-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudbees-disk-usage-simple-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "cloudbees-disk-usage-simple",
+  "popularity": 11067,
+  "previousTimestamp": "2026-07-19T12:56:20.00Z",
+  "previousVersion": "274.v5e87a_f798201",
+  "releaseTimestamp": "2026-07-19T15:44:37.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/cloudbees-disk-usage-simple-plugin",
+  "sha1": "k5ME0r7hslmUI8kL97D0eFoeBCs=",
+  "sha256": "ZE2phKjP/Xa3iqt+kryZjV+eM+vs3ZBbU1y2ulDBOz0=",
+  "size": 33279,
+  "title": "CloudBees Disk Usage Simple",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-disk-usage-simple/275.v56e74c9dd0d3/cloudbees-disk-usage-simple.hpi",
+  "version": "275.v56e74c9dd0d3",
+  "wiki": "https://plugins.jenkins.io/cloudbees-disk-usage-simple"
+}

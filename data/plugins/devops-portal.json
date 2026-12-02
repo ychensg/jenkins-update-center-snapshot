@@ -1,0 +1,56 @@
+{
+  "buildDate": "Mar 07, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "31.v4757b_6987003"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-138.v4e7d9a_7b_a_e61"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rbello",
+      "name": "Rémi BELLO"
+    }
+  ],
+  "excerpt": "Bring together all the information about the DEVELOPMENT activities of your applications on a single dashboard, and allows you to check the DEPLOYMENT of your applications on your run environments and MONITOR the availability of deployed services.",
+  "gav": "io.jenkins.plugins:devops-portal:415.vaf57f86bb4d1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/devops-portal-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/devops-portal-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "ui",
+    "view"
+  ],
+  "name": "devops-portal",
+  "popularity": 246,
+  "previousTimestamp": "2023-02-09T18:03:48.00Z",
+  "previousVersion": "395.vbd40cb90079f",
+  "releaseTimestamp": "2023-03-07T10:54:48.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/devops-portal-plugin",
+  "sha1": "rVjTDiEztswl+FMhgfIm+9Mq3E4=",
+  "sha256": "CuyAWVOS4o5jGTsaOG4FlA8rwQdULKrZk1DoQRi6F8Y=",
+  "size": 2240217,
+  "title": "DevOps Portal",
+  "url": "https://updates.jenkins.io/download/plugins/devops-portal/415.vaf57f86bb4d1/devops-portal.hpi",
+  "version": "415.vaf57f86bb4d1",
+  "wiki": "https://plugins.jenkins.io/devops-portal"
+}

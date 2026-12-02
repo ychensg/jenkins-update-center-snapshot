@@ -1,0 +1,83 @@
+{
+  "buildDate": "Nov 24, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-133.vb_ec76a_73f706"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "702.vfe613e537e88"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2265.v140e610fe9d5"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": false,
+      "version": "2.2265.v140e610fe9d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "flabrie",
+      "name": "Francis Labrie"
+    }
+  ],
+  "excerpt": "This plugin provides builders to build xcode projects, invoke agvtool and package .ipa files",
+  "gav": "org.jenkins-ci.plugins:xcode-plugin:2.0.17-597.v3a_f8a_b_2a_ecc2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xcode-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xcode-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "xcode-plugin",
+  "popularity": 3132,
+  "previousTimestamp": "2026-09-23T13:42:33.00Z",
+  "previousVersion": "2.0.17-591.v36d446c020c3",
+  "releaseTimestamp": "2026-11-24T19:02:41.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/xcode-plugin",
+  "sha1": "C7VplF/dGE8eH2ug1l+yja/g/Rc=",
+  "sha256": "qJjpoi9L08Ij2i0isDwpmlHIX09Blg/u6EO/YztPPXk=",
+  "size": 402034,
+  "title": "Xcode integration",
+  "url": "https://updates.jenkins.io/download/plugins/xcode-plugin/2.0.17-597.v3a_f8a_b_2a_ecc2/xcode-plugin.hpi",
+  "version": "2.0.17-597.v3a_f8a_b_2a_ecc2",
+  "wiki": "https://plugins.jenkins.io/xcode-plugin"
+}

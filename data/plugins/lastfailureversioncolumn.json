@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 02, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Column showing the last failure version that can be configured in views.",
+  "gav": "org.jvnet.hudson.plugins:lastfailureversioncolumn:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15976/lastfailureversioncolumn",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15976"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "lastfailureversioncolumn",
+  "popularity": 213,
+  "releaseTimestamp": "2011-11-02T19:54:42.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/lastfailureversioncolumn-plugin",
+  "sha1": "TrjhYHvx09364NnzSgkj+XqemQg=",
+  "sha256": "QXIP+OUhwEC1xy6G3DdSG4dPKABELGpmndSJfRwcL64=",
+  "size": 12473,
+  "title": "Last Failure Version Column",
+  "url": "https://updates.jenkins.io/download/plugins/lastfailureversioncolumn/1.1/lastfailureversioncolumn.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/lastfailureversioncolumn"
+}

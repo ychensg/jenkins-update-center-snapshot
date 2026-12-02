@@ -1,0 +1,44 @@
+{
+  "buildDate": "Mar 26, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bksaville",
+      "name": "Brian Saville"
+    }
+  ],
+  "excerpt": "Adds support for disabling the GitHub status for a Multibranch pipeline job.",
+  "gav": "org.jenkins-ci.plugins:disable-github-multibranch-status:1.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23124/disable-github-multibranch-status",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23124"
+    }
+  ],
+  "labels": [
+    "github"
+  ],
+  "name": "disable-github-multibranch-status",
+  "popularity": 1031,
+  "previousTimestamp": "2017-09-29T21:09:57.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2020-03-26T15:07:09.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/disable-github-multibranch-status-plugin",
+  "sha1": "4FjJK2dSXD4yYrMVIo+Oh1DiELw=",
+  "sha256": "+74euCM2qVjnbbB60o88/BTPgkInLjkcrc7zTSQBJe8=",
+  "size": 89745,
+  "title": "Disable GitHub Multibranch Status",
+  "url": "https://updates.jenkins.io/download/plugins/disable-github-multibranch-status/1.2/disable-github-multibranch-status.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/disable-github-multibranch-status"
+}

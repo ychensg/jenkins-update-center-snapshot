@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "A strict crumb issuer with capacities such session ID check, time-dependent validity or protection against BREACH.",
+  "gav": "org.jenkins-ci.plugins:strict-crumb-issuer:2.58.va_0da_723a_dc84",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25631/strict-crumb-issuer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25631"
+    }
+  ],
+  "labels": [],
+  "name": "strict-crumb-issuer",
+  "popularity": 6040,
+  "previousTimestamp": "2023-05-06T14:15:16.00Z",
+  "previousVersion": "2.1.1",
+  "releaseTimestamp": "2026-08-26T08:11:33.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/strict-crumb-issuer-plugin",
+  "sha1": "IwK1zFXD9z1FAH34r3kmZLSNzLM=",
+  "sha256": "ioGWp/7MK1+LEzzc7VpiomrSJhk9aVga8lTvLICVzCc=",
+  "size": 16830,
+  "title": "Strict Crumb Issuer",
+  "url": "https://updates.jenkins.io/download/plugins/strict-crumb-issuer/2.58.va_0da_723a_dc84/strict-crumb-issuer.hpi",
+  "version": "2.58.va_0da_723a_dc84",
+  "wiki": "https://plugins.jenkins.io/strict-crumb-issuer"
+}

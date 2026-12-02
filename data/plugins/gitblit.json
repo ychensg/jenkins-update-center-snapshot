@@ -1,0 +1,52 @@
+{
+  "buildDate": "Feb 27, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.9.3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.3.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "carlescapdevila",
+      "name": "Carles Capdevila"
+    },
+    {
+      "developerId": "andreasmandel",
+      "name": "Andreas Mandel"
+    }
+  ],
+  "excerpt": "Multibranch projects and organization folders from GitBlit.",
+  "gav": "com.tsystems.sbs:gitblit:1.2",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23948/gitblit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23948"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "git"
+  ],
+  "name": "gitblit",
+  "popularity": 176,
+  "releaseTimestamp": "2019-02-27T12:05:36.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/gitblit-plugin",
+  "sha1": "KL03qtAr8hwrv9/fKezBSK0NWKg=",
+  "sha256": "RvgUv5ayXc0fCqQAfKapmRx7l9joKt+36tHBx30jf6s=",
+  "size": 770443,
+  "title": "GitBlit",
+  "url": "https://updates.jenkins.io/download/plugins/gitblit/1.2/gitblit.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/gitblit"
+}

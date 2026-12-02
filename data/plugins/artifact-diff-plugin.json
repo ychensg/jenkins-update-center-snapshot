@@ -1,0 +1,38 @@
+{
+  "buildDate": "May 26, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "This plugin serves diffs of artifacts from different builds.",
+  "gav": "org.jenkins-ci.plugins:artifact-diff-plugin:1.3",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17600/artifact-diff-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17600"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "artifact-diff-plugin",
+  "popularity": 193,
+  "previousTimestamp": "2013-06-25T09:53:19.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2015-05-26T09:01:34.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/artifact-diff-plugin",
+  "sha1": "C5bS8vM2QYxndk1sa7ak+vpkhgg=",
+  "sha256": "RiVowPeuUkQ4t0SXHwIGKwEr2HvDMNl5YJZfNmnG790=",
+  "size": 51900,
+  "title": "Artifact diff",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-diff-plugin/1.3/artifact-diff-plugin.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/artifact-diff-plugin"
+}

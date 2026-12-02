@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 28, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin adds new variable. You may select several tasks (for example, Selenium tests) for run.",
+  "gav": "org.jvnet.hudson.plugins:selection-tasks-plugin:1.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16054/selection-tasks-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16054"
+    }
+  ],
+  "labels": [
+    "must-be-labeled",
+    "adopt-this-plugin"
+  ],
+  "name": "selection-tasks-plugin",
+  "popularity": 107,
+  "releaseTimestamp": "2011-02-28T13:18:26.00Z",
+  "requiredCore": "1.366",
+  "scm": "https://github.com/jenkinsci/selection-tasks-plugin",
+  "sha1": "C6EJvWUCaKmzwjSXb8sl642HveE=",
+  "sha256": "rj04g0lC24ldD74ekanQMldGIHBWaVtBkpwiMyUfYCU=",
+  "size": 20062,
+  "title": "Selection tasks",
+  "url": "https://updates.jenkins.io/download/plugins/selection-tasks-plugin/1.0/selection-tasks-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/selection-tasks-plugin"
+}

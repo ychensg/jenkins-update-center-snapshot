@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 16, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": true,
+      "version": "2.3.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "astroilov",
+      "name": "Andrey Stroilov"
+    }
+  ],
+  "excerpt": "This plugin provides automatic reporting of Jenkins usage via Google Analytics.",
+  "gav": "org.jenkins-ci.plugins:google-analytics-usage-reporter:0.4",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20830/google-analytics-usage-reporter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20830"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "google-analytics-usage-reporter",
+  "popularity": 33,
+  "previousTimestamp": "2015-09-04T23:08:24.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2015-10-16T03:13:10.00Z",
+  "requiredCore": "1.623",
+  "scm": "https://github.com/jenkinsci/google-analytics-usage-reporter-plugin",
+  "sha1": "2qlFWe1tR5zwsxHxyb5mzn/Hkss=",
+  "sha256": "NRxfYEe5I88+QCCZ4Pop6jM1IkJv+j1Zc29cFH+e6YM=",
+  "size": 3726588,
+  "title": "Google Analytics Usage Reporter",
+  "url": "https://updates.jenkins.io/download/plugins/google-analytics-usage-reporter/0.4/google-analytics-usage-reporter.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/google-analytics-usage-reporter"
+}

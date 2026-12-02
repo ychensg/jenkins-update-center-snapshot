@@ -1,0 +1,48 @@
+{
+  "buildDate": "Dec 05, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "pchudani",
+      "name": "Petr Chudanic"
+    },
+    {
+      "developerId": "mkumar_jenkins",
+      "name": "Mandeep Kumar"
+    },
+    {
+      "developerId": "tmajumda",
+      "name": "Tanmay"
+    },
+    {
+      "developerId": "ddsouza_jenkins",
+      "name": "Dashline"
+    }
+  ],
+  "excerpt": "Allows users to automate database lifecycle management operations.",
+  "gav": "org.jenkins-ci.plugins:ci-with-toad-edge:2.14",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23029/ci-with-toad-edge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23029"
+    }
+  ],
+  "labels": [],
+  "name": "ci-with-toad-edge",
+  "popularity": 10,
+  "previousTimestamp": "2024-07-30T07:12:21.00Z",
+  "previousVersion": "2.12",
+  "releaseTimestamp": "2024-12-05T09:36:41.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/ci-with-toad-edge-plugin",
+  "sha1": "yMgPUHcjzVvQInAnQwsgtNS3bfQ=",
+  "sha256": "SNxlnrOfb46ylSnuBIhAxCM+gXhZQ1VW9JgTavdQZ1o=",
+  "size": 73836,
+  "title": "Continuous Integration with Toad Edge",
+  "url": "https://updates.jenkins.io/download/plugins/ci-with-toad-edge/2.14/ci-with-toad-edge.hpi",
+  "version": "2.14",
+  "wiki": "https://plugins.jenkins.io/ci-with-toad-edge"
+}

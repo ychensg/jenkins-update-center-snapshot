@@ -1,0 +1,50 @@
+{
+  "buildDate": "Mar 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "colourmeamused",
+      "name": "Abir M"
+    },
+    {
+      "developerId": "raihaan",
+      "name": "Raihaan Shouhell"
+    }
+  ],
+  "excerpt": "This plugin is for configuring a cron style timer schedule for parameterized builds.",
+  "gav": "org.jenkins-ci.plugins:parameterized-scheduler:379.v95c73f233a_df",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21025/parameterized-scheduler",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21025"
+    }
+  ],
+  "labels": [],
+  "name": "parameterized-scheduler",
+  "popularity": 18369,
+  "previousTimestamp": "2026-02-04T03:28:14.00Z",
+  "previousVersion": "378.va_234d1c44456",
+  "releaseTimestamp": "2026-03-14T11:46:17.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/parameterized-scheduler-plugin",
+  "sha1": "6N9AiVZJa4vsjAGwpX82iz5NGDI=",
+  "sha256": "aocPBztR0oWRC1RdY8xBsW6sd6uisrimkUZkAAVrB+U=",
+  "size": 28041,
+  "title": "Parameterized Scheduler",
+  "url": "https://updates.jenkins.io/download/plugins/parameterized-scheduler/379.v95c73f233a_df/parameterized-scheduler.hpi",
+  "version": "379.v95c73f233a_df",
+  "wiki": "https://plugins.jenkins.io/parameterized-scheduler"
+}

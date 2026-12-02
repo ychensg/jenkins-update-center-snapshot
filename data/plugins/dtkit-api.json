@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 12, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "This plugin exposes the DTKit 2 APIs to other Jenkins plugins.",
+  "gav": "org.jenkins-ci.plugins:dtkit-api:3.0.3",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16031/dtkit-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16031"
+    }
+  ],
+  "labels": [],
+  "name": "dtkit-api",
+  "popularity": 11525,
+  "previousTimestamp": "2022-10-05T09:03:18.00Z",
+  "previousVersion": "3.0.2",
+  "releaseTimestamp": "2024-12-12T11:13:28.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/dtkit-plugin",
+  "sha1": "XzYwXcMa1SpR9s1h2QXhuXHHauk=",
+  "sha256": "/ofQuAOpSl5rjzsOCP93qJQ46FL4A5vdywQfRPo9NIc=",
+  "size": 5396044,
+  "title": "DTKit 2 API",
+  "url": "https://updates.jenkins.io/download/plugins/dtkit-api/3.0.3/dtkit-api.hpi",
+  "version": "3.0.3",
+  "wiki": "https://plugins.jenkins.io/dtkit-api"
+}

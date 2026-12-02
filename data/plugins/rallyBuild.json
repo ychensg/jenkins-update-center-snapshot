@@ -1,0 +1,24 @@
+{
+  "buildDate": "Aug 29, 2013",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin will find Rally artifacts and update them. The goal is to allow your coding process to keep your Rally Project Artifacts up to date.",
+  "gav": "org.jenkins-ci.plugins:rallyBuild:1.2",
+  "health": 25,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "rallyBuild",
+  "popularity": 23,
+  "previousTimestamp": "2013-08-29T02:41:25.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2013-08-29T21:28:39.00Z",
+  "requiredCore": "1.509.1",
+  "sha1": "yH25898mh/S/z/XQ6nYwOkPWQcc=",
+  "sha256": "g7ghePFzacrsQh6ctEy4XmmsUQneACni48lkjYli9Qs=",
+  "size": 955313,
+  "title": "rallyBuild",
+  "url": "https://updates.jenkins.io/download/plugins/rallyBuild/1.2/rallyBuild.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/rallyBuild"
+}

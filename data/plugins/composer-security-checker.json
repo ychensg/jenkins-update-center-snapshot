@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 25, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "easylo",
+      "name": "RICHARD Laurent"
+    }
+  ],
+  "excerpt": "this plugin is for projects using composer in dependency management. it uses &#34;Security Advisories Checker API&#34; (https://security.sensiolabs.org) to check the file composer.lock",
+  "gav": "org.jenkins-ci.plugins:composer-security-checker:1.7",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18750/composer-security-checker",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18750"
+    }
+  ],
+  "labels": [],
+  "name": "composer-security-checker",
+  "popularity": 74,
+  "previousTimestamp": "2014-03-24T19:34:36.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2014-03-25T20:03:12.00Z",
+  "requiredCore": "1.555",
+  "scm": "https://github.com/jenkinsci/composer-security-checker-plugin",
+  "sha1": "rIFwIbLDwWPL4/wco5ZVzVp6K3E=",
+  "sha256": "gMWi8arBlHUo6+fs/RorQG9XG8rtpVJ5O1RjbYRcO0A=",
+  "size": 32246,
+  "title": "composer security checker",
+  "url": "https://updates.jenkins.io/download/plugins/composer-security-checker/1.7/composer-security-checker.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/composer-security-checker"
+}

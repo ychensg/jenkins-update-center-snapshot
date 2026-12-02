@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jul 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "inflectra",
+      "name": "Adam Sandman"
+    }
+  ],
+  "excerpt": "Plugin for Jenkins and Hudson that allows Builds to be reported back into SpiraTest, SpiraPlan or SpiraTeam.",
+  "gav": "com.inflectra.spiratest.plugins:inflectra-spira-integration:58.v33212b_f5b_2d1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23748/inflectra-spira-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23748"
+    }
+  ],
+  "labels": [],
+  "name": "inflectra-spira-integration",
+  "popularity": 30,
+  "previousTimestamp": "2022-01-14T17:18:57.00Z",
+  "previousVersion": "4.0.0",
+  "releaseTimestamp": "2026-07-24T20:21:05.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/inflectra-spira-integration-plugin",
+  "sha1": "kuTFf63KECeAxPQ1OBy7hDPFqRk=",
+  "sha256": "6Q3GHBVCR5enMkfcouXH6asWCE8X5sGkoDmnEaTuR10=",
+  "size": 300641,
+  "title": "Spira Importer",
+  "url": "https://updates.jenkins.io/download/plugins/inflectra-spira-integration/58.v33212b_f5b_2d1/inflectra-spira-integration.hpi",
+  "version": "58.v33212b_f5b_2d1",
+  "wiki": "https://plugins.jenkins.io/inflectra-spira-integration"
+}

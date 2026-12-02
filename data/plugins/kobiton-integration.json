@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 01, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.1-344.v6eb_55303dc3e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kobiton",
+      "name": "Kobiton"
+    },
+    {
+      "developerId": "huytunguyen",
+      "name": "Tu"
+    }
+  ],
+  "excerpt": "This plugin allows you integrate with Kobiton platform",
+  "gav": "io.jenkins.plugins:kobiton-integration:41.v8c170177e47d",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/kobiton-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kobiton-integration-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "builder"
+  ],
+  "name": "kobiton-integration",
+  "popularity": 1,
+  "releaseTimestamp": "2023-08-01T06:25:25.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/kobiton-integration-plugin",
+  "sha1": "1useCcD/ubRk3SKAlfDu7Y2oe+s=",
+  "sha256": "EPYWykuK5beECJrt5JX+jCQPCjPTR+qmev/lld7W2EA=",
+  "size": 40014,
+  "title": "Kobiton",
+  "url": "https://updates.jenkins.io/download/plugins/kobiton-integration/41.v8c170177e47d/kobiton-integration.hpi",
+  "version": "41.v8c170177e47d",
+  "wiki": "https://plugins.jenkins.io/kobiton-integration"
+}

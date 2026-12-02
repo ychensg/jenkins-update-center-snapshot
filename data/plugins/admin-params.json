@@ -1,0 +1,34 @@
+{
+  "buildDate": "Apr 03, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tunahansezen",
+      "name": "Tunahan"
+    }
+  ],
+  "excerpt": "Parameters that can be configured to be visible and editable only by Jenkins administrators.",
+  "gav": "io.jenkins.plugins:admin-params:1.0.0",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/admin-params-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/admin-params-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "admin-params",
+  "popularity": 15,
+  "releaseTimestamp": "2025-04-03T15:00:12.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/admin-params-plugin",
+  "sha1": "3QFIJmFFstKsOH6WYpdRyoe5R8s=",
+  "sha256": "jqQEPZVcbtcdDL3zJeq9q2VqzJmboWfTzHu5N3xJrEU=",
+  "size": 25638,
+  "title": "Admin Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/admin-params/1.0.0/admin-params.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/admin-params"
+}

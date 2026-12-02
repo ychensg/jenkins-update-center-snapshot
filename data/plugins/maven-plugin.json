@@ -1,0 +1,104 @@
+{
+  "buildDate": "Oct 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "356.v2da_d59a_3742b_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "280.v050b_5c849f69"
+    },
+    {
+      "name": "jsch",
+      "optional": false,
+      "version": "0.2.16-95.v3eecb_55fa_b_78"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.21.1-52.v96e4041b_60fd"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "integer",
+      "name": "Kanstantsin Shautsou"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    }
+  ],
+  "excerpt": "This plugin provides a deep integration between Jenkins and Maven. It adds support for automatic triggers between projects depending on SNAPSHOTs as well as the automated configuration of various Jenkins publishers such as Junit.",
+  "gav": "org.jenkins-ci.main:maven-plugin:3.28",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16033/maven-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16033"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "maven-plugin",
+  "popularity": 92322,
+  "previousTimestamp": "2025-08-11T20:02:38.00Z",
+  "previousVersion": "3.27",
+  "releaseTimestamp": "2026-10-07T01:24:16.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/maven-plugin",
+  "sha1": "acjZP9N6hQDWoKNyH+242eEmIHQ=",
+  "sha256": "Cx2UhunXQsdYo27KtVqHXhogCj36QNSnMxWwCoyANMA=",
+  "size": 5045667,
+  "title": "Maven Integration",
+  "url": "https://updates.jenkins.io/download/plugins/maven-plugin/3.28/maven-plugin.hpi",
+  "version": "3.28",
+  "wiki": "https://plugins.jenkins.io/maven-plugin"
+}

@@ -1,0 +1,43 @@
+{
+  "buildDate": "Dec 27, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "janasrikanth",
+      "name": "Jana"
+    }
+  ],
+  "excerpt": "This plugin adds a monitor for inodes usage of nodes.",
+  "gav": "io.jenkins.plugins:inodes-monitor:52.v05406b_c33a_b_0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23743/inodes-monitor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23743"
+    }
+  ],
+  "labels": [
+    "administrative-monitor",
+    "agent"
+  ],
+  "name": "inodes-monitor",
+  "popularity": 106,
+  "previousTimestamp": "2023-10-20T07:04:43.00Z",
+  "previousVersion": "50.vb_7139546e5cb_",
+  "releaseTimestamp": "2023-12-27T14:42:18.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/inodes-monitor-plugin",
+  "sha1": "TEKcpOkR0lhIa9OETPtabLZ/HTA=",
+  "sha256": "tdgilDaXsp7Ujvcthx0l/OJ/SAE2GbEKoG5VCVdSpX8=",
+  "size": 18363,
+  "title": "Inodes Monitor",
+  "url": "https://updates.jenkins.io/download/plugins/inodes-monitor/52.v05406b_c33a_b_0/inodes-monitor.hpi",
+  "version": "52.v05406b_c33a_b_0",
+  "wiki": "https://plugins.jenkins.io/inodes-monitor"
+}

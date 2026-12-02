@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 11, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "masterlittle",
+      "name": "Shitij Goyal"
+    }
+  ],
+  "excerpt": "A post-build uploader that uploads files to slack generated during build process",
+  "gav": "org.jenkins-ci.plugins:slack-uploader:1.7",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21733/slack-uploader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21733"
+    }
+  ],
+  "labels": [
+    "notification",
+    "slack",
+    "upload"
+  ],
+  "name": "slack-uploader",
+  "popularity": 1170,
+  "releaseTimestamp": "2016-10-11T14:04:43.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/slack-uploader-plugin",
+  "sha1": "lGTLiMsKZJFRWD2LRKWzlLyAdD8=",
+  "sha256": "QqtebiTzwUocG/wy44k20byc32E4oR9leLEXWql3/Us=",
+  "size": 10518,
+  "title": "Slack Upload",
+  "url": "https://updates.jenkins.io/download/plugins/slack-uploader/1.7/slack-uploader.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/slack-uploader"
+}

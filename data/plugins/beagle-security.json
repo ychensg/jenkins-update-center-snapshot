@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 05, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rejah",
+      "name": "Rejah Rehim"
+    }
+  ],
+  "excerpt": "Beagle API call Plugin",
+  "gav": "io.jenkins.plugins:beagle-security:1.3",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25629/beagle-security",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25629"
+    }
+  ],
+  "labels": [],
+  "name": "beagle-security",
+  "popularity": 10,
+  "previousTimestamp": "2019-07-22T14:02:08.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2023-06-05T15:10:54.00Z",
+  "requiredCore": "2.401.1",
+  "scm": "https://github.com/jenkinsci/beagle-security-plugin",
+  "sha1": "uY5o6hRsSHsj1D41spg+IKKVy94=",
+  "sha256": "7cxGkmYKtzdwgm/HJj8ubM4vdCng1Nv4PQjncGEaZIk=",
+  "size": 1573137,
+  "title": "Beagle Security",
+  "url": "https://updates.jenkins.io/download/plugins/beagle-security/1.3/beagle-security.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/beagle-security"
+}

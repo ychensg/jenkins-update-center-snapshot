@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 21, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "1.4.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kbriggs",
+      "name": "Kieron Briggs"
+    }
+  ],
+  "excerpt": "Adds a new build choosing strategy to the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Git&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins GIT plugin</a>. Treats the configured branches as a list of possible branch names to try; build the first branch to match.",
+  "gav": "org.jenkins-ci.plugins:git-chooser-alternative:1.1",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17665/git-chooser-alternative",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17665"
+    }
+  ],
+  "labels": [
+    "scm-related"
+  ],
+  "name": "git-chooser-alternative",
+  "popularity": 334,
+  "previousTimestamp": "2013-06-28T02:50:01.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-10-21T05:15:12.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/git-chooser-alternative-plugin",
+  "sha1": "1DAOesyqBTcMOhxMnPDbep/t8DM=",
+  "sha256": "MpDHwpxs0MGWFgfrHxzOnTiwL3a3Jxb1LWlbgMCm5xQ=",
+  "size": 9776,
+  "title": "Alternative build chooser",
+  "url": "https://updates.jenkins.io/download/plugins/git-chooser-alternative/1.1/git-chooser-alternative.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/git-chooser-alternative"
+}

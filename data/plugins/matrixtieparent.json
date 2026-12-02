@@ -1,0 +1,33 @@
+{
+  "buildDate": "May 16, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Tie execution of Matrix parent build to a Label",
+  "gav": "org.jenkins-ci.plugins:matrixtieparent:1.2",
+  "health": 30,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15800/matrixtieparent",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15800"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "deprecated",
+    "adopt-this-plugin"
+  ],
+  "name": "matrixtieparent",
+  "popularity": 243,
+  "releaseTimestamp": "2013-05-16T10:49:56.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/matrixtieparent-plugin",
+  "sha1": "tYNahGThSioBgSops6BAhw5eoDc=",
+  "sha256": "o65dYbjxnxmflA27G4VP2i6xkuoJNeJdkG15f02Y7yk=",
+  "size": 9486,
+  "title": "Matrix Tie Parent",
+  "url": "https://updates.jenkins.io/download/plugins/matrixtieparent/1.2/matrixtieparent.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/matrixtieparent"
+}

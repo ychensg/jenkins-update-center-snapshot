@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 13, 2019",
+  "compatibleSinceVersion": "0.3",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "damir_assembla",
+      "name": "Damir Milovic"
+    },
+    {
+      "developerId": "paveld",
+      "name": "Pavel Dotsulenko"
+    }
+  ],
+  "excerpt": "This is an authentication and authorization plugin for assembla.com users",
+  "gav": "org.jenkins-ci.plugins:assembla-auth:1.14",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17538/assembla-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17538"
+    }
+  ],
+  "labels": [
+    "external",
+    "user"
+  ],
+  "name": "assembla-auth",
+  "popularity": 28,
+  "previousTimestamp": "2019-05-02T14:24:47.00Z",
+  "previousVersion": "1.13",
+  "releaseTimestamp": "2019-06-13T09:57:43.00Z",
+  "requiredCore": "1.625.3",
+  "sha1": "vkihbWZ3k0IF5SdM3V6gC05CZHs=",
+  "sha256": "QnnLOWoqdv8OdXdMB7GA+VMpPpW9vyQNRaC107LMgPY=",
+  "size": 1533410,
+  "title": "Assembla Auth",
+  "url": "https://updates.jenkins.io/download/plugins/assembla-auth/1.14/assembla-auth.hpi",
+  "version": "1.14",
+  "wiki": "https://plugins.jenkins.io/assembla-auth"
+}

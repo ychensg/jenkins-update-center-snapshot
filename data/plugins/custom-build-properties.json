@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "shasait",
+      "name": "Sebastian Hasait"
+    }
+  ],
+  "excerpt": "Allow adding custom build properties via Pipeline step <code>setCustomBuildProperty</code> and more.",
+  "gav": "io.jenkins.plugins:custom-build-properties:3.105.v8b_16258e7ca_3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25720/custom-build-properties",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25720"
+    }
+  ],
+  "labels": [],
+  "name": "custom-build-properties",
+  "popularity": 331,
+  "previousTimestamp": "2025-07-14T07:43:15.00Z",
+  "previousVersion": "3.99.vb_e083a_0e2385",
+  "releaseTimestamp": "2026-08-07T21:04:50.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/custom-build-properties-plugin",
+  "sha1": "2+Vr0AZNFhGUsJgF7dy8o4xiP5g=",
+  "sha256": "Po13yeN/mRksaBx02fK2Xu3HVHLTMrvMXnZoIS8EisI=",
+  "size": 287197,
+  "title": "Custom Build Properties",
+  "url": "https://updates.jenkins.io/download/plugins/custom-build-properties/3.105.v8b_16258e7ca_3/custom-build-properties.hpi",
+  "version": "3.105.v8b_16258e7ca_3",
+  "wiki": "https://plugins.jenkins.io/custom-build-properties"
+}

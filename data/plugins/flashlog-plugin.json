@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jan 06, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin gives you access to the Flash Player Logs generated during the build. The flashlog.txt will be stored in the build artifacts.",
+  "gav": "org.jvnet.hudson.plugins:flashlog-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16112/flashlog-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16112"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "flashlog-plugin",
+  "popularity": 16,
+  "releaseTimestamp": "2011-01-06T10:08:02.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/flashlog-plugin",
+  "sha1": "F4KFOvCOMEx+gNvZ1hb0UY5aBas=",
+  "sha256": "3W58xeqWIU5mSjsLar2/igWZTlkmyjO0A4hZAaZANR4=",
+  "size": 16933,
+  "title": "FlashLog",
+  "url": "https://updates.jenkins.io/download/plugins/flashlog-plugin/1.0/flashlog-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/flashlog-plugin"
+}

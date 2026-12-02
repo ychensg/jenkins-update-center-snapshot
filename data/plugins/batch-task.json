@@ -1,0 +1,37 @@
+{
+  "buildDate": "Nov 18, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "lacostej",
+      "name": "lacostej"
+    }
+  ],
+  "excerpt": "This plugin adds the &#34;task&#34; action to the project for performing batch tasks on the server workspace.",
+  "gav": "org.jenkins-ci.plugins:batch-task:1.398.v550a_8e8ca_e5f",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15505/batch-task",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15505"
+    }
+  ],
+  "labels": [
+    "builder",
+    "post-build"
+  ],
+  "name": "batch-task",
+  "popularity": 627,
+  "releaseTimestamp": "2023-11-18T20:15:15.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/batch-task-plugin",
+  "sha1": "X8RhGvJj1Ohwj8Jd+e9umbbT3MU=",
+  "sha256": "UCviciwrs6eTeOWnoeauWIVeLgWMP4dgVNErCmsayA0=",
+  "size": 60756,
+  "title": "batch task",
+  "url": "https://updates.jenkins.io/download/plugins/batch-task/1.398.v550a_8e8ca_e5f/batch-task.hpi",
+  "version": "1.398.v550a_8e8ca_e5f",
+  "wiki": "https://plugins.jenkins.io/batch-task"
+}

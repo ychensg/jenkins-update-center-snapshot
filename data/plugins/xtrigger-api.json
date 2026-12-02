@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "envinject-api",
+      "optional": false,
+      "version": "1.235.va_14c74f8f487"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "Plugin to provide the base trigger functionality required by FSTrigger, URLTrigger and others.",
+  "gav": "org.jenkins-ci.plugins:xtrigger-api:1.2",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xtrigger-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xtrigger-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "xtrigger-api",
+  "popularity": 3135,
+  "previousTimestamp": "2025-01-22T23:25:16.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2025-02-19T18:26:16.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/xtrigger-api-plugin",
+  "sha1": "k2NSgXCTdpwLb22jq3ILZoe83PI=",
+  "sha256": "OpWau4iTrsVYvWO4R4+bmTGUsFUS31SON3F0+bGdQC8=",
+  "size": 24271,
+  "title": "XTrigger API",
+  "url": "https://updates.jenkins.io/download/plugins/xtrigger-api/1.2/xtrigger-api.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/xtrigger-api"
+}

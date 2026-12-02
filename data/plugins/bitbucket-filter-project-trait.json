@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 14, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "936.3.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michelzanini",
+      "name": "Michel Zanini"
+    }
+  ],
+  "excerpt": "Adds project filters to Bitbucket Branch Source plugin. Useful when using Bitbucket Team/Project jobs. Will auto-discover only the repositories belonging to the filtered projects.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-filter-project-trait:19.vdd668c4d36c7",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24622/bitbucket-filter-project-trait",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24622"
+    }
+  ],
+  "labels": [],
+  "name": "bitbucket-filter-project-trait",
+  "popularity": 980,
+  "previousTimestamp": "2025-06-13T18:28:18.00Z",
+  "previousVersion": "17.v7d23a_cb_9453d",
+  "releaseTimestamp": "2025-06-14T14:14:14.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-filter-project-trait-plugin",
+  "sha1": "p4TTak5EVxdyWOxX/2+My080fYo=",
+  "sha256": "MLh8ldRXTh8xo/GnFFhuPncOnoOVmaKZNyzZQzuhzK0=",
+  "size": 14005,
+  "title": "Bitbucket Filter Project Trait",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-filter-project-trait/19.vdd668c4d36c7/bitbucket-filter-project-trait.hpi",
+  "version": "19.vdd668c4d36c7",
+  "wiki": "https://plugins.jenkins.io/bitbucket-filter-project-trait"
+}

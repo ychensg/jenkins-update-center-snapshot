@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jun 25, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin add browser axis and browser expression axis. It is created for selenim tests - adds path of chosen browser to system path and create BROWSER_AXIS_PATH system varible for build.",
+  "gav": "org.jenkins-ci.plugins:search-all-results-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17585/search-all-results-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17585"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "search-all-results-plugin",
+  "popularity": 71,
+  "releaseTimestamp": "2012-06-25T07:37:17.00Z",
+  "requiredCore": "1.471",
+  "scm": "https://github.com/jenkinsci/search-all-results-plugin",
+  "sha1": "qG6sd4kHUFvw52HatIL7tN6wsx0=",
+  "sha256": "Nxt27ZgPLjHO+HMF4nPwK9/A2S4rGkDolVa4QqijL2U=",
+  "size": 21539,
+  "title": "Search all results",
+  "url": "https://updates.jenkins.io/download/plugins/search-all-results-plugin/1.0/search-all-results-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/search-all-results-plugin"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 08, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sankethpb",
+      "name": "Sanketh PB"
+    }
+  ],
+  "excerpt": "Create or update a text file easily. Save it with any extension of your choice.",
+  "gav": "com.etas.jenkins.plugins:text-file-operations:1.3.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21037/text-file-operations",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21037"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "report"
+  ],
+  "name": "text-file-operations",
+  "popularity": 1644,
+  "previousTimestamp": "2016-03-26T14:18:33.00Z",
+  "previousVersion": "1.3.1",
+  "releaseTimestamp": "2016-04-08T17:09:27.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/text-file-operations-plugin",
+  "sha1": "+/WTry0UMKDvxjH7K6+lZ/BR1hE=",
+  "sha256": "QfqZoddWldBu7YLxj/BgyKxQO9c3OKGYqX9HzTYmjhE=",
+  "size": 11460,
+  "title": "Text File Operations",
+  "url": "https://updates.jenkins.io/download/plugins/text-file-operations/1.3.2/text-file-operations.hpi",
+  "version": "1.3.2",
+  "wiki": "https://plugins.jenkins.io/text-file-operations"
+}

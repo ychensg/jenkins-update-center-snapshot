@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 05, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "Utility classes useful for plugins implementing environment filters.",
+  "gav": "io.jenkins.plugins:environment-filter-utils:1.17.vc0054371f4a_f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/environment-filter-utils-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/environment-filter-utils-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "environment-filter-utils",
+  "popularity": 97,
+  "previousTimestamp": "2021-04-27T12:08:08.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2025-08-05T18:58:06.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/environment-filter-utils-plugin",
+  "sha1": "HURMXuC66BEtDhHX/s/Uo8B712k=",
+  "sha256": "3nj/fRtOt558V95Dbzfsx+e4h2gfmk3ycWjgA9DBJjM=",
+  "size": 30816,
+  "title": "Build Step Environment Filter Utilities",
+  "url": "https://updates.jenkins.io/download/plugins/environment-filter-utils/1.17.vc0054371f4a_f/environment-filter-utils.hpi",
+  "version": "1.17.vc0054371f4a_f",
+  "wiki": "https://plugins.jenkins.io/environment-filter-utils"
+}

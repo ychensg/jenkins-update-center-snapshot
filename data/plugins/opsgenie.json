@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 11, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.16"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "opsgenieplugin",
+      "name": "OpsGenie _"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:opsgenie:1.11",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23050/opsgenie",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23050"
+    }
+  ],
+  "labels": [],
+  "name": "opsgenie",
+  "popularity": 300,
+  "previousTimestamp": "2023-07-10T12:27:45.00Z",
+  "previousVersion": "1.10",
+  "releaseTimestamp": "2023-07-11T09:59:53.00Z",
+  "requiredCore": "2.121.1",
+  "scm": "https://github.com/jenkinsci/opsgenie-plugin",
+  "sha1": "FOW7IqokL6LWXzIKe9vaWzknAsg=",
+  "sha256": "FQg1CMCUxiSjv9SS53npH8eW4euDcqKCuuMht7rqio4=",
+  "size": 2474554,
+  "title": "OpsGenie",
+  "url": "https://updates.jenkins.io/download/plugins/opsgenie/1.11/opsgenie.hpi",
+  "version": "1.11",
+  "wiki": "https://plugins.jenkins.io/opsgenie"
+}

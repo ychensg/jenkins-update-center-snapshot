@@ -1,0 +1,106 @@
+{
+  "buildDate": "Jan 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "<a href=\"https://github.com/str4d/ed25519-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">EDDSA</a> api plugin for use by other Jenkins plugins. <br /> <em>Note:</em>Modern (&gt; 15) JDK variants natively support EdDSA signatures via JCE but some libraries still target JDK 11 and have a need of this library.",
+  "gav": "io.jenkins.plugins:eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29422/eddsa-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29422"
+    }
+  ],
+  "labels": [
+    "library"
+  ],
+  "name": "eddsa-api",
+  "popularity": 163492,
+  "previousTimestamp": "2026-01-07T17:11:10.00Z",
+  "previousVersion": "0.3.0.1-27.v6ea_07b_e90d1a_",
+  "releaseTimestamp": "2026-01-19T17:31:49.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/eddsa-api-plugin",
+  "sha1": "2yoShGjyGLMysseT7onLqxFEqsI=",
+  "sha256": "7a79dZvalG5cEjFBvJKLbApdnI9EtNA4kzU3buHRlqM=",
+  "size": 63180,
+  "title": "EDDSA API",
+  "url": "https://updates.jenkins.io/download/plugins/eddsa-api/0.3.0.1-29.v67e9a_1c969b_b_/eddsa-api.hpi",
+  "version": "0.3.0.1-29.v67e9a_1c969b_b_",
+  "wiki": "https://plugins.jenkins.io/eddsa-api"
+}

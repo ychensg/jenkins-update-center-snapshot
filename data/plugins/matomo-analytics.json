@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 29, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "atai",
+      "name": "Rustam"
+    }
+  ],
+  "excerpt": "Matomo analytic plugin add integration Jenkins pages with Matomo.",
+  "gav": "io.jenkins.plugins:matomo-analytics:1.34.v7fe4d35786a_5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/matomo-analytics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matomo-analytics-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "matomo-analytics",
+  "popularity": 6,
+  "previousTimestamp": "2025-12-29T10:38:46.00Z",
+  "previousVersion": "1.33.vc41f634fe0a_1",
+  "releaseTimestamp": "2025-12-29T16:01:36.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/matomo-analytics-plugin",
+  "sha1": "04j5686LYiLagE70fKUQDStvAfA=",
+  "sha256": "Pi4ik8YGttiZxn5wNzAsB3fX0yswFafluIhNYWur5+I=",
+  "size": 10105,
+  "title": "Matomo analytics",
+  "url": "https://updates.jenkins.io/download/plugins/matomo-analytics/1.34.v7fe4d35786a_5/matomo-analytics.hpi",
+  "version": "1.34.v7fe4d35786a_5",
+  "wiki": "https://plugins.jenkins.io/matomo-analytics"
+}

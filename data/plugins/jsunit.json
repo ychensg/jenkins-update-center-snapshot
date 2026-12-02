@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 14, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "xunit",
+      "optional": false,
+      "version": "1.90"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gbois",
+      "name": "Gregory Boissinot"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:jsunit:1.6",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15677/jsunit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15677"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "jsunit",
+  "popularity": 210,
+  "previousTimestamp": "2011-05-15T21:27:13.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2014-08-14T15:58:30.00Z",
+  "requiredCore": "1.532.1",
+  "scm": "https://github.com/jenkinsci/jsunit-plugin",
+  "sha1": "LF++W+3THwF6j6bWhSCubfFLBhc=",
+  "sha256": "yUo8Pi7JrfEs6ygznuqL2K2wtASZ7ol9W4A6zFRJ7tM=",
+  "size": 10379,
+  "title": "JSUnit",
+  "url": "https://updates.jenkins.io/download/plugins/jsunit/1.6/jsunit.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/jsunit"
+}

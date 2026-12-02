@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 16, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sealights",
+      "name": "Alon Eizenman"
+    }
+  ],
+  "excerpt": "SeaLights Continuous Testing Plugin allows for an easy integration of SeaLights to software projects.",
+  "gav": "io.sealights.plugins:sealights:1.4.353",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22123/sealights",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22123"
+    }
+  ],
+  "labels": [],
+  "name": "sealights",
+  "popularity": 18,
+  "previousTimestamp": "2020-06-15T13:51:55.00Z",
+  "previousVersion": "1.4.348",
+  "releaseTimestamp": "2020-09-16T13:12:38.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/sealights-plugin",
+  "sha1": "aN2x5hPgzDKtdC3WOHmmO5TjVYM=",
+  "sha256": "2GbGjXCuzBXZpnw1cnzPjYfAwfpD1AJxHK/LFEQqVoE=",
+  "size": 5718803,
+  "title": "SeaLights Continuous Testing",
+  "url": "https://updates.jenkins.io/download/plugins/sealights/1.4.353/sealights.hpi",
+  "version": "1.4.353",
+  "wiki": "https://plugins.jenkins.io/sealights"
+}

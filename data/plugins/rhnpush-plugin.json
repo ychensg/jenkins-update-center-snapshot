@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jul 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mtizzoni",
+      "name": "Marco Tizzoni"
+    }
+  ],
+  "excerpt": "This plugin is used to publish RPMs to Spacewalk or Red Hat Network.",
+  "gav": "org.jenkins-ci.plugins:rhnpush-plugin:0.5.2",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17421/rhnpush-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17421"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "rhnpush-plugin",
+  "popularity": 20,
+  "previousTimestamp": "2018-09-23T14:54:14.00Z",
+  "previousVersion": "0.5.1",
+  "releaseTimestamp": "2022-07-21T08:42:33.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/rhnpush-plugin",
+  "sha1": "nitcisFN+ra63vAjuo8lu2KX8uQ=",
+  "sha256": "YFRgWE5TOni+AfWPuzVeVml1eir9OCldWa2Bsj0f01w=",
+  "size": 17583,
+  "title": "rhnpush-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/rhnpush-plugin/0.5.2/rhnpush-plugin.hpi",
+  "version": "0.5.2",
+  "wiki": "https://plugins.jenkins.io/rhnpush-plugin"
+}

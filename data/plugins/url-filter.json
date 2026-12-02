@@ -1,0 +1,42 @@
+{
+  "buildDate": "Sep 24, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-150.v7a_b_9d17134a_5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    }
+  ],
+  "excerpt": "Filters URLs on Jenkins and responses with HTTP 503 when they matched",
+  "gav": "io.jenkins.plugins:url-filter:1.3",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/url-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/url-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "url-filter",
+  "popularity": 86,
+  "previousTimestamp": "2022-11-22T09:48:52.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2023-09-24T15:43:50.00Z",
+  "requiredCore": "2.387.1",
+  "scm": "https://github.com/jenkinsci/url-filter-plugin",
+  "sha1": "q1grRlhOt57ZxhOoMNfZ9wDnz7M=",
+  "sha256": "7qr4wH69ykgQzC57F5h/f50xR+9iedKuVJWlE0Gtts4=",
+  "size": 1668270,
+  "title": "URL Filter",
+  "url": "https://updates.jenkins.io/download/plugins/url-filter/1.3/url-filter.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/url-filter"
+}

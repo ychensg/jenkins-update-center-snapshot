@@ -1,0 +1,58 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "442.v99039087229b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin adds Javadoc support to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:javadoc:412.vfb_3b_0b_829063",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/javadoc-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/javadoc-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "javadoc",
+  "popularity": 101070,
+  "previousTimestamp": "2025-08-01T21:49:04.00Z",
+  "previousVersion": "354.vee1a_660b_4990",
+  "releaseTimestamp": "2026-11-28T17:21:49.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/javadoc-plugin",
+  "sha1": "/CQ4J92C9t1VsEj6jXGGSLPXn3c=",
+  "sha256": "BZVg+Xd5wXDgYJ1BSIgEW1dOyVOBYrzykXl9vxq8U+U=",
+  "size": 35530,
+  "title": "Javadoc",
+  "url": "https://updates.jenkins.io/download/plugins/javadoc/412.vfb_3b_0b_829063/javadoc.hpi",
+  "version": "412.vfb_3b_0b_829063",
+  "wiki": "https://plugins.jenkins.io/javadoc"
+}

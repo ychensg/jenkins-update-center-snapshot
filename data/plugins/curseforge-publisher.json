@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jun 21, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "r04r",
+      "name": "r04r r04r"
+    }
+  ],
+  "excerpt": "This plugin will allow you to publish files to Curseforge.",
+  "gav": "org.jenkins-ci.plugins:curseforge-publisher:1.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19220/curseforge-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19220"
+    }
+  ],
+  "labels": [],
+  "name": "curseforge-publisher",
+  "popularity": 2,
+  "releaseTimestamp": "2014-06-21T18:24:10.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/curseforge-publisher-plugin",
+  "sha1": "HF0cbWUET4vdPbHE8Y5kxSGLvEI=",
+  "sha256": "ymUjZGTWejMfXVPsxDE3AB91zm+2RlOUfKrbiNmqpUE=",
+  "size": 922551,
+  "title": "Curseforge Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/curseforge-publisher/1.0/curseforge-publisher.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/curseforge-publisher"
+}

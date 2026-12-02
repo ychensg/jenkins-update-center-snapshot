@@ -1,0 +1,127 @@
+{
+  "buildDate": "Oct 13, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.3-2"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.5-3.v3d5b_a_73965b_9"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": true,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": true,
+      "version": "2.20.0-420.v8a_08b_d57ca_05"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://jakarta.ee/specifications/restful-ws/3.1/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JAX-RS 3.1</a> and <a href=\"https://eclipse-ee4j.github.io/jersey/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jersey 3</a> APIs for other plugins.",
+  "gav": "io.jenkins.plugins:jersey3-api:3.1.11-4.v77818819c2e1",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29733/jersey3-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29733"
+    }
+  ],
+  "labels": [],
+  "name": "jersey3-api",
+  "popularity": 14877,
+  "releaseTimestamp": "2025-10-13T10:35:07.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/jersey3-api-plugin",
+  "sha1": "jU2knnL0xll8pnCHTzANyybAuX4=",
+  "sha256": "Alf/axpqZmETNGDAZ+uywWaEbDt4nirPRq9hzbZtkAc=",
+  "size": 5075802,
+  "title": "Jersey 3 API",
+  "url": "https://updates.jenkins.io/download/plugins/jersey3-api/3.1.11-4.v77818819c2e1/jersey3-api.hpi",
+  "version": "3.1.11-4.v77818819c2e1",
+  "wiki": "https://plugins.jenkins.io/jersey3-api"
+}

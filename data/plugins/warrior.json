@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 10, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "venkat1077",
+      "name": "Venkatesh Sethuram"
+    }
+  ],
+  "excerpt": "This Plugin allows Jenkins Job to integrate with Warrior Automation Framework",
+  "gav": "org.jenkins-ci.plugins:warrior:1.2",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23174/warrior",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23174"
+    }
+  ],
+  "labels": [],
+  "name": "warrior",
+  "popularity": 2,
+  "previousTimestamp": "2017-11-09T12:26:38.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-11-10T06:21:18.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/warrior-plugin",
+  "sha1": "hBBz5FwUwUNDQ+E+DSu7U+dEITc=",
+  "sha256": "nJ47wx1fc2Q0TQffWa3NYDtcI5/UqY+pKbR/i/Ih1X4=",
+  "size": 3363309,
+  "title": "Warrior Framework",
+  "url": "https://updates.jenkins.io/download/plugins/warrior/1.2/warrior.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/warrior"
+}

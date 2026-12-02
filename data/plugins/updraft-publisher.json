@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 30, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "appswithlove",
+      "name": "Maria Bernasconi"
+    }
+  ],
+  "excerpt": "This plugin uploads iOS (.ipa) and Android (.apk) builds directly to <a href=\"https://getupdraft.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Updraft</a>.",
+  "gav": "com.appswithlove.updraft:updraft-publisher:1.0.2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26721/updraft-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26721"
+    }
+  ],
+  "labels": [],
+  "name": "updraft-publisher",
+  "popularity": 8,
+  "previousTimestamp": "2020-01-28T20:27:46.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2020-01-30T15:47:59.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/updraft-publisher-plugin",
+  "sha1": "zb/d9J9KH5TVhU2JmuxqsAbwzg4=",
+  "sha256": "eVWNR7zvkgvBClh/O6s0e+28AAmriJQfrbgKeMolrIQ=",
+  "size": 3450055,
+  "title": "Updraft Android/iOS Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/updraft-publisher/1.0.2/updraft-publisher.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/updraft-publisher"
+}

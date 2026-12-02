@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 23, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "upgundecha",
+      "name": "Unmesh Gundecha"
+    }
+  ],
+  "excerpt": "Plugin for notifying build results via IFTTT Maker Channel Trigger",
+  "gav": "org.jenkins-ci.plugins:ifttt-build-notifier:1.2",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21026/ifttt-build-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21026"
+    }
+  ],
+  "labels": [
+    "misc",
+    "scm"
+  ],
+  "name": "ifttt-build-notifier",
+  "popularity": 21,
+  "previousTimestamp": "2015-11-24T02:37:17.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-02-23T17:16:44.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/ifttt-build-notifier-plugin",
+  "sha1": "mlNGEe6KBcgNaygkFFqrU8/P7Sg=",
+  "sha256": "qhsAeZfjRv8cxK0Di9xccwKxcK7OzGq1+9qHeMaYgLo=",
+  "size": 523462,
+  "title": "IFTTT Build Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/ifttt-build-notifier/1.2/ifttt-build-notifier.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ifttt-build-notifier"
+}

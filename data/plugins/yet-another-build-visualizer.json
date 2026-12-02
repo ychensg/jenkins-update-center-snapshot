@@ -1,0 +1,48 @@
+{
+  "buildDate": "Aug 20, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "downstream-build-cache",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gustafl",
+      "name": "Gustaf Lundh"
+    },
+    {
+      "developerId": "jons",
+      "name": "Jon Sten"
+    }
+  ],
+  "excerpt": "Visualises the flow of downstream builds on the project and build pages.",
+  "gav": "com.axis.system.jenkins.plugins.downstream:yet-another-build-visualizer:1.17",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24536/yet-another-build-visualizer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24536"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "yet-another-build-visualizer",
+  "popularity": 1568,
+  "previousTimestamp": "2022-05-27T20:40:45.00Z",
+  "previousVersion": "1.16",
+  "releaseTimestamp": "2024-08-20T07:00:11.00Z",
+  "requiredCore": "2.204.6",
+  "scm": "https://github.com/jenkinsci/yet-another-build-visualizer-plugin",
+  "sha1": "rnTxsu4wjHMrY5NbGNi+7YHNnAE=",
+  "sha256": "Ro0oVnA8Z9o0Qx7xq5H6mvK9+g8rdL1EQMDvEZcLl3o=",
+  "size": 32263,
+  "title": "Yet Another Build Visualizer",
+  "url": "https://updates.jenkins.io/download/plugins/yet-another-build-visualizer/1.17/yet-another-build-visualizer.hpi",
+  "version": "1.17",
+  "wiki": "https://plugins.jenkins.io/yet-another-build-visualizer"
+}

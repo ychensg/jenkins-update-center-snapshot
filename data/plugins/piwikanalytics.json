@@ -1,0 +1,38 @@
+{
+  "buildDate": "May 20, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cfurmaniak",
+      "name": "cfurmaniak"
+    }
+  ],
+  "excerpt": "This plugin decorates all pages with piwik tracking code. See the <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Piwik&#43;Analytics&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">plugin page</a> or the <a href=\"http://piwik.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Piwik homepage</a>.",
+  "gav": "org.jenkins-ci.plugins:piwikanalytics:1.2.0",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15994/piwikanalytics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15994"
+    }
+  ],
+  "labels": [
+    "page-decorator"
+  ],
+  "name": "piwikanalytics",
+  "popularity": 75,
+  "previousTimestamp": "2013-03-17T20:14:12.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2016-05-20T06:56:42.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/piwikanalytics-plugin",
+  "sha1": "MrSQ7qc0UZXZIS+JDlQ7nllN8R8=",
+  "sha256": "WKc8lac+TMZ0IZYIF1RyL85p4Z6eSV3wfoTyXc/icDc=",
+  "size": 12138,
+  "title": "Piwik Analytics",
+  "url": "https://updates.jenkins.io/download/plugins/piwikanalytics/1.2.0/piwikanalytics.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/piwikanalytics"
+}

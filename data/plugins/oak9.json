@@ -1,0 +1,68 @@
+{
+  "buildDate": "Jul 05, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.13"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oak9_michaelgrosser",
+      "name": "Michael"
+    },
+    {
+      "developerId": "mherro_oak9",
+      "name": "Matthew"
+    },
+    {
+      "developerId": "jreiner_oak9",
+      "name": "John"
+    },
+    {
+      "developerId": "rpateloak9",
+      "name": "Ramesh"
+    },
+    {
+      "developerId": "awright_oak9",
+      "name": "Adam"
+    }
+  ],
+  "excerpt": "This is a plugin to manage oak9 security scans for your IaC.",
+  "gav": "io.jenkins.plugins:oak9:1.0.9",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28631/oak9",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28631"
+    }
+  ],
+  "labels": [],
+  "name": "oak9",
+  "popularity": 3,
+  "previousTimestamp": "2022-10-26T03:56:36.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2023-07-05T20:09:21.00Z",
+  "requiredCore": "2.263.3",
+  "scm": "https://github.com/jenkinsci/oak9-plugin",
+  "sha1": "Z20AOIcU2lv8st61UOhwzGYKZ/Q=",
+  "sha256": "iBkYFc7A28shdDM9nDORMn79n3opGiHLtxMXtHVo6kY=",
+  "size": 4550830,
+  "title": "oak9",
+  "url": "https://updates.jenkins.io/download/plugins/oak9/1.0.9/oak9.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/oak9"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 24, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides Popper.js for Jenkins plugins.",
+  "gav": "io.jenkins.plugins:popper-api:1.16.1-3",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/popper-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/popper-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "deprecated"
+  ],
+  "name": "popper-api",
+  "popularity": 45888,
+  "previousTimestamp": "2021-02-27T11:46:58.00Z",
+  "previousVersion": "1.16.1-2",
+  "releaseTimestamp": "2022-04-24T13:57:20.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/popper-api-plugin",
+  "sha1": "FVgWGOWM9pYBNMzNNmWRebAPMcQ=",
+  "sha256": "F/4zOiELcojgtEbO666BMjMUf9Q4G7rUo1kaVBCBeyc=",
+  "size": 463896,
+  "title": "Popper.js API",
+  "url": "https://updates.jenkins.io/download/plugins/popper-api/1.16.1-3/popper-api.hpi",
+  "version": "1.16.1-3",
+  "wiki": "https://plugins.jenkins.io/popper-api"
+}

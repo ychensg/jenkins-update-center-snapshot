@@ -1,0 +1,59 @@
+{
+  "buildDate": "Aug 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "email-ext",
+      "optional": false,
+      "version": "2038.v7b_8817a_499d9"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gareth_western",
+      "name": "Gareth Western"
+    }
+  ],
+  "excerpt": "This plugin provides build status notification via <a href=\"http://mqtt.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">the MQTT protocol</a>.",
+  "gav": "jenkins.plugins:mqtt-notification-plugin:122.vf67b_9da_d6f70",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18034/mqtt-notification-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18034"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "mqtt-notification-plugin",
+  "popularity": 88,
+  "previousTimestamp": "2026-08-23T11:03:04.00Z",
+  "previousVersion": "117.va_a_b_75220a_1eb_",
+  "releaseTimestamp": "2026-08-23T16:17:48.00Z",
+  "requiredCore": "2.568.2",
+  "scm": "https://github.com/jenkinsci/mqtt-notification-plugin",
+  "sha1": "3ItQj/yKRSSq8SK4R5Y0lfl+gnw=",
+  "sha256": "J/nr9CnQiV58gajNoGUCB7AWQ+HrNDxJMezuYRBbU1k=",
+  "size": 237543,
+  "title": "MQTT Notification",
+  "url": "https://updates.jenkins.io/download/plugins/mqtt-notification-plugin/122.vf67b_9da_d6f70/mqtt-notification-plugin.hpi",
+  "version": "122.vf67b_9da_d6f70",
+  "wiki": "https://plugins.jenkins.io/mqtt-notification-plugin"
+}

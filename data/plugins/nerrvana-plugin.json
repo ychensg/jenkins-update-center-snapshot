@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 24, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:nerrvana-plugin:1.02.06",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17425/nerrvana-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17425"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "nerrvana-plugin",
+  "popularity": 5,
+  "previousTimestamp": "2013-01-09T14:08:25.00Z",
+  "previousVersion": "1.02.01",
+  "releaseTimestamp": "2013-09-24T10:00:24.00Z",
+  "requiredCore": "1.450",
+  "scm": "https://github.com/jenkinsci/nerrvana-plugin",
+  "sha1": "pgh7zl57nOKcUGilOy26Lo17QnY=",
+  "sha256": "un/VWJdj9EdHs/lQK8FmnQvASRjeBkDndAIZEgGuKZ8=",
+  "size": 2532786,
+  "title": "Nerrvana",
+  "url": "https://updates.jenkins.io/download/plugins/nerrvana-plugin/1.02.06/nerrvana-plugin.hpi",
+  "version": "1.02.06",
+  "wiki": "https://plugins.jenkins.io/nerrvana-plugin"
+}

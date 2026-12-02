@@ -1,0 +1,66 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cashwinichourasia",
+      "name": "Ashwini"
+    },
+    {
+      "developerId": "shivagowda",
+      "name": "Shivakumar"
+    },
+    {
+      "developerId": "sameeksha_harness",
+      "name": "Sameeksha"
+    }
+  ],
+  "excerpt": "Integrates Jenkins pipelines with the Harness platform via the Harness CLI (<code>harness</code>). This plugin provides pipeline steps: <b>harness</b> — Runs any Harness CLI command directly from a pipeline step. The CLI and its Artifact Registry plugin are automatically downloaded from GitHub releases (harness/cli) and installed on the agent. Each command authenticates with the API token configured under <i>Manage Jenkins → System → Harness CLI Configuration</i>; no credentials are stored on the agent. The Harness CLI tool installation is managed under <i>Manage Jenkins → Tools → Harness CLI installations</i>, where you can pin a specific CLI version or leave it blank to always use the latest GitHub release.",
+  "gav": "io.jenkins.plugins:harness:2.0.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/harness-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/harness-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "harness",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-05T20:01:02.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2026-11-29T09:50:51.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/harness-plugin",
+  "sha1": "dip8FP/8XPSJlnN3hyDqfWCfNrQ=",
+  "sha256": "NMSwx/N90UF54WmqIYeiBGRvZPkxqsh6x/J2R1FIlGw=",
+  "size": 50328,
+  "title": "Harness",
+  "url": "https://updates.jenkins.io/download/plugins/harness/2.0.0/harness.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/harness"
+}

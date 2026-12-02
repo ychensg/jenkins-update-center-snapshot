@@ -1,0 +1,806 @@
+{
+  "BlameSubversion": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "CFLint": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "DotCi": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "DotCi-DockerPublish": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "DotCi-Fig-template": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "DotCi-InstallPackages": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "DotCi-Plugins-Starter-Pack": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "DotCiInstallPackages": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "PUCM": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/pucm+plugin"
+  },
+  "SCTMExecutor": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/324"
+  },
+  "absint-a3": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/906"
+  },
+  "ace-editor": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/857"
+  },
+  "analysis-collector": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "analysis-core": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "android-lint": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "appio": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/465"
+  },
+  "appthwack": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/AppThwack+Plugin"
+  },
+  "assembla-oauth": {
+    "url": "https://groups.google.com/d/msg/jenkinsci-dev/TVz-D5etsUM/Knx9zXtEnSwJ"
+  },
+  "async-http-client": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/650"
+  },
+  "autocomplete-parameter": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "aws-java-sdk-core": {
+    "url": "https://github.com/jenkinsci/aws-java-sdk-plugin/pull/540"
+  },
+  "aws-java-sdk-jmespath": {
+    "url": "https://github.com/jenkinsci/aws-java-sdk-plugin/pull/540"
+  },
+  "aws-java-sdk-kms": {
+    "url": "https://github.com/jenkinsci/aws-java-sdk-plugin/pull/540"
+  },
+  "aws-java-sdk-s3": {
+    "url": "https://github.com/jenkinsci/aws-java-sdk-plugin/pull/540"
+  },
+  "aws-java-sdk-sts": {
+    "url": "https://github.com/jenkinsci/aws-java-sdk-plugin/pull/540"
+  },
+  "aws-sqs": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-65834"
+  },
+  "azure-cli": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "azure-dev-spaces": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-71776"
+  },
+  "azure-iot-edge": {
+    "url": "https://github.com/jenkinsci/azure-iot-edge-plugin/blob/master/Readme.md"
+  },
+  "bart": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/658"
+  },
+  "bearychat": {
+    "url": "https://github.com/jenkinsci/bearychat-plugin/blob/master/README.markdown"
+  },
+  "black-duck-sigma": {
+    "url": "https://github.com/jenkinsci/black-duck-sigma-plugin/blob/master/README.md"
+  },
+  "blackduck-hub": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/261"
+  },
+  "blackduck-installer": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Black+Duck+Vulnerability+Installer+Plugin"
+  },
+  "blitz_io-jenkins": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/521"
+  },
+  "blueocean-executor-info": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-56773"
+  },
+  "bmc-rpd": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "bootstrap": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/857"
+  },
+  "brakeman": {
+    "url": "https://github.com/jenkinsci/brakeman-plugin/issues/23"
+  },
+  "buddycloud": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "build-configurator": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "build-flow-extensions-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "build-flow-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "build-flow-test-aggregator": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "build-flow-toolbox-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "build-node-column": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Build+Node+Column+Plugin"
+  },
+  "build-publisher": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/644"
+  },
+  "buildcoin-plugin": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Buildcoin+Plugin"
+  },
+  "buildheroes": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Buildheroes"
+  },
+  "capitomcat": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "caroline": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Caroline+Plugin"
+  },
+  "castecho": {
+    "url": "https://github.com/jenkins-infra/repository-permissions-updater/pull/1461"
+  },
+  "ccm": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "checkstyle": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "chef": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "chosen": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "chrome-frame-plugin": {
+    "url": "https://www.chromium.org/developers/how-tos/chrome-frame-getting-started"
+  },
+  "ci-game": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "ci-skip": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "cifs": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CIFS-Publisher+Plugin"
+  },
+  "clang-scanbuild-plugin": {
+    "url": "https://github.com/jenkinsci/clang-scanbuild-plugin/commit/a6d57b67f6fbd0a9893ecf6436c54ecb670d5829"
+  },
+  "cloudbees-deployer-plugin": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Cloudbees+Deployer+Plugin"
+  },
+  "cloudbees-disk-usage-simple-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/179"
+  },
+  "cloudbees-enterprise-plugins": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Jenkins+Enterprise"
+  },
+  "cloudbees-plugin-gateway": {
+    "url": "https://github.com/jenkinsci/cloudbees-plugin-gateway/blob/master/README.md"
+  },
+  "cloudbees-registration": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Registration+Plugin"
+  },
+  "cloverphp": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "cmvc": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "codeclimate-plugin": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "codescan": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/299"
+  },
+  "codescanner": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "coding-webhook": {
+    "url": "https://github.com/jenkinsci/coding-webhook-plugin/commit/20e1449513628ad24476b47331ea7bd6a2e82583"
+  },
+  "commit-message-trigger-plugin": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "commons-lang-api": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/880"
+  },
+  "config-autorefresh-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/711"
+  },
+  "config-rotator": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "configuration-as-code-support": {
+    "url": "https://github.com/jenkinsci/configuration-as-code-plugin/releases/tag/configuration-as-code-1.18"
+  },
+  "confluence-publisher": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/3856"
+  },
+  "cons3rt": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/644"
+  },
+  "container-image-link": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-75608"
+  },
+  "copy-to-slave": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "copyarchiver": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CopyArchiver+Plugin"
+  },
+  "covcomplplot": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "cpptest": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "cppunit": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CppUnit+Plugin"
+  },
+  "crossbrowsertesting": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/870"
+  },
+  "crowd2": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/3854"
+  },
+  "cucumber": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "database-drizzle": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/757"
+  },
+  "debian-package-builder": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "delta-cloud": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/775"
+  },
+  "devstack": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "discobit-autoconfig": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/587"
+  },
+  "dockerhub": {
+    "url": "https://github.com/jenkins-infra/update-center2/commit/e5a138873113d0e2d6af59d5699215a1835c15b7"
+  },
+  "dry": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "dynamicparameter": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "dynatrace-dashboard": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/531/"
+  },
+  "eggplant-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/578#issuecomment-1073702439"
+  },
+  "elastest": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "elasticbox": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "emma": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "emotional-hudson": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Emotional+Hudson+Plugin"
+  },
+  "extended-choice-parameter": {
+    "url": "https://github.com/jenkinsci/extended-choice-parameter-plugin?tab=readme-ov-file#end-of-life"
+  },
+  "external-scheduler": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/257"
+  },
+  "externalresource-dispatcher": {
+    "url": "https://groups.google.com/d/msg/jenkinsci-dev/YKfydxnpvyE/mMN7LNBoBgAJ"
+  },
+  "extreme-feedback": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "fabric-beta-publisher": {
+    "url": "https://github.com/jenkinsci/fabric-beta-publisher-plugin#deprecation-notice"
+  },
+  "findbugs": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "fireline": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "flexteam": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/775"
+  },
+  "fortify-cloudscan-jenkins-plugin": {
+    "url": "https://github.com/jenkinsci/fortify-cloudscan-plugin#deprecation-notice"
+  },
+  "gerrit": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Gerrit+Plugin"
+  },
+  "girls": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Girls+Plugin"
+  },
+  "git-notes": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "github-sqs-plugin": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-65729"
+  },
+  "gitlab-hook": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "gitorious": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Gitorious+Plugin"
+  },
+  "google-cloud-health-check": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "google-desktop-gadget": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Hudson+Google+Desktop+Gadget"
+  },
+  "googlecode": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Google+Code+Plugin"
+  },
+  "grails": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "greenballs": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/735"
+  },
+  "hall-jenkins": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Hall+Plugin"
+  },
+  "handlebars": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/857"
+  },
+  "harvest": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "headspin": {
+    "url": "https://github.com/jenkinsci/headspin-plugin#readme"
+  },
+  "hockeyapp": {
+    "url": "https://wiki.jenkins.io/display/JENKINS/HockeyApp+Plugin"
+  },
+  "hpe-network-virtualization": {
+    "url": "https://support.microfocus.com/kb/kmdoc.php?id=KM03806543"
+  },
+  "ikachan": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "incapptic-connect-uploader": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/574"
+  },
+  "installshield": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "ion-deployer-plugin": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/iON+Deployer+Plugin"
+  },
+  "itms-for-jira": {
+    "url": "https://github.com/jenkinsci/itms-for-jira-plugin/pull/5"
+  },
+  "itms-junit-report-publisher": {
+    "url": "https://github.com/jenkins-infra/repository-permissions-updater/pull/1379"
+  },
+  "javanet": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Java.net+Plugin"
+  },
+  "javanet-uploader": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/java.net+uploader+Plugin"
+  },
+  "javatest-report": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "jenkins-tracker": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/1262"
+  },
+  "jenkinspider": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "jenkow-activiti-designer": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Jenkow+Activiti+Designer"
+  },
+  "jenkow-activiti-explorer": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Jenkow+Activiti+Explorer"
+  },
+  "jenkow-plugin": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Jenkow+Plugin"
+  },
+  "job-direct-mail": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-65478"
+  },
+  "jobgenerator": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/795"
+  },
+  "jshint-checkstyle": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/21"
+  },
+  "jx-pipelines": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/590"
+  },
+  "jx-resources": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/590"
+  },
+  "kanboard-publisher": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/94"
+  },
+  "keepSlaveOffline": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/923"
+  },
+  "kmap-jenkins": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/587"
+  },
+  "kubernetes-cd": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "kubernetes-ci": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "kubernetes-pipeline-aggregator": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "kubernetes-pipeline-arquillian-steps": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "kubernetes-pipeline-steps": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "lambda-test-runner": {
+    "url": "https://github.com/jenkinsci/lambda-test-runner-plugin?tab=readme-ov-file#project-status"
+  },
+  "lightstep-incident-response": {
+    "url": "https://github.com/jenkinsci/lightstep-incident-response-plugin#readme"
+  },
+  "lsf-cloud": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "m2-extra-steps": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/M2+Extra+Steps+Plugin"
+  },
+  "mansion-cloud": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/CloudBees+Cloud+Connector+Plugin"
+  },
+  "mashup-portlets-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "mcap-eas-plugin": {
+    "url": "https://github.com/mwaylabs/jenkins-mcap-eas-plugin"
+  },
+  "mesos": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/865"
+  },
+  "momentjs": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/857"
+  },
+  "monkit-plugin": {
+    "url": "https://groups.google.com/g/jenkinsci-dev/c/1bIdZr8P_Ms"
+  },
+  "multi-slave-config": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/4221#issuecomment-2277844595"
+  },
+  "multi-slave-config-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/729"
+  },
+  "mypeople": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/MyPeople+Plugin"
+  },
+  "mysql-job-databases": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "nabaztag": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Nabaztag+Plugin"
+  },
+  "netio-plugin": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Netio-Plugin"
+  },
+  "nis-notification-lamp": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5521"
+  },
+  "nodeofflinenotification": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Node+Offline+Notification+Plugin"
+  },
+  "notifo": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Notifo+Plugin"
+  },
+  "numeraljs": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/857"
+  },
+  "openshift-deployer": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "openstack-heat": {
+    "url": "https://issues.jenkins.io/browse/JENKINS-65514"
+  },
+  "origo-issue-notifier": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Origo+Issue+Notifier"
+  },
+  "osf-builder-suite-xml-linter": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/658"
+  },
+  "paranoia": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/291"
+  },
+  "pathignore": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "perfecto": {
+    "url": "https://help.perfecto.io/perfecto-help/content/perfecto/integrations/jenkins_plugin.htm#"
+  },
+  "perfectomobile": {
+    "url": "https://developers.perfectomobile.com/display/PD/Legacy+%7C+Jenkins+plugin"
+  },
+  "perforce": {
+    "url": "https://www.jenkins.io/security/advisory/2018-03-26/#SECURITY-373"
+  },
+  "performance-signature-dynatrace": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/531"
+  },
+  "perl": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "perl-smoke-test": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "persona": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "phoenix-autotest": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "php": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "pipeline-classpath": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "pipeline-editor": {
+    "url": "https://github.com/jenkinsci/pipeline-editor-plugin"
+  },
+  "plasticscm-mergebot": {
+    "url": "https://github.com/jenkinsci/plasticscm-mergebot-plugin/pull/6"
+  },
+  "play-autotest-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/384"
+  },
+  "pmd": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "poll-mailbox-trigger": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/42"
+  },
+  "pretest-commit": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Pretest+Commit+Plugin"
+  },
+  "promoted-builds-simple": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "protecode-sc": {
+    "url": "https://github.com/jenkinsci/protecode-sc-plugin/blob/master/README.md"
+  },
+  "prqa-plugin": {
+    "url": "https://github.com/jenkinsci/prqa-plugin/blob/master/README.MD"
+  },
+  "pry": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "pyenv": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "python-wrapper": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "rbenv": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "read-only-configurations": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/795"
+  },
+  "recipe": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "redhat-codeready-dependency-analysis": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/740"
+  },
+  "relution-publisher": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "remote-jobs-view-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "remoting-security-workaround": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/680"
+  },
+  "reviewboard": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "rtc": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/13"
+  },
+  "ruby-runtime": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "rusalad": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "rvm": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "schedule-failed-builds": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Retry+Failed+Builds+Plugin"
+  },
+  "scis-ad": {
+    "url": "https://github.com/jenkins-infra/update-center2/commit/5f3f5ae66ea0e819c27d6d1fed9fdb00781f636c"
+  },
+  "scm-branch-pr-filter": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/1106"
+  },
+  "scm-httpclient": {
+    "url": "https://www.jenkins.io/blog/2021/11/09/guava-upgrade/"
+  },
+  "scp": {
+    "url": "https://github.com/jenkinsci/scp-plugin/blob/master/README.md"
+  },
+  "screenrecorder": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "scripttrigger": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "secret": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Build+Secret+Plugin"
+  },
+  "setenv": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Setenv+Plugin"
+  },
+  "sge-cloud-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "sicci_for_xcode": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5560"
+  },
+  "simplify-qa-connector": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/849"
+  },
+  "sinatra-chef-builder": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "singleuseslave": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "sladiator-notifier": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/775"
+  },
+  "slave-prerequisites": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5526"
+  },
+  "sonargraph-plugin": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/405"
+  },
+  "sonatype-ci": {
+    "url": "https://wiki.jenkins.io/display/JENKINS/63930505"
+  },
+  "starteam": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/571"
+  },
+  "storable-configs-plugin": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "svn-tag": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "swamp": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "synergy": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "synopsys-sigma": {
+    "url": "https://github.com/jenkinsci/synopsys-sigma-plugin/blob/master/README.md"
+  },
+  "tasks": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "team-views": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "tepco": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/TEPCO+Plugin"
+  },
+  "tepco-epuw": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/TEPCO+Electric+Power+Usage+Widget"
+  },
+  "testabilityexplorer": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/833"
+  },
+  "testflight": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/Testflight+Plugin"
+  },
+  "testproject": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/696"
+  },
+  "tfs": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2319"
+  },
+  "thundra-foresight": {
+    "url": "https://github.com/jenkinsci/thundra-foresight-plugin/issues/8"
+  },
+  "tmpcleaner": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5560"
+  },
+  "translation": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/719"
+  },
+  "travis-yml": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "ui-samples-plugin": {
+    "url": "https://groups.google.com/g/jenkinsci-dev/c/2vGn3t9gZ0Y"
+  },
+  "url-change-trigger": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/URL+Change+Trigger"
+  },
+  "veracode-scanner": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/302"
+  },
+  "vertx": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5526"
+  },
+  "vessel": {
+    "url": "https://groups.google.com/d/msg/jenkinsci-dev/L34eAMMWA5o/-AxtRdGsAAAJ"
+  },
+  "vs-code-metrics": {
+    "url": "https://github.com/jenkinsci/jenkins/pull/5320"
+  },
+  "vss": {
+    "url": "https://github.com/jenkins-infra/update-center2/issues/866"
+  },
+  "walti": {
+    "url": "https://github.com/jenkins-infra/update-center2/pull/644"
+  },
+  "warnings": {
+    "url": "https://github.com/jenkins-infra/helpdesk/issues/2089"
+  },
+  "whitesource": {
+    "url": "https://docs.mend.io/bundle/unified_agent/page/jenkins_plugin.html"
+  },
+  "windows-slaves": {
+    "url": "https://github.com/jenkinsci/windows-slaves-plugin?tab=readme-ov-file#notice-of-deprecation"
+  },
+  "wso2id-oauth": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "xframium": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "xltest-plugin": {
+    "url": "https://github.com/jenkinsci/xltestview-plugin/commit/ea034f9929b520e63b9ce15aed9bdb62354146cf"
+  },
+  "xtrigger": {
+    "url": "https://www.jenkins.io/security/plugins/#suspensions"
+  },
+  "yammer": {
+    "url": "https://www.jenkins.io/blog/2021/12/22/deprecated-ruby-runtime/"
+  },
+  "zaproxy": {
+    "url": "https://wiki.jenkins-ci.org/display/JENKINS/ZAProxy+Plugin"
+  }
+}

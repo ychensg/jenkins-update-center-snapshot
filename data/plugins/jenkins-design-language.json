@@ -1,0 +1,82 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "Jenkins Design Language Plugin. This plugin is a part of the Blue Ocean Plugin set.",
+  "gav": "io.jenkins.blueocean:jenkins-design-language:1.27.26",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "jenkins-design-language",
+  "popularity": 58510,
+  "previousTimestamp": "2025-11-26T05:36:56.00Z",
+  "previousVersion": "1.27.25",
+  "releaseTimestamp": "2026-08-08T08:17:46.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/blueocean-plugin",
+  "sha1": "cNOdijhvsTO/eB7FytMzao9GwwA=",
+  "sha256": "VbtkIHPZ6ajweebWM8bFuxCXqRwIqOwVIMIDgM2yoXU=",
+  "size": 2363278,
+  "title": "Design Language",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-design-language/1.27.26/jenkins-design-language.hpi",
+  "version": "1.27.26",
+  "wiki": "https://plugins.jenkins.io/jenkins-design-language"
+}

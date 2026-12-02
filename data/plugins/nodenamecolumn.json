@@ -1,0 +1,32 @@
+{
+  "buildDate": "Oct 21, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Column showing the node name that can be configured in views.",
+  "gav": "org.jenkins-ci.plugins:nodenamecolumn:1.2",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15684/nodenamecolumn",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15684"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "nodenamecolumn",
+  "popularity": 706,
+  "releaseTimestamp": "2014-10-21T14:47:31.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/nodenamecolumn-plugin",
+  "sha1": "VoP+791RfwpNTN+MB9utf2ldaZ8=",
+  "sha256": "DtWk2ohOGiXHCyvea67fo1SaS44lyXlOh2hW0zLO9dY=",
+  "size": 8652,
+  "title": "Node Name Column",
+  "url": "https://updates.jenkins.io/download/plugins/nodenamecolumn/1.2/nodenamecolumn.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/nodenamecolumn"
+}

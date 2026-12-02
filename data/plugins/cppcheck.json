@@ -1,0 +1,59 @@
+{
+  "buildDate": "May 20, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.6-1"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.432.va_712ce35862d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "318.va_f3ccb_729b_71"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mixalturek",
+      "name": "Michal Turek"
+    },
+    {
+      "developerId": "marcosteffan",
+      "name": "Marco Steffan"
+    }
+  ],
+  "excerpt": "This plug-in collects the <a href=\"http://cppcheck.wiki.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cppcheck</a> analysis results of the project and visualizes the found errors.",
+  "gav": "org.jenkins-ci.plugins:cppcheck:1.26",
+  "health": 34,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15693/cppcheck",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15693"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "report"
+  ],
+  "name": "cppcheck",
+  "popularity": 2311,
+  "previousTimestamp": "2019-08-17T08:42:53.00Z",
+  "previousVersion": "1.25",
+  "releaseTimestamp": "2022-05-20T23:11:48.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/cppcheck-plugin",
+  "sha1": "BhJtkwaBFIxDv7yL0SzhhJdpgSI=",
+  "sha256": "QnyfC6cBZfNTgY/sHEcOTRZ38AxtZx7l7FvO6zXrIF4=",
+  "size": 304516,
+  "title": "Cppcheck",
+  "url": "https://updates.jenkins.io/download/plugins/cppcheck/1.26/cppcheck.hpi",
+  "version": "1.26",
+  "wiki": "https://plugins.jenkins.io/cppcheck"
+}

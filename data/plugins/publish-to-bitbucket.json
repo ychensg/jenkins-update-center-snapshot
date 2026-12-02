@@ -1,0 +1,55 @@
+{
+  "buildDate": "Mar 28, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.15.1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "himindz",
+      "name": "Muhammad Ali Khan"
+    }
+  ],
+  "excerpt": "This plugin allows you to publish the current code in workspace to a bitbucket server by creating a new repository and associated project if required.",
+  "gav": "org.jenkins-ci.plugins:publish-to-bitbucket:0.4",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22125/publish-to-bitbucket",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22125"
+    }
+  ],
+  "labels": [],
+  "name": "publish-to-bitbucket",
+  "popularity": 388,
+  "releaseTimestamp": "2017-03-28T16:18:09.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/publish-to-bitbucket-plugin",
+  "sha1": "vmhtoETC72pe6lbKThfpQjcxzUU=",
+  "sha256": "+McPFfpj2I+wEZ5xpn2PXUpzYzpjgxxFdrinAuLCh8w=",
+  "size": 2397970,
+  "title": "Publish to Bitbucket",
+  "url": "https://updates.jenkins.io/download/plugins/publish-to-bitbucket/0.4/publish-to-bitbucket.hpi",
+  "version": "0.4",
+  "wiki": "https://plugins.jenkins.io/publish-to-bitbucket"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "environment-filter-utils",
+      "optional": false,
+      "version": "1.17.vc0054371f4a_f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "Prevent environment variable values with dangerous metacharacters from being passed to Windows batch build steps.",
+  "gav": "io.jenkins.plugins:safe-batch-environment-filter:0.18.v7cf44827889a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/safe-batch-environment-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/safe-batch-environment-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "safe-batch-environment-filter",
+  "popularity": 25,
+  "previousTimestamp": "2025-08-06T13:40:24.00Z",
+  "previousVersion": "0.13.v1d2eb_d4291f5",
+  "releaseTimestamp": "2026-08-20T19:43:37.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/safe-batch-environment-filter-plugin",
+  "sha1": "I4Fpe1YwJhyqOureUEExusfeCRc=",
+  "sha256": "J8TnssU9ffxVp0GvEr3QmCRaHN2A0bxVMMHSt/rpOeA=",
+  "size": 18732,
+  "title": "Safe Batch Environment Filter",
+  "url": "https://updates.jenkins.io/download/plugins/safe-batch-environment-filter/0.18.v7cf44827889a_/safe-batch-environment-filter.hpi",
+  "version": "0.18.v7cf44827889a_",
+  "wiki": "https://plugins.jenkins.io/safe-batch-environment-filter"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 21, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.7"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vikas_chaudhary",
+      "name": "vikas chaudhary"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to deploy API to CloudHub.",
+  "gav": "io.jenkins.plugins:cloudhub-deployer:0.4.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27424/cloudhub-deployer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27424"
+    }
+  ],
+  "labels": [],
+  "name": "cloudhub-deployer",
+  "popularity": 7,
+  "previousTimestamp": "2020-06-30T07:29:30.00Z",
+  "previousVersion": "0.1.0",
+  "releaseTimestamp": "2020-07-21T08:44:29.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/cloudhub-deployer-plugin",
+  "sha1": "cTCMWgM+2ru5Ms8B1zfF7/If3Vc=",
+  "sha256": "6vLLIWhti2PsPIFrBBvzUiukciZJDkugrq7x2gfwC4A=",
+  "size": 5229220,
+  "title": "CloudHub Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/cloudhub-deployer/0.4.0/cloudhub-deployer.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/cloudhub-deployer"
+}

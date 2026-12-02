@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 28, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "716.vc692a_e52371b_"
+    },
+    {
+      "name": "prometheus",
+      "optional": false,
+      "version": "2.0.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    }
+  ],
+  "excerpt": "Enables detailed metrics for Jobs/Nodes/Users",
+  "gav": "io.jenkins.plugins:enhanced-metrics:1.6",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/enhanced-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/enhanced-metrics-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "enhanced-metrics",
+  "popularity": 125,
+  "previousTimestamp": "2022-07-22T16:48:12.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2022-07-28T11:41:26.00Z",
+  "requiredCore": "2.332.2",
+  "scm": "https://github.com/jenkinsci/enhanced-metrics-plugin",
+  "sha1": "ruo31Wvid4nl6kwTi9Tb3RkEUFg=",
+  "sha256": "QQztrH/tg1fiSqfZyoZg3yrB14iPgOk37I/GYaHu/P4=",
+  "size": 1815934,
+  "title": "Enhanced Metrics",
+  "url": "https://updates.jenkins.io/download/plugins/enhanced-metrics/1.6/enhanced-metrics.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/enhanced-metrics"
+}

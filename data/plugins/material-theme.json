@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 28, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "canuck1987",
+      "name": "Tim Brown"
+    }
+  ],
+  "excerpt": "Material Theme plugin.",
+  "gav": "io.jenkins.plugins:material-theme:0.5.2-rc100.6121925fe229",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/material-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/material-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "material-theme",
+  "popularity": 3526,
+  "previousTimestamp": "2022-09-16T15:14:28.00Z",
+  "previousVersion": "0.5.2-rc97.4586a_2cd1b_0b",
+  "releaseTimestamp": "2022-09-28T15:08:48.00Z",
+  "requiredCore": "2.346.1",
+  "scm": "https://github.com/jenkinsci/material-theme-plugin",
+  "sha1": "WeF9JeMv25GGrIv550W8wPqJRjg=",
+  "sha256": "sFAG1rgJ4aDbAq/uQCtUsnVkGOdTd66+c0biwZxsgOg=",
+  "size": 831171,
+  "title": "Material Theme",
+  "url": "https://updates.jenkins.io/download/plugins/material-theme/0.5.2-rc100.6121925fe229/material-theme.hpi",
+  "version": "0.5.2-rc100.6121925fe229",
+  "wiki": "https://plugins.jenkins.io/material-theme"
+}

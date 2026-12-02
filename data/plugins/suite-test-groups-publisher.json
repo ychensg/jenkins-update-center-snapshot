@@ -1,0 +1,25 @@
+{
+  "buildDate": "Oct 21, 2012",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Allows test results to be grouped by suite name",
+  "gav": "org.jenkins-ci.plugins:suite-test-groups-publisher:1.13",
+  "health": 25,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "suite-test-groups-publisher",
+  "popularity": 5,
+  "previousTimestamp": "2012-10-13T20:15:32.00Z",
+  "previousVersion": "1.12",
+  "releaseTimestamp": "2012-10-21T19:11:43.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/suite-test-groups-publisher-plugin",
+  "sha1": "5XrazBJW6IFKRmTMmQTpz7zaz4g=",
+  "sha256": "8dcp+TSetcXF6dTwbEbD38P52bpKtzo/aD0NzU7Pfjg=",
+  "size": 2640594,
+  "title": "suite-test-groups-publisher",
+  "url": "https://updates.jenkins.io/download/plugins/suite-test-groups-publisher/1.13/suite-test-groups-publisher.hpi",
+  "version": "1.13",
+  "wiki": "https://plugins.jenkins.io/suite-test-groups-publisher"
+}

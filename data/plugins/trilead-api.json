@@ -1,0 +1,58 @@
+{
+  "buildDate": "Dec 04, 2025",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "eddsa-api",
+      "optional": false,
+      "version": "0.3.0.1-19.vc432d923e5ee"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mc1arke",
+      "name": "Michael Clarke"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Trilead API Plugin provides the Trilead library to any dependent plugins in an easily update-able manner.",
+  "gav": "org.jenkins-ci.plugins:trilead-api:2.284.v1974ea_324382",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/trilead-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/trilead-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "trilead-api",
+  "popularity": 220231,
+  "previousTimestamp": "2025-04-09T16:50:45.00Z",
+  "previousVersion": "2.209.v0e69b_c43c245",
+  "releaseTimestamp": "2025-12-04T17:10:18.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/trilead-api-plugin",
+  "sha1": "ZtPuU2kt1E3YqW0RZVTs2s+5TKk=",
+  "sha256": "gE0rqEHyxtXPyjVEUeR9QJxNOnG+G7p031UKvSgQ3+0=",
+  "size": 2735898,
+  "title": "Trilead API",
+  "url": "https://updates.jenkins.io/download/plugins/trilead-api/2.284.v1974ea_324382/trilead-api.hpi",
+  "version": "2.284.v1974ea_324382",
+  "wiki": "https://plugins.jenkins.io/trilead-api"
+}

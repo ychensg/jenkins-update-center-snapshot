@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 17, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "Provides extended security settings for Jenkins. These are provided as additional settings for users who desire to improve compliance with some automated security scanners.",
+  "gav": "io.jenkins.plugins:extended-security-settings:1.3",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24621/extended-security-settings",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24621"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "extended-security-settings",
+  "popularity": 315,
+  "previousTimestamp": "2019-09-05T18:54:17.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2020-04-17T16:41:41.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/extended-security-settings-plugin",
+  "sha1": "23HjMd2r8jel6raxm9WJKxXCWTw=",
+  "sha256": "Fo1rful0CJKRvV3PgH85RSuuNX4I1MSB6s0TTid8GUI=",
+  "size": 24491,
+  "title": "Extended Security Settings",
+  "url": "https://updates.jenkins.io/download/plugins/extended-security-settings/1.3/extended-security-settings.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/extended-security-settings"
+}

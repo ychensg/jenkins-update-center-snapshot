@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jul 14, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Plugin for running Fit tests with <a href=\"http://refit.googlecode.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">reFit</a>.",
+  "gav": "com.googlecode.refit.jenkins:refit:0.3.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15821/refit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15821"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "refit",
+  "popularity": 2,
+  "previousTimestamp": "2011-04-05T20:09:22.00Z",
+  "previousVersion": "0.3",
+  "releaseTimestamp": "2011-07-14T19:00:48.00Z",
+  "requiredCore": "1.403",
+  "scm": "https://github.com/jenkinsci/refit-plugin",
+  "sha1": "IbilFMeyYoX5oHRQE7y39/yu60E=",
+  "sha256": "xFf3YwXhG7SbBGPwEr0VSN61VhmdjNlMuqdi5PrgAbc=",
+  "size": 32576,
+  "title": "reFit",
+  "url": "https://updates.jenkins.io/download/plugins/refit/0.3.1/refit.hpi",
+  "version": "0.3.1",
+  "wiki": "https://plugins.jenkins.io/refit"
+}

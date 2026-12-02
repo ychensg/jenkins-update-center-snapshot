@@ -1,0 +1,37 @@
+{
+  "buildDate": "Mar 13, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.12.4-0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cbos",
+      "name": "Cees Bos"
+    }
+  ],
+  "excerpt": "This plugin enables you to push a stacktrace to the Eclipse <a href=\"http://cbos.github.io/OpenFromExternalEvent/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OpenFromExternalEvent plugin</a>.",
+  "gav": "org.jenkins-ci.plugins:send-stacktrace-to-eclipse-plugin:1.8",
+  "health": 71,
+  "labels": [
+    "external"
+  ],
+  "name": "send-stacktrace-to-eclipse-plugin",
+  "popularity": 18,
+  "previousTimestamp": "2014-09-16T10:04:44.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2018-03-13T20:44:54.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/send-stacktrace-to-eclipse-plugin",
+  "sha1": "w4DjGYBFypM08bKqxopQvAmRI4Y=",
+  "sha256": "I3LP5E6p5dQfSu7edezKQ398zo6KlQ6S1ZN040zVIyo=",
+  "size": 7126,
+  "title": "Send stacktrace to Eclipse",
+  "url": "https://updates.jenkins.io/download/plugins/send-stacktrace-to-eclipse-plugin/1.8/send-stacktrace-to-eclipse-plugin.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/send-stacktrace-to-eclipse-plugin"
+}

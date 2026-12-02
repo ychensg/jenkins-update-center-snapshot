@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": true,
+      "version": "1.46.0"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "377.vd8a_6c953e98e"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gdams",
+      "name": "George"
+    }
+  ],
+  "excerpt": "Dynamically provisions Jenkins agents as GitHub Actions workflow runs. When Jenkins needs a build agent, this plugin triggers a GitHub Actions workflow that starts a runner which connects back to Jenkins via inbound (inbound/WebSocket) connection. Agents are automatically terminated after being idle.",
+  "gav": "io.jenkins.plugins:github-actions-cloud:44.v7f8624cd7e53",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-actions-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-actions-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "cluster",
+    "github"
+  ],
+  "name": "github-actions-cloud",
+  "popularity": 0,
+  "previousTimestamp": "2026-04-22T10:15:39.00Z",
+  "previousVersion": "43.vde12168523fa_",
+  "releaseTimestamp": "2026-11-05T19:57:21.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/github-actions-cloud-plugin",
+  "sha1": "lCGA/PbpUUKSjRqAZZm2Kso34oU=",
+  "sha256": "+XEqFtShctk1293OMKnwCW5Z2aJGLumsCmpvDrLS87w=",
+  "size": 47015,
+  "title": "GitHub Actions Cloud Agents",
+  "url": "https://updates.jenkins.io/download/plugins/github-actions-cloud/44.v7f8624cd7e53/github-actions-cloud.hpi",
+  "version": "44.v7f8624cd7e53",
+  "wiki": "https://plugins.jenkins.io/github-actions-cloud"
+}

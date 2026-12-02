@@ -1,0 +1,123 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "alobato",
+      "name": "Alvaro Lobato"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides a stable API to Bouncy Castle related tasks.",
+  "gav": "org.jenkins-ci.plugins:bouncycastle-api:2.30.1.87-312.v7904f076cdfd",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21482/bouncycastle-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21482"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "library"
+  ],
+  "name": "bouncycastle-api",
+  "popularity": 231608,
+  "previousTimestamp": "2026-10-12T13:59:40.00Z",
+  "previousVersion": "2.30.1.86.2-310.v4655f6742752",
+  "releaseTimestamp": "2026-12-01T00:12:35.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/bouncycastle-api-plugin",
+  "sha1": "XqpceGsMygbyiUv0JZSEyh0/Aec=",
+  "sha256": "S6lSlZMyBnDKqSXOOgzIJviMTAJsqCdBGTBxo3hu1kg=",
+  "size": 8730101,
+  "title": "bouncycastle API",
+  "url": "https://updates.jenkins.io/download/plugins/bouncycastle-api/2.30.1.87-312.v7904f076cdfd/bouncycastle-api.hpi",
+  "version": "2.30.1.87-312.v7904f076cdfd",
+  "wiki": "https://plugins.jenkins.io/bouncycastle-api"
+}

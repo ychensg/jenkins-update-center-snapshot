@@ -1,0 +1,57 @@
+{
+  "buildDate": "Apr 06, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "compuware-common-configuration",
+      "optional": false,
+      "version": "1.0.9"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.12"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.0.4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cpwr_jenkins",
+      "name": "Deepak Chopra"
+    }
+  ],
+  "excerpt": "This plugin adds support for BMC&#39;s Strobe Measurement Api",
+  "gav": "com.compuware.jenkins:compuware-strobe-measurement:1.0.4",
+  "health": 78,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27126/compuware-strobe-measurement",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27126"
+    }
+  ],
+  "labels": [],
+  "name": "compuware-strobe-measurement",
+  "popularity": 11,
+  "previousTimestamp": "2023-02-01T10:16:50.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2023-04-06T05:45:17.00Z",
+  "requiredCore": "2.176",
+  "scm": "https://github.com/jenkinsci/compuware-strobe-measurement-plugin",
+  "sha1": "dtBpKtuWipkfd4GmbpdIfe2bshE=",
+  "sha256": "7GlgWjRatpDHCysnSAfSBdbYATm4fI+uHYWx+f/plqc=",
+  "size": 1314873,
+  "title": "BMC AMI Strobe Measurement Task",
+  "url": "https://updates.jenkins.io/download/plugins/compuware-strobe-measurement/1.0.4/compuware-strobe-measurement.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/compuware-strobe-measurement"
+}

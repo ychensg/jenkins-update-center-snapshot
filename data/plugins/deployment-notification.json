@@ -1,0 +1,56 @@
+{
+  "buildDate": "Dec 04, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "31.v4757b_6987003"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1200.v8005c684b_a_c6"
+    },
+    {
+      "name": "promoted-builds",
+      "optional": true,
+      "version": "881.vb_72da_69ffca_1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "This plugin provides abstract common parts for integration with configuration management tools like Chef and Puppet.",
+  "gav": "org.jenkins-ci.plugins:deployment-notification:78.v94930204e4f7",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18726/deployment-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18726"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "deployment",
+    "misc"
+  ],
+  "name": "deployment-notification",
+  "popularity": 239,
+  "previousTimestamp": "2022-11-11T13:49:33.00Z",
+  "previousVersion": "77.v1a_6e2a_8cc854",
+  "releaseTimestamp": "2022-12-04T19:10:53.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/deployment-notification-plugin",
+  "sha1": "qEj6vbczql/1iBn50h1U7MxTuj4=",
+  "sha256": "wwqJwMIQswbb43x3fY7srS4PRBaSxfm4n4VuOGOzykk=",
+  "size": 39044,
+  "title": "deployment-notification",
+  "url": "https://updates.jenkins.io/download/plugins/deployment-notification/78.v94930204e4f7/deployment-notification.hpi",
+  "version": "78.v94930204e4f7",
+  "wiki": "https://plugins.jenkins.io/deployment-notification"
+}

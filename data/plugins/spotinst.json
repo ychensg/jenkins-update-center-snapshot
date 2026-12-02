@@ -1,0 +1,60 @@
+{
+  "buildDate": "Sep 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.284.v1974ea_324382"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "spotinst",
+      "name": "Spotinst team"
+    },
+    {
+      "developerId": "beldaflexera",
+      "name": "Santosh "
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to start agents with the Spot framework and terminate them as they become idle.",
+  "gav": "org.jenkins-ci.plugins:spotinst:2.2.25",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21520/spotinst",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21520"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "slaves",
+    "spotinst"
+  ],
+  "name": "spotinst",
+  "popularity": 192,
+  "previousTimestamp": "2026-08-06T12:55:49.00Z",
+  "previousVersion": "2.2.24",
+  "releaseTimestamp": "2026-09-08T13:46:35.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/spotinst-plugin",
+  "sha1": "QqZqXijXBfP8T164qse18+b/lso=",
+  "sha256": "31uTWXgYN6hToy9JGB2820jmF+kGy4sU2tpcmx6B3iQ=",
+  "size": 8042120,
+  "title": "Spotinst",
+  "url": "https://updates.jenkins.io/download/plugins/spotinst/2.2.25/spotinst.hpi",
+  "version": "2.2.25",
+  "wiki": "https://plugins.jenkins.io/spotinst"
+}

@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 02, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wattspeed",
+      "name": "Andrei Zuica"
+    }
+  ],
+  "excerpt": "What is your website speed?",
+  "gav": "io.jenkins.plugins:wattspeed:1.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27253/wattspeed",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27253"
+    }
+  ],
+  "labels": [],
+  "name": "wattspeed",
+  "popularity": 2,
+  "releaseTimestamp": "2020-06-02T06:43:10.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/wattspeed-plugin",
+  "sha1": "zhMutLv8kQo9ZrgfLYBi6vLwelY=",
+  "sha256": "gZopvomXSaZ1/JcEYuOsm7MRq8VYPCA3TDgHnjbA2bc=",
+  "size": 15889,
+  "title": "Wattspeed",
+  "url": "https://updates.jenkins.io/download/plugins/wattspeed/1.0/wattspeed.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/wattspeed"
+}

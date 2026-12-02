@@ -1,0 +1,50 @@
+{
+  "buildDate": "Aug 27, 2026",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gbois",
+      "name": "Gregory Boissinot"
+    },
+    {
+      "developerId": "dheid",
+      "name": "Daniel Heid"
+    }
+  ],
+  "excerpt": "A plugin for the Jenkins CI to run several configurable actions after a build, depending on the build result.",
+  "gav": "org.jenkins-ci.plugins:postbuildscript:3.4.1.821.v08352159216f",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15922/postbuildscript",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15922"
+    }
+  ],
+  "labels": [
+    "devops",
+    "post-build"
+  ],
+  "name": "postbuildscript",
+  "popularity": 9453,
+  "previousTimestamp": "2026-08-27T08:38:39.00Z",
+  "previousVersion": "3.4.1-803.v171f45fb_b_313",
+  "releaseTimestamp": "2026-08-27T10:14:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/postbuildscript-plugin",
+  "sha1": "59JYRzZ1IdHc5fI9txvJPdNj0xQ=",
+  "sha256": "8hoBwDSQo0VBZB1bVMMtHRFmW97peDgsfu9FobcdUVY=",
+  "size": 52611,
+  "title": "PostBuildScript",
+  "url": "https://updates.jenkins.io/download/plugins/postbuildscript/3.4.1.821.v08352159216f/postbuildscript.hpi",
+  "version": "3.4.1.821.v08352159216f",
+  "wiki": "https://plugins.jenkins.io/postbuildscript"
+}

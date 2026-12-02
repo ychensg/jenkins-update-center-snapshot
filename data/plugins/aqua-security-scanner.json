@@ -1,0 +1,100 @@
+{
+  "buildDate": "Aug 12, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oranmoshai",
+      "name": "Oran Moshai"
+    },
+    {
+      "developerId": "aqua_maintainers",
+      "name": "Aqua Maintainers"
+    },
+    {
+      "developerId": "ppandrangi",
+      "name": "Pradeep Pandrangi"
+    },
+    {
+      "developerId": "ank13",
+      "name": "Ankush"
+    },
+    {
+      "developerId": "prakhar_jenkins",
+      "name": "Prakhar"
+    },
+    {
+      "developerId": "srinivas0731",
+      "name": "Sreenivas"
+    },
+    {
+      "developerId": "koppularajender",
+      "name": "rajender"
+    },
+    {
+      "developerId": "rajinikanthj",
+      "name": "Rajinikanth"
+    },
+    {
+      "developerId": "devaquasec",
+      "name": "Satyam"
+    },
+    {
+      "developerId": "nsreenivas0731",
+      "name": "Sreenivas"
+    },
+    {
+      "developerId": "udaykiran_aqua",
+      "name": "Uday Kiran"
+    },
+    {
+      "developerId": "kumar99",
+      "name": "Jyothi"
+    },
+    {
+      "developerId": "kedarnadhsharma",
+      "name": "Kedarnadh Sharma"
+    },
+    {
+      "developerId": "sairohith592",
+      "name": "Sai Rohith"
+    },
+    {
+      "developerId": "nishesh_aqua",
+      "name": "Nishesh"
+    }
+  ],
+  "excerpt": "This plugin enables scanning of Docker images using the Aqua API.",
+  "gav": "org.jenkins-ci.plugins:aqua-security-scanner:3.2.10",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21631/aqua-security-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21631"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "aqua-security-scanner",
+  "popularity": 612,
+  "previousTimestamp": "2025-07-29T12:40:01.00Z",
+  "previousVersion": "3.2.9",
+  "releaseTimestamp": "2025-08-12T10:42:19.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/aqua-security-scanner-plugin",
+  "sha1": "YQvyUcoZQXYVpKvw8Lp2OaT0Xrs=",
+  "sha256": "dvMO9S7+tpj3f1LxEpTUNK0Wzn11KJzjnT2HxK68GVk=",
+  "size": 389091,
+  "title": "Aqua Security Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/aqua-security-scanner/3.2.10/aqua-security-scanner.hpi",
+  "version": "3.2.10",
+  "wiki": "https://plugins.jenkins.io/aqua-security-scanner"
+}

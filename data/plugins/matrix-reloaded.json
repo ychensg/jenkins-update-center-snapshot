@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jun 16, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "downstream-ext",
+      "optional": true,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    }
+  ],
+  "excerpt": "The Matrix Reloaded plugin. Used for rebuilding a subset of a matrix&#39; configurations, reusing the rest.",
+  "gav": "net.praqma:matrix-reloaded:1.1.3",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15953/matrix-reloaded",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15953"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "matrix-reloaded",
+  "popularity": 585,
+  "previousTimestamp": "2014-05-09T13:33:09.00Z",
+  "previousVersion": "1.1.2",
+  "releaseTimestamp": "2014-06-16T12:22:51.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/matrix-reloaded-plugin",
+  "sha1": "vtsRSbRCX2bbN/apFcI6EzA4/7o=",
+  "sha256": "n3raWb0TFkJiRKAKwGBUaVctLiEfxOWEfG0E8Q+evVY=",
+  "size": 34153,
+  "title": "Matrix Reloaded",
+  "url": "https://updates.jenkins.io/download/plugins/matrix-reloaded/1.1.3/matrix-reloaded.hpi",
+  "version": "1.1.3",
+  "wiki": "https://plugins.jenkins.io/matrix-reloaded"
+}

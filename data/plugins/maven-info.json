@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 05, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.23"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "400.v35420b_922dcb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "emenaceb",
+      "name": "Emilio Jose Mena Cebrian"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Adds columns configurable in views to show info about Maven jobs.",
+  "gav": "org.tomfolga:maven-info:0.3.2",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15831/maven-info",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15831"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "maven"
+  ],
+  "name": "maven-info",
+  "popularity": 2643,
+  "previousTimestamp": "2022-10-05T00:43:56.00Z",
+  "previousVersion": "0.3.1",
+  "releaseTimestamp": "2024-11-05T09:09:11.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/maven-info-plugin",
+  "sha1": "N/WXUWDPC8+971j/0v9Niy13rDM=",
+  "sha256": "zCXNBQjmOtlpyObq/q2PoMciAzmrFUl3S1H21+OOIAM=",
+  "size": 796690,
+  "title": "Maven Info",
+  "url": "https://updates.jenkins.io/download/plugins/maven-info/0.3.2/maven-info.hpi",
+  "version": "0.3.2",
+  "wiki": "https://plugins.jenkins.io/maven-info"
+}

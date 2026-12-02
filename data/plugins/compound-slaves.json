@@ -1,0 +1,35 @@
+{
+  "buildDate": "Dec 07, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows uniting slaves in groups as well as deploying group slaves via other cloud plugins.",
+  "gav": "ru.yandex.jenkins.plugins.compound-slaves:compound-slaves:1.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/compound-slaves-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compound-slaves-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cluster",
+    "slaves",
+    "adopt-this-plugin"
+  ],
+  "name": "compound-slaves",
+  "popularity": 106,
+  "previousTimestamp": "2015-06-01T18:52:28.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-12-07T16:05:48.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/compound-slaves-plugin",
+  "sha1": "rZJnAQYoVd3RzIuqqqgrrJByOuY=",
+  "sha256": "UFeEv0YMI3vcbaB4FCxB/3B7pEYtt/8DYkCNNlPuuqE=",
+  "size": 122127,
+  "title": "Compound Slaves",
+  "url": "https://updates.jenkins.io/download/plugins/compound-slaves/1.2/compound-slaves.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/compound-slaves"
+}

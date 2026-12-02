@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jul 08, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "deruyter",
+      "name": "deruyter"
+    },
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin show ACI reports.",
+  "gav": "org.jenkins-ci.plugins:summary_report:1.15",
+  "health": 49,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17534/summary_report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17534"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/summary_report-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/summary_report-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "summary_report",
+  "popularity": 1248,
+  "previousTimestamp": "2016-01-29T13:02:23.00Z",
+  "previousVersion": "1.14",
+  "releaseTimestamp": "2016-07-08T11:39:56.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/summary_report-plugin",
+  "sha1": "PUzq4VeQD8EIw5rdUqyY7UPLWDM=",
+  "sha256": "DZBW6HR0Tum7dgmT9IJd8jOx7NsTHojBjuc5N2ucxwA=",
+  "size": 277300,
+  "title": "Summary Display",
+  "url": "https://updates.jenkins.io/download/plugins/summary_report/1.15/summary_report.hpi",
+  "version": "1.15",
+  "wiki": "https://plugins.jenkins.io/summary_report"
+}

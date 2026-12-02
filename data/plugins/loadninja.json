@@ -1,0 +1,50 @@
+{
+  "buildDate": "Mar 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mrunkle_sb",
+      "name": "Matt"
+    },
+    {
+      "developerId": "yamini_sethu",
+      "name": "Yamini"
+    },
+    {
+      "developerId": "loadninja",
+      "name": "DevOps"
+    }
+  ],
+  "excerpt": "Allows users to run a LoadNinja load test.",
+  "gav": "org.jenkins-ci.plugins:loadninja:2.2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25026/loadninja",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25026"
+    }
+  ],
+  "labels": [],
+  "name": "loadninja",
+  "popularity": 18,
+  "previousTimestamp": "2026-03-03T15:50:00.00Z",
+  "previousVersion": "2.1",
+  "releaseTimestamp": "2026-03-04T15:20:23.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/loadninja-plugin",
+  "sha1": "GzTYRVl1QxNYmClwUVN8leGF9WU=",
+  "sha256": "vr1fs/C9g5mZcy9Un7u1EotlDdx1qPRXp8IkADhg3ug=",
+  "size": 1596183,
+  "title": "LoadNinja",
+  "url": "https://updates.jenkins.io/download/plugins/loadninja/2.2/loadninja.hpi",
+  "version": "2.2",
+  "wiki": "https://plugins.jenkins.io/loadninja"
+}

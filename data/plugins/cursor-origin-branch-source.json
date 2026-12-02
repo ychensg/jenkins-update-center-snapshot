@@ -1,0 +1,83 @@
+{
+  "buildDate": "Oct 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "415.vf022234a_931d"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.2-96.v599957900a_1a_"
+    },
+    {
+      "name": "jjwt-api",
+      "optional": false,
+      "version": "0.13.0-141.vd58b_a_9592b_6c"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1341.v039f146993d9"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "841.vec5b_9e1806ec"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.11.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "Multibranch projects and namespace folders from <a href=\"https://cursor.com/origin?utm_source&#61;jenkins-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Cursor Origin</a>. Origin is currently in <b>early beta</b>, so plugin features may break after service changes.",
+  "gav": "io.jenkins.plugins:cursor-origin-branch-source:0.224.v1564880a_c619",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cursor-origin-branch-source-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cursor-origin-branch-source-plugin/issues"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "cursor-origin-branch-source",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-25T13:15:08.00Z",
+  "previousVersion": "0.196.v4cfc50f1c7a_5",
+  "releaseTimestamp": "2026-10-12T18:39:24.00Z",
+  "requiredCore": "2.568.1",
+  "scm": "https://github.com/jenkinsci/cursor-origin-branch-source-plugin",
+  "sha1": "ZsH9x9eQA9Ewso9RZtyT0OkdmRw=",
+  "sha256": "5J6jEThyKt+jGY7rp+g/np+GBjN3FlZZExxdhcs3AWU=",
+  "size": 1102525,
+  "title": "Cursor Origin Branch Source Plugin (beta)",
+  "url": "https://updates.jenkins.io/download/plugins/cursor-origin-branch-source/0.224.v1564880a_c619/cursor-origin-branch-source.hpi",
+  "version": "0.224.v1564880a_c619",
+  "wiki": "https://plugins.jenkins.io/cursor-origin-branch-source"
+}

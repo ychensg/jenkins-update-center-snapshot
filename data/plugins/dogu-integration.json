@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 01, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1271.v54b_1c2c6388a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dogutechio",
+      "name": "dogu"
+    }
+  ],
+  "excerpt": "This plugin helps you to integrate jenkins with Dogu",
+  "gav": "io.jenkins.plugins:dogu-integration:27.vd4da_5fea_e29f",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dogu-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dogu-integration-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "dogu-integration",
+  "popularity": 0,
+  "previousTimestamp": "2023-08-22T10:07:22.00Z",
+  "previousVersion": "25.v7a_21e92b_ed36",
+  "releaseTimestamp": "2023-09-01T05:57:12.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/dogu-integration-plugin",
+  "sha1": "eWk/qLmsZRBUgXjgQBFUngGOo1I=",
+  "sha256": "ALRkW9jmAToKD4xZbFMJtXKf3pC7fBqF8C8p7nkI028=",
+  "size": 465345,
+  "title": "Dogu Integration",
+  "url": "https://updates.jenkins.io/download/plugins/dogu-integration/27.vd4da_5fea_e29f/dogu-integration.hpi",
+  "version": "27.vd4da_5fea_e29f",
+  "wiki": "https://plugins.jenkins.io/dogu-integration"
+}

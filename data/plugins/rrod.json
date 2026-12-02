@@ -1,0 +1,40 @@
+{
+  "buildDate": "Mar 01, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin sets up a request center for non-admin users to be able to ask that their jobs are renamed or deleted.",
+  "gav": "org.jenkins-ci.plugins:rrod:1.1.0",
+  "health": 11,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15974/rrod",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15974"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/rrod-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rrod-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "rrod",
+  "popularity": 24,
+  "previousTimestamp": "2011-10-17T15:19:23.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2012-03-01T14:41:50.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/rrod-plugin",
+  "sha1": "BHc6RyGkYHbOqmZpdTP/60k3XMo=",
+  "sha256": "ZxMl4SC+Sqb5xjRKXT/PQBX07D1tjEsxnLO00XTtNaA=",
+  "size": 34324,
+  "title": "Request Rename Or Delete",
+  "url": "https://updates.jenkins.io/download/plugins/rrod/1.1.0/rrod.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/rrod"
+}

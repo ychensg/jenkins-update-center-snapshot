@@ -1,0 +1,36 @@
+{
+  "buildDate": "Feb 14, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "gdelory",
+      "name": "Guillaume DELORY"
+    }
+  ],
+  "excerpt": "This plug-in reloads automatically and remotely a plug-in on an IBM Content Navigator server. The plug-in jar file needs to be already on the server but it will reload it without stopping the application. This is suitable for development platform, as well as for production platform where you don&#39;t want any interruption of service. Although the plug-in&#39;s services will be using the new version as soon as you run the task, user will have to reload/refresh their cache to use the last version of all JavaScript files, (or wait 24h hours, default Cache-Control time for ICN). This works for an application managed authentication so far, not if you&#39;re using an other mechanism (basic, form based, ...)",
+  "gav": "org.jenkins-ci.plugins:icn-plugin-loader:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21978/icn-plugin-loader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21978"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "icn-plugin-loader",
+  "popularity": 12,
+  "releaseTimestamp": "2017-02-14T18:54:19.00Z",
+  "requiredCore": "1.638",
+  "scm": "https://github.com/jenkinsci/icn-plugin-loader-plugin",
+  "sha1": "3mNXEHWnC+mnXjzh6/z/n0pb1ac=",
+  "sha256": "SRqx3GL78lDeK86xEYqa59T6B9v2n0JgfHI9DSJ6+T8=",
+  "size": 1240327,
+  "title": "IBM Content Navigator remote plug-in reloader",
+  "url": "https://updates.jenkins.io/download/plugins/icn-plugin-loader/1.0/icn-plugin-loader.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/icn-plugin-loader"
+}

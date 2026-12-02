@@ -1,0 +1,49 @@
+{
+  "buildDate": "Mar 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "sqlserver-api",
+      "optional": false,
+      "version": "13.3.0.jre11-preview-192.v599148126a_8f"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "309.vf39a_d78a_cb_e8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cnhttpd",
+      "name": "Jian Sun"
+    }
+  ],
+  "excerpt": "Adds Microsoft SQL Server connectivity to the database plugin",
+  "gav": "io.jenkins.plugins:database-sqlserver:189.v1570ed89285c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-sqlserver-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-sqlserver-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database"
+  ],
+  "name": "database-sqlserver",
+  "popularity": 322,
+  "previousTimestamp": "2025-02-25T04:08:07.00Z",
+  "previousVersion": "91.v61e8e4680cdc",
+  "releaseTimestamp": "2026-03-20T12:40:10.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/database-sqlserver-plugin",
+  "sha1": "ViQz9dmcQ+pX6qiudkUYlAxydmY=",
+  "sha256": "T4LlYrIYM5XA05GRLkYLuyZn1hH/W7oqQO7VnimyZAU=",
+  "size": 8813,
+  "title": "Microsoft SQL Server Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-sqlserver/189.v1570ed89285c/database-sqlserver.hpi",
+  "version": "189.v1570ed89285c",
+  "wiki": "https://plugins.jenkins.io/database-sqlserver"
+}

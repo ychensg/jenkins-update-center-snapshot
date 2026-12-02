@@ -1,0 +1,104 @@
+{
+  "buildDate": "Jul 05, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1259.vb_47f14fffc8a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3769.v8b_e595e4d40d"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1326.ve643e00e9220"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1271.v54b_1c2c6388a_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.2-350.v0c2f3f8fc595"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1217.v4297208a_a_b_ce"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "676.v886669a_199a_a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "325.vcb_307d2a_2782"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bgvozdev",
+      "name": "Boris Gvozdev"
+    },
+    {
+      "developerId": "thombergs",
+      "name": "Tom"
+    },
+    {
+      "developerId": "atrigueiro",
+      "name": "Amanda Trigueiro"
+    },
+    {
+      "developerId": "jkay10",
+      "name": "Josh"
+    }
+  ],
+  "excerpt": "The plugin provides a free, easy, secure, and reliable way to connect build and deployment information from your Jenkins server to your Jira Software Cloud site.",
+  "gav": "com.atlassian.jira.software.cloud.jenkins:atlassian-jira-software-cloud:2.0.15",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25523/atlassian-jira-software-cloud",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25523"
+    }
+  ],
+  "labels": [],
+  "name": "atlassian-jira-software-cloud",
+  "popularity": 3409,
+  "previousTimestamp": "2024-04-07T23:31:15.00Z",
+  "previousVersion": "2.0.14",
+  "releaseTimestamp": "2024-07-05T01:27:29.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/atlassian-jira-software-cloud-plugin",
+  "sha1": "8mgTpnPqcoXSp9s1lhUvzEp+gOM=",
+  "sha256": "4cOU+Sc4/AEvM4LeB0DWQyCtncKjQgR+3gSNFc/xre0=",
+  "size": 3370384,
+  "title": "Atlassian Jira Software Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/atlassian-jira-software-cloud/2.0.15/atlassian-jira-software-cloud.hpi",
+  "version": "2.0.15",
+  "wiki": "https://plugins.jenkins.io/atlassian-jira-software-cloud"
+}

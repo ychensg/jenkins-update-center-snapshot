@@ -1,0 +1,49 @@
+{
+  "buildDate": "Apr 01, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "1.10"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "HEZI0427"
+    },
+    {
+      "developerId": "WeTestQuality"
+    }
+  ],
+  "excerpt": "",
+  "gav": "io.jenkins.plugins:wetest-automation:1.8",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/wetest-automation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wetest-automation-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "wetest-automation",
+  "popularity": 3,
+  "previousTimestamp": "2021-12-31T06:58:14.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2022-04-01T12:48:27.00Z",
+  "requiredCore": "2.282",
+  "scm": "https://github.com/jenkinsci/wetest-automation-plugin",
+  "sha1": "kENYB9Z9bIL3u/+S20e3IHcV7kM=",
+  "sha256": "oO0njK/NN+d0RzoXrclFmA+HE7BnQuZw+h6aKBFLIW8=",
+  "size": 1779250,
+  "title": "WeTest Automated Testing",
+  "url": "https://updates.jenkins.io/download/plugins/wetest-automation/1.8/wetest-automation.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/wetest-automation"
+}

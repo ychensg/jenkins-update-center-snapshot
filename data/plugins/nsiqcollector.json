@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 06, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a reporter plugin to display N&#39;SIQ Collector Result.",
+  "gav": "org.jvnet.hudson.plugins:nsiqcollector:1.3.3",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15946/nsiqcollector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15946"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "nsiqcollector",
+  "popularity": 64,
+  "releaseTimestamp": "2011-08-06T15:25:41.00Z",
+  "requiredCore": "1.395",
+  "scm": "https://github.com/jenkinsci/nsiqcollector-plugin",
+  "sha1": "LifvvdE4okdqHY9o5QYG25QerC0=",
+  "sha256": "CPQqts+pWNQ274o2Poys6g/fbILWA1cG9bbuZYHrRTQ=",
+  "size": 174744,
+  "title": "NSIQ Collector",
+  "url": "https://updates.jenkins.io/download/plugins/nsiqcollector/1.3.3/nsiqcollector.hpi",
+  "version": "1.3.3",
+  "wiki": "https://plugins.jenkins.io/nsiqcollector"
+}

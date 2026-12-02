@@ -1,0 +1,38 @@
+{
+  "buildDate": "Sep 08, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dthomas",
+      "name": "Dirk Thomas"
+    }
+  ],
+  "excerpt": "This plugin adds an option to jobs to allow them to be requeued in the case of failure.",
+  "gav": "org.jenkins-ci.plugins:jobrequeue:1.1",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17542/jobrequeue",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17542"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "jobrequeue",
+  "popularity": 132,
+  "previousTimestamp": "2013-04-17T18:05:06.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2016-09-08T20:55:09.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/jobrequeue-plugin",
+  "sha1": "Oo6nVNNFo/OQaAxzOfOmn0P44i0=",
+  "sha256": "7vG7ZJosW5N5m2dOyvbwqVMD9LGevsFNOVUgFr9yduw=",
+  "size": 9869,
+  "title": "Requeue Job",
+  "url": "https://updates.jenkins.io/download/plugins/jobrequeue/1.1/jobrequeue.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/jobrequeue"
+}

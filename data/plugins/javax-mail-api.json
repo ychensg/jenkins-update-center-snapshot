@@ -1,0 +1,48 @@
+{
+  "buildDate": "Feb 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/javaee/javamail\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JavaMail</a> API for other plugins.",
+  "gav": "io.jenkins.plugins:javax-mail-api:1.6.2-11",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/javax-mail-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/javax-mail-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "javax-mail-api",
+  "popularity": 155452,
+  "previousTimestamp": "2024-05-24T00:26:01.00Z",
+  "previousVersion": "1.6.2-10",
+  "releaseTimestamp": "2025-02-22T17:19:07.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/javax-mail-api-plugin",
+  "sha1": "ITAy0Rm6lzpTICBOLEOMi0Q6Mkk=",
+  "sha256": "WdteHRvHDe6S8G/h3kmCuQpnjFrXdfqExQESBxcBVCQ=",
+  "size": 632489,
+  "title": "JavaMail API",
+  "url": "https://updates.jenkins.io/download/plugins/javax-mail-api/1.6.2-11/javax-mail-api.hpi",
+  "version": "1.6.2-11",
+  "wiki": "https://plugins.jenkins.io/javax-mail-api"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Feb 07, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "VirtualBox setup and teardown plugin. Provides pre- and postbuild steps to execute system vbox scripts.",
+  "gav": "org.jenkins-ci.plugins:vboxwrapper:1.3",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17498/vboxwrapper",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17498"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "adopt-this-plugin"
+  ],
+  "name": "vboxwrapper",
+  "popularity": 12,
+  "previousTimestamp": "2013-01-21T12:09:10.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2013-02-07T13:51:12.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/vboxwrapper-plugin",
+  "sha1": "ElGU2bt16DoGLWIUOjT9v47qiQE=",
+  "sha256": "14ahO1fh00XF3QM3cFnR/8VdubKVjrZopkGi53pNMfA=",
+  "size": 26055,
+  "title": "vboxwrapper",
+  "url": "https://updates.jenkins.io/download/plugins/vboxwrapper/1.3/vboxwrapper.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/vboxwrapper"
+}

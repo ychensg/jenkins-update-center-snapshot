@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 15, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "stefanbrausch",
+      "name": "Stefan Brausch"
+    },
+    {
+      "developerId": "jochenafuerbacher",
+      "name": "Jochen A. Fürbacher"
+    }
+  ],
+  "excerpt": "This plugin allows builds to be automatically terminated after the specified size of the log file has elapsed.",
+  "gav": "org.jenkins-ci.plugins:logfilesizechecker:1.5",
+  "health": 73,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16920/logfilesizechecker",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16920"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "logfilesizechecker",
+  "popularity": 1004,
+  "previousTimestamp": "2018-07-25T08:48:04.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2018-11-15T11:40:08.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/logfilesizechecker-plugin",
+  "sha1": "jhyoAsSFB8Oadsb5G4+ZEa4zD1w=",
+  "sha256": "1E/6mP15JJzRI8JZudypPI16TfHExYjjkIZ5s2Hu7G8=",
+  "size": 17111,
+  "title": "build log file size checker",
+  "url": "https://updates.jenkins.io/download/plugins/logfilesizechecker/1.5/logfilesizechecker.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/logfilesizechecker"
+}

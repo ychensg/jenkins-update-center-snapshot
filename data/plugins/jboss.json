@@ -1,0 +1,35 @@
+{
+  "buildDate": "Nov 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "JBoss management plugin.",
+  "gav": "org.jenkins-ci.plugins:jboss:1.0.5",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15686/jboss",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15686"
+    }
+  ],
+  "labels": [
+    "builder",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "jboss",
+  "popularity": 182,
+  "previousTimestamp": "2011-08-20T17:34:40.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2011-11-04T15:13:29.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/jboss-plugin",
+  "sha1": "08xwWJsdwME3cpCv8pKym/DXXZ8=",
+  "sha256": "nZF5YsQ2N2U3YLEsdl4rPO7MxO8m0+06FJ+NAwT4kPw=",
+  "size": 5456148,
+  "title": "JBoss Management",
+  "url": "https://updates.jenkins.io/download/plugins/jboss/1.0.5/jboss.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/jboss"
+}

@@ -1,0 +1,55 @@
+{
+  "buildDate": "Oct 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "duyluonganh",
+      "name": "duy luong"
+    },
+    {
+      "developerId": "hainguyenkatalon",
+      "name": "Hai Nguyen"
+    },
+    {
+      "developerId": "thvu_katalon",
+      "name": "Vu"
+    }
+  ],
+  "excerpt": "Execute Katalon Runtime Engine (KRE) in Jenkins",
+  "gav": "org.jenkins-ci.plugins:katalon:1.1.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24650/katalon",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24650"
+    }
+  ],
+  "labels": [],
+  "name": "katalon",
+  "popularity": 571,
+  "previousTimestamp": "2026-07-13T03:20:08.00Z",
+  "previousVersion": "1.0.38",
+  "releaseTimestamp": "2026-10-26T03:57:57.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/katalon-plugin",
+  "sha1": "pI7hOn2nv5v1J8/rNWo0UFEI2Tc=",
+  "sha256": "Jx0q5IBjdMT5q7IfU4C5vU4Sg9Ge3xstuZ0ipEDLUtU=",
+  "size": 5719348,
+  "title": "Katalon",
+  "url": "https://updates.jenkins.io/download/plugins/katalon/1.1.0/katalon.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/katalon"
+}

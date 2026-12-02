@@ -1,0 +1,133 @@
+{
+  "buildDate": "Mar 16, 2026",
+  "compatibleSinceVersion": "0.13-rc",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4259.vf653c2b_8a_b_69"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "664.v2b_e7a_dfff66c"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1399.ve6a_66547f6e1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    }
+  ],
+  "excerpt": "Enables defining Jenkins Pipelines as YAML Files. This plugin is currently in the Incubation Stage (see the documentation).",
+  "gav": "io.jenkins.plugins:pipeline-as-yaml:319.v1feb_fc679410",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-as-yaml-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-as-yaml-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27230/pipeline-as-yaml",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27230"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "pipeline-as-yaml",
+  "popularity": 698,
+  "previousTimestamp": "2025-03-03T16:42:37.00Z",
+  "previousVersion": "270.vc348a_45d9214",
+  "releaseTimestamp": "2026-03-16T13:26:48.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/pipeline-as-yaml-plugin",
+  "sha1": "1sTdTQDyZYNh4Vlx8JsyljBh2g4=",
+  "sha256": "VBjVW8rAMR53iGM0Fj0nigOcnf1+Zrwn2/uZLv4R7gI=",
+  "size": 199051,
+  "title": "Pipeline As YAML (Incubated)",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-as-yaml/319.v1feb_fc679410/pipeline-as-yaml.hpi",
+  "version": "319.v1feb_fc679410",
+  "wiki": "https://plugins.jenkins.io/pipeline-as-yaml"
+}

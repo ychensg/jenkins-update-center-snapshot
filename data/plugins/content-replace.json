@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 14, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "moxun",
+      "name": "mo xun"
+    }
+  ],
+  "excerpt": "This plugin allows you to replace file content with regex expressions.",
+  "gav": "org.jenkins-ci.plugins:content-replace:1.8.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24022/content-replace",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24022"
+    }
+  ],
+  "labels": [],
+  "name": "content-replace",
+  "popularity": 970,
+  "previousTimestamp": "2023-06-25T14:01:46.00Z",
+  "previousVersion": "1.8.1",
+  "releaseTimestamp": "2023-08-14T10:01:28.00Z",
+  "requiredCore": "2.204.6",
+  "scm": "https://github.com/jenkinsci/content-replace-plugin",
+  "sha1": "lzM30Vy2TR2WHwDnIwyArcwFQh0=",
+  "sha256": "GKywlfL25ftEYYLJSyVnMjQqRTntXICnXcIUUxpVb+E=",
+  "size": 20989,
+  "title": "Content Replace",
+  "url": "https://updates.jenkins.io/download/plugins/content-replace/1.8.2/content-replace.hpi",
+  "version": "1.8.2",
+  "wiki": "https://plugins.jenkins.io/content-replace"
+}

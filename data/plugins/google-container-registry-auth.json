@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 20, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "0.3"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wzheng2310",
+      "name": "Wei Z"
+    }
+  ],
+  "excerpt": "This plugin exposes a credential for use with the Docker Build Step plugin for authenticating with Google Container Registry as a service account.",
+  "gav": "org.jenkins-ci.plugins:google-container-registry-auth:0.3",
+  "health": 63,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20632/google-container-registry-auth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20632"
+    }
+  ],
+  "labels": [],
+  "name": "google-container-registry-auth",
+  "popularity": 833,
+  "previousTimestamp": "2015-07-15T00:14:19.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2015-11-20T00:02:55.00Z",
+  "requiredCore": "1.596.2",
+  "scm": "https://github.com/jenkinsci/google-container-registry-auth-plugin",
+  "sha1": "ufVaYf/+aAi/fnqPfF46POnhsZY=",
+  "sha256": "C9q+AzYefL78gkKeiZK9wTYDsfU5FOo+d0GEOf7od20=",
+  "size": 4276844,
+  "title": "Google Container Registry Auth",
+  "url": "https://updates.jenkins.io/download/plugins/google-container-registry-auth/0.3/google-container-registry-auth.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/google-container-registry-auth"
+}

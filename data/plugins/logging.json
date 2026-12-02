@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 12, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.37"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "madsnielsen",
+      "name": "Mads Nielsen"
+    }
+  ],
+  "excerpt": "Advanced logging for Jenkins. Enabling per build and poll logging for jobs. Logging done on slaves will be included as well.",
+  "gav": "net.praqma:logging:1.0.0",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16621/logging",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16621"
+    }
+  ],
+  "labels": [
+    "logging",
+    "misc"
+  ],
+  "name": "logging",
+  "popularity": 353,
+  "previousTimestamp": "2013-04-19T12:11:45.00Z",
+  "previousVersion": "0.2.8",
+  "releaseTimestamp": "2015-10-12T14:55:38.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/logging-plugin",
+  "sha1": "mW/pfxVpDXn01lE56I+UdV+1AD8=",
+  "sha256": "2vSQP/lX1zmCklvPlcK5eCFBdXF0i9xDF7TAgidqYYk=",
+  "size": 39487,
+  "title": "Logging",
+  "url": "https://updates.jenkins.io/download/plugins/logging/1.0.0/logging.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/logging"
+}

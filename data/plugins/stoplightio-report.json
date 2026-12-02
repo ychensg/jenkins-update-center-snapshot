@@ -1,0 +1,47 @@
+{
+  "buildDate": "Apr 02, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ntiss",
+      "name": "Nicolas Tisserand"
+    }
+  ],
+  "excerpt": "This plugin is used as post-build action to publish Stoplight reports.",
+  "gav": "com.arkea.satd:stoplightio-report:2.2.5",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23038/stoplightio-report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23038"
+    }
+  ],
+  "labels": [],
+  "name": "stoplightio-report",
+  "popularity": 13,
+  "previousTimestamp": "2020-04-02T13:17:12.00Z",
+  "previousVersion": "2.2.4",
+  "releaseTimestamp": "2020-04-02T16:01:26.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/stoplightio-report-plugin",
+  "sha1": "ggT9vxJw1uDD6aREjK/jsMEpYUg=",
+  "sha256": "mkQjYWw2rHjRGHnm0qAYOa7bQuzX3XIGYvr+K4BqN44=",
+  "size": 246364,
+  "title": "Stoplight Report",
+  "url": "https://updates.jenkins.io/download/plugins/stoplightio-report/2.2.5/stoplightio-report.hpi",
+  "version": "2.2.5",
+  "wiki": "https://plugins.jenkins.io/stoplightio-report"
+}

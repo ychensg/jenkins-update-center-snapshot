@@ -1,0 +1,31 @@
+{
+  "buildDate": "Apr 02, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin add browser axis and browser expression axis. It is created for selenim tests - adds path of chosen browser to system path and create BROWSER_AXIS_PATH system varible for build.",
+  "gav": "org.jenkins-ci.plugins:browser-axis-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17556/browser-axis-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17556"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "browser-axis-plugin",
+  "popularity": 20,
+  "releaseTimestamp": "2012-04-02T11:33:08.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/browser-axis-plugin",
+  "sha1": "JQIsqTmj+FpviQ315kyNHWhtuUg=",
+  "sha256": "0Gwr/zal1Cio46t0RZb4sU5JqvrSrj4wfYpSBefWGiU=",
+  "size": 46089,
+  "title": "Browser axis",
+  "url": "https://updates.jenkins.io/download/plugins/browser-axis-plugin/1.0/browser-axis-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/browser-axis-plugin"
+}

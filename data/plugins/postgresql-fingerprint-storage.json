@@ -1,0 +1,86 @@
+{
+  "buildDate": "Mar 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "byte-buddy-api",
+      "optional": false,
+      "version": "1.17.7-181.ve4f4387cb_a_86"
+    },
+    {
+      "name": "flyway-api",
+      "optional": false,
+      "version": "11.13.1-351.vdb_a_2db_e43889"
+    },
+    {
+      "name": "jersey2-api",
+      "optional": false,
+      "version": "2.47-165.ve7809a_3e87e0"
+    },
+    {
+      "name": "postgresql-api",
+      "optional": false,
+      "version": "42.7.7-67.v70a_30b_84f58b_"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "database",
+      "optional": false,
+      "version": "274.vea_2e859b_2661"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stellargo",
+      "name": "stellargo"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "ma3oxuct",
+      "name": "Andrey Falko"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin allows configuring PostgreSQL as an external fingerprint storage.",
+  "gav": "io.jenkins.plugins:postgresql-fingerprint-storage:426.vf9f89a_59cc26",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/postgresql-fingerprint-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/postgresql-fingerprint-storage-plugin/issues"
+    }
+  ],
+  "labels": [
+    "fingerprint"
+  ],
+  "name": "postgresql-fingerprint-storage",
+  "popularity": 18,
+  "previousTimestamp": "2025-07-27T11:19:47.00Z",
+  "previousVersion": "386.v7a_364c62704d",
+  "releaseTimestamp": "2026-03-02T05:25:37.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/postgresql-fingerprint-storage-plugin",
+  "sha1": "gF0ohVyiGFwBpCZHxpHWZ4Nm4s4=",
+  "sha256": "nGzN9aReGz3SjxhsG9FTQvp2qrzjyCYHovZP7+SPSrA=",
+  "size": 28957,
+  "title": "PostgreSQL Fingerprint Storage",
+  "url": "https://updates.jenkins.io/download/plugins/postgresql-fingerprint-storage/426.vf9f89a_59cc26/postgresql-fingerprint-storage.hpi",
+  "version": "426.vf9f89a_59cc26",
+  "wiki": "https://plugins.jenkins.io/postgresql-fingerprint-storage"
+}

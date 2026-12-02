@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 18, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1313.v7a_6067dc7087"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jm_meessen",
+      "name": "Jean-Marc Meessen"
+    }
+  ],
+  "excerpt": "Allows build pipelines to wait for notification from an external system before continuing.",
+  "gav": "org.jenkins-ci.plugins:webhook-step:342.v620877effe14",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22124/webhook-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22124"
+    }
+  ],
+  "labels": [],
+  "name": "webhook-step",
+  "popularity": 2953,
+  "previousTimestamp": "2023-11-24T08:58:49.00Z",
+  "previousVersion": "327.vb_58f208a_7783",
+  "releaseTimestamp": "2024-01-18T17:57:43.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/webhook-step-plugin",
+  "sha1": "BEC/gvnVV2IuLzHvXE1KkgO7PsU=",
+  "sha256": "BcijHb0TLXsgRUkBlAG26vM2Fq0aomcUwgRKA2K3Wao=",
+  "size": 17548,
+  "title": "Webhook Step",
+  "url": "https://updates.jenkins.io/download/plugins/webhook-step/342.v620877effe14/webhook-step.hpi",
+  "version": "342.v620877effe14",
+  "wiki": "https://plugins.jenkins.io/webhook-step"
+}

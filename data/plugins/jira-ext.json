@@ -1,0 +1,60 @@
+{
+  "buildDate": "Jan 04, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-httpclient3-api",
+      "optional": false,
+      "version": "3.1-3"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.1"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.87"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dalvizu",
+      "name": "Dan Alvizu"
+    }
+  ],
+  "excerpt": "A plugin for Jenkins CI to update JIRA tickets in an extensible way: both what to update and how to up date are exposed as Extension Points",
+  "gav": "org.jenkins-ci.plugins:jira-ext:114.v7b_8b_1d4274c6",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21131/jira-ext",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21131"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "external"
+  ],
+  "name": "jira-ext",
+  "popularity": 1215,
+  "previousTimestamp": "2023-08-01T16:32:17.00Z",
+  "previousVersion": "0.10",
+  "releaseTimestamp": "2024-01-04T13:41:45.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/jira-ext-plugin",
+  "sha1": "E6ToE4yD+FBGJDuVavlX6t2RToE=",
+  "sha256": "OLgt8LDoKziIT1udUShN3pgqqAE6U/Heuq9BHZTdCMc=",
+  "size": 640451,
+  "title": "jira-ext",
+  "url": "https://updates.jenkins.io/download/plugins/jira-ext/114.v7b_8b_1d4274c6/jira-ext.hpi",
+  "version": "114.v7b_8b_1d4274c6",
+  "wiki": "https://plugins.jenkins.io/jira-ext"
+}

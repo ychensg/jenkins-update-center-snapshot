@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "74.v93d5eb_813d5f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin dispenses beer",
+  "gav": "org.jenkins-ci.plugins:beer:104.v3c4e67fa_1b_f5",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/beer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/beer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "beer",
+  "popularity": 63,
+  "previousTimestamp": "2022-10-20T10:41:50.00Z",
+  "previousVersion": "42.v776b_04d96de3",
+  "releaseTimestamp": "2025-01-22T22:14:48.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/beer-plugin",
+  "sha1": "E+Zvb4UeVb1qdqMPm1CLYiMUm0Y=",
+  "sha256": "7JePrE6cQM1p+cnUkwoRqlJ/YPITFeC3HrL6K9e4r44=",
+  "size": 4880485,
+  "title": "beer",
+  "url": "https://updates.jenkins.io/download/plugins/beer/104.v3c4e67fa_1b_f5/beer.hpi",
+  "version": "104.v3c4e67fa_1b_f5",
+  "wiki": "https://plugins.jenkins.io/beer"
+}

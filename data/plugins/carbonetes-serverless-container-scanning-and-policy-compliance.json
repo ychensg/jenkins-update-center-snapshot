@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 29, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "carbonetes",
+      "name": "Carbonetes Engineering"
+    }
+  ],
+  "excerpt": "Seamlessly integrates comprehensive container analysis directly into your CI/CD pipeline. Upon committing your code, the Jenkins plug-in automatically initiates a comprehensive container analysis scan. The results of that scan are compared to the applicable policy to determine whether the container should build or not. The insight from the analysis and the policy evaluation are embedded right inside Jenkins making it easy to find and resolve issues without ever leaving Jenkins.",
+  "gav": "io.jenkins.plugins:carbonetes-serverless-container-scanning-and-policy-compliance:1.9",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28424/carbonetes-serverless-container-scanning-and-policy-compliance",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28424"
+    }
+  ],
+  "labels": [],
+  "name": "carbonetes-serverless-container-scanning-and-policy-compliance",
+  "popularity": 5,
+  "previousTimestamp": "2021-10-23T07:41:55.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2021-10-29T08:27:44.00Z",
+  "requiredCore": "2.286",
+  "scm": "https://github.com/jenkinsci/carbonetes-serverless-container-scanning-and-policy-compliance-plugin",
+  "sha1": "cQw2p7laDk1iwX83VZurLK+5ICU=",
+  "sha256": "Wra5pqmzUIK/J8+EPk925UVVX5IpBB1rJ2+2EZtbrqY=",
+  "size": 3383176,
+  "title": "Carbonetes Serverless Container Scanning and Policy Compliance",
+  "url": "https://updates.jenkins.io/download/plugins/carbonetes-serverless-container-scanning-and-policy-compliance/1.9/carbonetes-serverless-container-scanning-and-policy-compliance.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/carbonetes-serverless-container-scanning-and-policy-compliance"
+}

@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jun 18, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "acunetix",
+      "name": "Acunetix Ltd"
+    }
+  ],
+  "excerpt": "Plugin for starting Acunetix Premium scans",
+  "gav": "com.acunetix:acunetix:1.2.14",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22024/acunetix",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22024"
+    }
+  ],
+  "labels": [],
+  "name": "acunetix",
+  "popularity": 152,
+  "previousTimestamp": "2021-03-29T15:44:08.00Z",
+  "previousVersion": "1.2.13",
+  "releaseTimestamp": "2021-06-18T13:29:09.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/acunetix-plugin",
+  "sha1": "ogT/4+dtZOYp8k/SeGMnOLATGhs=",
+  "sha256": "7XtgfHD6EhOCcHPTNaWYdrIx+cRyAbFx79QfqUI3+bY=",
+  "size": 30416,
+  "title": "Acunetix",
+  "url": "https://updates.jenkins.io/download/plugins/acunetix/1.2.14/acunetix.hpi",
+  "version": "1.2.14",
+  "wiki": "https://plugins.jenkins.io/acunetix"
+}

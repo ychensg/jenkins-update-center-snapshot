@@ -1,0 +1,87 @@
+{
+  "buildDate": "Jul 10, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.5.1-2"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": false,
+      "version": "1.47"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.19"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "c0d3m0nky",
+      "name": "Alberto Bec"
+    },
+    {
+      "developerId": "vpasupathi",
+      "name": "vivek"
+    },
+    {
+      "developerId": "amoghng7",
+      "name": "Amogh"
+    }
+  ],
+  "excerpt": "This plugin uploads code and libraries to Fortify on Demand.",
+  "gav": "org.jenkins-ci.plugins:fortify-on-demand-uploader:8.0.1",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/fortify-on-demand-uploader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fortify-on-demand-uploader-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21222/fortify-on-demand-uploader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21222"
+    }
+  ],
+  "labels": [
+    "devops",
+    "devsecops",
+    "external",
+    "misc",
+    "report",
+    "security"
+  ],
+  "name": "fortify-on-demand-uploader",
+  "popularity": 407,
+  "previousTimestamp": "2024-04-01T17:28:26.00Z",
+  "previousVersion": "8.0",
+  "releaseTimestamp": "2024-07-10T22:45:42.00Z",
+  "requiredCore": "2.375",
+  "scm": "https://github.com/jenkinsci/fortify-on-demand-uploader-plugin",
+  "sha1": "evg8NacZLTISTbJrmmyeKAZCtSw=",
+  "sha256": "DoqM7vWoGfAVQsK5PkAzwyR/Kl6LyciVi4wxNpqgumI=",
+  "size": 3604662,
+  "title": "Fortify on Demand",
+  "url": "https://updates.jenkins.io/download/plugins/fortify-on-demand-uploader/8.0.1/fortify-on-demand-uploader.hpi",
+  "version": "8.0.1",
+  "wiki": "https://plugins.jenkins.io/fortify-on-demand-uploader"
+}

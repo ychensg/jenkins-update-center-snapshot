@@ -1,0 +1,86 @@
+{
+  "buildDate": "Oct 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-scm-step",
+      "optional": true,
+      "version": "400.v6b_89a_1317c9a_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.1"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lvaikunt",
+      "name": "Lakshmi Narasimhan Vaikuntam"
+    },
+    {
+      "developerId": "davidjwriter",
+      "name": "David Meyer"
+    },
+    {
+      "developerId": "sbabno",
+      "name": "Sean Babineau"
+    },
+    {
+      "developerId": "nitinjirawal",
+      "name": "Nitin Rawal"
+    },
+    {
+      "developerId": "sahilkmansuriibm",
+      "name": "Sahil Mansuri"
+    },
+    {
+      "developerId": "prabodhmairh",
+      "name": "Prabodh"
+    },
+    {
+      "developerId": "ShreeB11"
+    },
+    {
+      "developerId": "sunitahansdah",
+      "name": "Sunita"
+    }
+  ],
+  "excerpt": "Integrates <a href=\"https://jazz.net/products/rational-team-concert/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> Rational Team Concert </a>",
+  "gav": "org.jenkins-ci.plugins:teamconcert:2.4.6",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17631/teamconcert",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17631"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "teamconcert",
+  "popularity": 698,
+  "previousTimestamp": "2026-02-02T11:01:42.00Z",
+  "previousVersion": "2.4.5",
+  "releaseTimestamp": "2026-10-21T05:27:02.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/teamconcert-plugin",
+  "sha1": "bmexprKguZtJC2Y13oW/W881jvg=",
+  "sha256": "xJo8TMuuIktlVKXuw03ejEE9ajX7foYvUnpEXAdqTp8=",
+  "size": 18034163,
+  "title": "Team Concert",
+  "url": "https://updates.jenkins.io/download/plugins/teamconcert/2.4.6/teamconcert.hpi",
+  "version": "2.4.6",
+  "wiki": "https://plugins.jenkins.io/teamconcert"
+}

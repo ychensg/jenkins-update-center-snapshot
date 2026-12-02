@@ -1,0 +1,50 @@
+{
+  "buildDate": "Mar 09, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oms",
+      "name": "hanseob"
+    }
+  ],
+  "excerpt": "Two-Factor Authentication for Jenkins using OMPASS. Adds a second authentication step after primary login (LDAP, AD, Jenkins DB, etc.) using the OMPASS mobile authenticator app.",
+  "gav": "io.jenkins.plugins:ompass-2fa:1.0.011.vda_e03a_9fea_b_9",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ompass-2fa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ompass-2fa-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "ompass-2fa",
+  "popularity": 6,
+  "releaseTimestamp": "2026-03-09T04:30:56.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/ompass-2fa-plugin",
+  "sha1": "pHY1pRTLYybGtWKkSxcq+kLP3HY=",
+  "sha256": "aGlgw1NyXXuLnHBC8uQ9P7Kz9bTodSY84AQK7fH/oGQ=",
+  "size": 52270,
+  "title": "OMPASS 2FA Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/ompass-2fa/1.0.011.vda_e03a_9fea_b_9/ompass-2fa.hpi",
+  "version": "1.0.011.vda_e03a_9fea_b_9",
+  "wiki": "https://plugins.jenkins.io/ompass-2fa"
+}

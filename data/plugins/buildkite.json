@@ -1,0 +1,74 @@
+{
+  "buildDate": "Aug 07, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-150.veb_76e719855b_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4173.v4a_1fd14533f1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "706.v518c5dcb_24c0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1419.v2337d1ceceef"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "isaacsu_buildkite",
+      "name": "Isaac"
+    },
+    {
+      "developerId": "owenmehegan",
+      "name": "Owen Mehegan"
+    }
+  ],
+  "excerpt": "A Buildkite Jenkins plugin.",
+  "gav": "io.jenkins.plugins:buildkite:1.22.v11fef623d49e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/buildkite-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buildkite-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "buildkite",
+  "popularity": 13,
+  "releaseTimestamp": "2025-08-07T06:15:38.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/buildkite-plugin",
+  "sha1": "VsXTKw6kIsfHeG18SnNEVTlP05Y=",
+  "sha256": "UtBkG6Jlof9xi35KkE3/gCx0bOkg83m10Xuvyu9ZYwM=",
+  "size": 24198,
+  "title": "Buildkite",
+  "url": "https://updates.jenkins.io/download/plugins/buildkite/1.22.v11fef623d49e/buildkite.hpi",
+  "version": "1.22.v11fef623d49e",
+  "wiki": "https://plugins.jenkins.io/buildkite"
+}

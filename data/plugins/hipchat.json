@@ -1,0 +1,83 @@
+{
+  "buildDate": "Sep 12, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.5"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "0.2"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aldaris",
+      "name": "aldaris"
+    },
+    {
+      "developerId": "darrinholst",
+      "name": "Darrin Holst"
+    }
+  ],
+  "excerpt": "This plugin is a HipChat notifier that can publish build status to HipChat rooms.",
+  "gav": "org.jvnet.hudson.plugins:hipchat:2.2.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hipchat-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hipchat-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17524/hipchat",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17524"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "hipchat",
+  "popularity": 757,
+  "previousTimestamp": "2018-08-20T19:42:57.00Z",
+  "previousVersion": "2.2.0",
+  "releaseTimestamp": "2018-09-12T18:55:11.00Z",
+  "requiredCore": "2.17",
+  "scm": "https://github.com/jenkinsci/hipchat-plugin",
+  "sha1": "trxJuqiq3UaiHlLCjKZJZCauN+Y=",
+  "sha256": "XChWZMYpRcdddZfosLyFU3Aprhv4Cu3wZN3yxOu0vcs=",
+  "size": 2721442,
+  "title": "HipChat",
+  "url": "https://updates.jenkins.io/download/plugins/hipchat/2.2.1/hipchat.hpi",
+  "version": "2.2.1",
+  "wiki": "https://plugins.jenkins.io/hipchat"
+}

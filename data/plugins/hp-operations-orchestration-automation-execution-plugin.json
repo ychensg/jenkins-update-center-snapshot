@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jul 05, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "franky4ro",
+      "name": "Dan Albu"
+    }
+  ],
+  "excerpt": "This plugin enables executing HP Operations Orchestration flows as build-steps.",
+  "gav": "org.jenkins-ci.plugins:hp-operations-orchestration-automation-execution-plugin:2.1.1",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17544/hp-operations-orchestration-automation-execution-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17544"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc"
+  ],
+  "name": "hp-operations-orchestration-automation-execution-plugin",
+  "popularity": 18,
+  "previousTimestamp": "2015-05-13T08:53:33.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2016-07-05T04:58:29.00Z",
+  "requiredCore": "1.458",
+  "scm": "https://github.com/jenkinsci/hp-operations-orchestration-plugin",
+  "sha1": "ahYSCCERT9F/d/eZzJltZ0LNMgA=",
+  "sha256": "LVtvzrdZ7lipTMiODXy2EJ9syIh0flP5tct0dMjEXP8=",
+  "size": 2121892,
+  "title": "HP Operations Orchestration Automation Execution",
+  "url": "https://updates.jenkins.io/download/plugins/hp-operations-orchestration-automation-execution-plugin/2.1.1/hp-operations-orchestration-automation-execution-plugin.hpi",
+  "version": "2.1.1",
+  "wiki": "https://plugins.jenkins.io/hp-operations-orchestration-automation-execution-plugin"
+}

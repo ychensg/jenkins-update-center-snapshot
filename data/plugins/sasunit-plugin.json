@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jul 14, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "hmsanalyticalsoftware",
+      "name": "Andreas Mangold"
+    }
+  ],
+  "excerpt": "This plug-in adds support for SASUnit the Unit Testing Framework for SAS",
+  "gav": "org.jenkins-ci.plugins:sasunit-plugin:1.024",
+  "health": 75,
+  "labels": [
+    "builder"
+  ],
+  "name": "sasunit-plugin",
+  "popularity": 18,
+  "previousTimestamp": "2015-07-14T05:25:36.00Z",
+  "previousVersion": "1.023",
+  "releaseTimestamp": "2015-07-14T05:38:42.00Z",
+  "requiredCore": "1.532.3",
+  "scm": "https://github.com/jenkinsci/sasunit-plugin",
+  "sha1": "9tjqwp8mnF7wTSCryHkZXJVkZBU=",
+  "sha256": "EqaKi7PwQrXwYUyn7wTrS7WvVGIC2RjYQK+ZKIQfsBY=",
+  "size": 28802,
+  "title": "SASUnit",
+  "url": "https://updates.jenkins.io/download/plugins/sasunit-plugin/1.024/sasunit-plugin.hpi",
+  "version": "1.024",
+  "wiki": "https://plugins.jenkins.io/sasunit-plugin"
+}

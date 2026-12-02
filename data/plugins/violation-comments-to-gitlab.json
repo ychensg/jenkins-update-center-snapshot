@@ -1,0 +1,64 @@
+{
+  "buildDate": "Mar 24, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tomasbjerre",
+      "name": "Tomas Bjerre"
+    }
+  ],
+  "excerpt": "Finds violations reported by code analyzers and comments GitLab merge requests with them.",
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-gitlab:2.62.0",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21984/violation-comments-to-gitlab",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21984"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "devops",
+    "gitlab",
+    "pipeline",
+    "post-build",
+    "report"
+  ],
+  "name": "violation-comments-to-gitlab",
+  "popularity": 1597,
+  "previousTimestamp": "2024-03-02T07:55:45.00Z",
+  "previousVersion": "2.61.1",
+  "releaseTimestamp": "2024-03-24T17:43:30.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin",
+  "sha1": "TPadUbowvrOm3RpW56FodrbAggI=",
+  "sha256": "RPl6lq9jh/KytQqivS9Druwo2L33bd9E+Pl0KPDbEIg=",
+  "size": 9030404,
+  "title": "Violation Comments to GitLab",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-gitlab/2.62.0/violation-comments-to-gitlab.hpi",
+  "version": "2.62.0",
+  "wiki": "https://plugins.jenkins.io/violation-comments-to-gitlab"
+}

@@ -1,0 +1,89 @@
+{
+  "buildDate": "Sep 21, 2023",
+  "compatibleSinceVersion": "2020.2",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": true,
+      "version": "2.5"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "2.0"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.0"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.58"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "scm-api",
+      "optional": true,
+      "version": "2.1.1"
+    },
+    {
+      "name": "structs",
+      "optional": true,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelbaron",
+      "name": "Michael Baron"
+    },
+    {
+      "developerId": "klocwork",
+      "name": "Klocwork by Perforce"
+    }
+  ],
+  "excerpt": "This plugin allows for automated Klocwork analysis as part of your ci process.",
+  "gav": "org.jenkins-ci.plugins:klocwork:2023.3.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15906/klocwork",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15906"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/klocwork-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/klocwork-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "klocwork",
+  "popularity": 602,
+  "previousTimestamp": "2023-07-24T19:43:41.00Z",
+  "previousVersion": "2023.2",
+  "releaseTimestamp": "2023-09-21T19:21:08.00Z",
+  "requiredCore": "1.658",
+  "scm": "https://github.com/jenkinsci/klocwork-plugin",
+  "sha1": "EnU5C/83kofXuw2aT+bzJ/b1EDA=",
+  "sha256": "pOZ9rnLoECyqZeh1zuADomNxLUeTM5HKARPkcCOOFfM=",
+  "size": 1543180,
+  "title": "Klocwork Analysis",
+  "url": "https://updates.jenkins.io/download/plugins/klocwork/2023.3.1/klocwork.hpi",
+  "version": "2023.3.1",
+  "wiki": "https://plugins.jenkins.io/klocwork"
+}

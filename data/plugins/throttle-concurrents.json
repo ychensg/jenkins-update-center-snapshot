@@ -1,0 +1,83 @@
+{
+  "buildDate": "Jan 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1434.v1b_595c29ddd7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "968.v8f17397e87b_8"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows for throttling the number of concurrent builds of a project running per node or globally.",
+  "gav": "org.jenkins-ci.plugins:throttle-concurrents:625.vc8b_e469e9a_b_c",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/throttle-concurrent-builds-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/throttle-concurrent-builds-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "cluster",
+    "slaves"
+  ],
+  "name": "throttle-concurrents",
+  "popularity": 18479,
+  "previousTimestamp": "2025-12-29T21:17:34.00Z",
+  "previousVersion": "624.vc427fa_e0e503",
+  "releaseTimestamp": "2026-01-16T15:29:41.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/throttle-concurrent-builds-plugin",
+  "sha1": "exYFFfJGnJIDvMZkt5MLa85cTIA=",
+  "sha256": "5KHPUX3AtPrlWSqVH3jhdJOgBkCxYBFaNatR/ZI0R04=",
+  "size": 47467,
+  "title": "Throttle Concurrent Builds",
+  "url": "https://updates.jenkins.io/download/plugins/throttle-concurrents/625.vc8b_e469e9a_b_c/throttle-concurrents.hpi",
+  "version": "625.vc8b_e469e9a_b_c",
+  "wiki": "https://plugins.jenkins.io/throttle-concurrents"
+}

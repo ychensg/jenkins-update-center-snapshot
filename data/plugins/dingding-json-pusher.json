@@ -1,0 +1,47 @@
+{
+  "buildDate": "Aug 11, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.63"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "huijian_zintow",
+      "name": "Huijian Zintow"
+    }
+  ],
+  "excerpt": "Dingding Notification",
+  "gav": "com.zintow:dingding-json-pusher:2.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23030/dingding-json-pusher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23030"
+    }
+  ],
+  "labels": [],
+  "name": "dingding-json-pusher",
+  "popularity": 682,
+  "previousTimestamp": "2017-07-07T08:32:49.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-08-11T08:15:33.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/dingding-json-pusher-plugin",
+  "sha1": "XnRnpVQYhRojAFDv15PaMxXaaQM=",
+  "sha256": "be1Vhf0/YgYfmSTJtwtn8f/5nAYc0QkyVRKDtfP6oaw=",
+  "size": 379707,
+  "title": "Dingding JSON Pusher",
+  "url": "https://updates.jenkins.io/download/plugins/dingding-json-pusher/2.0/dingding-json-pusher.hpi",
+  "version": "2.0",
+  "wiki": "https://plugins.jenkins.io/dingding-json-pusher"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jun 21, 2013",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.3"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Simple cloud-based load testing for your web apps/apis with thousands of connections via the loader.io API - by SendGrid Labs.",
+  "gav": "io.loader:loaderio-jenkins-plugin:1.0.1",
+  "health": 0,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17658/loaderio-jenkins-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17658"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build",
+    "adopt-this-plugin"
+  ],
+  "name": "loaderio-jenkins-plugin",
+  "popularity": 6,
+  "previousTimestamp": "2013-06-14T15:24:56.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2013-06-21T12:29:54.00Z",
+  "requiredCore": "1.509.1",
+  "sha1": "ctEH91RJaxbxOoj6bOdqX/9urxI=",
+  "sha256": "bFC8qZtxCQVDKtEGnYS2gc3dUN4uosWIL2cQ5Pwoxaw=",
+  "size": 1563904,
+  "title": "loader.io",
+  "url": "https://updates.jenkins.io/download/plugins/loaderio-jenkins-plugin/1.0.1/loaderio-jenkins-plugin.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/loaderio-jenkins-plugin"
+}

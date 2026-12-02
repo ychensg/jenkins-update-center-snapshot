@@ -1,0 +1,98 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1402.1405.vc96e74964250"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Common utility implementations to build Pipeline Plugin",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-support:1035.v6a_23b_e298a_5d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-support-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-support-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "misc"
+  ],
+  "name": "workflow-support",
+  "popularity": 229361,
+  "previousTimestamp": "2026-10-26T16:11:54.00Z",
+  "previousVersion": "1028.vc22910142650",
+  "releaseTimestamp": "2026-11-12T19:25:35.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/workflow-support-plugin",
+  "sha1": "cTXS9rl5CMF4IZMkrZVB3Y6OMkk=",
+  "sha256": "nihPPMHpeoOZan2xwmQARFgbolQq4UU/SlvPvXuUCjc=",
+  "size": 416931,
+  "title": "Pipeline: Supporting APIs",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-support/1035.v6a_23b_e298a_5d/workflow-support.hpi",
+  "version": "1035.v6a_23b_e298a_5d",
+  "wiki": "https://plugins.jenkins.io/workflow-support"
+}

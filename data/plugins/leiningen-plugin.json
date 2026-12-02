@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 25, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Build projects with leiningen",
+  "gav": "org.jenkins-ci.plugins:leiningen-plugin:0.5.6",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/leiningen-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/leiningen-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "leiningen-plugin",
+  "popularity": 44,
+  "previousTimestamp": "2012-10-29T14:00:33.00Z",
+  "previousVersion": "0.5.5",
+  "releaseTimestamp": "2013-09-25T19:00:22.00Z",
+  "requiredCore": "1.509.3",
+  "scm": "https://github.com/jenkinsci/leiningen-plugin",
+  "sha1": "fZJOPxTOX8TqCdO2JDGmPYwWjVo=",
+  "sha256": "avIUk2loTRN+3fIzVpsSmk7spxkZlmmCLD7YwhZUZJE=",
+  "size": 11401,
+  "title": "leiningen-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/leiningen-plugin/0.5.6/leiningen-plugin.hpi",
+  "version": "0.5.6",
+  "wiki": "https://plugins.jenkins.io/leiningen-plugin"
+}

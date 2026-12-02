@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 13, 2020",
+  "compatibleSinceVersion": "1.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.7"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nolequen",
+      "name": "Anton Potsyus"
+    }
+  ],
+  "excerpt": "The plugin allows to send messages to ICQ and MyTeam.",
+  "gav": "org.jenkins-ci.plugins:icq-notification:2.0.0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25036/icq-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25036"
+    }
+  ],
+  "labels": [
+    "notification",
+    "notifier"
+  ],
+  "name": "icq-notification",
+  "popularity": 6,
+  "previousTimestamp": "2019-04-30T17:57:01.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2020-11-13T10:15:06.00Z",
+  "requiredCore": "2.68",
+  "scm": "https://github.com/jenkinsci/icq-notification-plugin",
+  "sha1": "40b7wAKZoqcSNu6Hy32lfma3MBY=",
+  "sha256": "/4iaHgFvq43NiJapetlqy3wFu0rCshcJqJtqSjyRfFQ=",
+  "size": 2915372,
+  "title": "ICQ and MyTeam Notification",
+  "url": "https://updates.jenkins.io/download/plugins/icq-notification/2.0.0/icq-notification.hpi",
+  "version": "2.0.0",
+  "wiki": "https://plugins.jenkins.io/icq-notification"
+}

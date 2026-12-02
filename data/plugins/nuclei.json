@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jun 22, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "forgedhallpass",
+      "name": "forgedhallpass"
+    }
+  ],
+  "excerpt": "Nuclei Open-Source Vulnerability Scanner integration<br /> For more info visit: <a href=\"https://nuclei.projectdiscovery.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://nuclei.projectdiscovery.io</a><a href=\"https://github.com/projectdiscovery/nuclei\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">https://github.com/projectdiscovery/nuclei</a>",
+  "gav": "io.jenkins.plugins:nuclei:1.0.0",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nuclei-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nuclei-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devsecops",
+    "security"
+  ],
+  "name": "nuclei",
+  "popularity": 21,
+  "releaseTimestamp": "2021-06-22T19:01:20.00Z",
+  "requiredCore": "2.200",
+  "scm": "https://github.com/jenkinsci/nuclei-plugin",
+  "sha1": "ckT5cNpLs4L+RFc4yg0BkZSNOIA=",
+  "sha256": "G8oGdsoa0ZsH90w54sc6ipc0QwWAPpPQL+F4aQ5zWF4=",
+  "size": 388806,
+  "title": "Nuclei",
+  "url": "https://updates.jenkins.io/download/plugins/nuclei/1.0.0/nuclei.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/nuclei"
+}

@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 26, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Add the Description column.",
+  "gav": "org.jenkins-ci.plugins:description-column-plugin:1.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15910/description-column-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15910"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "description-column-plugin",
+  "popularity": 381,
+  "previousTimestamp": "2011-08-20T13:12:30.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2011-08-26T19:57:09.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/description-column-plugin",
+  "sha1": "snbs4E4kUVEwJzqfbDqW23fM1Vg=",
+  "sha256": "Nsg/lyh76T7RcQ8LxBc5mZbQ0V1xDfbqupZlXFmCI9g=",
+  "size": 18344,
+  "title": "Description Column",
+  "url": "https://updates.jenkins.io/download/plugins/description-column-plugin/1.3/description-column-plugin.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/description-column-plugin"
+}

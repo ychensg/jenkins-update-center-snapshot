@@ -1,0 +1,40 @@
+{
+  "buildDate": "Jun 22, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.28"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wentwrong",
+      "name": "Pavel R"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://devexpress.github.io/testcafe/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestCafe</a> with Jenkins.",
+  "gav": "io.jenkins.plugins:testcafe:1.0",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27421/testcafe",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27421"
+    }
+  ],
+  "labels": [],
+  "name": "testcafe",
+  "popularity": 98,
+  "releaseTimestamp": "2020-06-22T06:11:53.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/testcafe-plugin",
+  "sha1": "JlXtysy3TV4BnBNWvObXhZWLWNg=",
+  "sha256": "nCwy79JrT4uukOHfhMVH6dJnj4e/Cg9WkQYVagiXjyQ=",
+  "size": 19349,
+  "title": "TestCafe",
+  "url": "https://updates.jenkins.io/download/plugins/testcafe/1.0/testcafe.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/testcafe"
+}

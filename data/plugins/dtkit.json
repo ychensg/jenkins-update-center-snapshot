@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 27, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "gbois",
+      "name": "Gregory Boissinot"
+    },
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "This plugin provides converts reports in one format to a another format.",
+  "gav": "org.jenkins-ci.plugins:dtkit:2.1.3",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16031/dtkit",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16031"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "dtkit",
+  "popularity": 186,
+  "previousTimestamp": "2015-07-17T07:05:01.00Z",
+  "previousVersion": "2.1.2",
+  "releaseTimestamp": "2015-10-27T22:12:13.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/dtkit-plugin",
+  "sha1": "v3ngA6iTPj3z92hL6j6kwa4OCb0=",
+  "sha256": "wYn8rmUqb9qsFJOjQUxFeJKxnSeyffkb02QOAGOzcwI=",
+  "size": 3326603,
+  "title": "DTKit",
+  "url": "https://updates.jenkins.io/download/plugins/dtkit/2.1.3/dtkit.hpi",
+  "version": "2.1.3",
+  "wiki": "https://plugins.jenkins.io/dtkit"
+}

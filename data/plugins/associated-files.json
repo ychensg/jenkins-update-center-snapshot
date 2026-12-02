@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 27, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows for marking files or directories outside of Jenkins as related to a build.",
+  "gav": "org.jenkinsci.plugins:associated-files:0.2.1",
+  "health": 30,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17473/associated-files",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17473"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "adopt-this-plugin"
+  ],
+  "name": "associated-files",
+  "popularity": 41,
+  "previousTimestamp": "2012-03-23T20:57:38.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2012-08-27T15:36:23.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/associated-files-plugin",
+  "sha1": "TXHl3auAG4wvX6g1vuwpxX6rtu8=",
+  "sha256": "8kJOerY5H4HQftzCOoPxXXx397ZFXYLpTxMAPmnbL3Q=",
+  "size": 25154,
+  "title": "Associated Files",
+  "url": "https://updates.jenkins.io/download/plugins/associated-files/0.2.1/associated-files.hpi",
+  "version": "0.2.1",
+  "wiki": "https://plugins.jenkins.io/associated-files"
+}

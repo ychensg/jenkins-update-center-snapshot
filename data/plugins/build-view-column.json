@@ -1,0 +1,35 @@
+{
+  "buildDate": "Jun 17, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds a new abstraction for rendering a list of builds as a table.",
+  "gav": "org.jenkins-ci.plugins:build-view-column:0.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17625/build-view-column",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17625"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "build-view-column",
+  "popularity": 619,
+  "previousTimestamp": "2013-07-25T18:56:14.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2016-06-17T14:43:48.00Z",
+  "requiredCore": "1.609.3",
+  "scm": "https://github.com/jenkinsci/build-view-column-plugin",
+  "sha1": "0EnCaKUVM4wJHULm3vJkle290sM=",
+  "sha256": "oI7S4qqBYtK4s/uocMQaZx3YJ2FIlsHHsEzEOxAho4A=",
+  "size": 11011,
+  "title": "Build View Column",
+  "url": "https://updates.jenkins.io/download/plugins/build-view-column/0.3/build-view-column.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/build-view-column"
+}

@@ -1,0 +1,97 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "jamesdumay",
+      "name": "James Dumay"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "This plugin allows users to favorite a job.",
+  "gav": "org.jvnet.hudson.plugins:favorite:2.275.v84e8229f6164",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/favorite-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/favorite-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "misc",
+    "ui",
+    "user"
+  ],
+  "name": "favorite",
+  "popularity": 61546,
+  "previousTimestamp": "2026-04-30T21:50:04.00Z",
+  "previousVersion": "2.267.vb_90d08408081",
+  "releaseTimestamp": "2026-11-16T12:56:18.00Z",
+  "requiredCore": "2.562",
+  "scm": "https://github.com/jenkinsci/favorite-plugin",
+  "sha1": "d4QpJy5N1r5JlZ2R6wcO11Wfczg=",
+  "sha256": "fekLlSH7MRcpsK1376VnPmAgQ8XbrsjBmiEOEpWjY0w=",
+  "size": 33118,
+  "title": "Favorite",
+  "url": "https://updates.jenkins.io/download/plugins/favorite/2.275.v84e8229f6164/favorite.hpi",
+  "version": "2.275.v84e8229f6164",
+  "wiki": "https://plugins.jenkins.io/favorite"
+}

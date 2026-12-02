@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 14, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mikee805",
+      "name": "mike epstein"
+    }
+  ],
+  "excerpt": "This plugin is used to query <a href=\"https://www.elastic.co/products/elasticsearch\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">elasticsearch</a>",
+  "gav": "org.jenkins-ci.plugins:elasticsearch-query:1.2",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21036/elasticsearch-query",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21036"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "elasticsearch-query",
+  "popularity": 62,
+  "previousTimestamp": "2015-12-13T23:03:06.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2015-12-14T07:49:22.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/elasticsearch-query-plugin",
+  "sha1": "NATir6OuzKutJdWgq5XgqKg+iYM=",
+  "sha256": "LBMg+AAQIgO8U9V9KkS99d7mEUkhfMnrFgX26T5Z/IE=",
+  "size": 3207138,
+  "title": "Elasticsearch Query",
+  "url": "https://updates.jenkins.io/download/plugins/elasticsearch-query/1.2/elasticsearch-query.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/elasticsearch-query"
+}

@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 24, 2016",
+  "compatibleSinceVersion": "1.29",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.11.2-0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vbathke",
+      "name": "Victor Bathke"
+    }
+  ],
+  "excerpt": "Display screenshots and stacktraces while your UI Test Suit builds.",
+  "gav": "org.jenkins-ci.plugins:ui-test-capture:1.0.43",
+  "health": 61,
+  "labels": [
+    "report"
+  ],
+  "name": "ui-test-capture",
+  "popularity": 59,
+  "previousTimestamp": "2016-02-24T01:28:29.00Z",
+  "previousVersion": "1.0.42",
+  "releaseTimestamp": "2016-02-24T02:39:12.00Z",
+  "requiredCore": "1.599",
+  "scm": "https://github.com/jenkinsci/ui-test-capture-plugin",
+  "sha1": "iQzZpPYo+zcduVPlAFKJjiuksas=",
+  "sha256": "pfYkQfWX/WLtkMCQPggzzNqMbXWV8C4DXH1Fi9iRO3c=",
+  "size": 4504100,
+  "title": "UI Test Capture",
+  "url": "https://updates.jenkins.io/download/plugins/ui-test-capture/1.0.43/ui-test-capture.hpi",
+  "version": "1.0.43",
+  "wiki": "https://plugins.jenkins.io/ui-test-capture"
+}

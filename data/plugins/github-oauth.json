@@ -1,0 +1,107 @@
+{
+  "buildDate": "Jan 19, 2026",
+  "compatibleSinceVersion": "0.3",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.0-166.v72a_6d74b_870f"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "806.vb_b_688f609ee9"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.321-488.v9b_c0da_9533f8"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1824.v046257273408"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "849.v0cd64ed7e531"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "krzwrd",
+      "name": "Christopher"
+    },
+    {
+      "developerId": "sag47",
+      "name": "Sam Gleske"
+    },
+    {
+      "developerId": "scurvy",
+      "name": "Andreas Nygard"
+    },
+    {
+      "developerId": "skottler",
+      "name": "Sam Kottler"
+    },
+    {
+      "developerId": "surya548",
+      "name": "surya gaddipati"
+    }
+  ],
+  "excerpt": "Authentication plugin using GitHub OAuth to provide authentication and authorization capabilities for GitHub and GitHub Enterprise.",
+  "gav": "org.jenkins-ci.plugins:github-oauth:685.v53b_070455063",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15900/github-oauth",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15900"
+    }
+  ],
+  "labels": [
+    "github",
+    "security",
+    "user"
+  ],
+  "name": "github-oauth",
+  "popularity": 9933,
+  "previousTimestamp": "2025-12-31T19:01:02.00Z",
+  "previousVersion": "683.v04a_a_b_e9d7e07",
+  "releaseTimestamp": "2026-01-19T17:02:34.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/github-oauth-plugin",
+  "sha1": "oRhym5kG/F2jNVEFk2hcmHuJvJc=",
+  "sha256": "lYYa/uY9RXdoINfJrSqJ1BnJIBp0CHr4GxcR0HF2ZtM=",
+  "size": 59059,
+  "title": "GitHub Authentication",
+  "url": "https://updates.jenkins.io/download/plugins/github-oauth/685.v53b_070455063/github-oauth.hpi",
+  "version": "685.v53b_070455063",
+  "wiki": "https://plugins.jenkins.io/github-oauth"
+}

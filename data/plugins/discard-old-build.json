@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 03, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Discard older builds based on additional critera like build log size / build status / build age / build intervals / build counts / and build log regular expression.",
+  "gav": "jp.shiftinc.jenkins.plugins:discard-old-build:1.08",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/discard-old-build-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/discard-old-build-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build"
+  ],
+  "name": "discard-old-build",
+  "popularity": 5299,
+  "previousTimestamp": "2022-12-14T18:19:09.00Z",
+  "previousVersion": "1.07",
+  "releaseTimestamp": "2025-02-03T18:36:45.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/discard-old-build-plugin",
+  "sha1": "UwWWq+bG9xxwiwqV/TNl/TgR9IE=",
+  "sha256": "RW+NFdveXhGTwgMyj4mQhmvvz3I07tuV84eoD1EJTa0=",
+  "size": 18153,
+  "title": "Discard Old Build",
+  "url": "https://updates.jenkins.io/download/plugins/discard-old-build/1.08/discard-old-build.hpi",
+  "version": "1.08",
+  "wiki": "https://plugins.jenkins.io/discard-old-build"
+}

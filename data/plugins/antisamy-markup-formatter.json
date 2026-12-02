@@ -1,0 +1,55 @@
+{
+  "buildDate": "Feb 24, 2025",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "schristou",
+      "name": "Steven Christou"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "Uses the <a href=\"https://www.owasp.org/index.php/OWASP_Java_HTML_Sanitizer_Project\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">OWASP Java HTML Sanitizer</a> to allow safe-seeming HTML markup to be entered in project descriptions and the like.",
+  "gav": "org.jenkins-ci.plugins:antisamy-markup-formatter:173.v680e3a_b_69ff3",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/antisamy-markup-formatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/antisamy-markup-formatter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "antisamy-markup-formatter",
+  "popularity": 223915,
+  "previousTimestamp": "2023-08-03T22:29:52.00Z",
+  "previousVersion": "162.v0e6ec0fcfcf6",
+  "releaseTimestamp": "2025-02-24T15:37:04.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/antisamy-markup-formatter-plugin",
+  "sha1": "sF3hmLLNbdR0u/pRd3rV8eVzQBg=",
+  "sha256": "KbR2V5fybERXSicy3fnX2Y6gKDKVNSSX3Z7vhK7QEC8=",
+  "size": 243960,
+  "title": "OWASP Markup Formatter",
+  "url": "https://updates.jenkins.io/download/plugins/antisamy-markup-formatter/173.v680e3a_b_69ff3/antisamy-markup-formatter.hpi",
+  "version": "173.v680e3a_b_69ff3",
+  "wiki": "https://plugins.jenkins.io/antisamy-markup-formatter"
+}

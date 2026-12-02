@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 20, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "dashboard-view",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "therhino04",
+      "name": "Neil Rhine"
+    }
+  ],
+  "excerpt": "Plugin to display build times on the dashboard view",
+  "gav": "org.jenkins-ci.plugins:project-build-times:1.2.1",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18742/project-build-times",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18742"
+    }
+  ],
+  "labels": [],
+  "name": "project-build-times",
+  "popularity": 1059,
+  "previousTimestamp": "2014-05-16T22:08:50.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2014-05-20T01:35:51.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/project-build-times-plugin",
+  "sha1": "lpVfgIyCLlclVia+bzqfTmesYY8=",
+  "sha256": "L81NGFG3OcCCxWtuUApeBZntf0KDDEpdAK0mcwYuc7o=",
+  "size": 19365,
+  "title": "Project Build Times",
+  "url": "https://updates.jenkins.io/download/plugins/project-build-times/1.2.1/project-build-times.hpi",
+  "version": "1.2.1",
+  "wiki": "https://plugins.jenkins.io/project-build-times"
+}

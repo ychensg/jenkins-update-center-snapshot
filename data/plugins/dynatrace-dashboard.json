@@ -1,0 +1,63 @@
+{
+  "buildDate": "Mar 12, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dynatrace",
+      "name": "dynatrace"
+    },
+    {
+      "developerId": "wgottesheim",
+      "name": "Wolfgang Gottesheim"
+    }
+  ],
+  "excerpt": "Allows Dynatrace Application Monitoring test results to be published.",
+  "gav": "org.jenkins-ci.plugins:dynatrace-dashboard:2.1.5",
+  "health": 20,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dynatrace-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dynatrace-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23547/dynatrace-dashboard",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23547"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "dynatrace-dashboard",
+  "popularity": 78,
+  "previousTimestamp": "2019-09-03T06:38:58.00Z",
+  "previousVersion": "2.1.4",
+  "releaseTimestamp": "2020-03-12T12:16:42.00Z",
+  "requiredCore": "2.0",
+  "scm": "https://github.com/jenkinsci/dynatrace-plugin",
+  "sha1": "+7jNWoxo0ps4QhrSGkcdrVOjD0U=",
+  "sha256": "orODT4KbGTZHnyKcR0MkPAsJqMO4ltq4ZPa7xXmMuIU=",
+  "size": 7640078,
+  "title": "Dynatrace Application Monitoring",
+  "url": "https://updates.jenkins.io/download/plugins/dynatrace-dashboard/2.1.5/dynatrace-dashboard.hpi",
+  "version": "2.1.5",
+  "wiki": "https://plugins.jenkins.io/dynatrace-dashboard"
+}

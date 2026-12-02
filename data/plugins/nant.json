@@ -1,0 +1,35 @@
+{
+  "buildDate": "Dec 29, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a NAnt Builder for building .NET projects.",
+  "gav": "org.jenkins-ci.plugins:nant:248.vcc8a_3eec8db_a",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15561/nant",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15561"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "dotnet"
+  ],
+  "name": "nant",
+  "popularity": 1204,
+  "previousTimestamp": "2012-11-01T14:09:37.00Z",
+  "previousVersion": "1.4.3",
+  "releaseTimestamp": "2022-12-29T23:28:18.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/nant-plugin",
+  "sha1": "Q9UuxjHAwymW6PADO7Wk2J+MSeY=",
+  "sha256": "+BDa7sJHqvmkNyWjeFMZJbuRIEOyiOEoYRCFc+mgIRQ=",
+  "size": 17181,
+  "title": "NAnt",
+  "url": "https://updates.jenkins.io/download/plugins/nant/248.vcc8a_3eec8db_a/nant.hpi",
+  "version": "248.vcc8a_3eec8db_a",
+  "wiki": "https://plugins.jenkins.io/nant"
+}

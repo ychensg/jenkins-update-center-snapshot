@@ -1,0 +1,123 @@
+{
+  "buildDate": "Mar 03, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.980.v5a_cc0cb_25881"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "recampbell",
+      "name": "Ryan Campbell"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "A plugin for creating unique id&#39;s for Jenkins projects, builds and folders. Only intended to be used by other plugins for reporting Jenkins data to external systems.",
+  "gav": "org.jenkins-ci.plugins:unique-id:2.128.va_244465cf98a_",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19822/unique-id",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19822"
+    }
+  ],
+  "labels": [],
+  "name": "unique-id",
+  "popularity": 661,
+  "previousTimestamp": "2025-11-03T14:09:14.00Z",
+  "previousVersion": "2.125.vf125c93a_f982",
+  "releaseTimestamp": "2026-03-03T14:55:04.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/unique-id-plugin",
+  "sha1": "X+LAAxuGnsQYW1b766+6KetYOTQ=",
+  "sha256": "iWEQBpOpi0WQjJQEdXlMvZAW/jTpP6Im8SCUWK3kMO4=",
+  "size": 11508,
+  "title": "Unique ID Library",
+  "url": "https://updates.jenkins.io/download/plugins/unique-id/2.128.va_244465cf98a_/unique-id.hpi",
+  "version": "2.128.va_244465cf98a_",
+  "wiki": "https://plugins.jenkins.io/unique-id"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Nov 09, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jasperdrescher",
+      "name": "Jasper"
+    }
+  ],
+  "excerpt": "Adds node monitors that show the CPU model, the number of hardware threads, the total physical memory (RAM) and GPU models of each node in the node list. Supports Windows, Linux and macOS.",
+  "gav": "io.jenkins.plugins:specs-monitor:111.v69156f0cce3a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/specs-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/specs-monitor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "maven"
+  ],
+  "name": "specs-monitor",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-28T04:06:48.00Z",
+  "previousVersion": "102.v3729a_fe43a_71",
+  "releaseTimestamp": "2026-11-09T01:14:13.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/specs-monitor-plugin",
+  "sha1": "otCFlSn4dvkNACpzkCZQ99tc6Qc=",
+  "sha256": "lDRYFYtAwP5YCJTu2fnvhaZQFOkenWOSickdHvS4S1E=",
+  "size": 110584,
+  "title": "Specs Monitor",
+  "url": "https://updates.jenkins.io/download/plugins/specs-monitor/111.v69156f0cce3a_/specs-monitor.hpi",
+  "version": "111.v69156f0cce3a_",
+  "wiki": "https://plugins.jenkins.io/specs-monitor"
+}

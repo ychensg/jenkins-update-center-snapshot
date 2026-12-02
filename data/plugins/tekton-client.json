@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jun 18, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-389.va_5c7e45cd806"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "waveywaves",
+      "name": "Vibhav Bobade"
+    },
+    {
+      "developerId": "garethjevans",
+      "name": "Gareth Evans"
+    }
+  ],
+  "excerpt": "This plugin helps in the creation, and triggering of Tekton Pipeline Resources.",
+  "gav": "org.waveywaves.jenkins.plugins:tekton-client:1.1.0",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tekton-client-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tekton-client-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "tekton-client",
+  "popularity": 46,
+  "previousTimestamp": "2021-08-05T20:59:59.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2025-06-18T20:50:15.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/tekton-client-plugin",
+  "sha1": "jJA913m/5J7rytlTfylPp+hhA1I=",
+  "sha256": "M3VKP0DIqteWIN4w4J72EH9o6dv3k+MpeWiZMH2mfko=",
+  "size": 74826748,
+  "title": "Tekton Client",
+  "url": "https://updates.jenkins.io/download/plugins/tekton-client/1.1.0/tekton-client.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/tekton-client"
+}

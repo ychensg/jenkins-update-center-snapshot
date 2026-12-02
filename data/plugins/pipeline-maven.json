@@ -1,0 +1,167 @@
+{
+  "buildDate": "Jul 30, 2026",
+  "compatibleSinceVersion": "1333",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "coverage",
+      "optional": true,
+      "version": "2.3139.v731d2e83ea_8a_"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "1006.vc7366c201f57"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "725.ve52b_2328a_fde"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "flaky-test-handler",
+      "optional": true,
+      "version": "1.3.172.v35b_30de7fa_5b_"
+    },
+    {
+      "name": "htmlpublisher",
+      "optional": true,
+      "version": "427.1"
+    },
+    {
+      "name": "jgiven",
+      "optional": true,
+      "version": "0.15.1"
+    },
+    {
+      "name": "junit-attachments",
+      "optional": true,
+      "version": "367.v30757752b_2b_f"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "maven-invoker-plugin",
+      "optional": true,
+      "version": "2.5"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": true,
+      "version": "584.vdb_a_2cc3a_d07a_"
+    },
+    {
+      "name": "pipeline-maven-api",
+      "optional": false,
+      "version": "1760.v9a_a_e6dcb_0444"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1402.v94c9ce464861"
+    },
+    {
+      "name": "findbugs",
+      "optional": true,
+      "version": "5.0.0"
+    },
+    {
+      "name": "tasks",
+      "optional": true,
+      "version": "4.53"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alobato",
+      "name": "Alvaro Lobato"
+    },
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "aheritier",
+      "name": "Arnaud Héritier"
+    },
+    {
+      "developerId": "bguerin",
+      "name": "Benoit"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin provides integration with Pipeline, configures maven environment to use within a pipeline job by calling sh mvn or bat mvn. The selected maven installation will be configured and prepended to the path.",
+  "gav": "org.jenkins-ci.plugins:pipeline-maven:1760.v9a_a_e6dcb_0444",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-maven-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-maven-plugin/issues"
+    }
+  ],
+  "labels": [
+    "maven",
+    "pipeline"
+  ],
+  "name": "pipeline-maven",
+  "popularity": 22104,
+  "previousTimestamp": "2026-06-05T13:56:13.00Z",
+  "previousVersion": "1735.v63b_5b_1b_d25d9",
+  "releaseTimestamp": "2026-07-30T22:20:22.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/pipeline-maven-plugin",
+  "sha1": "2uIvvqKoo95rSyRHEp46cuHK9ss=",
+  "sha256": "6bLx6/VXPZw3xVSOblsncAxPjTdVEwEzKCUhsIL/4KE=",
+  "size": 323521,
+  "title": "Pipeline Maven Integration",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-maven/1760.v9a_a_e6dcb_0444/pipeline-maven.hpi",
+  "version": "1760.v9a_a_e6dcb_0444",
+  "wiki": "https://plugins.jenkins.io/pipeline-maven"
+}

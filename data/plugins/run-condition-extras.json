@@ -1,0 +1,62 @@
+{
+  "buildDate": "Feb 27, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "build-timeout",
+      "optional": true,
+      "version": "1.12"
+    },
+    {
+      "name": "email-ext",
+      "optional": true,
+      "version": "2.61"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    }
+  ],
+  "excerpt": "Plugin provides extra run conditions and plugin integrations for <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/Run&#43;Condition&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Run Conditions Plugin</a>.",
+  "gav": "org.jenkins-ci.plugins:run-condition-extras:0.3",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18740/run-condition-extras",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18740"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "emailext",
+    "misc",
+    "runcondition"
+  ],
+  "name": "run-condition-extras",
+  "popularity": 1547,
+  "previousTimestamp": "2015-05-04T16:06:07.00Z",
+  "previousVersion": "0.2",
+  "releaseTimestamp": "2018-02-27T08:35:37.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/run-condition-extras-plugin",
+  "sha1": "sRd2wt+aJGJaEzsDALAshg4Y1fo=",
+  "sha256": "Kov5PpT8BFn/cKMDb926DfHSSDCKAdc8Hl2Q143YOyg=",
+  "size": 18747,
+  "title": "Run Condition Extras",
+  "url": "https://updates.jenkins.io/download/plugins/run-condition-extras/0.3/run-condition-extras.hpi",
+  "version": "0.3",
+  "wiki": "https://plugins.jenkins.io/run-condition-extras"
+}

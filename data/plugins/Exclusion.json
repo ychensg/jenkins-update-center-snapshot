@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jan 10, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "anthonyroux",
+      "name": "Anthony Roux"
+    }
+  ],
+  "excerpt": "This plugin manages exclusion between jobs.",
+  "gav": "org.jenkins-ci.plugins:Exclusion:0.15",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16022/Exclusion",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16022"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "Exclusion",
+  "popularity": 591,
+  "previousTimestamp": "2021-10-13T22:05:03.00Z",
+  "previousVersion": "0.13",
+  "releaseTimestamp": "2022-01-10T17:47:32.00Z",
+  "requiredCore": "2.249.1",
+  "scm": "https://github.com/jenkinsci/exclusion-plugin",
+  "sha1": "OpLaMyKcVfoNs6/+ClCN8wUUCgw=",
+  "sha256": "KrtDnEFx4KTcElHWA3SNpYvyJh1uIMO77FhjOt6uXTE=",
+  "size": 31552,
+  "title": "Exclusion",
+  "url": "https://updates.jenkins.io/download/plugins/Exclusion/0.15/Exclusion.hpi",
+  "version": "0.15",
+  "wiki": "https://plugins.jenkins.io/Exclusion"
+}

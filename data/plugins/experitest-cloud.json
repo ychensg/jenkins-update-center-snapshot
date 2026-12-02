@@ -1,0 +1,51 @@
+{
+  "buildDate": "May 31, 2021",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "phuonghqh",
+      "name": "Phuong Huynh"
+    },
+    {
+      "developerId": "daniel_akua",
+      "name": "Daniel Akua"
+    },
+    {
+      "developerId": "arielexperitest",
+      "name": "ariel hazan"
+    }
+  ],
+  "excerpt": "This plugin provide simple GUI to integrate with Experitest Cloud API though Jenkins Jobs.",
+  "gav": "org.jenkins-ci.plugins:experitest-cloud:1.0.3",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25320/experitest-cloud",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25320"
+    }
+  ],
+  "labels": [],
+  "name": "experitest-cloud",
+  "popularity": 10,
+  "previousTimestamp": "2020-08-16T12:55:01.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2021-05-31T06:50:55.00Z",
+  "requiredCore": "1.651.2",
+  "scm": "https://github.com/jenkinsci/experitest-cloud-plugin",
+  "sha1": "YfQAr9KlPMhSwgpC1W/gARGn3Fw=",
+  "sha256": "3yWSYy1FSLqdf0ESJz8HoMPaR7+GeTQ8EOHCXXeg+yM=",
+  "size": 3907137,
+  "title": "Experitest Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/experitest-cloud/1.0.3/experitest-cloud.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/experitest-cloud"
+}

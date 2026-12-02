@@ -1,0 +1,60 @@
+{
+  "buildDate": "Feb 06, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "1.4"
+    },
+    {
+      "name": "multiple-scms",
+      "optional": true,
+      "version": "0.5"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "4.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "brantone",
+      "name": "Brantone"
+    },
+    {
+      "developerId": "ctapobep",
+      "name": "Stanislav Bashkyrtsev"
+    }
+  ],
+  "excerpt": "This plugin lets you use builders, publishers and SCM settings from another project.",
+  "gav": "org.jenkins-ci.plugins:template-project:1.5.2",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15623/template-project",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15623"
+    }
+  ],
+  "labels": [
+    "builder",
+    "notifier",
+    "scm"
+  ],
+  "name": "template-project",
+  "popularity": 1273,
+  "previousTimestamp": "2015-09-03T08:34:22.00Z",
+  "previousVersion": "1.5.1",
+  "releaseTimestamp": "2016-02-06T23:27:39.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/template-project-plugin",
+  "sha1": "DxsNiOmzNUyVBVqCLf3Ce3l4ceo=",
+  "sha256": "3HnS/pnItmC+tAwS0l5Atv9IyoP0Jz+SviuifE6XF9o=",
+  "size": 270023,
+  "title": "Template Project",
+  "url": "https://updates.jenkins.io/download/plugins/template-project/1.5.2/template-project.hpi",
+  "version": "1.5.2",
+  "wiki": "https://plugins.jenkins.io/template-project"
+}

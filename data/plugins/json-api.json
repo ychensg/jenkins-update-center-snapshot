@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/stleary/JSON-java\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JSON</a> APIs (v20260814) for other plugins.",
+  "gav": "io.jenkins.plugins:json-api:20260814-226.v20f9685d642c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/json-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/json-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "json-api",
+  "popularity": 175879,
+  "previousTimestamp": "2026-07-20T05:31:14.00Z",
+  "previousVersion": "20260719-223.va_81f828cdb_58",
+  "releaseTimestamp": "2026-08-15T07:41:56.00Z",
+  "requiredCore": "2.492.1",
+  "scm": "https://github.com/jenkinsci/json-api-plugin",
+  "sha1": "GmcOsunEoyHfZZwCpkbQAW8UaJY=",
+  "sha256": "xaxez93TXAcIezMzrgXsQWenCrrovw68tzOLa1RUCIk=",
+  "size": 90707,
+  "title": "JSON API",
+  "url": "https://updates.jenkins.io/download/plugins/json-api/20260814-226.v20f9685d642c/json-api.hpi",
+  "version": "20260814-226.v20f9685d642c",
+  "wiki": "https://plugins.jenkins.io/json-api"
+}

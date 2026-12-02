@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 27, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "2.2.3"
+    },
+    {
+      "name": "jira",
+      "optional": false,
+      "version": "2.4.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "askalski85",
+      "name": "Arkadiusz Skalski"
+    }
+  ],
+  "excerpt": "Adds a filtering trait according to the pull request title (enforcing it contains a single and open jira ticket) to an existing Bitbucket Branch Source Plugin configuration.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-scm-filter-jira-validator:0.1.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23157/bitbucket-scm-filter-jira-validator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23157"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "github",
+    "jira",
+    "pipeline"
+  ],
+  "name": "bitbucket-scm-filter-jira-validator",
+  "popularity": 330,
+  "releaseTimestamp": "2017-10-27T08:43:21.00Z",
+  "requiredCore": "2.32.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-jira-validator-plugin",
+  "sha1": "K6bZUkz8i3plYzQen9hwykICs4k=",
+  "sha256": "Y9TsyiarT9Ev13g4HwYcJel88HEfD4jVR77vNuOzzfc=",
+  "size": 13782,
+  "title": "Bitbucket Jira Validator SCM Filter",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-scm-filter-jira-validator/0.1.0/bitbucket-scm-filter-jira-validator.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/bitbucket-scm-filter-jira-validator"
+}

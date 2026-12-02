@@ -1,0 +1,34 @@
+{
+  "buildDate": "Sep 17, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates <a href=\"http://www.telelogic.com/products/synergy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Telelogic Synergy SCM</a> to Hudson.",
+  "gav": "org.jenkins-ci.plugins:synergy:1.7",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15595/synergy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15595"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "synergy",
+  "popularity": 38,
+  "previousTimestamp": "2011-08-16T18:26:30.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2013-09-17T22:39:34.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/synergy_scm-plugin",
+  "sha1": "HkJz0pbzK9BFK8s1iL7CvAg2/vM=",
+  "sha256": "g/x+ZTJ82xWq3uM2HBTSJuTKJES3orioZ8l2RRMyKB4=",
+  "size": 104134,
+  "title": "Synergy",
+  "url": "https://updates.jenkins.io/download/plugins/synergy/1.7/synergy.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/synergy"
+}

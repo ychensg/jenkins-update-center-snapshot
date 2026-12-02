@@ -1,0 +1,87 @@
+{
+  "buildDate": "Aug 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "anyfoo",
+      "name": "Julien Oster"
+    },
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "dblock",
+      "name": "Daniel Doubrovkine"
+    },
+    {
+      "developerId": "qvicksilver",
+      "name": "Jonathan Süssemilch Poulain"
+    },
+    {
+      "developerId": "joemerten",
+      "name": "Joe Merten"
+    },
+    {
+      "developerId": "mkobit",
+      "name": "Mike Kobit"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "tszmytka",
+      "name": "Tomasz Szmytka"
+    }
+  ],
+  "excerpt": "Adds ANSI coloring to the Console Output",
+  "gav": "org.jenkins-ci.plugins:ansicolor:542.v03d235fee02d",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ansicolor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ansicolor-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15995/ansicolor",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15995"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "ansicolor",
+  "popularity": 44544,
+  "previousTimestamp": "2026-01-02T21:06:31.00Z",
+  "previousVersion": "536.v13fa_b_860c267",
+  "releaseTimestamp": "2026-08-09T21:14:28.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/ansicolor-plugin",
+  "sha1": "35qcIj2s6ynrlCQPxw+ojEFaFe4=",
+  "sha256": "+fsAMicipJKwFFjbDhj/0vxby0H/mGCr144/9aW+feg=",
+  "size": 68317,
+  "title": "AnsiColor",
+  "url": "https://updates.jenkins.io/download/plugins/ansicolor/542.v03d235fee02d/ansicolor.hpi",
+  "version": "542.v03d235fee02d",
+  "wiki": "https://plugins.jenkins.io/ansicolor"
+}

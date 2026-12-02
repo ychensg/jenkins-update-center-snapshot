@@ -1,0 +1,51 @@
+{
+  "buildDate": "Aug 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Provides an alternative set of file parameters that work with Pipeline, unlike the type built into Jenkins core.",
+  "gav": "io.jenkins.plugins:file-parameters:433.va_0b_80359d54d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/file-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/file-parameters-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "file-parameters",
+  "popularity": 9014,
+  "previousTimestamp": "2025-12-30T13:07:35.00Z",
+  "previousVersion": "425.v3fa_801681b_5e",
+  "releaseTimestamp": "2026-08-26T14:34:35.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/file-parameters-plugin",
+  "sha1": "8tYk1+4xFOqpmpRl3/SOuq6Hkwk=",
+  "sha256": "TRWD1Mm11nks08nX0ICAI7xnGEKMHaoGiyZQwMaNNpY=",
+  "size": 29704,
+  "title": "File Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/file-parameters/433.va_0b_80359d54d/file-parameters.hpi",
+  "version": "433.va_0b_80359d54d",
+  "wiki": "https://plugins.jenkins.io/file-parameters"
+}

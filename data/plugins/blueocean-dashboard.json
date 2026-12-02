@@ -1,0 +1,90 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-web",
+      "optional": false,
+      "version": "1.27.26"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "Blue Ocean Dashboard",
+  "gav": "io.jenkins.blueocean:blueocean-dashboard:1.27.26",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "external",
+    "ui"
+  ],
+  "name": "blueocean-dashboard",
+  "popularity": 51560,
+  "previousTimestamp": "2025-11-26T05:37:38.00Z",
+  "previousVersion": "1.27.25",
+  "releaseTimestamp": "2026-08-08T08:18:09.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/blueocean-plugin",
+  "sha1": "oirUD7JEzr1cdRPPZF5No4DPTOI=",
+  "sha256": "wGiOD/EgdCuE6iIkxQ6pqrb/LUGuJNIhqQTyBTwvflU=",
+  "size": 3196030,
+  "title": "Dashboard for Blue Ocean",
+  "url": "https://updates.jenkins.io/download/plugins/blueocean-dashboard/1.27.26/blueocean-dashboard.hpi",
+  "version": "1.27.26",
+  "wiki": "https://plugins.jenkins.io/blueocean-dashboard"
+}

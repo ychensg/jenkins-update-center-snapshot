@@ -1,0 +1,35 @@
+{
+  "buildDate": "Feb 20, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides <a href=\"http://www.mongodb.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">MongoDB</a> integration capabilities.",
+  "gav": "org.jenkins-ci.plugins:mongodb:1.3",
+  "health": 6,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16007/mongodb",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16007"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "deprecated",
+    "adopt-this-plugin"
+  ],
+  "name": "mongodb",
+  "popularity": 119,
+  "previousTimestamp": "2013-01-10T22:02:37.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2013-02-20T03:44:44.00Z",
+  "requiredCore": "1.425",
+  "scm": "https://github.com/jenkinsci/mongodb-plugin",
+  "sha1": "sCwvztYTKvPUYxcpz+WnOWbvcjY=",
+  "sha256": "WolS0kS+cJbpjJeOjAkeZv9D5YK7sJGAE789vVq6fMQ=",
+  "size": 32693,
+  "title": "MongoDB",
+  "url": "https://updates.jenkins.io/download/plugins/mongodb/1.3/mongodb.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/mongodb"
+}

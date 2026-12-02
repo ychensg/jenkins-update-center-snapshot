@@ -1,0 +1,60 @@
+{
+  "buildDate": "Nov 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2147.v8a_8d38668c72"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Provides an extension point for adding user and global themes, built-in to Jenkins.",
+  "gav": "io.jenkins.plugins:theme-manager:369.v7cc1d6d0b_601",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/theme-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/theme-manager-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "theme-manager",
+  "popularity": 107135,
+  "previousTimestamp": "2026-11-10T22:35:29.00Z",
+  "previousVersion": "368.v587224fde1f6",
+  "releaseTimestamp": "2026-11-29T12:47:18.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/theme-manager-plugin",
+  "sha1": "DUGNRdzLRoGl8U/fsa6Aw5cY3fI=",
+  "sha256": "JUed5CM0HzwTFpzotPl35XlEdE3LodPkg7cs6VQockM=",
+  "size": 33014,
+  "title": "Theme Manager",
+  "url": "https://updates.jenkins.io/download/plugins/theme-manager/369.v7cc1d6d0b_601/theme-manager.hpi",
+  "version": "369.v7cc1d6d0b_601",
+  "wiki": "https://plugins.jenkins.io/theme-manager"
+}

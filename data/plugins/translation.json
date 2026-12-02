@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jan 15, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:translation:1.16",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16085/translation",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16085"
+    }
+  ],
+  "labels": [
+    "localization",
+    "ui"
+  ],
+  "name": "translation",
+  "popularity": 7535,
+  "previousTimestamp": "2016-06-21T09:46:29.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2018-01-15T11:08:51.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/translation-plugin",
+  "sha1": "3iASwWHvE8y8xJvBxjbTf/tyfUo=",
+  "sha256": "R90xHF9nOX8+Bav7GoJRRAUQHEacTE6UtBzSF4tdEI0=",
+  "size": 48221,
+  "title": "Translation Assistance",
+  "url": "https://updates.jenkins.io/download/plugins/translation/1.16/translation.hpi",
+  "version": "1.16",
+  "wiki": "https://plugins.jenkins.io/translation"
+}

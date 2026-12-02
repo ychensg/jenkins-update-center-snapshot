@@ -1,0 +1,56 @@
+{
+  "buildDate": "Apr 25, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": true,
+      "version": "937.2.6"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1917.v9ee8a_39b_3d0d"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alex_dubrouski",
+      "name": "Alex Dubrouski"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This is an extension plugin which adds custom feature to the Bitbucket and GitHub Branch Source plugins, allowing to disable build status notifications.",
+  "gav": "org.jenkins-ci.plugins:skip-notifications-trait:625.vb_f5e11e9b_158",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/skip-notifications-trait-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skip-notifications-trait-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "skip-notifications-trait",
+  "popularity": 1232,
+  "previousTimestamp": "2025-10-31T16:17:24.00Z",
+  "previousVersion": "576.v7a_67396e2e0b_",
+  "releaseTimestamp": "2026-04-25T17:07:56.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/skip-notifications-trait-plugin",
+  "sha1": "D4SB0JRAuWZ6/fNSQaACpJ8ZvBI=",
+  "sha256": "twGNMKhPbLXuNxv31/M2AyzxDE/A2aCcqj6tFtOSLEE=",
+  "size": 11256,
+  "title": "Skip Notifications Trait",
+  "url": "https://updates.jenkins.io/download/plugins/skip-notifications-trait/625.vb_f5e11e9b_158/skip-notifications-trait.hpi",
+  "version": "625.vb_f5e11e9b_158",
+  "wiki": "https://plugins.jenkins.io/skip-notifications-trait"
+}

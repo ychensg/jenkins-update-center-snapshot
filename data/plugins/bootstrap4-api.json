@@ -1,0 +1,55 @@
+{
+  "buildDate": "May 23, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "6.0.0-1"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.6.0-2"
+    },
+    {
+      "name": "popper-api",
+      "optional": false,
+      "version": "1.16.1-2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides Bootstrap 4 for Jenkins plugins.",
+  "gav": "io.jenkins.plugins:bootstrap4-api:4.6.0-6",
+  "health": 62,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bootstrap4-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bootstrap4-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "deprecated"
+  ],
+  "name": "bootstrap4-api",
+  "popularity": 43021,
+  "previousTimestamp": "2022-05-05T08:59:07.00Z",
+  "previousVersion": "4.6.0-5",
+  "releaseTimestamp": "2023-05-23T07:13:22.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/bootstrap4-api-plugin",
+  "sha1": "rxOulLADH4Cw5/0hYFQGgeagDqo=",
+  "sha256": "cufFPcslrcSLvivOdlHla0FM1O/JmWKXsFGgrx6Vjdw=",
+  "size": 537563,
+  "title": "Bootstrap 4 API",
+  "url": "https://updates.jenkins.io/download/plugins/bootstrap4-api/4.6.0-6/bootstrap4-api.hpi",
+  "version": "4.6.0-6",
+  "wiki": "https://plugins.jenkins.io/bootstrap4-api"
+}

@@ -1,0 +1,81 @@
+{
+  "buildDate": "Jan 13, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1465.ve8c9516d78b_f"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sirot",
+      "name": "Jean-Christophe Sirot"
+    },
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    },
+    {
+      "developerId": "lcarilla",
+      "name": "Luis"
+    }
+  ],
+  "excerpt": "Invoke <a href=\"http://www.ansible.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Ansible</a> Ad-Hoc commands and playbooks.",
+  "gav": "org.jenkins-ci.plugins:ansible:635.v34b_48e979c86",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ansible-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ansible-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "deployment",
+    "devops",
+    "external",
+    "pipeline"
+  ],
+  "name": "ansible",
+  "popularity": 16443,
+  "previousTimestamp": "2025-08-11T08:18:58.00Z",
+  "previousVersion": "588.v2a_a_a_f345e34f",
+  "releaseTimestamp": "2026-01-13T14:04:05.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/ansible-plugin",
+  "sha1": "gn8gEjFEF6ccH3YZErhr/oAtK5s=",
+  "sha256": "UQs5+eCQAO+m632fIsgzCLdz/+srsOG1GvdYB1SYOoY=",
+  "size": 84512,
+  "title": "Ansible",
+  "url": "https://updates.jenkins.io/download/plugins/ansible/635.v34b_48e979c86/ansible.hpi",
+  "version": "635.v34b_48e979c86",
+  "wiki": "https://plugins.jenkins.io/ansible"
+}

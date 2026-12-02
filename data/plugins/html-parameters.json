@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.22.1-76.v9cdb_2456c0e3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ivankovalenko73",
+      "name": "Ivan"
+    }
+  ],
+  "excerpt": "UI Parameter Plugin: provides a custom HTML form parameter with mapping to build variables.",
+  "gav": "io.jenkins.plugins:html-parameters:10.v9a_56672a_96a_5",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/html-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/html-parameters-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "html-parameters",
+  "popularity": 0,
+  "releaseTimestamp": "2026-04-06T10:42:49.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/html-parameters-plugin",
+  "sha1": "dFD8Yekig/+8Nm8KQR956IrfLTI=",
+  "sha256": "iu2m114s6qmBsWopNgZZd3PNsctdYdk/dMyyQmMIVgA=",
+  "size": 31097,
+  "title": "HTML Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/html-parameters/10.v9a_56672a_96a_5/html-parameters.hpi",
+  "version": "10.v9a_56672a_96a_5",
+  "wiki": "https://plugins.jenkins.io/html-parameters"
+}

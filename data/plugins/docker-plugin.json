@@ -1,0 +1,120 @@
+{
+  "buildDate": "Oct 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.86.1-306.vfc711fa_36d5f"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "477.v289085a_b_6896"
+    },
+    {
+      "name": "docker-java-api",
+      "optional": false,
+      "version": "3.7.1-136.v5d70f77a_c3d6"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.3-447.v6a_93ce7d2c82"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": true,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Docker</a> containers. Runs builds in isolated, disposable environments.",
+  "gav": "io.jenkins.docker:docker-plugin:1337.v3ca_fd1b_b_25ef",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/docker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-plugin/issues"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "cluster",
+    "docker"
+  ],
+  "name": "docker-plugin",
+  "popularity": 35353,
+  "previousTimestamp": "2026-10-12T01:33:50.00Z",
+  "previousVersion": "1336.v3711dec712de",
+  "releaseTimestamp": "2026-10-28T04:17:08.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/docker-plugin",
+  "sha1": "gcOs9hU0pm8E3Wl6Bimsm60r9iQ=",
+  "sha256": "OO7Aju+8jALIxWCFN8pEq78IJMRiIYL4zys4b/6vFjw=",
+  "size": 3336670,
+  "title": "Docker",
+  "url": "https://updates.jenkins.io/download/plugins/docker-plugin/1337.v3ca_fd1b_b_25ef/docker-plugin.hpi",
+  "version": "1337.v3ca_fd1b_b_25ef",
+  "wiki": "https://plugins.jenkins.io/docker-plugin"
+}

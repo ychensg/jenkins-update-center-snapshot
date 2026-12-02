@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 06, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "moosebay",
+      "name": "Mustafa Bayramoglu"
+    },
+    {
+      "developerId": "huseyin",
+      "name": "Huseyin Cansiz"
+    }
+  ],
+  "excerpt": "Preflight Jenkins Plugin: Run your Preflight tests.",
+  "gav": "io.jenkins.plugins:preflight-integration:1.4",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27233/preflight-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27233"
+    }
+  ],
+  "labels": [],
+  "name": "preflight-integration",
+  "popularity": 5,
+  "previousTimestamp": "2020-09-06T10:45:32.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2020-09-06T12:39:00.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/preflight-integration-plugin",
+  "sha1": "nUMv4crblCTOapLoU5teWQBeH4g=",
+  "sha256": "DvvFWeQH0gqQ5ptPuAUvfhu6A57Y1ca7rmdXONerZEw=",
+  "size": 1303591,
+  "title": "PreFlight",
+  "url": "https://updates.jenkins.io/download/plugins/preflight-integration/1.4/preflight-integration.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/preflight-integration"
+}

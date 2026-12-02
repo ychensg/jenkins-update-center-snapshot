@@ -1,0 +1,115 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "compatibleSinceVersion": "2.32",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6.5-209.vd1010d57ee17"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1458.v38661c0638e2"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    }
+  ],
+  "excerpt": "Integrates Jenkins with Slack, allows publishing build statuses, messages and files to Slack channels.",
+  "gav": "org.jenkins-ci.plugins:slack:857.v586f3c9318f2",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/slack-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/slack-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "slack"
+  ],
+  "name": "slack",
+  "popularity": 31590,
+  "previousTimestamp": "2025-08-04T15:12:32.00Z",
+  "previousVersion": "795.v4b_9705b_e6d47",
+  "releaseTimestamp": "2026-11-28T17:21:35.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/slack-plugin",
+  "sha1": "pzhsAiqljUjYXAPS32xwsDTiFjM=",
+  "sha256": "HvySd3HLHu3RBk+E5WaDUH1hfPQL9I8lTWrPvDmazac=",
+  "size": 138685,
+  "title": "Slack Notification",
+  "url": "https://updates.jenkins.io/download/plugins/slack/857.v586f3c9318f2/slack.hpi",
+  "version": "857.v586f3c9318f2",
+  "wiki": "https://plugins.jenkins.io/slack"
+}

@@ -1,0 +1,53 @@
+{
+  "buildDate": "Apr 13, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1053.vd62fb_b_f7367b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "An alternative implementation of the tab bar. <br /> Users can mark some views as favorites, and these will show up as tabs. Other views are listed in a dropdown.",
+  "gav": "org.jenkins-ci.plugins:favorite-view:50.v9525c96139c6",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/favorite-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/favorite-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "favorite-view",
+  "popularity": 714,
+  "previousTimestamp": "2026-04-13T08:42:05.00Z",
+  "previousVersion": "48.vee75e56044cb_",
+  "releaseTimestamp": "2026-04-13T08:48:17.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/favorite-view-plugin",
+  "sha1": "RqURPDGLjPkcAFCr6zK6ZO29bkQ=",
+  "sha256": "WvFjKWjGb/NG6CYvtsNKeQvbs3yGlmE4m5ydp7rqMyg=",
+  "size": 19105,
+  "title": "Favorite View",
+  "url": "https://updates.jenkins.io/download/plugins/favorite-view/50.v9525c96139c6/favorite-view.hpi",
+  "version": "50.v9525c96139c6",
+  "wiki": "https://plugins.jenkins.io/favorite-view"
+}

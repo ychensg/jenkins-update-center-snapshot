@@ -1,0 +1,67 @@
+{
+  "buildDate": "Oct 12, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.11"
+    },
+    {
+      "name": "description-setter",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": false,
+      "version": "2.26"
+    },
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "1.93.1"
+    },
+    {
+      "name": "job-dsl",
+      "optional": false,
+      "version": "1.50"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "damien_coraboeuf",
+      "name": "Damien Coraboeuf"
+    }
+  ],
+  "excerpt": "This plug-in interacts with a Jenkins instance in order to pilot [Seed](https://github.com/nemerosa/seed) jobs when some events are received. See the <a href=\"https://github.com/nemerosa/seed-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">documentation</a>.",
+  "gav": "org.jenkins-ci.plugins:seed:2.1.4",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/seed-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/seed-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "seed",
+  "popularity": 250,
+  "previousTimestamp": "2016-10-08T09:33:52.00Z",
+  "previousVersion": "2.1.3",
+  "releaseTimestamp": "2016-10-12T08:28:26.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/seed-plugin",
+  "sha1": "aSj9SibgTOJTqCGs6qqOmFhc944=",
+  "sha256": "wYWFdHqo/M7fCJm14msZur5UX1dxeSlFhO5YMisijek=",
+  "size": 472626,
+  "title": "Seed Jenkins",
+  "url": "https://updates.jenkins.io/download/plugins/seed/2.1.4/seed.hpi",
+  "version": "2.1.4",
+  "wiki": "https://plugins.jenkins.io/seed"
+}

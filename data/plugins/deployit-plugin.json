@@ -1,0 +1,88 @@
+{
+  "buildDate": "Aug 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.16.1"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bdevic",
+      "name": "Bruno Devic"
+    },
+    {
+      "developerId": "fellipeavanci",
+      "name": "Fellipe"
+    },
+    {
+      "developerId": "isaacsatish",
+      "name": "Isaac"
+    },
+    {
+      "developerId": "balaji_digital_ai",
+      "name": "Balaji"
+    },
+    {
+      "developerId": "surendarsuyamprakasam",
+      "name": "Surendar Suyamprakasam"
+    },
+    {
+      "developerId": "sgaikwad",
+      "name": "sachin"
+    },
+    {
+      "developerId": "ankur_soni",
+      "name": "Ankur"
+    },
+    {
+      "developerId": "vrushnim",
+      "name": "vrushni"
+    },
+    {
+      "developerId": "nvaddey",
+      "name": "Nithesh"
+    },
+    {
+      "developerId": "vishwarya",
+      "name": "Ishwarya"
+    }
+  ],
+  "excerpt": "Package and deploy your applications from Jenkins with <a href=\"http://www.xebialabs.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">XebiaLabs XL Deploy</a>.",
+  "gav": "com.xebialabs.deployit.ci:deployit-plugin:26.3.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18053/deployit-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18053"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "external",
+    "post-build",
+    "upload"
+  ],
+  "name": "deployit-plugin",
+  "popularity": 554,
+  "previousTimestamp": "2026-05-29T06:21:42.00Z",
+  "previousVersion": "26.1.0",
+  "releaseTimestamp": "2026-08-06T14:04:10.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/xldeploy-plugin",
+  "sha1": "m0h3Jhe3uvXDbLt6VNrdfpW/9Gc=",
+  "sha256": "YrSkQ/HFkUiJZL4tY4C9vZt4gIqYCZRfPfwJ1Nh71k8=",
+  "size": 52155664,
+  "title": "XebiaLabs XL Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/deployit-plugin/26.3.0/deployit-plugin.hpi",
+  "version": "26.3.0",
+  "wiki": "https://plugins.jenkins.io/deployit-plugin"
+}

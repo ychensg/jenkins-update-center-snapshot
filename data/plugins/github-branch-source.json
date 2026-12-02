@@ -1,0 +1,132 @@
+{
+  "buildDate": "Nov 19, 2026",
+  "compatibleSinceVersion": "2.2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.45.0"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jjwt-api",
+      "optional": false,
+      "version": "0.11.5-120.v0268cf544b_89"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1010.vb_b_39488a_9841"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1480.v2246fd131e83"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.330-492.v3941a_032db_2a_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    }
+  ],
+  "excerpt": "Multibranch projects and organization folders from GitHub. Maintained by CloudBees, Inc.",
+  "gav": "org.jenkins-ci.plugins:github-branch-source:1988.v87ea_66346560",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-branch-source-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-branch-source-plugin/issues"
+    }
+  ],
+  "labels": [
+    "github",
+    "pipeline",
+    "scm"
+  ],
+  "name": "github-branch-source",
+  "popularity": 194152,
+  "previousTimestamp": "2026-10-12T08:05:12.00Z",
+  "previousVersion": "1986.v801e40614d00",
+  "releaseTimestamp": "2026-11-19T14:52:17.00Z",
+  "requiredCore": "2.541.1",
+  "scm": "https://github.com/jenkinsci/github-branch-source-plugin",
+  "sha1": "lSEvm+8jMg5tMJ/Zus2DqqRhFos=",
+  "sha256": "6cVxpDeLncgAtb3tvhPjCxF7ObV3xT7XmNEneHit2UU=",
+  "size": 350104,
+  "title": "GitHub Branch Source",
+  "url": "https://updates.jenkins.io/download/plugins/github-branch-source/1988.v87ea_66346560/github-branch-source.hpi",
+  "version": "1988.v87ea_66346560",
+  "wiki": "https://plugins.jenkins.io/github-branch-source"
+}

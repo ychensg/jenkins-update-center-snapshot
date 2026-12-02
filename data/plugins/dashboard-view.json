@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1425.v9c7318dca_96d"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "905.vcc6831e8760a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tgr",
+      "name": "Tobias Gruetzmacher"
+    }
+  ],
+  "excerpt": "Customizable dashboard that can present various views of job information.",
+  "gav": "org.jenkins-ci.plugins:dashboard-view:2.569.v5ddb_c9b_a_7264",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dashboard-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dashboard-view-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "dashboard-view",
+  "popularity": 26462,
+  "previousTimestamp": "2026-09-30T09:26:58.00Z",
+  "previousVersion": "2.567.vb_2a_384a_da_34e",
+  "releaseTimestamp": "2026-10-02T09:57:59.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/dashboard-view-plugin",
+  "sha1": "c09niM1HoPPy87eA5KE5XTA0K1w=",
+  "sha256": "nOxtDYP+hiJzyjPrK62DHWDwGZv6T1LFEDWmEzlCXXc=",
+  "size": 126521,
+  "title": "Dashboard View",
+  "url": "https://updates.jenkins.io/download/plugins/dashboard-view/2.569.v5ddb_c9b_a_7264/dashboard-view.hpi",
+  "version": "2.569.v5ddb_c9b_a_7264",
+  "wiki": "https://plugins.jenkins.io/dashboard-view"
+}

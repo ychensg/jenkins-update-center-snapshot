@@ -1,0 +1,59 @@
+{
+  "buildDate": "Feb 17, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0-36.vd97de6465d5b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1254.v3f64639b_11dd"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.14.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "shingo_d",
+      "name": "Shingo Omoto"
+    }
+  ],
+  "excerpt": "This plugin was aimed at adding changes to a Jenkins build that didn&#39;t come from SCM information. Maybe the changes were calculated outside of Jenkins, but someone wanted to show those changes in the Jenkins UI.",
+  "gav": "io.jenkins.plugins:add-changes-to-build-changelog:21.v537f074cf2cc",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/add-changes-to-build-changelog-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/add-changes-to-build-changelog-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "add-changes-to-build-changelog",
+  "popularity": 132,
+  "previousTimestamp": "2023-02-17T05:52:49.00Z",
+  "previousVersion": "18.v432fca_01c648",
+  "releaseTimestamp": "2023-02-17T16:30:39.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/add-changes-to-build-changelog-plugin",
+  "sha1": "jpKrIvtEqyOewGs29BZ76HnQDtU=",
+  "sha256": "kAocDEEW4KZyeVKu89slDPp1k2I3nULloj94Ls9mtyA=",
+  "size": 545519,
+  "title": "Add Changes to Build Changelog",
+  "url": "https://updates.jenkins.io/download/plugins/add-changes-to-build-changelog/21.v537f074cf2cc/add-changes-to-build-changelog.hpi",
+  "version": "21.v537f074cf2cc",
+  "wiki": "https://plugins.jenkins.io/add-changes-to-build-changelog"
+}

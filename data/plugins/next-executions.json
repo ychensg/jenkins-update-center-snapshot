@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jan 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "extended-timer-trigger",
+      "optional": true,
+      "version": "48.vf99b_c63a_685b_"
+    },
+    {
+      "name": "parameterized-scheduler",
+      "optional": true,
+      "version": "374.v531b_4f4d99b_3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ialbors",
+      "name": "Ignacio Albors"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Adds a widget in the sidebar with the next <i>build</i> date for all the scheduled projects. It also creates a column definition.",
+  "gav": "org.jenkins-ci.plugins:next-executions:517.vc2c2ca_1b_c808",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/next-executions-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/next-executions-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "ui"
+  ],
+  "name": "next-executions",
+  "popularity": 2901,
+  "previousTimestamp": "2025-12-24T16:11:48.00Z",
+  "previousVersion": "491.vd59a_b_12e9c1b_",
+  "releaseTimestamp": "2026-01-11T10:57:54.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/next-executions-plugin",
+  "sha1": "cE68f35Uinw3+zr707pTuZcnjIo=",
+  "sha256": "GLyIFjUSP2/OVC51OHtmLOijgTI73XjiX8dgI/Md0aA=",
+  "size": 44768,
+  "title": "Next Executions",
+  "url": "https://updates.jenkins.io/download/plugins/next-executions/517.vc2c2ca_1b_c808/next-executions.hpi",
+  "version": "517.vc2c2ca_1b_c808",
+  "wiki": "https://plugins.jenkins.io/next-executions"
+}

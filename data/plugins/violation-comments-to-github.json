@@ -1,0 +1,63 @@
+{
+  "buildDate": "Mar 27, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tomasbjerre",
+      "name": "Tomas Bjerre"
+    }
+  ],
+  "excerpt": "Finds violations reported by code analyzers and comments GitHub pull requests with them.",
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-github:1.96",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/violation-comments-to-github-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/violation-comments-to-github-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21426/violation-comments-to-github",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21426"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "devops",
+    "github",
+    "post-build",
+    "report"
+  ],
+  "name": "violation-comments-to-github",
+  "popularity": 639,
+  "previousTimestamp": "2021-06-16T17:33:40.00Z",
+  "previousVersion": "1.95",
+  "releaseTimestamp": "2022-03-27T07:15:50.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/violation-comments-to-github-plugin",
+  "sha1": "HEYVzPmXJpU7rLihvC/l2sV5XBU=",
+  "sha256": "Ki83X/hCZm+wgP8EM6wK4kR76Lel6DCQ9DPj8Pq/PPo=",
+  "size": 1259898,
+  "title": "Violation Comments to GitHub",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-github/1.96/violation-comments-to-github.hpi",
+  "version": "1.96",
+  "wiki": "https://plugins.jenkins.io/violation-comments-to-github"
+}

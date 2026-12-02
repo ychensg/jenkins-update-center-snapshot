@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 17, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ponch",
+      "name": "F Ponciroli"
+    },
+    {
+      "developerId": "syntonyze",
+      "name": "Antonio"
+    },
+    {
+      "developerId": "lucamilanesio",
+      "name": "Luca Domenico Milanesio"
+    }
+  ],
+  "excerpt": "The Jenkins Plugins Parent POM Project",
+  "gav": "io.jenkins.plugins:aws-kinesis-consumer:1.0.5",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28634/aws-kinesis-consumer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28634"
+    }
+  ],
+  "labels": [],
+  "name": "aws-kinesis-consumer",
+  "popularity": 0,
+  "previousTimestamp": "2021-09-15T17:36:17.00Z",
+  "previousVersion": "1.0.4",
+  "releaseTimestamp": "2021-09-17T16:27:17.00Z",
+  "requiredCore": "2.312",
+  "scm": "https://github.com/jenkinsci/aws-kinesis-consumer-plugin",
+  "sha1": "a/qO5vqJsZmTvKRaADuADl8W7vI=",
+  "sha256": "XPf7a/ncjQvnUsLt1mxJg768PuerFEt5ZAR2cwfIcZA=",
+  "size": 56933271,
+  "title": "AWS Kinesis Consumer",
+  "url": "https://updates.jenkins.io/download/plugins/aws-kinesis-consumer/1.0.5/aws-kinesis-consumer.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/aws-kinesis-consumer"
+}

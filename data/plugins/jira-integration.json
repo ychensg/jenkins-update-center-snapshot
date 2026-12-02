@@ -1,0 +1,79 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1963.v24e046127a_3f"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1026.ve06dfa_cf31c3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markrekveld",
+      "name": "markrekveld"
+    }
+  ],
+  "excerpt": "The plugin provides a secure and reliable bi-directional way to collect build and deployment information from your Jenkins server in your Jira Server, Data Center or Cloud site.",
+  "gav": "io.jenkins.plugins:jira-integration:5.11.0-101.v8849ed659238",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jira-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jira-integration-plugin/issues"
+    }
+  ],
+  "labels": [
+    "jira"
+  ],
+  "name": "jira-integration",
+  "popularity": 473,
+  "previousTimestamp": "2026-11-03T15:20:29.00Z",
+  "previousVersion": "5.10.0-100.v711f5d839b_c8",
+  "releaseTimestamp": "2026-11-16T16:47:08.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/jira-integration-plugin",
+  "sha1": "Z53no0j2IZhp4lcLM4psOe7GdxM=",
+  "sha256": "bQOP6+mceiJTnK30C1LiGbia8z4S9/BwlBp+IOUw2EQ=",
+  "size": 1803835,
+  "title": "Jira Integration",
+  "url": "https://updates.jenkins.io/download/plugins/jira-integration/5.11.0-101.v8849ed659238/jira-integration.hpi",
+  "version": "5.11.0-101.v8849ed659238",
+  "wiki": "https://plugins.jenkins.io/jira-integration"
+}

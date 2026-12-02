@@ -1,0 +1,137 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "compatibleSinceVersion": "1.5.0",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.0-149.v1c3ce991d1b_9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "google-metadata-plugin",
+      "optional": false,
+      "version": "0.6.70.v87a_e90994a_32"
+    },
+    {
+      "name": "google-oauth-plugin",
+      "optional": false,
+      "version": "1.335.ve6de40e2db_18"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "craigbarber",
+      "name": "Craig Barber"
+    },
+    {
+      "developerId": "evanbrown",
+      "name": "Evan Brown"
+    },
+    {
+      "developerId": "stephenshank",
+      "name": "Stephen Shank"
+    },
+    {
+      "developerId": "donmccasland",
+      "name": "Don McCasland"
+    },
+    {
+      "developerId": "tarahernandez",
+      "name": "Tara Hernandez"
+    },
+    {
+      "developerId": "vishalapatel",
+      "name": "Vishal Patel"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin provides the “Google Cloud Storage Uploader” post-build step for publishing build artifacts to Google Cloud Storage.",
+  "gav": "org.jenkins-ci.plugins:google-storage-plugin:1.374.v21b_3f149b_66e",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-storage-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18738/google-storage-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18738"
+    }
+  ],
+  "labels": [
+    "google-cloud",
+    "upload"
+  ],
+  "name": "google-storage-plugin",
+  "popularity": 1437,
+  "previousTimestamp": "2026-01-01T16:44:17.00Z",
+  "previousVersion": "1.372.vdb_857a_f19629",
+  "releaseTimestamp": "2026-08-05T12:51:51.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/google-storage-plugin",
+  "sha1": "+BLUGaE400gGVM4rNzMJKp9GKdc=",
+  "sha256": "G1yknPUNLrDIv8vkNEyVZ7lxFCppv1JlFInUF6hT70Q=",
+  "size": 1269371,
+  "title": "Google Cloud Storage",
+  "url": "https://updates.jenkins.io/download/plugins/google-storage-plugin/1.374.v21b_3f149b_66e/google-storage-plugin.hpi",
+  "version": "1.374.v21b_3f149b_66e",
+  "wiki": "https://plugins.jenkins.io/google-storage-plugin"
+}

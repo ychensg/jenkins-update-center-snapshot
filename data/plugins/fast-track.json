@@ -1,0 +1,34 @@
+{
+  "buildDate": "Jul 22, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "arnom",
+      "name": "Arno Moonen"
+    }
+  ],
+  "excerpt": "Optimize the build queue using some simple (configurable) rules.",
+  "gav": "nl.arnom.jenkins:fast-track:1.0.0",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25632/fast-track",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25632"
+    }
+  ],
+  "labels": [],
+  "name": "fast-track",
+  "popularity": 28,
+  "releaseTimestamp": "2019-07-22T17:46:37.00Z",
+  "requiredCore": "2.138.1",
+  "scm": "https://github.com/jenkinsci/fast-track-plugin",
+  "sha1": "NzPmi/mvVBxwL9ZK8KKosnvfZxs=",
+  "sha256": "N9XxA+ioVjOBGjVI6onSSw8EoWcK0eO+Soj/+l+wpLA=",
+  "size": 30966,
+  "title": "Fast Track Queue Optimizer",
+  "url": "https://updates.jenkins.io/download/plugins/fast-track/1.0.0/fast-track.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/fast-track"
+}

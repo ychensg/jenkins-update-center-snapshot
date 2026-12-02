@@ -1,0 +1,132 @@
+{
+  "buildDate": "Sep 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4362.v9b_991749898e"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "466.va_d69e602552b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1412.v7737b_3405f86"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Enhances Pipeline plugin to handle branches better by automatically grouping builds from different branches.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-multibranch:842.v3a_b_59b_57b_e6e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-multibranch-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-multibranch-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline",
+    "scm-related"
+  ],
+  "name": "workflow-multibranch",
+  "popularity": 220908,
+  "previousTimestamp": "2026-07-24T18:43:17.00Z",
+  "previousVersion": "841.vec5b_9e1806ec",
+  "releaseTimestamp": "2026-09-08T13:02:57.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/workflow-multibranch-plugin",
+  "sha1": "kVax8LEOBPe1TD/y4vUpzcyfZqc=",
+  "sha256": "ryav2Ttdcw0gPY9Y0eEEcSrRp93PaDeIbTJyscAFfkY=",
+  "size": 88863,
+  "title": "Pipeline: Multibranch",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-multibranch/842.v3a_b_59b_57b_e6e/workflow-multibranch.hpi",
+  "version": "842.v3a_b_59b_57b_e6e",
+  "wiki": "https://plugins.jenkins.io/workflow-multibranch"
+}

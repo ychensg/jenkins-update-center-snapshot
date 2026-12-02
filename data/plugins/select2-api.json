@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 11, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.6.0-4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "simonsymhoven",
+      "name": "Simon Symhoven"
+    }
+  ],
+  "excerpt": "Jenkins plug-in that provides Select2.js (https://select2.org).",
+  "gav": "io.jenkins.plugins:select2-api:4.0.13-8",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/select2-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/select2-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "select2-api",
+  "popularity": 628,
+  "previousTimestamp": "2022-06-09T12:32:48.00Z",
+  "previousVersion": "4.0.13-7",
+  "releaseTimestamp": "2022-07-11T09:33:44.00Z",
+  "requiredCore": "2.332.4",
+  "scm": "https://github.com/jenkinsci/select2-api-plugin",
+  "sha1": "EFpswENt30FY5ASZB3ulJT9jEWg=",
+  "sha256": "DHeCxTVkg4avocugv8vBHhLuWiEKr2uKJc5MHlGe+fw=",
+  "size": 161221,
+  "title": "Select2 Api",
+  "url": "https://updates.jenkins.io/download/plugins/select2-api/4.0.13-8/select2-api.hpi",
+  "version": "4.0.13-8",
+  "wiki": "https://plugins.jenkins.io/select2-api"
+}

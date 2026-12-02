@@ -1,0 +1,44 @@
+{
+  "buildDate": "May 06, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    }
+  ],
+  "excerpt": "This plugin provides a generic tool installation type for use in Pipelines.",
+  "gav": "io.jenkins.plugins:generic-tool:1.17.vb_8a_b_4e5600c9",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/generic-tool-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/generic-tool-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "generic-tool",
+  "popularity": 131,
+  "previousTimestamp": "2025-03-10T22:58:02.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2025-05-06T16:34:56.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/generic-tool-plugin",
+  "sha1": "EH5Aw8FpjFzan9q7D6BKjeIaXno=",
+  "sha256": "qXXJvMZETcVic0yOLowQKOiZIU6YCLHCLB3EEBJ/L/4=",
+  "size": 7391,
+  "title": "Generic Tool",
+  "url": "https://updates.jenkins.io/download/plugins/generic-tool/1.17.vb_8a_b_4e5600c9/generic-tool.hpi",
+  "version": "1.17.vb_8a_b_4e5600c9",
+  "wiki": "https://plugins.jenkins.io/generic-tool"
+}

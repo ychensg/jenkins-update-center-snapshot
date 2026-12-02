@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 12, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mikecaspar",
+      "name": "Mike Caspar"
+    }
+  ],
+  "excerpt": "Ironmq-notifier plugin transmits build results to an iron.io IronMQ service queue",
+  "gav": "org.jenkins-ci.plugins:ironmq-notifier:1.0.19",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18130/ironmq-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18130"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "notifier"
+  ],
+  "name": "ironmq-notifier",
+  "popularity": 0,
+  "previousTimestamp": "2016-11-07T22:46:18.00Z",
+  "previousVersion": "1.0.18",
+  "releaseTimestamp": "2020-02-12T23:57:12.00Z",
+  "requiredCore": "2.204.1",
+  "scm": "https://github.com/jenkinsci/ironmq-notifier-plugin",
+  "sha1": "6P4cN/TJMk5tzAH5twb9rJT6lwE=",
+  "sha256": "Ayts7SgrwPw78CMLJV1yHH3jK7a3FftgUbWwUpnlelU=",
+  "size": 744698,
+  "title": "IronMQ-notifier",
+  "url": "https://updates.jenkins.io/download/plugins/ironmq-notifier/1.0.19/ironmq-notifier.hpi",
+  "version": "1.0.19",
+  "wiki": "https://plugins.jenkins.io/ironmq-notifier"
+}

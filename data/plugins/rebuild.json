@@ -1,0 +1,56 @@
+{
+  "buildDate": "Oct 15, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "840.v812f627cb_578"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hagzag",
+      "name": "hagzag"
+    },
+    {
+      "developerId": "ragesh_nair",
+      "name": "ragesh_nair"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "gustafl",
+      "name": "Gustaf Lundh"
+    }
+  ],
+  "excerpt": "This plugin is for rebuilding a job using the same parameters.",
+  "gav": "com.sonyericsson.hudson.plugins.rebuild:rebuild:344.v805899551b_13",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15744/rebuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15744"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "rebuild",
+  "popularity": 40369,
+  "previousTimestamp": "2025-02-10T20:57:57.00Z",
+  "previousVersion": "338.va_0a_b_50e29397",
+  "releaseTimestamp": "2026-10-15T18:29:30.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/rebuild-plugin",
+  "sha1": "F+2h7bSCFshuvSwQI82Za3D2IBw=",
+  "sha256": "o8zNq6Il8HKvNSHL8oMi9WJYTdMwIBM1gC8rZaQ6dXs=",
+  "size": 47660,
+  "title": "Rebuilder",
+  "url": "https://updates.jenkins.io/download/plugins/rebuild/344.v805899551b_13/rebuild.hpi",
+  "version": "344.v805899551b_13",
+  "wiki": "https://plugins.jenkins.io/rebuild"
+}

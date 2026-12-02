@@ -1,0 +1,35 @@
+{
+  "buildDate": "Feb 09, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates support for Xcode projects",
+  "gav": "org.jvnet.hudson.plugins:sicci_for_xcode:0.0.8",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16083/sicci_for_xcode",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16083"
+    }
+  ],
+  "labels": [
+    "builder",
+    "ios",
+    "adopt-this-plugin"
+  ],
+  "name": "sicci_for_xcode",
+  "popularity": 108,
+  "previousTimestamp": "2011-02-01T11:57:12.00Z",
+  "previousVersion": "0.0.7",
+  "releaseTimestamp": "2011-02-09T08:20:16.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/sicci-for-xcode-plugin",
+  "sha1": "OWTxzIrYsIkdjE+phvc1GQRkwqI=",
+  "sha256": "VCnmwGVKBhmDwbjVKH889E4ulEf/4XSDYmQlDgPKPrY=",
+  "size": 233417,
+  "title": "SICCI for Xcode",
+  "url": "https://updates.jenkins.io/download/plugins/sicci_for_xcode/0.0.8/sicci_for_xcode.hpi",
+  "version": "0.0.8",
+  "wiki": "https://plugins.jenkins.io/sicci_for_xcode"
+}

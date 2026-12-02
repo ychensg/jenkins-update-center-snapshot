@@ -1,0 +1,32 @@
+{
+  "buildDate": "Apr 23, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin escapes the description of project , user, view , and build to prevent from XSS.",
+  "gav": "org.jenkins-ci.plugins:escaped-markup-plugin:0.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16107/escaped-markup-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16107"
+    }
+  ],
+  "labels": [
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "escaped-markup-plugin",
+  "popularity": 74,
+  "releaseTimestamp": "2011-04-23T01:16:48.00Z",
+  "requiredCore": "1.408",
+  "scm": "https://github.com/jenkinsci/escaped-markup-plugin",
+  "sha1": "+Ze69qQ2ZCZjQbsYAmz0VQh08Co=",
+  "sha256": "JpyCOOQfgovKuZjOFsAHX8w3uE4IPrwvd/H5Lbl9ci4=",
+  "size": 6905,
+  "title": "Escaped Markup",
+  "url": "https://updates.jenkins.io/download/plugins/escaped-markup-plugin/0.1/escaped-markup-plugin.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/escaped-markup-plugin"
+}

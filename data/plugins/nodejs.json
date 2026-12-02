@@ -1,0 +1,59 @@
+{
+  "buildDate": "Nov 14, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "NodeJS Plugin executes <a href=\"http://nodejs.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">NodeJS</a> script as a build step.",
+  "gav": "org.jenkins-ci.plugins:nodejs:1.6.6",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15991/nodejs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15991"
+    }
+  ],
+  "labels": [
+    "npm"
+  ],
+  "name": "nodejs",
+  "popularity": 58645,
+  "previousTimestamp": "2025-06-24T09:15:15.00Z",
+  "previousVersion": "1.6.5",
+  "releaseTimestamp": "2025-11-14T13:32:37.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/nodejs-plugin",
+  "sha1": "FloeLGCrLZrR7hMwyRLPFRfexxc=",
+  "sha256": "DfP8AdvWR6Tm1xaS9AExYFB/H42VTB1ijuBpS07FWEw=",
+  "size": 121640,
+  "title": "NodeJS",
+  "url": "https://updates.jenkins.io/download/plugins/nodejs/1.6.6/nodejs.hpi",
+  "version": "1.6.6",
+  "wiki": "https://plugins.jenkins.io/nodejs"
+}

@@ -1,0 +1,64 @@
+{
+  "buildDate": "Sep 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gerrit-trigger",
+      "optional": false,
+      "version": "3.1993.vdb_00c7b_551a_5"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "587.v84b_877235b_45"
+    },
+    {
+      "name": "sonar",
+      "optional": false,
+      "version": "2.18.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reda_alaoui",
+      "name": "Réda Housni Alaoui"
+    }
+  ],
+  "excerpt": "This plugin allows to submit issues from <a href=\"http://www.sonarqube.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SonarQube</a> to <a href=\"https://www.gerritcodereview.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gerrit</a> as comments directly.",
+  "gav": "org.jenkins-ci.plugins:sonar-gerrit:474.v8b_9ea_76d7b_a_a_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sonar-gerrit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sonar-gerrit-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "sonar-gerrit",
+  "popularity": 1255,
+  "previousTimestamp": "2026-09-27T09:05:21.00Z",
+  "previousVersion": "469.v45a_392780ce8",
+  "releaseTimestamp": "2026-09-28T00:42:34.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sonar-gerrit-plugin",
+  "sha1": "2uKCqkcvlK/DlKSqXBdJkq6Gffs=",
+  "sha256": "AqGi/CerGF57K2yPhV/qHdyk+IqGA0B25SJI+pXIft8=",
+  "size": 17493919,
+  "title": "Sonar Gerrit",
+  "url": "https://updates.jenkins.io/download/plugins/sonar-gerrit/474.v8b_9ea_76d7b_a_a_/sonar-gerrit.hpi",
+  "version": "474.v8b_9ea_76d7b_a_a_",
+  "wiki": "https://plugins.jenkins.io/sonar-gerrit"
+}

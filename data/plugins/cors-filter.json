@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "uday",
+      "name": "Udaypal Aarkoti"
+    },
+    {
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
+    }
+  ],
+  "excerpt": "This plugin allows Jenkins to serve Cross-site HTTP requests",
+  "gav": "org.jenkins-ci.plugins:cors-filter:24.vf9e9b_fcfced7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20629/cors-filter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20629"
+    }
+  ],
+  "labels": [],
+  "name": "cors-filter",
+  "popularity": 2373,
+  "previousTimestamp": "2026-11-01T18:29:04.00Z",
+  "previousVersion": "22.ve5516a_1d9862",
+  "releaseTimestamp": "2026-11-01T18:58:02.00Z",
+  "requiredCore": "2.580.2",
+  "scm": "https://github.com/jenkinsci/cors-filter-plugin",
+  "sha1": "WaWeLbQV/HIiTqLYYB1QbLzYKRk=",
+  "sha256": "2+gMXVEvODJOu7kXJIL+L9APyZ6/sZhlWfgejdupeI8=",
+  "size": 10974,
+  "title": "CORS support",
+  "url": "https://updates.jenkins.io/download/plugins/cors-filter/24.vf9e9b_fcfced7/cors-filter.hpi",
+  "version": "24.vf9e9b_fcfced7",
+  "wiki": "https://plugins.jenkins.io/cors-filter"
+}

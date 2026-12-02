@@ -1,0 +1,33 @@
+{
+  "buildDate": "Dec 13, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is for call other Jenkins job.",
+  "gav": "org.ukiuni.callOtherJenkins:call-remote-job-plugin:1.0.21",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17663/call-remote-job-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17663"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "call-remote-job-plugin",
+  "popularity": 331,
+  "previousTimestamp": "2013-07-31T12:06:49.00Z",
+  "previousVersion": "1.0.20",
+  "releaseTimestamp": "2013-12-13T01:50:06.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/call-remote-job-plugin",
+  "sha1": "Cdwsk+Xr2t7sGfpzQIxojIZkk1I=",
+  "sha256": "BYuvTMRZdyhICaedSi2hETPCSJkUpxLZ4DDmMJIBcGk=",
+  "size": 18876,
+  "title": "Call Remote Job",
+  "url": "https://updates.jenkins.io/download/plugins/call-remote-job-plugin/1.0.21/call-remote-job-plugin.hpi",
+  "version": "1.0.21",
+  "wiki": "https://plugins.jenkins.io/call-remote-job-plugin"
+}

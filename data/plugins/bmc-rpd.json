@@ -1,0 +1,37 @@
+{
+  "buildDate": "Apr 22, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "aivaniuk",
+      "name": "Anatolii Ivaniuk"
+    }
+  ],
+  "excerpt": "The RPD Plugin integrates Jenkins with BMC Release Package and Deployment (RPD) by adding two build and post-build actions to your Jenkins build configuration, which can be executed separately or combined sequentially",
+  "gav": "RPD:bmc-rpd:1.1",
+  "health": 18,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21457/bmc-rpd",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21457"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "bmc-rpd",
+  "popularity": 25,
+  "releaseTimestamp": "2016-04-22T17:04:58.00Z",
+  "requiredCore": "1.639",
+  "scm": "https://github.com/jenkinsci/bmc-rpd-plugin",
+  "sha1": "RKgbyZyjkkDdB708bA5WfvfdbCc=",
+  "sha256": "TOqGCvFM9mB7n9A/Nc10Yuf1wUNiyl8UtU0fsMx9o0U=",
+  "size": 51971,
+  "title": "BMC Release Package and Deployment",
+  "url": "https://updates.jenkins.io/download/plugins/bmc-rpd/1.1/bmc-rpd.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/bmc-rpd"
+}

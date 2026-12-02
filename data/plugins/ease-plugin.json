@@ -1,0 +1,66 @@
+{
+  "buildDate": "Jul 05, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "afinley",
+      "name": "Andrew Finley"
+    },
+    {
+      "developerId": "jrodriguez",
+      "name": "Javier Rodríguez"
+    },
+    {
+      "developerId": "matt_pelaggi",
+      "name": "Matt"
+    },
+    {
+      "developerId": "puri",
+      "name": "García"
+    }
+  ],
+  "excerpt": "This plugin adds the ability to upload Android, iOS, and Windows apps. <a href=\"https://www.arxan.com/apperian/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apperian platform info</a>",
+  "gav": "org.jenkins-ci.plugins:ease-plugin:2.7",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18833/ease-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18833"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "ease-plugin",
+  "popularity": 19,
+  "previousTimestamp": "2021-02-08T17:24:32.00Z",
+  "previousVersion": "2.6",
+  "releaseTimestamp": "2023-07-05T17:34:08.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/ease-plugin",
+  "sha1": "eTutUmc67aaj4lkOGgMGahNmV+w=",
+  "sha256": "OPBpJZe/nDOateliwYa2zCyteSGX+BHtDPc/dqi+slw=",
+  "size": 3085492,
+  "title": "Digital.ai App Management Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/ease-plugin/2.7/ease-plugin.hpi",
+  "version": "2.7",
+  "wiki": "https://plugins.jenkins.io/ease-plugin"
+}

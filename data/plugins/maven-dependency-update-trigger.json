@@ -1,0 +1,45 @@
+{
+  "buildDate": "Apr 24, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.0"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin will check if any SNAPSHOT dependencies (or optionally plugins SNAPSHOT) have been updated during your project&#39;s dependencies resolution and trigger a build.",
+  "gav": "org.jenkins-ci.plugins:maven-dependency-update-trigger:1.5",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15756/maven-dependency-update-trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15756"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/maven-dependency-update-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-dependency-update-trigger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "maven-dependency-update-trigger",
+  "popularity": 1469,
+  "previousTimestamp": "2011-12-30T15:15:28.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2015-04-24T15:06:04.00Z",
+  "requiredCore": "1.554.1",
+  "scm": "https://github.com/jenkinsci/maven-dependency-update-trigger-plugin",
+  "sha1": "/OXOIY2aFLM1rykV/Th5HVGMk4s=",
+  "sha256": "eBf42a5r/+Ag5PdkDAPnj3SH1W1ApFUOMouYrDsQNTo=",
+  "size": 4959052,
+  "title": "Maven Dependency Update Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/maven-dependency-update-trigger/1.5/maven-dependency-update-trigger.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/maven-dependency-update-trigger"
+}

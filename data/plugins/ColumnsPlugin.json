@@ -1,0 +1,22 @@
+{
+  "buildDate": "Dec 21, 2012",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "A set of columns to the build list",
+  "gav": "org.jenkins-ci.plugins:ColumnsPlugin:1.0",
+  "health": 25,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "ColumnsPlugin",
+  "popularity": 43,
+  "releaseTimestamp": "2012-12-21T14:34:42.00Z",
+  "requiredCore": "1.466",
+  "sha1": "NGboN/IG0e5vCYmKoFlaHEK+Dc8=",
+  "sha256": "/2tJRQpHFRhaP44Tg+9hy1VOtvsRYNJHz6njz9Sooqg=",
+  "size": 16594,
+  "title": "Columns Pack",
+  "url": "https://updates.jenkins.io/download/plugins/ColumnsPlugin/1.0/ColumnsPlugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/ColumnsPlugin"
+}

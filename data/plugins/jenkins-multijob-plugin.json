@@ -1,0 +1,95 @@
+{
+  "buildDate": "Aug 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.26"
+    },
+    {
+      "name": "built-on-column",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "conditional-buildstep",
+      "optional": false,
+      "version": "1.5.0"
+    },
+    {
+      "name": "copyartifact",
+      "optional": true,
+      "version": "757.v05365583a_455"
+    },
+    {
+      "name": "envinject",
+      "optional": false,
+      "version": "2.926.v69c9b_3896a_96"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": false,
+      "version": "859.vb_e3907a_07a_16"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "victor_yousician",
+      "name": "Victor Balakine"
+    }
+  ],
+  "excerpt": "Enabling full hierarchy of Jenkins jobs",
+  "gav": "org.jenkins-ci.plugins:jenkins-multijob-plugin:682.v4ed91b_52d621",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16545/jenkins-multijob-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16545"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/jenkins-multijob-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jenkins-multijob-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "misc"
+  ],
+  "name": "jenkins-multijob-plugin",
+  "popularity": 10716,
+  "previousTimestamp": "2026-08-03T20:22:12.00Z",
+  "previousVersion": "677.v7ffc23d6a_4c2",
+  "releaseTimestamp": "2026-08-25T13:54:47.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/jenkins-multijob-plugin",
+  "sha1": "2a+frQz9g/hcuG/FH1aNUv/z1TM=",
+  "sha256": "w+eJn+ChjxxzXMK6Ag/NxmZbM97gxiudupks1LTR1PU=",
+  "size": 153768,
+  "title": "Multijob",
+  "url": "https://updates.jenkins.io/download/plugins/jenkins-multijob-plugin/682.v4ed91b_52d621/jenkins-multijob-plugin.hpi",
+  "version": "682.v4ed91b_52d621",
+  "wiki": "https://plugins.jenkins.io/jenkins-multijob-plugin"
+}

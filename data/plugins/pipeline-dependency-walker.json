@@ -1,0 +1,67 @@
+{
+  "buildDate": "Mar 24, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.11"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "2.9.3"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.0.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "estarter",
+      "name": "Alexey M"
+    }
+  ],
+  "excerpt": "Plugin allows to execute a pipeline task for the job and all its downstream jobs.",
+  "gav": "org.jenkins-ci.plugins:pipeline-dependency-walker:1.0.0",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-dependency-walker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-dependency-walker-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "pipeline-dependency-walker",
+  "popularity": 532,
+  "releaseTimestamp": "2017-03-24T21:50:33.00Z",
+  "requiredCore": "1.642.4",
+  "scm": "https://github.com/jenkinsci/pipeline-dependency-walker-plugin",
+  "sha1": "BKPhCsxqNopAsQPUIoJCHW8MDfE=",
+  "sha256": "RCFU1WouNet2n7cKnM3/cW2zb3jscTmPq13sCyO7BOI=",
+  "size": 231221,
+  "title": "Pipeline Dependency Walker",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-dependency-walker/1.0.0/pipeline-dependency-walker.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/pipeline-dependency-walker"
+}

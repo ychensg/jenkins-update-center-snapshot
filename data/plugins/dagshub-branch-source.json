@@ -1,0 +1,55 @@
+{
+  "buildDate": "Apr 19, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.5"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.1.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "guysmoilov",
+      "name": "Guy"
+    }
+  ],
+  "excerpt": "Use DAGsHub repositories as sources for <a href=\"https://www.jenkins.io/doc/book/pipeline/multibranch/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jenkins Multibranch Workflow projects</a>.",
+  "gav": "io.jenkins.plugins:dagshub-branch-source:19.v23b9b9c2c08f",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dagshub-branch-source-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dagshub-branch-source-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git",
+    "pipeline",
+    "scm",
+    "scm-related"
+  ],
+  "name": "dagshub-branch-source",
+  "popularity": 20,
+  "releaseTimestamp": "2021-04-19T08:31:45.00Z",
+  "requiredCore": "2.176.4",
+  "scm": "https://github.com/jenkinsci/dagshub-branch-source-plugin",
+  "sha1": "XUAsq7wwTvxpJ3OzAFPfercCz40=",
+  "sha256": "QJssQQPCBue/EV+AtPh4PJfKA60NKoSbnJLCKFFOGlY=",
+  "size": 4889102,
+  "title": "DAGsHub Branch Source",
+  "url": "https://updates.jenkins.io/download/plugins/dagshub-branch-source/19.v23b9b9c2c08f/dagshub-branch-source.hpi",
+  "version": "19.v23b9b9c2c08f",
+  "wiki": "https://plugins.jenkins.io/dagshub-branch-source"
+}

@@ -1,0 +1,71 @@
+{
+  "buildDate": "Oct 12, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-594.vb_3864f326cf0"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "173.v680e3a_b_69ff3"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "scriptler",
+      "optional": true,
+      "version": "463.v0a_1f378da_06f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kinow",
+      "name": "Bruno P. Kinoshita"
+    }
+  ],
+  "excerpt": "This plug-in provides additional parameter types for jobs, that allow you to cascade changes and render images or other HTML elements instead of the traditional parameter.",
+  "gav": "org.biouno:uno-choice:2.8.11",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/active-choices-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/active-choices-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "ui"
+  ],
+  "name": "uno-choice",
+  "popularity": 40847,
+  "previousTimestamp": "2026-08-25T19:33:55.00Z",
+  "previousVersion": "2.8.10",
+  "releaseTimestamp": "2026-10-12T19:41:33.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/active-choices-plugin",
+  "sha1": "vXCYvsiowGJpEEWic2UwYwyMqhU=",
+  "sha256": "PSo4e8NWb6HDSbMhbWl6Q5x4RIsKOQ7ayHZDFM2IQfI=",
+  "size": 100204,
+  "title": "Active Choices",
+  "url": "https://updates.jenkins.io/download/plugins/uno-choice/2.8.11/uno-choice.hpi",
+  "version": "2.8.11",
+  "wiki": "https://plugins.jenkins.io/uno-choice"
+}

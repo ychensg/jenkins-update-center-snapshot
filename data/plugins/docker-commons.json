@@ -1,0 +1,82 @@
+{
+  "buildDate": "Jul 20, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.144.v5ff4a_5ec5c33"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "717.v951d49b_5f3a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "optional": true,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    }
+  ],
+  "excerpt": "Provides the common shared functionality for various Docker-related plugins.",
+  "gav": "org.jenkins-ci.plugins:docker-commons:477.v289085a_b_6896",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/docker-commons-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-commons-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "docker",
+    "library"
+  ],
+  "name": "docker-commons",
+  "popularity": 95719,
+  "previousTimestamp": "2026-04-03T19:40:02.00Z",
+  "previousVersion": "472.vee120e23d3a_c",
+  "releaseTimestamp": "2026-07-20T16:44:10.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/docker-commons-plugin",
+  "sha1": "7fYu5p90v/OjhduC9Y8lwJoK+Kc=",
+  "sha256": "aVJZ33cbkYKXPLC8LxNle9T56e+p7IjOZXWOKdAm/Is=",
+  "size": 99534,
+  "title": "Docker Commons",
+  "url": "https://updates.jenkins.io/download/plugins/docker-commons/477.v289085a_b_6896/docker-commons.hpi",
+  "version": "477.v289085a_b_6896",
+  "wiki": "https://plugins.jenkins.io/docker-commons"
+}

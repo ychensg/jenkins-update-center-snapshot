@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 13, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Keeps build artifacts compressed to save disk space on the controller.",
+  "gav": "org.jenkins-ci.plugins:compress-artifacts:112.v52b_808b_85a_e8",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18040/compress-artifacts",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18040"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build"
+  ],
+  "name": "compress-artifacts",
+  "popularity": 960,
+  "previousTimestamp": "2024-12-11T08:08:36.00Z",
+  "previousVersion": "110.vd4a_a_6dde33a_5",
+  "releaseTimestamp": "2024-12-13T22:58:37.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/compress-artifacts-plugin",
+  "sha1": "xqeQ9RwhHU7v1HcYrSAiWxQGBCU=",
+  "sha256": "TbppOQMTvL7KMNh0c2Z/i+lhq7Om3DtDRsr885JH3yk=",
+  "size": 12635,
+  "title": "Compress Artifacts",
+  "url": "https://updates.jenkins.io/download/plugins/compress-artifacts/112.v52b_808b_85a_e8/compress-artifacts.hpi",
+  "version": "112.v52b_808b_85a_e8",
+  "wiki": "https://plugins.jenkins.io/compress-artifacts"
+}

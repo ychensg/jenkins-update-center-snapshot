@@ -1,0 +1,70 @@
+{
+  "buildDate": "Jul 16, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1326.ve643e00e9220"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "770.v1a_d0708dd1f6"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1128.v717130d4f816"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.858.v898218f3609d"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    }
+  ],
+  "excerpt": "Enables building/triggering other jobs when a Pipeline job is created or deleted by Multi Branch Pipeline Job.",
+  "gav": "io.jenkins.plugins:multibranch-action-triggers:1.8.10",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25920/multibranch-action-triggers",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25920"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/multibranch-action-triggers-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multibranch-action-triggers-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "trigger"
+  ],
+  "name": "multibranch-action-triggers",
+  "popularity": 1074,
+  "previousTimestamp": "2020-11-15T13:10:35.00Z",
+  "previousVersion": "1.8.6",
+  "releaseTimestamp": "2024-07-16T21:40:03.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/multibranch-action-triggers-plugin",
+  "sha1": "HIjy20TLFrkuHScVJboFokcVJHQ=",
+  "sha256": "jgtt/EJWu5IQv0+24okdoVsKHpJxdNls1C/h4Ko6EF0=",
+  "size": 25675,
+  "title": "MultiBranch Action Triggers",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-action-triggers/1.8.10/multibranch-action-triggers.hpi",
+  "version": "1.8.10",
+  "wiki": "https://plugins.jenkins.io/multibranch-action-triggers"
+}

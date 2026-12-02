@@ -1,0 +1,43 @@
+{
+  "buildDate": "Mar 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "mpokornyetm",
+      "name": "Martin Pokorny"
+    }
+  ],
+  "excerpt": "Allows restricting execution of jobs on nodes depending on criterias like name pattern, ownership, etc. Also can restrict job triggering by other jobs and users.",
+  "gav": "com.synopsys.arc.jenkinsci.plugins:job-restrictions:242.v6edda_c9e4ca_f",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18044/job-restrictions",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18044"
+    }
+  ],
+  "labels": [
+    "misc",
+    "security"
+  ],
+  "name": "job-restrictions",
+  "popularity": 4826,
+  "previousTimestamp": "2025-02-27T00:19:03.00Z",
+  "previousVersion": "216.v0732cc7fb_076",
+  "releaseTimestamp": "2026-03-25T03:28:06.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/job-restrictions-plugin",
+  "sha1": "/MwAR4DYhGtn7Jyp1uE+fi0b3ss=",
+  "sha256": "MOvge3r6sXjdCaHhE2s5nIreGBrFJDW/tcZKnc32dQ4=",
+  "size": 69043,
+  "title": "Job Restrictions",
+  "url": "https://updates.jenkins.io/download/plugins/job-restrictions/242.v6edda_c9e4ca_f/job-restrictions.hpi",
+  "version": "242.v6edda_c9e4ca_f",
+  "wiki": "https://plugins.jenkins.io/job-restrictions"
+}

@@ -1,0 +1,31 @@
+{
+  "buildDate": "Apr 09, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin builds randomly selected jobs at a specified rate.",
+  "gav": "org.jenkins-ci.plugins:random-job-builder:1.0",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18832/random-job-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18832"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "random-job-builder",
+  "popularity": 17,
+  "releaseTimestamp": "2014-04-09T13:58:57.00Z",
+  "requiredCore": "1.532",
+  "scm": "https://github.com/jenkinsci/random-job-builder-plugin",
+  "sha1": "iT2aaWS2dZR6ij7cxrP4giArqak=",
+  "sha256": "nKKb+nYHCbzVgRELUMIUfL1n6nny4BfHjWQ5evHxofI=",
+  "size": 51354,
+  "title": "Random Job Builder",
+  "url": "https://updates.jenkins.io/download/plugins/random-job-builder/1.0/random-job-builder.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/random-job-builder"
+}

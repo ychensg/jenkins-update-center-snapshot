@@ -1,0 +1,32 @@
+{
+  "buildDate": "Oct 16, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin allows you to define &#34;weight&#34; on each job, and making each job consume that many executors (instead of just one.) Useful for a job that&#39;s parallelized by itself, so that Hudson can schedule jobs accordingly.",
+  "gav": "org.jenkins-ci.plugins:heavy-job:1.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16006/heavy-job",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16006"
+    }
+  ],
+  "labels": [
+    "misc",
+    "adopt-this-plugin"
+  ],
+  "name": "heavy-job",
+  "popularity": 641,
+  "releaseTimestamp": "2013-10-16T16:31:10.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/heavy-job-plugin",
+  "sha1": "fuLiOYClFCQQZ3NFb5DEjZNKzVs=",
+  "sha256": "kjFJlBU8I3G/L5oP/LCHFYrVcQVzcuzmfqXm6WBYScQ=",
+  "size": 12863,
+  "title": "Heavy Job",
+  "url": "https://updates.jenkins.io/download/plugins/heavy-job/1.1/heavy-job.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/heavy-job"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Dec 27, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Send text messages or make calls on build failures using Twilio",
+  "gav": "com.twilio.jenkins:TwilioNotifier:0.2.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17437/TwilioNotifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17437"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "TwilioNotifier",
+  "popularity": 45,
+  "previousTimestamp": "2011-12-27T18:57:37.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2011-12-27T19:01:52.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/twilio-notifier-plugin",
+  "sha1": "H1vq0/9tFtMVw8+kUlL2W8TkSjE=",
+  "sha256": "L5fTeXf6VZ/l9j4AlOUOA++/S/iSS/AXqhZfp9Z3Rb4=",
+  "size": 2146774,
+  "title": "TwilioNotifier",
+  "url": "https://updates.jenkins.io/download/plugins/TwilioNotifier/0.2.1/TwilioNotifier.hpi",
+  "version": "0.2.1",
+  "wiki": "https://plugins.jenkins.io/TwilioNotifier"
+}

@@ -1,0 +1,109 @@
+{
+  "buildDate": "Nov 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.1.8-133.v17b_1ff2e0599"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.24"
+    },
+    {
+      "name": "workflow-support",
+      "optional": true,
+      "version": "944.v5a_859593b_98a_"
+    },
+    {
+      "name": "configurationslicing",
+      "optional": true,
+      "version": "548.ve92d48e66b_f8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1369.v9b_98a_4e95b_2d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dmeneses",
+      "name": "Duarte Meneses"
+    },
+    {
+      "developerId": "henryju",
+      "name": "Julien HENRY"
+    },
+    {
+      "developerId": "tomverin",
+      "name": "thomas verin"
+    },
+    {
+      "developerId": "wouteradmiraal",
+      "name": "Wouter Admiraal"
+    },
+    {
+      "developerId": "ericg",
+      "name": "Eric Giffon"
+    },
+    {
+      "developerId": "jacekporeda",
+      "name": "Jacek"
+    },
+    {
+      "developerId": "zipengwu",
+      "name": "Zipeng"
+    }
+  ],
+  "excerpt": "This plugin allows an easy integration of <a href=\"http://www.sonarqube.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">SonarQube</a>, the open source platform for Continuous Inspection of code quality.",
+  "gav": "org.jenkins-ci.plugins:sonar:2.19.1",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15523/sonar",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15523"
+    }
+  ],
+  "labels": [
+    "external",
+    "report"
+  ],
+  "name": "sonar",
+  "popularity": 43169,
+  "previousTimestamp": "2026-09-01T12:26:26.00Z",
+  "previousVersion": "2.19.0",
+  "releaseTimestamp": "2026-11-19T15:05:33.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sonarqube-plugin",
+  "sha1": "qhe3ZZQkvwjuHgZCMuC4uyBrfX8=",
+  "sha256": "iN6RS1kmxLRVaWR3agfIYkHV14zmFCrWF5XIFj4cFh4=",
+  "size": 7621932,
+  "title": "SonarQube Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/sonar/2.19.1/sonar.hpi",
+  "version": "2.19.1",
+  "wiki": "https://plugins.jenkins.io/sonar"
+}

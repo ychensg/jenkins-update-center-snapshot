@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 13, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rin_ne",
+      "name": "rin_ne"
+    }
+  ],
+  "excerpt": "This plugin exports parameters provided by Jenkins to file with various formats.",
+  "gav": "org.jenkins-ci.plugins:export-params:1.9",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18761/export-params",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18761"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "export-params",
+  "popularity": 684,
+  "previousTimestamp": "2016-07-26T10:20:20.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2016-10-13T08:40:14.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/export-params-plugin",
+  "sha1": "Sl8KXowfDCvpLY6AsTASE4ODEYI=",
+  "sha256": "EodKfAi2a16HuUtgXAJN5nuEkeQgIFKst9Lu1Hkh/nk=",
+  "size": 272432,
+  "title": "Export Prameters",
+  "url": "https://updates.jenkins.io/download/plugins/export-params/1.9/export-params.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/export-params"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "Mar 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cloudshare",
+      "name": "Assaf Lavie"
+    }
+  ],
+  "excerpt": "CloudShare Docker-Machine build wrapper plugin. Execute any docker commands during the build on a dedicated CloudShare VM.",
+  "gav": "org.jenkins-ci.plugins:cloudshare-docker:1.1.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21973/cloudshare-docker",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21973"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/cloudshare-docker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudshare-docker-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "cloud",
+    "docker",
+    "pipeline"
+  ],
+  "name": "cloudshare-docker",
+  "popularity": 65,
+  "previousTimestamp": "2017-02-19T09:14:32.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2017-03-05T09:20:21.00Z",
+  "requiredCore": "1.638",
+  "scm": "https://github.com/jenkinsci/cloudshare-docker-plugin",
+  "sha1": "2EdUmFKzL1M1olZIq0c6PEUsQzs=",
+  "sha256": "8qaul65AKAMg4M6xQwzez4y+xq4UfYT3VI1au91rXKc=",
+  "size": 18924,
+  "title": "CloudShare Docker-Machine",
+  "url": "https://updates.jenkins.io/download/plugins/cloudshare-docker/1.1.0/cloudshare-docker.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/cloudshare-docker"
+}

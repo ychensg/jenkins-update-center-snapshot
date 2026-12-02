@@ -1,0 +1,48 @@
+{
+  "buildDate": "May 21, 2025",
+  "compatibleSinceVersion": "0.0.30",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mabl",
+      "name": "mabl, LLC"
+    }
+  ],
+  "excerpt": "mabl remote test launcher",
+  "gav": "com.mabl.integration.jenkins:mabl-integration:0.0.51",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23548/mabl-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23548"
+    }
+  ],
+  "labels": [],
+  "name": "mabl-integration",
+  "popularity": 68,
+  "previousTimestamp": "2025-05-12T19:17:50.00Z",
+  "previousVersion": "0.0.50",
+  "releaseTimestamp": "2025-05-21T18:52:25.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/mabl-integration-plugin",
+  "sha1": "jLV+7sPXbsoQNbe6aTRNgieoLKw=",
+  "sha256": "SdIVtO0luG9hupw0f1DbfrIwhlAjcvSNbY7t5G8b3CE=",
+  "size": 1605048,
+  "title": "mabl",
+  "url": "https://updates.jenkins.io/download/plugins/mabl-integration/0.0.51/mabl-integration.hpi",
+  "version": "0.0.51",
+  "wiki": "https://plugins.jenkins.io/mabl-integration"
+}

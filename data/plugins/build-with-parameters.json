@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 01, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sugonyak_ivan",
+      "name": "Ivan Sugonyak"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "tzach_solomon",
+      "name": "Tzach Solomon"
+    }
+  ],
+  "excerpt": "Allows the user to provide parameters for a build in the url (similar to /job/JOBNAME/buildWithParameters), prompting for confirmation before triggering the job.",
+  "gav": "org.jenkins-ci.plugins:build-with-parameters:124.v5669a_3d71b_e6",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-with-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-with-parameters-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "trigger"
+  ],
+  "name": "build-with-parameters",
+  "popularity": 11485,
+  "previousTimestamp": "2026-11-01T12:27:36.00Z",
+  "previousVersion": "122.v181b_8124d036",
+  "releaseTimestamp": "2026-11-01T20:01:03.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/build-with-parameters-plugin",
+  "sha1": "p5Is0TrWNGn4frm5dboT+E3/qDg=",
+  "sha256": "/7OkEIggv1MAlVN+iLQcmC8t6YHoU5Cd2CZcQb0pJFw=",
+  "size": 14608,
+  "title": "Build With Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/build-with-parameters/124.v5669a_3d71b_e6/build-with-parameters.hpi",
+  "version": "124.v5669a_3d71b_e6",
+  "wiki": "https://plugins.jenkins.io/build-with-parameters"
+}

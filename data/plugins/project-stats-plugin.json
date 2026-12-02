@@ -1,0 +1,41 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "dashboard-view",
+      "optional": false,
+      "version": "2.466.vdfefd95a_b_f8d"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin provides a new dashboard portlets and a new column with statistics about each project.",
+  "gav": "org.jenkins-ci.plugins:project-stats-plugin:23.v47fee1f77b_84",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15988/project-stats-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15988"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "listview-column",
+    "ui"
+  ],
+  "name": "project-stats-plugin",
+  "popularity": 1276,
+  "previousTimestamp": "2012-09-22T12:18:15.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2022-12-21T16:10:05.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/project-stats-plugin",
+  "sha1": "uwLPlOaO4FMJRVBUAKdeThbtr/E=",
+  "sha256": "6GON2nL+BNI7juyUuzI1LahsWgrgeyPZ3hyp34YeTXI=",
+  "size": 14163,
+  "title": "Project statistics",
+  "url": "https://updates.jenkins.io/download/plugins/project-stats-plugin/23.v47fee1f77b_84/project-stats-plugin.hpi",
+  "version": "23.v47fee1f77b_84",
+  "wiki": "https://plugins.jenkins.io/project-stats-plugin"
+}

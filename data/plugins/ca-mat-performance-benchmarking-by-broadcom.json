@@ -1,0 +1,47 @@
+{
+  "buildDate": "Feb 22, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "arthurpessoa",
+      "name": "Arthur"
+    }
+  ],
+  "excerpt": "Integrate performance testing in CI/CD pipelines to proactively detect and analyze issues in mainframe applications.",
+  "gav": "com.ca.broadcom.plugins:ca-mat-performance-benchmarking-by-broadcom:1.7",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ca-mat-performance-benchmarking-by-broadcom-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ca-mat-performance-benchmarking-by-broadcom-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devops",
+    "performance",
+    "scm-related",
+    "test"
+  ],
+  "name": "ca-mat-performance-benchmarking-by-broadcom",
+  "popularity": 5,
+  "previousTimestamp": "2022-02-22T13:01:43.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2022-02-22T16:04:39.00Z",
+  "requiredCore": "2.204.2",
+  "scm": "https://github.com/jenkinsci/ca-mat-performance-benchmarking-by-broadcom-plugin",
+  "sha1": "ZMVwWe//df9jwq1b0CPFprK6Gz4=",
+  "sha256": "wrXZEft15xzCxxL4WGPj97yun1GgCb6QcUUFhAoqHgU=",
+  "size": 318551,
+  "title": "MAT Performance Benchmarking by Broadcom",
+  "url": "https://updates.jenkins.io/download/plugins/ca-mat-performance-benchmarking-by-broadcom/1.7/ca-mat-performance-benchmarking-by-broadcom.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/ca-mat-performance-benchmarking-by-broadcom"
+}

@@ -1,0 +1,31 @@
+{
+  "buildDate": "Mar 14, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "michael1010",
+      "name": "Michael R"
+    }
+  ],
+  "excerpt": "This plugins sets a secondary timestamp as description in the build history of a job",
+  "gav": "org.jenkins-ci.plugins:secondary-timestamper-plugin:1.1",
+  "health": 75,
+  "labels": [
+    "post-build"
+  ],
+  "name": "secondary-timestamper-plugin",
+  "popularity": 1781,
+  "previousTimestamp": "2015-03-14T10:48:54.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-03-14T11:02:04.00Z",
+  "requiredCore": "1.560",
+  "scm": "https://github.com/jenkinsci/secondary-timestamper-plugin",
+  "sha1": "dju6NPGgszIHPLzb2DqLlbuAgd0=",
+  "sha256": "EjlwrX0z49rm5O/XfJsVKEXI4VyFQRZL+9tBvZaSDdQ=",
+  "size": 9585,
+  "title": "secondary timestamper",
+  "url": "https://updates.jenkins.io/download/plugins/secondary-timestamper-plugin/1.1/secondary-timestamper-plugin.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/secondary-timestamper-plugin"
+}

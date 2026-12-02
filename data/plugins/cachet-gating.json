@@ -1,0 +1,72 @@
+{
+  "buildDate": "Feb 19, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "657.v03b_e8115821b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.16.1-373.ve709c6871598"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "822.824.v14451b_c0fd42"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1326.vdb_c154de8669"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ggallen",
+      "name": "Greg Allen"
+    },
+    {
+      "developerId": "scoheb",
+      "name": "Scott Hebert"
+    },
+    {
+      "developerId": "avielyosef",
+      "name": "Aviel Yosef"
+    }
+  ],
+  "excerpt": "This plugin allows jobs to be gated based on Cachet resource availability.",
+  "gav": "org.jenkins-ci.plugins:cachet-gating:1.0.10",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cachet-gating-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cachet-gating-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23944/cachet-gating",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23944"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "cachet-gating",
+  "popularity": 3,
+  "previousTimestamp": "2020-10-06T07:33:35.00Z",
+  "previousVersion": "1.0.9",
+  "releaseTimestamp": "2024-02-19T12:41:09.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/cachet-gating-plugin",
+  "sha1": "ZNYUdmhDtspkNRvqxZszRt5R+vc=",
+  "sha256": "IXcy3nt5dE6XV6R390ObpxRELLGX53+lQB3xNrrA0n8=",
+  "size": 1952888,
+  "title": "Cachet Gating",
+  "url": "https://updates.jenkins.io/download/plugins/cachet-gating/1.0.10/cachet-gating.hpi",
+  "version": "1.0.10",
+  "wiki": "https://plugins.jenkins.io/cachet-gating"
+}

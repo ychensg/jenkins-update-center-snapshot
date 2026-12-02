@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 22, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sofydevelopers",
+      "name": "SOFY DEVELOPERS"
+    }
+  ],
+  "excerpt": "Sofy Jenkins Plugin -- Upload your build at Sofy.ai through jenkins.",
+  "gav": "io.jenkins.plugins:upload-build-to-sofy:26.0.1",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28721/upload-build-to-sofy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28721"
+    }
+  ],
+  "labels": [],
+  "name": "upload-build-to-sofy",
+  "popularity": 4,
+  "previousTimestamp": "2021-11-22T07:40:40.00Z",
+  "previousVersion": "25.0.1",
+  "releaseTimestamp": "2021-11-22T12:37:47.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/upload-build-to-sofy-plugin",
+  "sha1": "Fh218dOOKVkSERBrGdOZ/bb+8d4=",
+  "sha256": "M617OREb9g4KUfSDkOfnHrGuroKRNtgWwAHE78jfgW4=",
+  "size": 3041207,
+  "title": "Upload Build To Sofy",
+  "url": "https://updates.jenkins.io/download/plugins/upload-build-to-sofy/26.0.1/upload-build-to-sofy.hpi",
+  "version": "26.0.1",
+  "wiki": "https://plugins.jenkins.io/upload-build-to-sofy"
+}

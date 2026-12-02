@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 18, 2021",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "alfian_sken",
+      "name": "Alfian"
+    }
+  ],
+  "excerpt": "Sken.ai offers a DevOps-first Continuous Application Security Scanning. With Sken, your apps on Jenkins will be automatically scanned for security vulnerabilities. Sken is one tool to do all types of scans - SAST, DAST, SCA, Secrets and more, without the need for any AppSec expertise.",
+  "gav": "ai.sken.jenkins.plugins:skenai:1.0.8",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/skenai-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skenai-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devsecops",
+    "security"
+  ],
+  "name": "skenai",
+  "popularity": 9,
+  "previousTimestamp": "2021-02-18T19:04:39.00Z",
+  "previousVersion": "1.0.7",
+  "releaseTimestamp": "2021-02-18T19:34:01.00Z",
+  "requiredCore": "2.200",
+  "scm": "https://github.com/jenkinsci/skenai-plugin",
+  "sha1": "Tq/6tszpx7Pm1PFMdn5HA0qiYOo=",
+  "sha256": "rHsqY4dls7iCpAwDsHrcxoBTh3D2fxUcicm+neSi/gU=",
+  "size": 11779,
+  "title": "Sken.ai CLI",
+  "url": "https://updates.jenkins.io/download/plugins/skenai/1.0.8/skenai.hpi",
+  "version": "1.0.8",
+  "wiki": "https://plugins.jenkins.io/skenai"
+}

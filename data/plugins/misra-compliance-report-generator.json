@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 03, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oyvindlr",
+      "name": "Øyvind R"
+    }
+  ],
+  "excerpt": "Create MISRA compliance reports (Guideline Compliance Summaries)",
+  "gav": "io.jenkins.plugins:misra-compliance-report-generator:1.0",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24928/misra-compliance-report-generator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24928"
+    }
+  ],
+  "labels": [],
+  "name": "misra-compliance-report-generator",
+  "popularity": 19,
+  "releaseTimestamp": "2019-04-03T11:36:08.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/misra-compliance-report-generator-plugin",
+  "sha1": "FdQte97xhQoVDjgnb1bpRlp5xuk=",
+  "sha256": "q4lR/hq6QeO/GMwERcwsap6MbP9Tz8Sfydy7KewdEC0=",
+  "size": 86280,
+  "title": "MISRA Compliance Report",
+  "url": "https://updates.jenkins.io/download/plugins/misra-compliance-report-generator/1.0/misra-compliance-report-generator.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/misra-compliance-report-generator"
+}

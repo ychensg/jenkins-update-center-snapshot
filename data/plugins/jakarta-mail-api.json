@@ -1,0 +1,48 @@
+{
+  "buildDate": "Nov 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/mail\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta Mail</a> API for other plugins.",
+  "gav": "io.jenkins.plugins:jakarta-mail-api:2.1.5-1",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jakarta-mail-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jakarta-mail-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jakarta-mail-api",
+  "popularity": 201818,
+  "previousTimestamp": "2025-08-18T17:24:20.00Z",
+  "previousVersion": "2.1.3-3",
+  "releaseTimestamp": "2025-11-22T01:01:15.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/jakarta-mail-api-plugin",
+  "sha1": "a174F4y3NHhvpIYy8eu1nUphEMg=",
+  "sha256": "JEc16oWlEzLAedI1pXE+cNOBC+piMyiUACrMOZFM4Rs=",
+  "size": 697901,
+  "title": "Jakarta Mail API",
+  "url": "https://updates.jenkins.io/download/plugins/jakarta-mail-api/2.1.5-1/jakarta-mail-api.hpi",
+  "version": "2.1.5-1",
+  "wiki": "https://plugins.jenkins.io/jakarta-mail-api"
+}

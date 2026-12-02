@@ -1,0 +1,101 @@
+{
+  "buildDate": "Sep 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "600.vb_57cdd26fdd7"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3908.vd6b_b_5a_a_54010"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1385.vb_58b_86ea_fff1"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "920.v59f71ce16f04"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1371.vfee6b_095f0a_3"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.2"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "540.vb_e8849e1a_b_d8"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1341.va_2819b_414686"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "psavoie_signpath",
+      "name": "Paul"
+    },
+    {
+      "developerId": "swenig_signpath",
+      "name": "Stefan Wenig"
+    },
+    {
+      "developerId": "drauch",
+      "name": "Dominik"
+    },
+    {
+      "developerId": "tahacmd",
+      "name": "Taha"
+    }
+  ],
+  "excerpt": "Submits a build artifact to SignPath Code Integrity Platform for build integrity check and code signing.",
+  "gav": "io.jenkins.plugins:signpath:5.1.0.378.vf4e8f56b_48a_3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28629/signpath",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28629"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "signpath",
+  "popularity": 5,
+  "previousTimestamp": "2026-07-28T08:25:34.00Z",
+  "previousVersion": "5.0.0.370.v714a_b_eec7f06",
+  "releaseTimestamp": "2026-09-10T09:23:28.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/signpath-plugin",
+  "sha1": "m93Q17P2usC4EsJUijziD8qRoAg=",
+  "sha256": "ve3/FomiOPEEEbSFU448hOcJ4BHRJFKvUsuwR/WAbFk=",
+  "size": 3496917,
+  "title": "Code Signing with SignPath",
+  "url": "https://updates.jenkins.io/download/plugins/signpath/5.1.0.378.vf4e8f56b_48a_3/signpath.hpi",
+  "version": "5.1.0.378.vf4e8f56b_48a_3",
+  "wiki": "https://plugins.jenkins.io/signpath"
+}

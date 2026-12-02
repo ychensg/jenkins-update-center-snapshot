@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jan 17, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:mailmap-resolver:0.2",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18331/mailmap-resolver",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18331"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "mailmap-resolver",
+  "popularity": 83,
+  "previousTimestamp": "2014-01-12T17:50:43.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2014-01-17T03:42:13.00Z",
+  "requiredCore": "1.532.1",
+  "scm": "https://github.com/jenkinsci/mailmap-resolver-plugin",
+  "sha1": "yQi/carARqHkLcpx8OPoTqIM+go=",
+  "sha256": "Wt0Y5Pc4KRRIZbnu1TrSwoQcK5h0+jaRTvC2E6z/h4M=",
+  "size": 9472,
+  "title": "Mail Map Resolver",
+  "url": "https://updates.jenkins.io/download/plugins/mailmap-resolver/0.2/mailmap-resolver.hpi",
+  "version": "0.2",
+  "wiki": "https://plugins.jenkins.io/mailmap-resolver"
+}

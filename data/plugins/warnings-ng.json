@@ -1,0 +1,192 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "analysis-model-api",
+      "optional": false,
+      "version": "14.21.0-1046.vb_feb_1256ee9f"
+    },
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "422.vc7e8b_51488c6"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "2.3.8-1647.vb_492e141cc87"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.1.0-1321.v86c4c5114494"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "forensics-api",
+      "optional": false,
+      "version": "4.1977.v0f55b_7ee93a_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20260814-226.v20f9685d642c"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "3.0.0-218.vcd4dd1355de2"
+    },
+    {
+      "name": "mcp-server",
+      "optional": true,
+      "version": "0.231.v79b_26fb_c8182"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1403.vd380b_c42e90c"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-830.v51e96b_cd8df4"
+    },
+    {
+      "name": "pull-request-monitoring",
+      "optional": true,
+      "version": "335.v525cd64ec76b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4395.v738456a_5da_6b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": false,
+      "version": "173.v680e3a_b_69ff3"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.569.v5ddb_c9b_a_7264"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.3-447.v6a_93ce7d2c82"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.23.2-106.v1161f282b_eb_f"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "917.v22eda_817646e"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "477.vd4f0dc3cb_cf1"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Collects compiler warnings or issues reported by static analysis tools and visualizes the results. It has built-in support for many compilers (cpp, clang, java, ...) and tools (spotbugs, pmd, checkstyle, eslint, phpstan, ...), see the list of <a href=\"https://github.com/jenkinsci/warnings-ng-plugin/blob/main/SUPPORTED-FORMATS.md\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">supported report formats</a>.",
+  "gav": "io.jenkins.plugins:warnings-ng:13.10483.vd1a_1875632a_7",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/warnings-ng-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/warnings-ng-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "warnings-ng",
+  "popularity": 18389,
+  "previousTimestamp": "2026-11-28T16:31:11.00Z",
+  "previousVersion": "13.10461.v563d8a_cf6a_f8",
+  "releaseTimestamp": "2026-11-30T20:00:49.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/warnings-ng-plugin",
+  "sha1": "ut/r+yYIn0G9ttLwrU4QLMM9G44=",
+  "sha256": "qYK1zX1nTSrh++AKy/u0FZj1VvWRHK3ePd1YJD69Qds=",
+  "size": 10988495,
+  "title": "Warnings",
+  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10483.vd1a_1875632a_7/warnings-ng.hpi",
+  "version": "13.10483.vd1a_1875632a_7",
+  "wiki": "https://plugins.jenkins.io/warnings-ng"
+}

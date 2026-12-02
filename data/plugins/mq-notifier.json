@@ -1,0 +1,73 @@
+{
+  "buildDate": "Oct 18, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "2.9.3-65.v6a_47d0f4d1fe"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1215.v2b_ee3e1b_dd39"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.18.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "676.v886669a_199a_a_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "t_westling",
+      "name": "Tomas Westling"
+    },
+    {
+      "developerId": "gustafl",
+      "name": "Gustaf Lundh"
+    }
+  ],
+  "excerpt": "This is the MQ notifier plugin. This plugin sends MQ messages for the various parts of the builds&#39; lifecycles. Some examples include: When the build is put on and removed from the queue. When builds start and stop executing.",
+  "gav": "com.sonymobile.jenkins.plugins.mq:mq-notifier:1.4.2",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21458/mq-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21458"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "mq-notifier",
+  "popularity": 271,
+  "previousTimestamp": "2024-02-15T09:42:04.00Z",
+  "previousVersion": "1.4.1",
+  "releaseTimestamp": "2024-10-18T08:39:09.00Z",
+  "requiredCore": "2.375.3",
+  "scm": "https://github.com/jenkinsci/mq-notifier-plugin",
+  "sha1": "vXUnH6j3TNHPSfwXPDarP2Vx5o0=",
+  "sha256": "VsFuZz7jQyC+IdMWwlCf90VDD2FIS2bnmkrjPIbLkDs=",
+  "size": 2739534,
+  "title": "MQ Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/mq-notifier/1.4.2/mq-notifier.hpi",
+  "version": "1.4.2",
+  "wiki": "https://plugins.jenkins.io/mq-notifier"
+}

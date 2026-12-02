@@ -1,0 +1,52 @@
+{
+  "buildDate": "Mar 25, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "shelve-project-plugin",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "build-user-vars-plugin",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "itow0001",
+      "name": "Ian Itow"
+    }
+  ],
+  "excerpt": "Performs job shelving actions based on cron schedule and regex",
+  "gav": "org.jenkins-ci.plugins:cron-shelve:1.3",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21440/cron-shelve",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21440"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "cron-shelve",
+  "popularity": 63,
+  "releaseTimestamp": "2016-03-25T04:25:40.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/cron-shelve-plugin",
+  "sha1": "Ti4baK+fwQOyPd9FADGchP7Gaic=",
+  "sha256": "uosi7qtepL4E2RepvXy0xIJUus20BWh4EfeF6HdbAlU=",
+  "size": 20225,
+  "title": "cron-shelve",
+  "url": "https://updates.jenkins.io/download/plugins/cron-shelve/1.3/cron-shelve.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/cron-shelve"
+}

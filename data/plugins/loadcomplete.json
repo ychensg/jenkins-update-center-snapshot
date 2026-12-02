@@ -1,0 +1,40 @@
+{
+  "buildDate": "Sep 13, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "igor_filin",
+      "name": "Igor Filin"
+    }
+  ],
+  "excerpt": "Runs automated tests with LoadComplete from Jenkins.",
+  "gav": "org.jenkins-ci.plugins:loadcomplete:1.0",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24026/loadcomplete",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24026"
+    }
+  ],
+  "labels": [],
+  "name": "loadcomplete",
+  "popularity": 2,
+  "releaseTimestamp": "2018-09-13T12:47:33.00Z",
+  "requiredCore": "2.121.1",
+  "scm": "https://github.com/jenkinsci/loadcomplete-plugin",
+  "sha1": "T+4TbnAB8TXMcPqwHKtkQ6a58PQ=",
+  "sha256": "hiPddyDT01uPOAtDrM2IdkwhnzoJS2Genuj3NYpJxvw=",
+  "size": 50642,
+  "title": "LoadComplete support",
+  "url": "https://updates.jenkins.io/download/plugins/loadcomplete/1.0/loadcomplete.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/loadcomplete"
+}

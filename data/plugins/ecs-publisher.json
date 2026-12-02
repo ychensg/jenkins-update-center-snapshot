@@ -1,0 +1,40 @@
+{
+  "buildDate": "Mar 11, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "prizrack13",
+      "name": "Anatoliy Varanitsa"
+    },
+    {
+      "developerId": "jthdev",
+      "name": "Jan Thielscher"
+    }
+  ],
+  "excerpt": "This plugin allows you to publish project dependencies information to <a href=\"https://ecs-app.eacg.de/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ECS</a>. <br /> <a href=\"https://ecs.eacg.de/install\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Install plugins</a> Supported plugins: NameVersion<a href=\"https://github.com/eacg-gmbh/ecs-composer\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">eacg-gmbh/ecs-composer</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-bundler\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecs_bundler</a>1.0.1 &#43;<a href=\"https://github.com/eacg-gmbh/ecs-node-client\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecs-node-client</a>0.2.0 &#43;",
+  "gav": "de.eacg:ecs-publisher:1.0.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23058/ecs-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23058"
+    }
+  ],
+  "labels": [],
+  "name": "ecs-publisher",
+  "popularity": 84,
+  "previousTimestamp": "2017-09-12T13:30:22.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2019-03-11T12:07:27.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/ecs-publisher-plugin",
+  "sha1": "hRa8vAvHp4sahdLsOyuNNmAlm90=",
+  "sha256": "WUmxMUZypkvOpIKgZsED5eQ+Nc7Ci57XpQ/QUcKLgjk=",
+  "size": 1667906,
+  "title": "ECS publisher",
+  "url": "https://updates.jenkins.io/download/plugins/ecs-publisher/1.0.1/ecs-publisher.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/ecs-publisher"
+}

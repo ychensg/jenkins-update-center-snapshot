@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 14, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "advinst",
+      "name": "Advanced Installer"
+    }
+  ],
+  "excerpt": "Thie plugin allows to build setups using Advanced Installer.",
+  "gav": "org.jenkins-ci.plugins:advanced-installer-msi-builder:3.0.0",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/advanced-installer-msi-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/advanced-installer-msi-builder-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "advanced-installer-msi-builder",
+  "popularity": 166,
+  "previousTimestamp": "2023-09-28T08:50:53.00Z",
+  "previousVersion": "2.1.1",
+  "releaseTimestamp": "2024-06-14T12:49:05.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/advanced-installer-msi-builder-plugin",
+  "sha1": "i6qccToL9K3HoErZ9snyrIhaoYk=",
+  "sha256": "MXkvIvBIviN8z1fHf3XA0QhYbHdU4RChnlqzhy5jmIQ=",
+  "size": 3156179,
+  "title": "Advanced Installer Msi Builder",
+  "url": "https://updates.jenkins.io/download/plugins/advanced-installer-msi-builder/3.0.0/advanced-installer-msi-builder.hpi",
+  "version": "3.0.0",
+  "wiki": "https://plugins.jenkins.io/advanced-installer-msi-builder"
+}

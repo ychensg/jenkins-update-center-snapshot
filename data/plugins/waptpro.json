@@ -1,0 +1,49 @@
+{
+  "buildDate": "Sep 12, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "waptpro",
+      "name": "WAPTPro SoftLogica"
+    }
+  ],
+  "excerpt": "This plugin publishes WAPT Pro reports.",
+  "gav": "org.jenkins-ci.plugins:waptpro:1.6",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21459/waptpro",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21459"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "waptpro",
+  "popularity": 3,
+  "previousTimestamp": "2016-05-31T12:10:25.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-09-12T04:49:09.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/waptpro-plugin",
+  "sha1": "nNN5qJSjBrm40lIVOBZtrIY/9r0=",
+  "sha256": "SrveOnw5R+JL1PEY/ClCLLi089/MIiTIquWumyraJrM=",
+  "size": 22547,
+  "title": "WAPT Pro",
+  "url": "https://updates.jenkins.io/download/plugins/waptpro/1.6/waptpro.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/waptpro"
+}

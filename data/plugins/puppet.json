@@ -1,0 +1,42 @@
+{
+  "buildDate": "Dec 21, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "deployment-notification",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "This plugin accepts submissions from Puppet report and tracks how files are getting deployed.",
+  "gav": "org.jenkins-ci.plugins:puppet:1.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18727/puppet",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18727"
+    }
+  ],
+  "labels": [],
+  "name": "puppet",
+  "popularity": 68,
+  "previousTimestamp": "2014-02-17T15:21:19.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-12-21T12:20:44.00Z",
+  "requiredCore": "1.509.2",
+  "scm": "https://github.com/jenkinsci/puppet-plugin",
+  "sha1": "aHbfnP2fFwGNffD+b5Hx+/lzpxA=",
+  "sha256": "xejyQuGPFhb6SZq/Q1Pi/HyLbudquk2PSPPxhf55jFM=",
+  "size": 272210,
+  "title": "Puppet",
+  "url": "https://updates.jenkins.io/download/plugins/puppet/1.1/puppet.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/puppet"
+}

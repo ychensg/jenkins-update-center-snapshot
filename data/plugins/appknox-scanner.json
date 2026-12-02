@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 11, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1361.v56f5ca_35d21c"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ginilpg",
+      "name": "Appknox"
+    }
+  ],
+  "excerpt": "This plugin allows you to perform Appknox security scan on your mobile application binary.",
+  "gav": "io.jenkins.plugins:appknox-scanner:1.0.11",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appknox-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appknox-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "appknox-scanner",
+  "popularity": 3,
+  "previousTimestamp": "2026-10-09T06:16:38.00Z",
+  "previousVersion": "1.0.10",
+  "releaseTimestamp": "2026-11-11T09:00:46.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/appknox-scanner-plugin",
+  "sha1": "8W1kKjhF01VdQ1JmNV5/Vn6cNMQ=",
+  "sha256": "TxzEqXfDoUxZ30sJr++4oS0Ix0LNN/Kf2zGupHurm0Y=",
+  "size": 28043,
+  "title": "Appknox Security Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/appknox-scanner/1.0.11/appknox-scanner.hpi",
+  "version": "1.0.11",
+  "wiki": "https://plugins.jenkins.io/appknox-scanner"
+}

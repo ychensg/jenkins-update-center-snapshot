@@ -1,0 +1,70 @@
+{
+  "buildDate": "Apr 23, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.18"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gkillough",
+      "name": "Inactive Account"
+    },
+    {
+      "developerId": "jrichard",
+      "name": "James Richard"
+    },
+    {
+      "developerId": "akamen",
+      "name": "Ari Kamen"
+    },
+    {
+      "developerId": "bdsoss",
+      "name": "Black Duck Software"
+    },
+    {
+      "developerId": "shami",
+      "name": "Shami Willms"
+    },
+    {
+      "developerId": "jbriggs",
+      "name": "Joel Briggs"
+    },
+    {
+      "developerId": "ahcho0819",
+      "name": "Andrew Cho"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:coverity:1.11.4",
+  "health": 13,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16005/coverity",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16005"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "deprecated",
+    "report"
+  ],
+  "name": "coverity",
+  "popularity": 239,
+  "previousTimestamp": "2018-12-04T15:28:11.00Z",
+  "previousVersion": "1.11.3",
+  "releaseTimestamp": "2019-04-23T20:29:10.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/coverity-plugin",
+  "sha1": "tD1QNb/VDopqfSUsS1zUsS5NeE8=",
+  "sha256": "QC8662REy3lUgfRuU5NGV3VaiCn8zDr2iqT2+BzG3Vw=",
+  "size": 6018689,
+  "title": "Coverity",
+  "url": "https://updates.jenkins.io/download/plugins/coverity/1.11.4/coverity.hpi",
+  "version": "1.11.4",
+  "wiki": "https://plugins.jenkins.io/coverity"
+}

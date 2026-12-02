@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 07, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mdonkers",
+      "name": "Miel Donkers"
+    }
+  ],
+  "excerpt": "This plugin makes it possible to integrate data from <a href=\"http://www.appdynamics.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AppDynamics</a> into your Jenkins build.<br /> A performance test should be run during build time (e.g. by using <a href=\"http://jakarta.apache.org/jmeter/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JMeter</a>), and having AppDynamics connected to your application. After the build, the performance statistics will be fetched from the REST uri and shown in the Jenkins interface.",
+  "gav": "org.jenkins-ci.plugins:appdynamics-dashboard:1.0.15",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appdynamics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appdynamics-plugin/issues"
+    }
+  ],
+  "labels": [
+    "external",
+    "report"
+  ],
+  "name": "appdynamics-dashboard",
+  "popularity": 208,
+  "previousTimestamp": "2017-01-02T20:08:23.00Z",
+  "previousVersion": "1.0.14",
+  "releaseTimestamp": "2019-02-07T15:50:37.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/appdynamics-plugin",
+  "sha1": "Cv7h6Mec45or0akGGmwBowR6gKM=",
+  "sha256": "MU6rfvU8hGHhjDTH9zoD+NVZGsPL5VLlvVrSDjL/604=",
+  "size": 3436472,
+  "title": "AppDynamics Dashboard",
+  "url": "https://updates.jenkins.io/download/plugins/appdynamics-dashboard/1.0.15/appdynamics-dashboard.hpi",
+  "version": "1.0.15",
+  "wiki": "https://plugins.jenkins.io/appdynamics-dashboard"
+}

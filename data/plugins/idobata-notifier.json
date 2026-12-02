@@ -1,0 +1,27 @@
+{
+  "buildDate": "May 19, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "tototoshi",
+      "name": "Toshiyuki Takahashi"
+    }
+  ],
+  "excerpt": "This plugin notifies build status to Idobata.",
+  "gav": "org.jenkins-ci.plugins:idobata-notifier:1.0",
+  "health": 25,
+  "labels": [
+    "notifier"
+  ],
+  "name": "idobata-notifier",
+  "popularity": 0,
+  "releaseTimestamp": "2014-05-19T03:07:39.00Z",
+  "requiredCore": "1.509.4",
+  "sha1": "EaDKo617qbYbpi4/qJcdMYMuRRc=",
+  "sha256": "BgRYNEuCX6QHrsAm0vLZXXQGr8An9Ey7g9KnvHh4Z3E=",
+  "size": 121784,
+  "title": "Idobata Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/idobata-notifier/1.0/idobata-notifier.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/idobata-notifier"
+}

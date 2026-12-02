@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Provides severals IT tools logos for Jenkins Plugins, internally known as &#34;symbols&#34;. <br />",
+  "gav": "io.jenkins.plugins:oss-symbols-api:477.v7197b_eb_3d8b_8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oss-symbols-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oss-symbols-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "oss-symbols-api",
+  "popularity": 48268,
+  "previousTimestamp": "2026-06-25T07:33:51.00Z",
+  "previousVersion": "465.v25d9fdc88c26",
+  "releaseTimestamp": "2026-10-17T13:15:14.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/oss-symbols-api-plugin",
+  "sha1": "wqbHqvc4NP1gYQxXx9q5Vba3Q/M=",
+  "sha256": "p7nZEqJxc1vlRQd4L07BI+NU6+1UEWIL4rNsRZfgk2E=",
+  "size": 1057867,
+  "title": "Dev Tools Symbols API",
+  "url": "https://updates.jenkins.io/download/plugins/oss-symbols-api/477.v7197b_eb_3d8b_8/oss-symbols-api.hpi",
+  "version": "477.v7197b_eb_3d8b_8",
+  "wiki": "https://plugins.jenkins.io/oss-symbols-api"
+}

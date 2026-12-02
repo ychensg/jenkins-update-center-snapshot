@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 20, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cnhttpd",
+      "name": "Jian Sun"
+    }
+  ],
+  "excerpt": "This plugin is a shared library. It provides the Microsoft SQL Server Connector Java (v13.4.0.jre11) jar so that other plugins can consume Microsoft SQL Server without duplication and without classpath collisions.",
+  "gav": "io.jenkins.plugins:sqlserver-api:13.4.0.jre11-211.vc15e6a_3d6e16",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sqlserver-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sqlserver-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "sqlserver-api",
+  "popularity": 329,
+  "previousTimestamp": "2026-03-16T14:15:30.00Z",
+  "previousVersion": "13.4.0.jre11-206.v6db_4fc15f4c1",
+  "releaseTimestamp": "2026-03-20T12:31:11.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sqlserver-api-plugin",
+  "sha1": "DMft7Auvi3sM0R9umfriZ/KEXYg=",
+  "sha256": "6+3VHWUoeBi/LO4fIxeFXtBmPnySv1lP6Y1mRX3FUx0=",
+  "size": 1480496,
+  "title": "Microsoft SQL Server API",
+  "url": "https://updates.jenkins.io/download/plugins/sqlserver-api/13.4.0.jre11-211.vc15e6a_3d6e16/sqlserver-api.hpi",
+  "version": "13.4.0.jre11-211.vc15e6a_3d6e16",
+  "wiki": "https://plugins.jenkins.io/sqlserver-api"
+}

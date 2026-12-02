@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jun 12, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dhobi",
+      "name": "Daniel Hobi"
+    }
+  ],
+  "excerpt": "This plugin will send the status of the build at the beginning and the end through a websocket connection",
+  "gav": "io.jenkins.plugins:websocketin-notification:25.v247b_ed69c608",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25820/websocketin-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25820"
+    }
+  ],
+  "labels": [],
+  "name": "websocketin-notification",
+  "popularity": 112,
+  "previousTimestamp": "2021-08-19T14:15:52.00Z",
+  "previousVersion": "1.2.1",
+  "releaseTimestamp": "2024-06-12T16:23:47.00Z",
+  "requiredCore": "2.426.1",
+  "scm": "https://github.com/jenkinsci/websocketin-notification-plugin",
+  "sha1": "kNz/3NSKQyByp9G76/7XjfqIG1w=",
+  "sha256": "wCaz6lvrmkoi/eQ+3tAldH1PykD4CqoMwAFMZXEO6Mg=",
+  "size": 195485,
+  "title": "Websocket.in Notification",
+  "url": "https://updates.jenkins.io/download/plugins/websocketin-notification/25.v247b_ed69c608/websocketin-notification.hpi",
+  "version": "25.v247b_ed69c608",
+  "wiki": "https://plugins.jenkins.io/websocketin-notification"
+}

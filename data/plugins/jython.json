@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 20, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds the ability to execute Jython script as a build step in free-style software projects from within the JVM.",
+  "gav": "org.jvnet.hudson.plugins:jython:1.9",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16012/jython",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16012"
+    }
+  ],
+  "labels": [
+    "builder",
+    "adopt-this-plugin"
+  ],
+  "name": "jython",
+  "popularity": 219,
+  "previousTimestamp": "2011-12-16T08:27:16.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2011-12-20T08:44:39.00Z",
+  "requiredCore": "1.377",
+  "scm": "https://github.com/jenkinsci/jython-plugin",
+  "sha1": "9U3sTmSg5s5Rwr+HmV+CdVMQ0Qs=",
+  "sha256": "EdiZf7lhxJP6vJ6mw44dPcprJQWx6qCirULgdJM46Bg=",
+  "size": 9584333,
+  "title": "Jython",
+  "url": "https://updates.jenkins.io/download/plugins/jython/1.9/jython.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/jython"
+}

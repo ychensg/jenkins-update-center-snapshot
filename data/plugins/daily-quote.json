@@ -1,0 +1,34 @@
+{
+  "buildDate": "Dec 01, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dejan2609",
+      "name": "Dejan Stojadinović"
+    }
+  ],
+  "excerpt": "This plugin displays a daily quote retrieved from www.brainyquote.com on each jenkins page. Please see http://www.brainyquote.com/link/index.html to see how this information is retrieved.",
+  "gav": "org.jenkins-ci.plugins:daily-quote:1.0",
+  "health": 67,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/daily-quote-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/daily-quote-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "daily-quote",
+  "popularity": 16,
+  "releaseTimestamp": "2013-12-01T08:08:37.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/daily-quote-plugin",
+  "sha1": "KSQueXY+Rtka99pRX6CQeS36W3U=",
+  "sha256": "4Oa/FvdvFifBqilteWxsxVzcyoOK5dFE9phSS0iKcsE=",
+  "size": 6943,
+  "title": "Daily Quote",
+  "url": "https://updates.jenkins.io/download/plugins/daily-quote/1.0/daily-quote.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/daily-quote"
+}

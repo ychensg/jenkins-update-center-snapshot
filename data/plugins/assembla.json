@@ -1,0 +1,34 @@
+{
+  "buildDate": "May 03, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.assembla.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Assembla</a>.",
+  "gav": "org.jenkins-ci.plugins:assembla:1.4",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16091/assembla",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16091"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "assembla",
+  "popularity": 16,
+  "previousTimestamp": "2013-04-18T14:12:58.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2013-05-03T17:50:24.00Z",
+  "requiredCore": "1.458",
+  "scm": "https://github.com/jenkinsci/assembla-plugin",
+  "sha1": "VorNO45IMaRhYt/b+ADDS2MCMTg=",
+  "sha256": "PDxzWJpIXKrmsq8fgOhMQFV7iqOxvMhFK6XEG4A15yY=",
+  "size": 404168,
+  "title": "Assembla",
+  "url": "https://updates.jenkins.io/download/plugins/assembla/1.4/assembla.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/assembla"
+}

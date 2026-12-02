@@ -1,0 +1,54 @@
+{
+  "buildDate": "Sep 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sebjulliand",
+      "name": "Sébastien"
+    }
+  ],
+  "excerpt": "A plugin providing IBM i oriented pipeline steps such as command execution, Db2 queries execution or Save Files transfer.",
+  "gav": "io.jenkins.plugins:ibmi-steps:136.vf3eb_2466c306",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ibmi-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ibmi-steps-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "ibmi-steps",
+  "popularity": 14,
+  "previousTimestamp": "2025-11-05T15:07:04.00Z",
+  "previousVersion": "118.v2385f0b_81eb_a_",
+  "releaseTimestamp": "2026-09-04T20:26:27.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/ibmi-steps-plugin",
+  "sha1": "ppNalczriYyoqfHhJFe5Cl1U3lk=",
+  "sha256": "+iDffZmhom9bfHrRsaCSeLTDUWbwZesVEIjHD1eYmPw=",
+  "size": 5278490,
+  "title": "IBM i Pipeline Steps",
+  "url": "https://updates.jenkins.io/download/plugins/ibmi-steps/136.vf3eb_2466c306/ibmi-steps.hpi",
+  "version": "136.vf3eb_2466c306",
+  "wiki": "https://plugins.jenkins.io/ibmi-steps"
+}

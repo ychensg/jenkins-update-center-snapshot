@@ -1,0 +1,27 @@
+{
+  "buildDate": "Feb 10, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "itms",
+      "name": "Tu Huynh"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:itms-for-jira:1.4",
+  "health": 52,
+  "labels": [],
+  "name": "itms-for-jira",
+  "popularity": 1,
+  "releaseTimestamp": "2020-02-10T01:34:42.00Z",
+  "requiredCore": "2.162",
+  "scm": "https://github.com/jenkinsci/itms-for-jira-plugin",
+  "sha1": "oA9d7VO5Ux3i2OvGTYcvc+vrmoE=",
+  "sha256": "TEfTVf5aa680KTtYt4qVFDJWnRLA6vLWxxuyQCVqbwc=",
+  "size": 10651453,
+  "title": "iTMS for JIRA",
+  "url": "https://updates.jenkins.io/download/plugins/itms-for-jira/1.4/itms-for-jira.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/itms-for-jira"
+}

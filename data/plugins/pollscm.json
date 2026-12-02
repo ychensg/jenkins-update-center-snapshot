@@ -1,0 +1,43 @@
+{
+  "buildDate": "Jan 18, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    }
+  ],
+  "excerpt": "Adds a <strong>Poll Now</strong> button to jobs that have enabled the <strong>Poll SCM</strong> option so that users can poll a project on demand.",
+  "gav": "org.jenkins-ci.plugins:pollscm:1.9",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pollscm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pollscm-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "pollscm",
+  "popularity": 1257,
+  "previousTimestamp": "2024-12-27T21:39:41.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2025-01-18T13:17:32.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/pollscm-plugin",
+  "sha1": "XF//qpECAZu6mIfp1y5J2SmGgBI=",
+  "sha256": "u/KJiOI9FuGLabYLKmDn7bHXSnSttkH83CIj5dKDU6w=",
+  "size": 11534,
+  "title": "Poll SCM",
+  "url": "https://updates.jenkins.io/download/plugins/pollscm/1.9/pollscm.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/pollscm"
+}

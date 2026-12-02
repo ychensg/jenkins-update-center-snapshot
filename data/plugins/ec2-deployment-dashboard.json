@@ -1,0 +1,50 @@
+{
+  "buildDate": "May 13, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.16"
+    },
+    {
+      "name": "cloudbees-credentials",
+      "optional": false,
+      "version": "3.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "marcelbirkner",
+      "name": "Marcel Birkner"
+    }
+  ],
+  "excerpt": "",
+  "gav": "org.jenkins-ci.plugins:ec2-deployment-dashboard:1.0.10",
+  "health": 13,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20020/ec2-deployment-dashboard",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20020"
+    }
+  ],
+  "labels": [
+    "misc",
+    "ui"
+  ],
+  "name": "ec2-deployment-dashboard",
+  "popularity": 259,
+  "previousTimestamp": "2015-05-12T14:04:31.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2015-05-13T21:25:58.00Z",
+  "requiredCore": "1.570",
+  "scm": "https://github.com/jenkinsci/ec2-deployment-dashboard",
+  "sha1": "YjNFoufUqWKJIzNHosJNc7gzwME=",
+  "sha256": "xebjHv92vRYVLLz5WpPLsCsXXECknHEy0+gyI3O7EZ4=",
+  "size": 30610943,
+  "title": "Deployment Dashboard",
+  "url": "https://updates.jenkins.io/download/plugins/ec2-deployment-dashboard/1.0.10/ec2-deployment-dashboard.hpi",
+  "version": "1.0.10",
+  "wiki": "https://plugins.jenkins.io/ec2-deployment-dashboard"
+}

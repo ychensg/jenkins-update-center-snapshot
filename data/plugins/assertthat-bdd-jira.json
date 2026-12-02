@@ -1,0 +1,47 @@
+{
+  "buildDate": "Oct 11, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.9.4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "glib_briia",
+      "name": "Glib Briia"
+    }
+  ],
+  "excerpt": "Jenkins plugin for interaction with &#39;AssertThat-BDD and Cucumber for Jira&#39; plugin for Cloud and Server Jira",
+  "gav": "io.jenkins.plugins:assertthat-bdd-jira:1.7",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25221/assertthat-bdd-jira",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25221"
+    }
+  ],
+  "labels": [],
+  "name": "assertthat-bdd-jira",
+  "popularity": 60,
+  "previousTimestamp": "2020-08-20T20:48:40.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2022-10-11T06:04:09.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/assertthat-bdd-jira-plugin",
+  "sha1": "ixnthxV8x/AGrJuoJ5DxnDqZUA4=",
+  "sha256": "AhWTFZOZBGcKFtCSA5A936n0svP4+qCUILFYr8wvS8g=",
+  "size": 5077972,
+  "title": "AssertThat BDD Jira",
+  "url": "https://updates.jenkins.io/download/plugins/assertthat-bdd-jira/1.7/assertthat-bdd-jira.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/assertthat-bdd-jira"
+}

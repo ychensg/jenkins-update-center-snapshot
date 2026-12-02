@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 15, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kusemuckl",
+      "name": "kusemuckl"
+    }
+  ],
+  "excerpt": "This plugin transform the output of utPLSQL to something, that hudson can use as a testreport",
+  "gav": "org.jenkins-ci.plugins:utplsql:0.6.1",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15732/utplsql",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15732"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "utplsql",
+  "popularity": 44,
+  "previousTimestamp": "2013-07-07T17:29:44.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2014-02-15T20:09:51.00Z",
+  "requiredCore": "1.454",
+  "scm": "https://github.com/jenkinsci/utplsql-plugin",
+  "sha1": "LR64oir++Erz+dQQFCEr9PH4P8c=",
+  "sha256": "gob6FfD+53KbRKNBDQN2ydSM1M/q3X6AnFBUnZib3yU=",
+  "size": 17158,
+  "title": "utPLSQL",
+  "url": "https://updates.jenkins.io/download/plugins/utplsql/0.6.1/utplsql.hpi",
+  "version": "0.6.1",
+  "wiki": "https://plugins.jenkins.io/utplsql"
+}

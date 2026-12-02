@@ -1,0 +1,35 @@
+{
+  "buildDate": "Aug 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gmcdonald",
+      "name": "Gavin McDonald"
+    }
+  ],
+  "excerpt": "Send build artifacts somewhere.",
+  "gav": "org.jenkins-ci.plugins:publish-over:242.vf56f6892cb_b_a_",
+  "health": 94,
+  "labels": [],
+  "name": "publish-over",
+  "popularity": 55670,
+  "previousTimestamp": "2026-07-31T14:09:46.00Z",
+  "previousVersion": "240.v295a_8d2383f1",
+  "releaseTimestamp": "2026-08-15T08:28:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/publish-over-plugin",
+  "sha1": "ykGfU5t61EwIrjGWIsXXwKTp6BE=",
+  "sha256": "8RJflw61X3gpA+0fxyuINQBB6+HIxAwCucBQBj53GkE=",
+  "size": 90549,
+  "title": "Infrastructure plugin for Publish Over X",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over/242.vf56f6892cb_b_a_/publish-over.hpi",
+  "version": "242.vf56f6892cb_b_a_",
+  "wiki": "https://plugins.jenkins.io/publish-over"
+}

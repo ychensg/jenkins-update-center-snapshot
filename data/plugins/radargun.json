@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 20, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    },
+    {
+      "developerId": "diegolovison",
+      "name": "diego lovison"
+    },
+    {
+      "developerId": "amanukya",
+      "name": "Anna Manukyan"
+    }
+  ],
+  "excerpt": "Jenkins RadarGun Plugin",
+  "gav": "org.jenkins-ci.plugins:radargun:1.25",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19420/radargun",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19420"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "radargun",
+  "popularity": 1,
+  "previousTimestamp": "2024-09-16T10:13:08.00Z",
+  "previousVersion": "1.24",
+  "releaseTimestamp": "2024-11-20T14:10:23.00Z",
+  "requiredCore": "2.361.2",
+  "scm": "https://github.com/jenkinsci/radargun-plugin",
+  "sha1": "Oo0wiKT61OfL16APexRJGDJV4v4=",
+  "sha256": "Tc+MtfkZR1ijQb/b6Q8y8LtxeFzaqss9euoTv1Y1714=",
+  "size": 390039,
+  "title": "RadarGun",
+  "url": "https://updates.jenkins.io/download/plugins/radargun/1.25/radargun.hpi",
+  "version": "1.25",
+  "wiki": "https://plugins.jenkins.io/radargun"
+}

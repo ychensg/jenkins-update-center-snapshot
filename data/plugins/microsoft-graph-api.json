@@ -1,0 +1,55 @@
+{
+  "buildDate": "Jul 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "azure-sdk",
+      "optional": false,
+      "version": "259.vf079c96088a_f"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-200.vedb_720a_cf1f8"
+    },
+    {
+      "name": "opentelemetry-api",
+      "optional": false,
+      "version": "1.54.1.102.v276c93ee966d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Provides a minimal, Microsoft Graph (Entra ID) API client",
+  "gav": "io.jenkins.plugins:microsoft-graph-api:1.225181-2.v4b_0434d7d9c5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/microsoft-graph-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/microsoft-graph-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "microsoft-graph-api",
+  "popularity": 0,
+  "releaseTimestamp": "2026-07-06T06:57:36.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/microsoft-graph-api-plugin",
+  "sha1": "DivjV+xMHjwe/r3DrDi8XF/YjIc=",
+  "sha256": "xB5QOTHbCeKaLBiQcRDTfe+Jr0uJrVDuYbwW0LZlQfw=",
+  "size": 627566,
+  "title": "Microsoft Graph Entra API",
+  "url": "https://updates.jenkins.io/download/plugins/microsoft-graph-api/1.225181-2.v4b_0434d7d9c5/microsoft-graph-api.hpi",
+  "version": "1.225181-2.v4b_0434d7d9c5",
+  "wiki": "https://plugins.jenkins.io/microsoft-graph-api"
+}

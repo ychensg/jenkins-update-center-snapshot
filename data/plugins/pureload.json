@@ -1,0 +1,41 @@
+{
+  "buildDate": "Nov 07, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "JanAndersson"
+    }
+  ],
+  "excerpt": "Publish load test results produced by <a href=\"http://www.pureload.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">PureLoad</a>.",
+  "gav": "org.jenkins-ci.plugins:pureload:1.9",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24657/pureload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24657"
+    }
+  ],
+  "labels": [],
+  "name": "pureload",
+  "popularity": 4,
+  "previousTimestamp": "2019-08-27T08:46:17.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2019-11-07T09:21:23.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/pureload-plugin",
+  "sha1": "A5QUubLCWpdO7bnEvhvbZ7/wpK8=",
+  "sha256": "BnK46clfQFLiqRsl/I7rWZX96dWC5waTDCIbHubPeD8=",
+  "size": 27631,
+  "title": "PureLoad",
+  "url": "https://updates.jenkins.io/download/plugins/pureload/1.9/pureload.hpi",
+  "version": "1.9",
+  "wiki": "https://plugins.jenkins.io/pureload"
+}

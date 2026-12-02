@@ -1,0 +1,52 @@
+{
+  "buildDate": "Mar 24, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1224.vc23ca_a_9a_2cb_0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vmummadi",
+      "name": "vinay"
+    }
+  ],
+  "excerpt": "GPG signing automation with private key protection and multi-factor authentication (MFA)",
+  "gav": "io.jenkins.plugins:digicert-software-trust-gpg-sign:19.va_8b_60320b_ec8",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29131/digicert-software-trust-gpg-sign",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29131"
+    }
+  ],
+  "labels": [],
+  "name": "digicert-software-trust-gpg-sign",
+  "popularity": 24,
+  "previousTimestamp": "2023-06-28T10:24:52.00Z",
+  "previousVersion": "14.v3a_74a_9c50c5f",
+  "releaseTimestamp": "2025-03-24T06:46:29.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/digicert-software-trust-gpg-sign-plugin",
+  "sha1": "m3civJfRQyEwuU6zSzPmSVUZ+YQ=",
+  "sha256": "ahsnQqvzqx3L//ObdHaNtHGa9Og5wSnfWBOI+wEbBj0=",
+  "size": 23257,
+  "title": "GPG signing with Software Trust Manager",
+  "url": "https://updates.jenkins.io/download/plugins/digicert-software-trust-gpg-sign/19.va_8b_60320b_ec8/digicert-software-trust-gpg-sign.hpi",
+  "version": "19.va_8b_60320b_ec8",
+  "wiki": "https://plugins.jenkins.io/digicert-software-trust-gpg-sign"
+}

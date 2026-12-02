@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 12, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.78.1-248.ve27176eb_46cb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "wizdeploy",
+      "name": "Wiz"
+    }
+  ],
+  "excerpt": "This plugin enables scanning of IaC files, container images and directories using the Wiz CLI.",
+  "gav": "io.jenkins.plugins:wiz-scanner:98.v292089e3108c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/wiz-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wiz-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "wiz-scanner",
+  "popularity": 133,
+  "previousTimestamp": "2025-12-15T12:27:44.00Z",
+  "previousVersion": "93.vf02757d3147c",
+  "releaseTimestamp": "2026-01-12T09:59:54.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/wiz-scanner-plugin",
+  "sha1": "25VcyzpmVP/xxWUry7iJ6KwO78c=",
+  "sha256": "/GTR4ug5xNmFvnDpGwMpt5KaXh6nNSyCJM78tk2D5JI=",
+  "size": 477611,
+  "title": "Wiz Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/wiz-scanner/98.v292089e3108c/wiz-scanner.hpi",
+  "version": "98.v292089e3108c",
+  "wiki": "https://plugins.jenkins.io/wiz-scanner"
+}

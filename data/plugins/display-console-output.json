@@ -1,0 +1,31 @@
+{
+  "buildDate": "Apr 29, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin adds console output of last build to the project&#39;s page.",
+  "gav": "org.jenkins-ci.plugins:display-console-output:1.0.5",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22220/display-console-output",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22220"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "display-console-output",
+  "popularity": 766,
+  "releaseTimestamp": "2017-04-29T07:16:27.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/display-console-output-plugin",
+  "sha1": "KCnLCNvOuIOj/R5MxKUNne0XNfU=",
+  "sha256": "/SPpV809Uc1Hu15865w8KPn+18ESsVQUbqDoKKHjSzE=",
+  "size": 8504,
+  "title": "Display Console Output",
+  "url": "https://updates.jenkins.io/download/plugins/display-console-output/1.0.5/display-console-output.hpi",
+  "version": "1.0.5",
+  "wiki": "https://plugins.jenkins.io/display-console-output"
+}

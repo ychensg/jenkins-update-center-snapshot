@@ -1,0 +1,55 @@
+{
+  "buildDate": "Nov 20, 2022",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0.0"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.13-1.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fkh",
+      "name": "Frieder Heugel"
+    }
+  ],
+  "excerpt": "This plugin pulls information from an artifact repository and makes it available as build parameters.",
+  "gav": "io.jenkins.plugins:artifact-repository-parameter:2.0.1",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifact-repository-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifact-repository-parameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "artifact-repository-parameter",
+  "popularity": 175,
+  "previousTimestamp": "2022-11-06T20:15:51.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2022-11-20T22:26:28.00Z",
+  "requiredCore": "2.361.2",
+  "scm": "https://github.com/jenkinsci/artifact-repository-parameter-plugin",
+  "sha1": "+dEmZpCeuIBUkoKLx2Tj++z0Es4=",
+  "sha256": "QBXv0mMbKLs45Osm9TMoIamcxjZtnn6W7TSrf9ZijoY=",
+  "size": 1952552,
+  "title": "Artifact Repository Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-repository-parameter/2.0.1/artifact-repository-parameter.hpi",
+  "version": "2.0.1",
+  "wiki": "https://plugins.jenkins.io/artifact-repository-parameter"
+}

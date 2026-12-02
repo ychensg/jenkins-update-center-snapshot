@@ -1,0 +1,87 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "compatibleSinceVersion": "1.28",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    },
+    {
+      "name": "nimbus-jose-jwt-api",
+      "optional": false,
+      "version": "10.10-12.vd4e6d651b_7f7"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-717.vb_f8360844b_53"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "praqma",
+      "name": "Praqma Support"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin allows configuration of Jenkins based on human-readable declarative configuration files.",
+  "gav": "io.jenkins:configuration-as-code:2153.v419360f1db_66",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/configuration-as-code-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/configuration-as-code-plugin/issues"
+    }
+  ],
+  "labels": [
+    "configuration-as-code"
+  ],
+  "name": "configuration-as-code",
+  "popularity": 36592,
+  "previousTimestamp": "2026-11-26T12:11:41.00Z",
+  "previousVersion": "2151.va_012b_08f3cc4",
+  "releaseTimestamp": "2026-12-01T00:48:28.00Z",
+  "requiredCore": "2.541.1",
+  "scm": "https://github.com/jenkinsci/configuration-as-code-plugin",
+  "sha1": "RUnMeLb8wr0afzbVEelOdtBpGig=",
+  "sha256": "A8SD6YqluaW7AOLoYWYhNBhAXmsIybv+pz8pubH59XU=",
+  "size": 1300225,
+  "title": "Configuration as Code",
+  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2153.v419360f1db_66/configuration-as-code.hpi",
+  "version": "2153.v419360f1db_66",
+  "wiki": "https://plugins.jenkins.io/configuration-as-code"
+}

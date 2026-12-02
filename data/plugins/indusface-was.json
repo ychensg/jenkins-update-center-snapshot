@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 21, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "74.v93d5eb_813d5f"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20240303-101.v7a_8666713110"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "indusface_jenkins_plugin",
+      "name": "Indusface"
+    }
+  ],
+  "excerpt": "WAS-Plugin",
+  "gav": "io.jenkins.plugins:indusface-was:1.35.vc2d1dc2b_5425",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29722/indusface-was",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29722"
+    }
+  ],
+  "labels": [],
+  "name": "indusface-was",
+  "popularity": 1,
+  "previousTimestamp": "2025-01-17T06:20:17.00Z",
+  "previousVersion": "1.33.vf8a_6a_28b_26fe",
+  "releaseTimestamp": "2025-01-21T13:32:53.00Z",
+  "requiredCore": "2.462.1",
+  "scm": "https://github.com/jenkinsci/indusface-was-plugin",
+  "sha1": "uBkjvqxXCRCdLbolsNxIQXGp0Tw=",
+  "sha256": "MUbldBagS/bWbZ1vDvh4wEHUTjttyibYFFaWE3utrvQ=",
+  "size": 26729,
+  "title": "Indusface-WAS-Plugin",
+  "url": "https://updates.jenkins.io/download/plugins/indusface-was/1.35.vc2d1dc2b_5425/indusface-was.hpi",
+  "version": "1.35.vc2d1dc2b_5425",
+  "wiki": "https://plugins.jenkins.io/indusface-was"
+}

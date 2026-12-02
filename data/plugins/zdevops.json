@@ -1,0 +1,82 @@
+{
+  "buildDate": "Mar 26, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1058.vcb_fc1e3a_21a_9"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4009.v0089238351a_9"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1378.v6a_3e903058a_3"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1436.vfa_244484591f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1384.vf0a_2ed06f9c6"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2218.v56d0cda_37c72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "iba_mainframe_dev",
+      "name": "IBA-mainframe-dev"
+    }
+  ],
+  "excerpt": "Zowe mainframe z/OS automation plugin, working through z/OSMF REST API and using Zowe Kotlin SDK",
+  "gav": "io.jenkins.plugins:zdevops:1.1.3.50.ve350c9b_450b_1",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zdevops-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zdevops-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "devops",
+    "misc",
+    "orchestration"
+  ],
+  "name": "zdevops",
+  "popularity": 20,
+  "previousTimestamp": "2024-11-08T08:47:39.00Z",
+  "previousVersion": "1.1.1.45.v49482a_47e945",
+  "releaseTimestamp": "2025-03-26T14:35:14.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/zdevops-plugin",
+  "sha1": "2YQRx/2A4k5lf8sdtD55Rvw+wF4=",
+  "sha256": "YvqqLzB31Lmr228eFaF6Q4Hznc46KD/0/8l9knG0VKc=",
+  "size": 11033989,
+  "title": "Zowe zDevOps",
+  "url": "https://updates.jenkins.io/download/plugins/zdevops/1.1.3.50.ve350c9b_450b_1/zdevops.hpi",
+  "version": "1.1.3.50.ve350c9b_450b_1",
+  "wiki": "https://plugins.jenkins.io/zdevops"
+}

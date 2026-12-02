@@ -1,0 +1,76 @@
+{
+  "buildDate": "Nov 03, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "belltimo",
+      "name": "Tim Bell"
+    },
+    {
+      "developerId": "fgalmeida",
+      "name": "Felipe Almeida"
+    },
+    {
+      "developerId": "madhvidua",
+      "name": "Madhvi"
+    },
+    {
+      "developerId": "haips",
+      "name": "Haipu Sun"
+    },
+    {
+      "developerId": "egoramazon",
+      "name": "Egor Moroz"
+    },
+    {
+      "developerId": "dfchang336",
+      "name": "Da Fang"
+    },
+    {
+      "developerId": "snozhka",
+      "name": "Sergii"
+    },
+    {
+      "developerId": "shriramsuryaaws",
+      "name": "Shriram Surya Suburaman"
+    },
+    {
+      "developerId": "abartn",
+      "name": "Andrew"
+    },
+    {
+      "developerId": "csailu",
+      "name": "Sailusha"
+    }
+  ],
+  "excerpt": "AWS CodePipeline Integration",
+  "gav": "com.amazonaws:aws-codepipeline:0.49",
+  "health": 83,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21020/aws-codepipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21020"
+    }
+  ],
+  "labels": [
+    "aws",
+    "post-build",
+    "scm"
+  ],
+  "name": "aws-codepipeline",
+  "popularity": 1020,
+  "previousTimestamp": "2023-10-31T21:30:29.00Z",
+  "previousVersion": "0.48",
+  "releaseTimestamp": "2023-11-03T23:19:36.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/aws-codepipeline-plugin",
+  "sha1": "TbMklC9uLik4kBFHfJZwRiip5ok=",
+  "sha256": "8/pqJySrj1OWeU7kR/jFp7isVKtPVjjvAsNPxdbshxU=",
+  "size": 7436554,
+  "title": "AWS CodePipeline",
+  "url": "https://updates.jenkins.io/download/plugins/aws-codepipeline/0.49/aws-codepipeline.hpi",
+  "version": "0.49",
+  "wiki": "https://plugins.jenkins.io/aws-codepipeline"
+}

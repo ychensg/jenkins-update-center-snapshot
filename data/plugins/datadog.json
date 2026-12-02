@@ -1,0 +1,127 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "compatibleSinceVersion": "1.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "jnr-posix-api",
+      "optional": false,
+      "version": "3.2.2-218.vd6064f4fa_0a_d"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20260814-226.v20f9685d642c"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.85.2-304.v4b_5b_62e59a_a_7"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.6.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "905.vcc6831e8760a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2293.v6e7193cec599"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "datadog",
+      "name": "Datadog HQ"
+    }
+  ],
+  "excerpt": "This plugin is used to forward metrics, events, and service checks to your account at Datadog, automatically.",
+  "gav": "org.datadog.jenkins.plugins:datadog:10.1.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/datadog-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/datadog-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20826/datadog",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20826"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build",
+    "report"
+  ],
+  "name": "datadog",
+  "popularity": 2323,
+  "previousTimestamp": "2026-10-15T13:48:49.00Z",
+  "previousVersion": "10.0.0",
+  "releaseTimestamp": "2026-11-30T16:17:01.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/datadog-plugin",
+  "sha1": "Ikteih6LDSV/VNwT2iIvz8PRs7o=",
+  "sha256": "Awv1yRA9MKPAeejwxLTIseLqtFKNY3kPesmXQ1PEQuY=",
+  "size": 2648456,
+  "title": "Datadog",
+  "url": "https://updates.jenkins.io/download/plugins/datadog/10.1.0/datadog.hpi",
+  "version": "10.1.0",
+  "wiki": "https://plugins.jenkins.io/datadog"
+}

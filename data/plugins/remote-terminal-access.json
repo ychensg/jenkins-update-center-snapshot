@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 03, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kmartens27",
+      "name": "Kevin Martens"
+    }
+  ],
+  "excerpt": "Allow users to launch interactive terminal on the browser to investigate what&#39;s going on in the build.",
+  "gav": "org.jenkins-ci.plugins:remote-terminal-access:1.6",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17321/remote-terminal-access",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17321"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "remote-terminal-access",
+  "popularity": 271,
+  "previousTimestamp": "2013-08-02T21:23:20.00Z",
+  "previousVersion": "1.5.2",
+  "releaseTimestamp": "2013-08-03T18:12:26.00Z",
+  "requiredCore": "1.509.1",
+  "scm": "https://github.com/jenkinsci/remote-terminal-access-plugin",
+  "sha1": "0DYrXzTuGdBrN7zxRehWCct3mj0=",
+  "sha256": "Du9Vdcug236v8rZqSUAn0vCVVECe5EU3IYWDFiSHYIE=",
+  "size": 956159,
+  "title": "Remote Terminal Access",
+  "url": "https://updates.jenkins.io/download/plugins/remote-terminal-access/1.6/remote-terminal-access.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/remote-terminal-access"
+}

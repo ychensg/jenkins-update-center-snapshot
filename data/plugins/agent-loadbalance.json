@@ -1,0 +1,47 @@
+{
+  "buildDate": "Feb 27, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "job-restrictions",
+      "optional": false,
+      "version": "0.6"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    }
+  ],
+  "excerpt": "Jenkins agent load balance.",
+  "gav": "com.surenpi.jenkins:agent-loadbalance:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23452/agent-loadbalance",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23452"
+    }
+  ],
+  "labels": [
+    "agent"
+  ],
+  "name": "agent-loadbalance",
+  "popularity": 58,
+  "releaseTimestamp": "2018-02-27T04:30:52.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/agent-loadbalance-plugin",
+  "sha1": "VqjHTxAWnlhW8JLY4ogCZ932Og4=",
+  "sha256": "bGIMQic9cPO1ep2oApUHqs23lIPG3fX4BZJtKCDivT4=",
+  "size": 15575,
+  "title": "Agent LoadBalance",
+  "url": "https://updates.jenkins.io/download/plugins/agent-loadbalance/1.0/agent-loadbalance.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/agent-loadbalance"
+}

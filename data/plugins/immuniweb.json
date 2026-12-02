@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 15, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.2-260.v43d711474c77"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "308.v852b473a2b8c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "immuniweb",
+      "name": "ImmuniWeb SA"
+    }
+  ],
+  "excerpt": "This plugin runs ImmuniWeb Neuron automated scan.",
+  "gav": "io.jenkins.plugins:immuniweb:54.vc3c55e02447d",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/immuniweb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/immuniweb-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "immuniweb",
+  "popularity": 2,
+  "releaseTimestamp": "2022-07-15T10:54:13.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/immuniweb-plugin",
+  "sha1": "y3d6PYg3qX8/H1e0peg3kSbp5GM=",
+  "sha256": "f0L16oVkHT329Bktnb46FeYjxGpq6Y33Ga8urMip9WQ=",
+  "size": 11036,
+  "title": "ImmuniWeb Neuron",
+  "url": "https://updates.jenkins.io/download/plugins/immuniweb/54.vc3c55e02447d/immuniweb.hpi",
+  "version": "54.vc3c55e02447d",
+  "wiki": "https://plugins.jenkins.io/immuniweb"
+}

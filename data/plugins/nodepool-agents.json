@@ -1,0 +1,95 @@
+{
+  "buildDate": "Nov 30, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.25"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "0.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "docker-java-api",
+      "optional": false,
+      "version": "3.0.14"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.6"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "1.29.1"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "1.0.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nairbttoille",
+      "name": "Brian Elliott"
+    },
+    {
+      "developerId": "hughsaunders",
+      "name": "Hugh Saunders"
+    },
+    {
+      "developerId": "ddeal",
+      "name": "David Deal"
+    }
+  ],
+  "excerpt": "Jenkins plugin for using Nodes provided by OpenStack NodePool.",
+  "gav": "org.jenkins-ci.plugins:nodepool-agents:0.0.21",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23539/nodepool-agents",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23539"
+    }
+  ],
+  "labels": [],
+  "name": "nodepool-agents",
+  "popularity": 24,
+  "previousTimestamp": "2018-11-30T11:12:36.00Z",
+  "previousVersion": "0.0.20",
+  "releaseTimestamp": "2018-11-30T19:28:00.00Z",
+  "requiredCore": "2.138.3",
+  "scm": "https://github.com/jenkinsci/nodepool-agents-plugin",
+  "sha1": "1v2c43TmoqrBcARjVC3/8SDYkG8=",
+  "sha256": "rtSw/3guyONejWYMX+TWJPZGHB2BNJS2K4IajXV8Vb8=",
+  "size": 9948969,
+  "title": "NodePool Agents",
+  "url": "https://updates.jenkins.io/download/plugins/nodepool-agents/0.0.21/nodepool-agents.hpi",
+  "version": "0.0.21",
+  "wiki": "https://plugins.jenkins.io/nodepool-agents"
+}

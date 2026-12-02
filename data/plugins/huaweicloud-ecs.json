@@ -1,0 +1,66 @@
+{
+  "buildDate": "Jul 28, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.15"
+    },
+    {
+      "name": "node-iterator-api",
+      "optional": false,
+      "version": "1.5.0"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.18.1"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "1.0.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xwz_qmxx",
+      "name": "weizhi"
+    },
+    {
+      "developerId": "zengchen1024",
+      "name": "chen"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://huaweicloud.com/intl/zh-cn/product/ecs.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Huawei ECS</a> or anything implementing the ECS API&#39;s such as an Ubuntu.",
+  "gav": "io.jenkins.plugins:huaweicloud-ecs:1.1.1-19.vf1c6e1263c69",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/huaweicloud-ecs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/huaweicloud-ecs-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "huaweicloud-ecs",
+  "popularity": 11,
+  "previousTimestamp": "2021-07-27T07:31:52.00Z",
+  "previousVersion": "1.0.1-14.vb6aafcb09a78",
+  "releaseTimestamp": "2021-07-28T04:41:05.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/huaweicloud-ecs-plugin",
+  "sha1": "9lKv7lsDfFzPVpjd5OVF+HH1oxQ=",
+  "sha256": "1a6zpV1Ww0r0VlHgU9IKCJLcaVdsT9q3G84kIbwvTdU=",
+  "size": 4716121,
+  "title": "HuaweiCloud ECS",
+  "url": "https://updates.jenkins.io/download/plugins/huaweicloud-ecs/1.1.1-19.vf1c6e1263c69/huaweicloud-ecs.hpi",
+  "version": "1.1.1-19.vf1c6e1263c69",
+  "wiki": "https://plugins.jenkins.io/huaweicloud-ecs"
+}

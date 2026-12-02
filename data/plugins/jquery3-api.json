@@ -1,0 +1,38 @@
+{
+  "buildDate": "May 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://jquery.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">jQuery 3</a> for Jenkins Plugins. jQuery is a fast, small, and feature-rich JavaScript library.",
+  "gav": "io.jenkins.plugins:jquery3-api:3.7.1-687.v68d468e40b_30",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jquery3-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jquery3-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jquery3-api",
+  "popularity": 216321,
+  "previousTimestamp": "2026-04-11T21:29:07.00Z",
+  "previousVersion": "3.7.1-682.vfa_cdce169929",
+  "releaseTimestamp": "2026-05-04T10:47:09.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/jquery3-api-plugin",
+  "sha1": "A+wHurEREPml5goaF/+eRl+A36I=",
+  "sha256": "FnFtWaPfhyo7hwAzfenoMGstUQQyDmkWcxqnGF096IA=",
+  "size": 175510,
+  "title": "JQuery3 API",
+  "url": "https://updates.jenkins.io/download/plugins/jquery3-api/3.7.1-687.v68d468e40b_30/jquery3-api.hpi",
+  "version": "3.7.1-687.v68d468e40b_30",
+  "wiki": "https://plugins.jenkins.io/jquery3-api"
+}

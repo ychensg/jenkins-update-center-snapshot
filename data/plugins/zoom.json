@@ -1,0 +1,78 @@
+{
+  "buildDate": "Sep 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-170.v023de017ccd7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zoom_us",
+      "name": "zoom us"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows to post build notifications to a Zoom channel.",
+  "gav": "io.jenkins.plugins:zoom:110.v46a_a_d58a_47d7",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zoom-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zoom-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "zoom",
+  "popularity": 134,
+  "previousTimestamp": "2026-05-11T19:05:55.00Z",
+  "previousVersion": "102.vecea_a_c63b_296",
+  "releaseTimestamp": "2026-09-28T04:13:52.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/zoom-plugin",
+  "sha1": "fwx1bKW9XPDJPlx9BewjXrERwMc=",
+  "sha256": "3ByFdsQrykM9CYYQc2HAGZhBQheqzBRIBbqQFqKObKw=",
+  "size": 39979,
+  "title": "Zoom",
+  "url": "https://updates.jenkins.io/download/plugins/zoom/110.v46a_a_d58a_47d7/zoom.hpi",
+  "version": "110.v46a_a_d58a_47d7",
+  "wiki": "https://plugins.jenkins.io/zoom"
+}

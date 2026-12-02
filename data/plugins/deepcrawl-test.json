@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 28, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "deepcrawl_integration",
+      "name": "Ali Habibadeh"
+    }
+  ],
+  "excerpt": "Runs a build on Automation Hub, in order to execute the configured tests.",
+  "gav": "io.jenkins.plugins:deepcrawl-test:37.vb_ea_2b_c3d76ef",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/deepcrawl-test-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/deepcrawl-test-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "deepcrawl-test",
+  "popularity": 1,
+  "previousTimestamp": "2022-07-07T12:00:00.00Z",
+  "previousVersion": "25.vc6e22d86ca_f1",
+  "releaseTimestamp": "2025-05-28T08:50:03.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/deepcrawl-test-plugin",
+  "sha1": "KtZgM0T4b28yotQmzsXvFqhvBNk=",
+  "sha256": "8OubhVuyZ2hhxiyj+e8CTMIE7V/7yeRTJeMTfx/W+ZI=",
+  "size": 11687,
+  "title": "Deepcrawl Automation Hub",
+  "url": "https://updates.jenkins.io/download/plugins/deepcrawl-test/37.vb_ea_2b_c3d76ef/deepcrawl-test.hpi",
+  "version": "37.vb_ea_2b_c3d76ef",
+  "wiki": "https://plugins.jenkins.io/deepcrawl-test"
+}

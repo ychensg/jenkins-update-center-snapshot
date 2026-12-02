@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 03, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Column showing the percentage of time that the job has been building successfully.",
+  "gav": "org.jenkins-ci.plugins:uptime:1.0",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17554/uptime",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17554"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "adopt-this-plugin"
+  ],
+  "name": "uptime",
+  "popularity": 428,
+  "releaseTimestamp": "2013-02-03T20:53:57.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/uptime-plugin",
+  "sha1": "XhfGbJQaXVSHXBJz9uwA1TzID18=",
+  "sha256": "OG1OcpAiWkOe5gGwq7R4kMfPwQix2Pq4h3BLJeJ72NE=",
+  "size": 6799259,
+  "title": "Uptime",
+  "url": "https://updates.jenkins.io/download/plugins/uptime/1.0/uptime.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/uptime"
+}

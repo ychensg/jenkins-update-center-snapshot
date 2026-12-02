@@ -1,0 +1,50 @@
+{
+  "buildDate": "Mar 04, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.41"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    }
+  ],
+  "excerpt": "Execute commands in remote windows machine using WinRM framework.",
+  "gav": "com.spcow.plugins:winrm-client:1.0",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21985/winrm-client",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21985"
+    }
+  ],
+  "labels": [],
+  "name": "winrm-client",
+  "popularity": 686,
+  "releaseTimestamp": "2017-03-04T13:36:56.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/winrm-client-plugin",
+  "sha1": "jaZO3rnc7N8yaHn1KvZMH1H+6RU=",
+  "sha256": "Cy0ANyl35tDWEfjO6ks07OYV4mqUDlPwpqhYb+o076U=",
+  "size": 25440,
+  "title": "WinRM Client",
+  "url": "https://updates.jenkins.io/download/plugins/winrm-client/1.0/winrm-client.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/winrm-client"
+}

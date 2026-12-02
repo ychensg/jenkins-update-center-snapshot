@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "oic-auth",
+      "optional": false,
+      "version": "4.609.v9de140f63d01"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "omidiyanto",
+      "name": "O."
+    }
+  ],
+  "excerpt": "This plugin extends the oic-auth plugin to support OIDC Backchannel Logout. <br /> Developed by O. Midiyanto. <br /> <strong>Note:</strong> This plugin requires <a href=\"https://plugins.jenkins.io/oic-auth/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">oic-auth</a> as the core dependency.",
+  "gav": "io.jenkins.plugins:oidc-backchannel-logout:18.v76d47a_c30f80",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oidc-backchannel-logout-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oidc-backchannel-logout-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "oidc-backchannel-logout",
+  "popularity": 16,
+  "previousTimestamp": "2026-05-30T16:04:16.00Z",
+  "previousVersion": "15.ve998ff3a_502d",
+  "releaseTimestamp": "2026-05-30T17:33:11.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/oidc-backchannel-logout-plugin",
+  "sha1": "9Bwct7H8zy8zB6JXEjuaATYMVHI=",
+  "sha256": "x395lbkq74VT/jO3PeQ2w9LDfdF4kFTnu/5nTJweWrU=",
+  "size": 13094,
+  "title": "OIDC Backchannel Logout",
+  "url": "https://updates.jenkins.io/download/plugins/oidc-backchannel-logout/18.v76d47a_c30f80/oidc-backchannel-logout.hpi",
+  "version": "18.v76d47a_c30f80",
+  "wiki": "https://plugins.jenkins.io/oidc-backchannel-logout"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jun 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "chartjs-api",
+      "optional": false,
+      "version": "4.2.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "Plugin to draw a generic chart from poperties to projec page or view page.<br /> Next to drawing, it allows you to build mathematical model, which checks the behavior of your charts<br />",
+  "gav": "io.jenkins.plugins:report-generic-chart-column:5.0.2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/report-generic-chart-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/report-generic-chart-column-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "report-generic-chart-column",
+  "popularity": 13,
+  "previousTimestamp": "2026-05-04T09:45:24.00Z",
+  "previousVersion": "5.0.1",
+  "releaseTimestamp": "2026-06-16T14:06:09.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/report-generic-chart-column-plugin",
+  "sha1": "dFpBlv+5rV3MUiJ5UDuD3iniFkA=",
+  "sha256": "qo53NfWHZ6rLyUyLa7qCIpJ1oELxY0nzxUPRncUz3YQ=",
+  "size": 827140,
+  "title": "Chart Column from properties",
+  "url": "https://updates.jenkins.io/download/plugins/report-generic-chart-column/5.0.2/report-generic-chart-column.hpi",
+  "version": "5.0.2",
+  "wiki": "https://plugins.jenkins.io/report-generic-chart-column"
+}

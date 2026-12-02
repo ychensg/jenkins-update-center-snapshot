@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jan 14, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "orctom",
+      "name": "Hao CHEN"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "xdead_manx",
+      "name": "Andres"
+    }
+  ],
+  "excerpt": "This plugin adds BUILD_TIMESTAMP to Jenkins variables and system properties.",
+  "gav": "org.jenkins-ci.plugins:build-timestamp:1.1.1",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-timestamp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-timestamp-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "build-timestamp",
+  "popularity": 12815,
+  "previousTimestamp": "2025-02-04T04:57:15.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2026-01-14T20:24:17.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/build-timestamp-plugin",
+  "sha1": "GLk0nov6oFCJvwl/5ikbUPauKRY=",
+  "sha256": "ZM8UWyyQd6fg4Z6cxZ1s0Ci0f9qWXlLhcwWJdrvC63Y=",
+  "size": 17970,
+  "title": "Build Timestamp",
+  "url": "https://updates.jenkins.io/download/plugins/build-timestamp/1.1.1/build-timestamp.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/build-timestamp"
+}

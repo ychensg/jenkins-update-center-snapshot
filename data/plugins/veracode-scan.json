@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jun 10, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "dennisgu",
+      "name": "Dennis Gu"
+    },
+    {
+      "developerId": "sbuhary",
+      "name": "Shihaaz Buhary"
+    },
+    {
+      "developerId": "sdhanaitveracode",
+      "name": "Sachin"
+    },
+    {
+      "developerId": "pranavketgale",
+      "name": "Pranav"
+    }
+  ],
+  "excerpt": "The official, fully supported Veracode plugin for Jenkins. To learn more about this plugin, please go to the Veracode Documentation.",
+  "gav": "com.veracode.jenkins:veracode-scan:25.6.25.0",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26820/veracode-scan",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26820"
+    }
+  ],
+  "labels": [],
+  "name": "veracode-scan",
+  "popularity": 1186,
+  "previousTimestamp": "2025-03-17T15:59:51.00Z",
+  "previousVersion": "25.3.24.0",
+  "releaseTimestamp": "2025-06-10T13:27:36.00Z",
+  "requiredCore": "2.440.1",
+  "scm": "https://github.com/jenkinsci/veracode-scan-plugin",
+  "sha1": "DSwUeDGFK0wRbSDIclWijxw2TIw=",
+  "sha256": "w1DBjcdRwFr/7WDKkkD2gVBadlZEk3NXbP/TRSdDCII=",
+  "size": 2643484,
+  "title": "Veracode Scan",
+  "url": "https://updates.jenkins.io/download/plugins/veracode-scan/25.6.25.0/veracode-scan.hpi",
+  "version": "25.6.25.0",
+  "wiki": "https://plugins.jenkins.io/veracode-scan"
+}

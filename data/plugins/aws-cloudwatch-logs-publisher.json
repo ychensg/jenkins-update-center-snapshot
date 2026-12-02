@@ -1,0 +1,55 @@
+{
+  "buildDate": "Apr 01, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.264"
+    },
+    {
+      "name": "timestamper",
+      "optional": false,
+      "version": "1.8.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "elifarley",
+      "name": "Elifarley"
+    }
+  ],
+  "excerpt": "Publishes build logs to <a href=\"https://aws.amazon.com/about-aws/whats-new/2014/07/10/introducing-amazon-cloudwatch-logs/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Amazon CloudWatch Logs</a>.",
+  "gav": "org.jenkins-ci.plugins:aws-cloudwatch-logs-publisher:1.2.0",
+  "health": 51,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/aws-cloudwatch-logs-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-cloudwatch-logs-publisher-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21964/aws-cloudwatch-logs-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21964"
+    }
+  ],
+  "labels": [
+    "aws",
+    "logging"
+  ],
+  "name": "aws-cloudwatch-logs-publisher",
+  "popularity": 117,
+  "previousTimestamp": "2017-08-23T14:35:35.00Z",
+  "previousVersion": "1.1.0",
+  "releaseTimestamp": "2018-04-01T10:31:10.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/aws-cloudwatch-logs-publisher-plugin",
+  "sha1": "Cx+dtMM8W6MqvxiZjIaKdmOj1ME=",
+  "sha256": "nwhM8cjiwS+/N9oAqyyZbDKfMRs+UdjDva6kWSMRIog=",
+  "size": 21052,
+  "title": "AWS CloudWatch Logs Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/aws-cloudwatch-logs-publisher/1.2.0/aws-cloudwatch-logs-publisher.hpi",
+  "version": "1.2.0",
+  "wiki": "https://plugins.jenkins.io/aws-cloudwatch-logs-publisher"
+}

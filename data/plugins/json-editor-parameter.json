@@ -1,0 +1,36 @@
+{
+  "buildDate": "Oct 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "chas",
+      "name": "Charles"
+    }
+  ],
+  "excerpt": "Add parameters to an input step using a <a href=\"https://github.com/json-editor/json-editor\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">json-editor</a> web form. The json editor generates an HTML form from a JSON Schema. <br /> There are two principal configuration parameters: <b>schema</b>, which contains the json schema of the input form; and <b>startval</b>, which contains the starting values of the form. An additional parameter &#96;options&#96; contains the lesser used parameters which configure the form. See <a href=\"https://github.com/json-editor/json-editor#options\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">options</a> for additional information.",
+  "gav": "io.jenkins.plugins:json-editor-parameter:64.vf25e955e4f84",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/json-editor-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/json-editor-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "json-editor-parameter",
+  "popularity": 351,
+  "previousTimestamp": "2026-09-21T15:45:57.00Z",
+  "previousVersion": "63.v8f8d1edf48c9",
+  "releaseTimestamp": "2026-10-24T17:56:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/json-editor-parameter-plugin",
+  "sha1": "SvVB1M5wf4U5WKaRE1TB6iRqV+Q=",
+  "sha256": "03GDJlPcymDEhZaDbD2j+A8whVM1Sp7US5l9+vNT9QY=",
+  "size": 153856,
+  "title": "Json Editor Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/json-editor-parameter/64.vf25e955e4f84/json-editor-parameter.hpi",
+  "version": "64.vf25e955e4f84",
+  "wiki": "https://plugins.jenkins.io/json-editor-parameter"
+}

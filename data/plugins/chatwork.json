@@ -1,0 +1,49 @@
+{
+  "buildDate": "Sep 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sue445",
+      "name": "sue445"
+    }
+  ],
+  "excerpt": "This plugin will notify the ChatWork the start of Job.",
+  "gav": "org.jenkins-ci.plugins:chatwork:250.v029997f2529e",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18161/chatwork",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18161"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "chatwork",
+  "popularity": 173,
+  "previousTimestamp": "2019-10-08T15:45:32.00Z",
+  "previousVersion": "1.0.10",
+  "releaseTimestamp": "2026-09-25T14:03:41.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/chatwork-plugin",
+  "sha1": "Z2cGLpee1MOzl9iiv4tx2Cym5NA=",
+  "sha256": "ncMd3rFfzjvEWiPDg34fQe1mTIHwClvDsnm3R+0WZ+o=",
+  "size": 27160,
+  "title": "ChatWork",
+  "url": "https://updates.jenkins.io/download/plugins/chatwork/250.v029997f2529e/chatwork.hpi",
+  "version": "250.v029997f2529e",
+  "wiki": "https://plugins.jenkins.io/chatwork"
+}

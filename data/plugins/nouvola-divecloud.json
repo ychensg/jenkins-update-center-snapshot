@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 24, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "smacarthur",
+      "name": "Shawn MacArthur"
+    }
+  ],
+  "excerpt": "This plugin enables you to add a build step which runs Nouvola DiveCloud performance load tests.",
+  "gav": "org.jenkins-ci.plugins:nouvola-divecloud:1.08",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20825/nouvola-divecloud",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20825"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "nouvola-divecloud",
+  "popularity": 3,
+  "previousTimestamp": "2017-03-24T18:45:24.00Z",
+  "previousVersion": "1.07",
+  "releaseTimestamp": "2017-03-24T23:55:46.00Z",
+  "requiredCore": "1.609.1",
+  "scm": "https://github.com/jenkinsci/nouvola-divecloud-plugin",
+  "sha1": "dMRXAxG94t2BdPwYJtFW+ZpeVgM=",
+  "sha256": "FgIMkXwWnNXHNl8DIal7rOmm9J7BKdefRqYPyIWzs9I=",
+  "size": 15545,
+  "title": "Nouvola DiveCloud",
+  "url": "https://updates.jenkins.io/download/plugins/nouvola-divecloud/1.08/nouvola-divecloud.hpi",
+  "version": "1.08",
+  "wiki": "https://plugins.jenkins.io/nouvola-divecloud"
+}

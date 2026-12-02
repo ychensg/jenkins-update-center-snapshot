@@ -1,0 +1,46 @@
+{
+  "buildDate": "Feb 04, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "email-ext",
+      "optional": false,
+      "version": "1876.v28d8d38315b_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:email-ext-recipients-column:72.v546836954562",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/email-ext-recipients-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/email-ext-recipients-column-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "emailext",
+    "listview-column"
+  ],
+  "name": "email-ext-recipients-column",
+  "popularity": 2402,
+  "previousTimestamp": "2022-11-28T23:18:57.00Z",
+  "previousVersion": "27.vb_9404db_b_018d",
+  "releaseTimestamp": "2025-02-04T02:40:16.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/email-ext-recipients-column-plugin",
+  "sha1": "8VgE1TLXBgmWTVeD+nHldNBmv60=",
+  "sha256": "HHD33Cnpp0eve+1xx2XyyK+08CXvmRG11bd7dmqJb6M=",
+  "size": 7800,
+  "title": "Email Ext Recipients Column",
+  "url": "https://updates.jenkins.io/download/plugins/email-ext-recipients-column/72.v546836954562/email-ext-recipients-column.hpi",
+  "version": "72.v546836954562",
+  "wiki": "https://plugins.jenkins.io/email-ext-recipients-column"
+}

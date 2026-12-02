@@ -1,0 +1,95 @@
+{
+  "buildDate": "Oct 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.39"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.13"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.11.2"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.24"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.31"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "browserstack",
+      "name": "BrowserStack Integrations"
+    }
+  ],
+  "excerpt": "This plugin allows you to integrate with <a href=\"https://www.browserstack.com/automate\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BrowserStack</a>.",
+  "gav": "org.jenkins-ci.plugins:browserstack-integration:1.2.26",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21656/browserstack-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21656"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "report"
+  ],
+  "name": "browserstack-integration",
+  "popularity": 1489,
+  "previousTimestamp": "2026-03-11T11:50:09.00Z",
+  "previousVersion": "1.2.25",
+  "releaseTimestamp": "2026-10-07T08:46:16.00Z",
+  "requiredCore": "2.334",
+  "scm": "https://github.com/jenkinsci/browserstack-integration-plugin",
+  "sha1": "3f8BeNvpBHZ1tcO3JQBXedvgViM=",
+  "sha256": "Yb/ELi3liTN65sftkmpHzqHEiDZKy73qF5puGS986zo=",
+  "size": 8749872,
+  "title": "BrowserStack",
+  "url": "https://updates.jenkins.io/download/plugins/browserstack-integration/1.2.26/browserstack-integration.hpi",
+  "version": "1.2.26",
+  "wiki": "https://plugins.jenkins.io/browserstack-integration"
+}

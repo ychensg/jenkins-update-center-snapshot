@@ -1,0 +1,87 @@
+{
+  "buildDate": "Aug 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-groovy-lib",
+      "optional": false,
+      "version": "752.vdddedf804e72"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4046.v90b_1b_9edec67"
+    },
+    {
+      "name": "git-server",
+      "optional": false,
+      "version": "137.ve0060b_432302"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    }
+  ],
+  "excerpt": "Hosting of Pipeline Groovy libraries inside a Jenkins Git server. <strong>Deprecated</strong>. Use <a href=\"https://plugins.jenkins.io/pipeline-groovy-lib/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"><b>Pipeline: Groovy Libraries</b></a> instead. If you see this plugin installed just because you upgraded, you can probably uninstall it now. This plugin should only be used if you have historically <em>pushed</em> libraries to a Git server inside Jenkins.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-cps-global-lib:636.v3d2c06d018a_6",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-cps-global-lib-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-cps-global-lib-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "misc"
+  ],
+  "name": "workflow-cps-global-lib",
+  "popularity": 57380,
+  "previousTimestamp": "2025-03-11T20:24:45.00Z",
+  "previousVersion": "615.vb_b_0664a_b_19f3",
+  "releaseTimestamp": "2026-08-03T12:23:38.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/workflow-cps-global-lib-plugin",
+  "sha1": "LIZxWgbd/qyx9Mqj6WBf0/dEIaE=",
+  "sha256": "6Jaw2+hfI7Cfu8CET3tAx8WW88d2+8eNGkLDti+mb1Q=",
+  "size": 15406,
+  "title": "Pipeline: Deprecated Groovy Libraries",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-cps-global-lib/636.v3d2c06d018a_6/workflow-cps-global-lib.hpi",
+  "version": "636.v3d2c06d018a_6",
+  "wiki": "https://plugins.jenkins.io/workflow-cps-global-lib"
+}

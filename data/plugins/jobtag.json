@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 25, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "kotlin-v1-stdlib-jdk8",
+      "optional": false,
+      "version": "1.2.60-1.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nistal97",
+      "name": "Scott Dong"
+    }
+  ],
+  "excerpt": "This plugin allow user to add multiple tags to job configuration, and display in list view.",
+  "gav": "io.jenkins.plugins:jobtag:25.va_12b_1dd63367",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobtag-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobtag-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "jobtag",
+  "popularity": 284,
+  "previousTimestamp": "2022-08-24T04:21:19.00Z",
+  "previousVersion": "24.v049a_5f81391b_",
+  "releaseTimestamp": "2022-08-25T05:51:58.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/jobtag-plugin",
+  "sha1": "ZbrArUbCZTsoTRMCuWmZzs+cT4w=",
+  "sha256": "/xs0Vr9aR+LxfTSwvFmfuv0g/qSXPBYm9ZZ5LcAoCAE=",
+  "size": 1014389,
+  "title": "Job Tags",
+  "url": "https://updates.jenkins.io/download/plugins/jobtag/25.va_12b_1dd63367/jobtag.hpi",
+  "version": "25.va_12b_1dd63367",
+  "wiki": "https://plugins.jenkins.io/jobtag"
+}

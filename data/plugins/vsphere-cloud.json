@@ -1,0 +1,86 @@
+{
+  "buildDate": "Nov 05, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-143.v5979df3304e6"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "command-launcher",
+      "optional": false,
+      "version": "141.v9578cf36b_311"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "686.v80ff80875b_82"
+    },
+    {
+      "name": "node-iterator-api",
+      "optional": false,
+      "version": "72.vc90e81737df1"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "This plugin provides tools to implement &#34;cloud&#34; like functionality in Jenkins for those using a vSphere Virtualization infrastructure.",
+  "gav": "org.jenkins-ci.plugins:vsphere-cloud:5.744.v26872d8b_b_736",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16104/vsphere-cloud",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16104"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "cluster",
+    "slaves"
+  ],
+  "name": "vsphere-cloud",
+  "popularity": 1569,
+  "previousTimestamp": "2026-10-23T14:25:54.00Z",
+  "previousVersion": "5.725.v407a_83379a_7c",
+  "releaseTimestamp": "2026-11-05T17:16:41.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/vsphere-cloud-plugin",
+  "sha1": "9UyO9j2/AWDnuKL4mwAp8K/UfM4=",
+  "sha256": "z3a9FIwVPvEv9bVXgr64I8Rlqbt8Jvp2mPcyg1LaHcs=",
+  "size": 5098813,
+  "title": "vSphere",
+  "url": "https://updates.jenkins.io/download/plugins/vsphere-cloud/5.744.v26872d8b_b_736/vsphere-cloud.hpi",
+  "version": "5.744.v26872d8b_b_736",
+  "wiki": "https://plugins.jenkins.io/vsphere-cloud"
+}

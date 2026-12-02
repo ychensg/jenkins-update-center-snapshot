@@ -1,0 +1,33 @@
+{
+  "buildDate": "Apr 19, 2021",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": false,
+      "version": "1.31"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mhschroe",
+      "name": "Martin Schröder"
+    }
+  ],
+  "excerpt": "Plugin that adds inheritance between jobs to Jenkins.",
+  "gav": "hudson.plugins:project-inheritance:21.04.03",
+  "health": 0,
+  "labels": [],
+  "name": "project-inheritance",
+  "popularity": 405,
+  "previousTimestamp": "2021-04-19T12:22:28.00Z",
+  "previousVersion": "21.04.02",
+  "releaseTimestamp": "2021-04-19T17:44:47.00Z",
+  "requiredCore": "2.277.1",
+  "sha1": "ZrKGhG7sl5IKBq71OsG0cSTrn4s=",
+  "sha256": "x+cU0qCWzrcZ+aketh0SxtoWGfE5JUzpHbHq1YUg7Pc=",
+  "size": 1181062,
+  "title": "Project Inheritance",
+  "url": "https://updates.jenkins.io/download/plugins/project-inheritance/21.04.03/project-inheritance.hpi",
+  "version": "21.04.03",
+  "wiki": "https://plugins.jenkins.io/project-inheritance"
+}

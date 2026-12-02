@@ -1,0 +1,122 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "danielbeck",
+      "name": "Daniel Beck"
+    },
+    {
+      "developerId": "kevingrdj",
+      "name": "Kevin Guerroudj"
+    },
+    {
+      "developerId": "wfollonier",
+      "name": "Wadeck Follonier"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Allows an administrator to specify sites trusted to make JSONP or primitive-XPath REST API requests.",
+  "gav": "org.jenkins-ci.plugins:secure-requester-whitelist:85.v624c40b_e34d0",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18221/secure-requester-whitelist",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18221"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "secure-requester-whitelist",
+  "popularity": 377,
+  "previousTimestamp": "2025-02-18T19:46:33.00Z",
+  "previousVersion": "72.v6cce468c5513",
+  "releaseTimestamp": "2026-11-28T17:25:20.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/secure-requester-whitelist-plugin",
+  "sha1": "2FtqPFLbXYgTSvFzy1ivXqz8Tpc=",
+  "sha256": "ru0yHMZT1A8ml7sTSbzan16BGRcm8wTCN8B8UE503yY=",
+  "size": 9591,
+  "title": "Secure Requester Whitelist",
+  "url": "https://updates.jenkins.io/download/plugins/secure-requester-whitelist/85.v624c40b_e34d0/secure-requester-whitelist.hpi",
+  "version": "85.v624c40b_e34d0",
+  "wiki": "https://plugins.jenkins.io/secure-requester-whitelist"
+}

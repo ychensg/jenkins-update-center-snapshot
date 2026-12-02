@@ -1,0 +1,106 @@
+{
+  "buildDate": "Jan 16, 2017",
+  "compatibleSinceVersion": "1.6",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.16"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.2"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.10"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "pipeline-github-lib",
+      "optional": false,
+      "version": "1.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "workflow-cps-global-lib",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.0.1"
+    },
+    {
+      "name": "github",
+      "optional": false,
+      "version": "1.25.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "recena",
+      "name": "Manuel Recena Soto"
+    }
+  ],
+  "excerpt": "The functionality that was provided by this plugin has been moved to the <a href=\"https://wiki.jenkins-ci.org/display/JENKINS/GitHub&#43;Branch&#43;Source&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitHub Branch Source plugin</a>. You can safely delete this plugin once there are no plugins that depend on this plugin installed.",
+  "gav": "org.jenkins-ci.plugins:github-organization-folder:1.6",
+  "health": 48,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21427/github-organization-folder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21427"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "github",
+    "pipeline"
+  ],
+  "name": "github-organization-folder",
+  "popularity": 5054,
+  "previousTimestamp": "2016-09-07T19:42:55.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2017-01-16T18:50:48.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/github-organization-folder-plugin",
+  "sha1": "+SSxfeaurbPmPmjVVlDF0nx15l8=",
+  "sha256": "fi73rZBdvCY8Gdgdr+S5gG/NB9fr7f+kgpSlqQ9bb8w=",
+  "size": 29682,
+  "title": "GitHub Organization Folder",
+  "url": "https://updates.jenkins.io/download/plugins/github-organization-folder/1.6/github-organization-folder.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/github-organization-folder"
+}

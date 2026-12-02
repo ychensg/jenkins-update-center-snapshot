@@ -1,0 +1,55 @@
+{
+  "buildDate": "Dec 18, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.3-372.v309620682326"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1240.vf9529b_881428"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jsm_alert_plugin",
+      "name": "Heimdall"
+    }
+  ],
+  "excerpt": "Integrate Jira Service Management with Jenkins.",
+  "gav": "io.jenkins.plugins:jsm-alert:22.vd3455f1f86a_3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jsm-alert-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jsm-alert-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jsm-alert",
+  "popularity": 81,
+  "releaseTimestamp": "2023-12-18T18:04:41.00Z",
+  "requiredCore": "2.401.3",
+  "scm": "https://github.com/jenkinsci/jsm-alert-plugin",
+  "sha1": "un+PZ+PdyjLAWNyZ1PlVSKQpGrE=",
+  "sha256": "RZVd07Qy8edB3QpR90j6+oB1Bx45C3SkkDaq17Xclvw=",
+  "size": 25718,
+  "title": "Jira Service Management Integration",
+  "url": "https://updates.jenkins.io/download/plugins/jsm-alert/22.vd3455f1f86a_3/jsm-alert.hpi",
+  "version": "22.vd3455f1f86a_3",
+  "wiki": "https://plugins.jenkins.io/jsm-alert"
+}

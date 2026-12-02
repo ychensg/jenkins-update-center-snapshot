@@ -1,0 +1,54 @@
+{
+  "buildDate": "Jan 11, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "anuragkiran",
+      "name": "Anurag"
+    },
+    {
+      "developerId": "prattal",
+      "name": "Alden"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.accurev.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AccuRev SCM</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:accurev:0.7.24",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15525/accurev",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15525"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/accurev-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/accurev-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "scm"
+  ],
+  "name": "accurev",
+  "popularity": 106,
+  "previousTimestamp": "2020-01-24T10:30:51.00Z",
+  "previousVersion": "0.7.23",
+  "releaseTimestamp": "2021-01-11T11:09:04.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/accurev-plugin",
+  "sha1": "9a4ebBvjc53vyg65Hs2tHu63ovo=",
+  "sha256": "dKvzuZeLR7s/568lEpeS3zHDIKUoMwT1l+QVUuk5RDE=",
+  "size": 162229,
+  "title": "AccuRev",
+  "url": "https://updates.jenkins.io/download/plugins/accurev/0.7.24/accurev.hpi",
+  "version": "0.7.24",
+  "wiki": "https://plugins.jenkins.io/accurev"
+}

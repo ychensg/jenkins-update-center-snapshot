@@ -1,0 +1,137 @@
+{
+  "buildDate": "Nov 24, 2026",
+  "compatibleSinceVersion": "937.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6.5-209.vd1010d57ee17"
+    },
+    {
+      "name": "commons-collections4-api",
+      "optional": false,
+      "version": "4.5.0-8.va_d5448ef9011"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2147.v8a_8d38668c72"
+    },
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.144.v5ff4a_5ec5c33"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.11.0"
+    },
+    {
+      "name": "handy-uri-templates-2-api",
+      "optional": false,
+      "version": "2.1.8-38.vcea_5d521d5f3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "lifeofguenter",
+      "name": "Günter Grodotzki"
+    },
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "Allows to use Bitbucket Cloud and Bitbucket Server as sources for multi-branch projects. It also provides the required connectors for Bitbucket Cloud Team and Bitbucket Server Project folder (also known as repositories auto-discovering).",
+  "gav": "org.jenkins-ci.plugins:cloudbees-bitbucket-branch-source:937.4.0",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21428/cloudbees-bitbucket-branch-source",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21428"
+    },
+    {
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-branch-source-plugin/issues"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "scm"
+  ],
+  "name": "cloudbees-bitbucket-branch-source",
+  "popularity": 59879,
+  "previousTimestamp": "2026-10-27T09:45:42.00Z",
+  "previousVersion": "937.3.11",
+  "releaseTimestamp": "2026-11-24T11:43:17.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-branch-source-plugin",
+  "sha1": "ttz+ln7wmUjoJx3CTpwEo4xZePE=",
+  "sha256": "N+9bEHQ5qSZgk91C40ZWQSWQHAL308QHYyRV+ckL2CU=",
+  "size": 697167,
+  "title": "Bitbucket Branch Source",
+  "url": "https://updates.jenkins.io/download/plugins/cloudbees-bitbucket-branch-source/937.4.0/cloudbees-bitbucket-branch-source.hpi",
+  "version": "937.4.0",
+  "wiki": "https://plugins.jenkins.io/cloudbees-bitbucket-branch-source"
+}

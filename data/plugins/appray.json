@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jun 20, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "marci_appray",
+      "name": "Marton Illes"
+    },
+    {
+      "developerId": "jayzsolt",
+      "name": "Jay Zsolt T."
+    }
+  ],
+  "excerpt": "App-Ray Security Test",
+  "gav": "io.jenkins.plugins:appray:1.1.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27423/appray",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27423"
+    }
+  ],
+  "labels": [],
+  "name": "appray",
+  "popularity": 0,
+  "releaseTimestamp": "2020-06-20T00:57:28.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/appray-plugin",
+  "sha1": "w5mnrIsaeHkpLG9wbhD/g5qvJXY=",
+  "sha256": "y3LtTGHNrxDq9M0kL3+rN9qTz+v0hwqAZgZK230bLX8=",
+  "size": 1951276,
+  "title": "App-Ray Security check",
+  "url": "https://updates.jenkins.io/download/plugins/appray/1.1.1/appray.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/appray"
+}

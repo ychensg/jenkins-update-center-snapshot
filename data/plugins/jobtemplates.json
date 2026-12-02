@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 26, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is an example of how not to write a Jenkins plugin.",
+  "gav": "com.unitedinternet.jenkins.plugins.jobtemplates:jobtemplates:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18127/jobtemplates",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18127"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobtemplates-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobtemplates-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "jobtemplates",
+  "popularity": 147,
+  "releaseTimestamp": "2013-09-26T13:05:07.00Z",
+  "requiredCore": "1.424.6",
+  "scm": "https://github.com/jenkinsci/jobtemplates-plugin",
+  "sha1": "h9+M3irKDIukcZYteq+3qs4O1NA=",
+  "sha256": "Wz3WXDLmIEO/76yxzQIBmRHQRqx5/U8bIH8aN7Nkzts=",
+  "size": 13701,
+  "title": "jobtemplates",
+  "url": "https://updates.jenkins.io/download/plugins/jobtemplates/1.0/jobtemplates.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/jobtemplates"
+}

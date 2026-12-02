@@ -1,0 +1,44 @@
+{
+  "buildDate": "Oct 24, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    }
+  ],
+  "excerpt": "This plugin copies change log data to a later build when a build is deleted.",
+  "gav": "org.jenkins-ci.plugins:changelog-history:1.7",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15600/changelog-history",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15600"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "changelog-history",
+  "popularity": 819,
+  "previousTimestamp": "2016-08-17T15:59:56.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2017-10-24T08:04:00.00Z",
+  "requiredCore": "1.580.3",
+  "scm": "https://github.com/jenkinsci/changelog-history-plugin",
+  "sha1": "eIKaiAgg6Z8PVRCiG7MOnDQDE+o=",
+  "sha256": "NSpdMK30cB+40Yo3DajcANulMRrCX46BEsQt6cJ0J48=",
+  "size": 25533,
+  "title": "Change Log History",
+  "url": "https://updates.jenkins.io/download/plugins/changelog-history/1.7/changelog-history.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/changelog-history"
+}

@@ -1,0 +1,90 @@
+{
+  "buildDate": "Nov 17, 2026",
+  "compatibleSinceVersion": "1.81",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1963.v24e046127a_3f"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1229.ve86b_d02b_5e56"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1026.ve06dfa_cf31c3"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": true,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    },
+    {
+      "name": "vsphere-cloud",
+      "optional": true,
+      "version": "3.512.vfb_0824b_5068c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin allows Jobs and Views to be defined via DSLs",
+  "gav": "org.jenkins-ci.plugins:job-dsl:3752.vb_199526b_20c3",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/job-dsl-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-dsl-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "job-dsl",
+  "popularity": 33665,
+  "previousTimestamp": "2026-08-12T14:21:34.00Z",
+  "previousVersion": "3732.v9a_c49a_61a_313",
+  "releaseTimestamp": "2026-11-17T02:00:28.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/job-dsl-plugin",
+  "sha1": "quREHYtiKI9LRnpGQdyuNjPcgwI=",
+  "sha256": "8gKsh6A1Y4YNckxeIXU6lI8nUK9dt7IHf2xog6Dped0=",
+  "size": 3116588,
+  "title": "Job DSL",
+  "url": "https://updates.jenkins.io/download/plugins/job-dsl/3752.vb_199526b_20c3/job-dsl.hpi",
+  "version": "3752.vb_199526b_20c3",
+  "wiki": "https://plugins.jenkins.io/job-dsl"
+}

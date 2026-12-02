@@ -1,0 +1,67 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1431.vc0d98912a_756"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Publishes test results while tests run, rather than waiting for completion.",
+  "gav": "org.jenkins-ci.plugins:junit-realtime-test-reporter:216.v5fcb_83271181",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/junit-realtime-test-reporter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/junit-realtime-test-reporter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "junit-realtime-test-reporter",
+  "popularity": 1692,
+  "previousTimestamp": "2026-01-01T08:54:31.00Z",
+  "previousVersion": "195.v25b_5f237c6b_4",
+  "releaseTimestamp": "2026-11-28T17:25:37.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/junit-realtime-test-reporter-plugin",
+  "sha1": "Xyu/nyofiKeGCI/cUwKzQVM9qKg=",
+  "sha256": "jeCmsNxrrNo6IiEAIDGEDQ+5di1wU0k4RGdbcn6HXCc=",
+  "size": 40549,
+  "title": "JUnit Realtime Test Reporter",
+  "url": "https://updates.jenkins.io/download/plugins/junit-realtime-test-reporter/216.v5fcb_83271181/junit-realtime-test-reporter.hpi",
+  "version": "216.v5fcb_83271181",
+  "wiki": "https://plugins.jenkins.io/junit-realtime-test-reporter"
+}

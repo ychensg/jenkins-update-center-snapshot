@@ -1,0 +1,130 @@
+{
+  "buildDate": "Nov 17, 2026",
+  "compatibleSinceVersion": "2.18",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "487.v41313a_96b_65d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1436.v1082791135e4"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "support-core",
+      "optional": true,
+      "version": "1865.v45d40b_778b_cb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    }
+  ],
+  "excerpt": "Pipeline execution engine based on continuation passing style transformation of Groovy scripts.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-cps:4403.4405.va_b_cdb_b_d0b_89f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-cps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-cps-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "workflow-cps",
+  "popularity": 224024,
+  "previousTimestamp": "2026-11-02T18:44:23.00Z",
+  "previousVersion": "4403.v471713a_cea_19",
+  "releaseTimestamp": "2026-11-17T20:13:09.00Z",
+  "requiredCore": "2.568.1",
+  "scm": "https://github.com/jenkinsci/workflow-cps-plugin",
+  "sha1": "uW5L7GmCI51auUijcaHsNiT32gA=",
+  "sha256": "hErA4DVvSPMWesDdCNW+f95r6fFJACfYz+Z1V8de9mE=",
+  "size": 845538,
+  "title": "Pipeline: Groovy",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-cps/4403.4405.va_b_cdb_b_d0b_89f/workflow-cps.hpi",
+  "version": "4403.4405.va_b_cdb_b_d0b_89f",
+  "wiki": "https://plugins.jenkins.io/workflow-cps"
+}

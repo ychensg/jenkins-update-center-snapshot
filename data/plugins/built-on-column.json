@@ -1,0 +1,56 @@
+{
+  "buildDate": "Nov 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "Shows the actual node that a job was built on (supports Freestyle and Pipeline jobs).",
+  "gav": "org.jenkins-ci.plugins:built-on-column:122.vf10eb_02ea_660",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/built-on-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/built-on-column-plugin/issues"
+    }
+  ],
+  "labels": [
+    "listview-column",
+    "pipeline",
+    "ui",
+    "view"
+  ],
+  "name": "built-on-column",
+  "popularity": 14299,
+  "previousTimestamp": "2025-02-03T16:33:20.00Z",
+  "previousVersion": "1.5",
+  "releaseTimestamp": "2026-11-24T14:31:13.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/built-on-column-plugin",
+  "sha1": "e1VIF4lx7xx58c3UJ3Q4FhpaQ44=",
+  "sha256": "M8grhWnZA/sKpqN2HbK4mbR+P9bz38zPoUtPmtOqSho=",
+  "size": 13283,
+  "title": "built-on-column",
+  "url": "https://updates.jenkins.io/download/plugins/built-on-column/122.vf10eb_02ea_660/built-on-column.hpi",
+  "version": "122.vf10eb_02ea_660",
+  "wiki": "https://plugins.jenkins.io/built-on-column"
+}

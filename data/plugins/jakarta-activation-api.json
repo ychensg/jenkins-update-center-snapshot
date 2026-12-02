@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/eclipse-ee4j/jaf\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Jakarta Activation</a> API for other plugins.",
+  "gav": "io.jenkins.plugins:jakarta-activation-api:2.1.4-1",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jakarta-activation-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jakarta-activation-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "jakarta-activation-api",
+  "popularity": 202109,
+  "previousTimestamp": "2025-02-22T17:19:30.00Z",
+  "previousVersion": "2.1.3-2",
+  "releaseTimestamp": "2025-11-22T00:42:20.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/jakarta-activation-api-plugin",
+  "sha1": "sHVffpHUv3jZf4Mq9EMI9JIj5Ug=",
+  "sha256": "5iKYNBdC8Us3QEU4e6ZBrYoZN2eTx2va/rtKBbUJlxI=",
+  "size": 89382,
+  "title": "Jakarta Activation API",
+  "url": "https://updates.jenkins.io/download/plugins/jakarta-activation-api/2.1.4-1/jakarta-activation-api.hpi",
+  "version": "2.1.4-1",
+  "wiki": "https://plugins.jenkins.io/jakarta-activation-api"
+}

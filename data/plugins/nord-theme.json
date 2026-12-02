@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 28, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "313.v8657a_a_7692cb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    }
+  ],
+  "excerpt": "The Nord theme for Jenkins.",
+  "gav": "io.jenkins.plugins:nord-theme:1.1",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29730/nord-theme",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29730"
+    }
+  ],
+  "labels": [
+    "theme"
+  ],
+  "name": "nord-theme",
+  "popularity": 753,
+  "previousTimestamp": "2025-07-28T21:01:44.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2025-07-28T21:14:35.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/nord-theme-plugin",
+  "sha1": "VXgRb6HsOCpy+eg/NQg33lcK/5U=",
+  "sha256": "ZIvpVOn1muKITWOMVLI5yVLJPLlVq/nXbikWO98CyWU=",
+  "size": 9350,
+  "title": "Nord Theme",
+  "url": "https://updates.jenkins.io/download/plugins/nord-theme/1.1/nord-theme.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/nord-theme"
+}

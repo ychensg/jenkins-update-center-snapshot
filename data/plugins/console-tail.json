@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 27, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides a tail view of the console on the main job page when the last build failed.",
+  "gav": "org.jenkins-ci.plugins:console-tail:15.vc54cb_4ca_6981",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18144/console-tail",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18144"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "console-tail",
+  "popularity": 344,
+  "previousTimestamp": "2013-10-22T13:17:41.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2022-08-27T22:29:40.00Z",
+  "requiredCore": "2.346.1",
+  "scm": "https://github.com/jenkinsci/console-tail-plugin",
+  "sha1": "ToHT1bMF+ncWqDS+eWK26h+Pi8c=",
+  "sha256": "m/eu3hUKBK+LB+S+m2BR3IJLfsZ5F8VCtE8rZZEAGHQ=",
+  "size": 11552,
+  "title": "Console Tail",
+  "url": "https://updates.jenkins.io/download/plugins/console-tail/15.vc54cb_4ca_6981/console-tail.hpi",
+  "version": "15.vc54cb_4ca_6981",
+  "wiki": "https://plugins.jenkins.io/console-tail"
+}

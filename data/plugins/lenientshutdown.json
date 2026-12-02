@@ -1,0 +1,41 @@
+{
+  "buildDate": "Sep 22, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    }
+  ],
+  "excerpt": "This plugin allows administrators to put Jenkins into lenient shutdown mode.",
+  "gav": "com.sonymobile.jenkins.plugins.lenientshutdown:lenientshutdown:2.125.v1156982d427d",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19229/lenientshutdown",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19229"
+    }
+  ],
+  "labels": [
+    "cli",
+    "cluster",
+    "misc",
+    "slaves"
+  ],
+  "name": "lenientshutdown",
+  "popularity": 216,
+  "previousTimestamp": "2017-03-07T15:12:19.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2025-09-22T07:35:19.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/lenient-shutdown-plugin",
+  "sha1": "CLuCp/zCJbjwaXyulYBsoWCJMWk=",
+  "sha256": "5PfsQTgKI7yPp4xVoOCct6hGVunXaAO0plgR4U7ddgA=",
+  "size": 40943,
+  "title": "Lenient shutdown",
+  "url": "https://updates.jenkins.io/download/plugins/lenientshutdown/2.125.v1156982d427d/lenientshutdown.hpi",
+  "version": "2.125.v1156982d427d",
+  "wiki": "https://plugins.jenkins.io/lenientshutdown"
+}

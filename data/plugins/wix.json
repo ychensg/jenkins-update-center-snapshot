@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rollinhand",
+      "name": "Bjoern Berg"
+    }
+  ],
+  "excerpt": "Builder for MSI packages depending on the Windows Installer XML toolset.",
+  "gav": "org.jenkins-ci.plugins:wix:1.12",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/wix-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wix-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17462/wix",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17462"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "post-build",
+    "windows"
+  ],
+  "name": "wix",
+  "popularity": 111,
+  "previousTimestamp": "2015-07-07T20:19:24.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2015-07-18T10:41:19.00Z",
+  "requiredCore": "1.579",
+  "scm": "https://github.com/jenkinsci/wix-plugin",
+  "sha1": "rigBn/HaqVeQ1b4qS5LNaH9GRHM=",
+  "sha256": "JJY+VYfwhXotJNd+yAQ/C1Qrd/8nY+koXuPiYZ/UQpA=",
+  "size": 38060,
+  "title": "WIX Toolset",
+  "url": "https://updates.jenkins.io/download/plugins/wix/1.12/wix.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/wix"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "Sep 26, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "v2v",
+      "name": "Victor Martinez"
+    }
+  ],
+  "excerpt": "This plugin just shows the percentage of disk space usage column on &#34;Manage Nodes&#34; page.",
+  "gav": "org.jenkins-ci.plugins:percentage-du-node-column:0.1.0",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20841/percentage-du-node-column",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20841"
+    }
+  ],
+  "labels": [
+    "listview-column"
+  ],
+  "name": "percentage-du-node-column",
+  "popularity": 582,
+  "releaseTimestamp": "2015-09-26T19:04:55.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/percentage-du-node-column-plugin",
+  "sha1": "GoGDw2Vz7DsCDA8O1oY1+upUkoA=",
+  "sha256": "PJVI0O0ktzfkZxfmy+QYNLbW/tidY6mHEXg8zljvLIw=",
+  "size": 10369,
+  "title": "Percentage Disk Space Node Column",
+  "url": "https://updates.jenkins.io/download/plugins/percentage-du-node-column/0.1.0/percentage-du-node-column.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/percentage-du-node-column"
+}

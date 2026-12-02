@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 18, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1337.v60b_d7b_c7b_c9f"
+    },
+    {
+      "name": "docker-commons",
+      "optional": false,
+      "version": "439.va_3cb_0a_6a_fb_29"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "finitestateinc",
+      "name": "Finite"
+    }
+  ],
+  "excerpt": "The Finite State &#96;third-party-upload&#96; Plugin allows you to easily integrate the Finite State Platform into Jenkins.",
+  "gav": "io.jenkins.plugins:finite-state-third-party-upload:34.va_f4cd11d49e9",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/finite-state-third-party-upload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/finite-state-third-party-upload-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "finite-state-third-party-upload",
+  "popularity": 5,
+  "releaseTimestamp": "2024-07-18T20:42:34.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/finite-state-third-party-upload-plugin",
+  "sha1": "LAdqt0uBI/6U/qmGua2u8JgA64M=",
+  "sha256": "QEeA09KmTkkIuotCsP1iSPGBKc/nhiMb3iLUcY2YoCc=",
+  "size": 23504,
+  "title": "Third Party Upload",
+  "url": "https://updates.jenkins.io/download/plugins/finite-state-third-party-upload/34.va_f4cd11d49e9/finite-state-third-party-upload.hpi",
+  "version": "34.va_f4cd11d49e9",
+  "wiki": "https://plugins.jenkins.io/finite-state-third-party-upload"
+}

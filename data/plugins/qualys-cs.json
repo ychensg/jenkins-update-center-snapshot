@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": true,
+      "version": "1506.v948b_b_b_7dec44"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "qualys",
+      "name": "Qualys Plugins"
+    }
+  ],
+  "excerpt": "This Plugin allows you to get the security posture for the container images built in Jenkins and visualize it.",
+  "gav": "com.qualys.plugins:qualys-cs:1.9.0.0",
+  "health": 66,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26526/qualys-cs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26526"
+    }
+  ],
+  "labels": [],
+  "name": "qualys-cs",
+  "popularity": 158,
+  "previousTimestamp": "2026-07-10T08:30:22.00Z",
+  "previousVersion": "1.8.0.5",
+  "releaseTimestamp": "2026-10-21T09:22:41.00Z",
+  "requiredCore": "2.568.2",
+  "scm": "https://github.com/jenkinsci/qualys-cs-plugin",
+  "sha1": "xrPrtkIFXqJ6X1EvobLVz6iBMSE=",
+  "sha256": "hkR9/VrJX27oHGqxDScU+MYhU1Pt1DXy1JNC9UyllqY=",
+  "size": 12347103,
+  "title": "Qualys Container Scanning Connector",
+  "url": "https://updates.jenkins.io/download/plugins/qualys-cs/1.9.0.0/qualys-cs.hpi",
+  "version": "1.9.0.0",
+  "wiki": "https://plugins.jenkins.io/qualys-cs"
+}

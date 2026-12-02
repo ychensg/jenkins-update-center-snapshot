@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 07, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin enables administrators to reserve executors to be used outside Jenkins.",
+  "gav": "org.jenkins-ci.plugins:slave-squatter:1.2",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16076/slave-squatter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16076"
+    }
+  ],
+  "labels": [
+    "slaves",
+    "adopt-this-plugin"
+  ],
+  "name": "slave-squatter",
+  "popularity": 87,
+  "releaseTimestamp": "2011-08-07T16:15:12.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/slave-squatter-plugin",
+  "sha1": "ohVYgUUtofZvBLAeiqHyMtokkPI=",
+  "sha256": "Eg6udayhztzxDs+/zUSX3FgQGULBwAj7ndcX7vdAiuQ=",
+  "size": 25689,
+  "title": "Slave squatter",
+  "url": "https://updates.jenkins.io/download/plugins/slave-squatter/1.2/slave-squatter.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/slave-squatter"
+}

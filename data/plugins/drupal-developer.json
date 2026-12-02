@@ -1,0 +1,44 @@
+{
+  "buildDate": "Aug 12, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "0.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "fengtan",
+      "name": "Feng Tan"
+    }
+  ],
+  "excerpt": "Review code and run tests on <a href=\"https://www.drupal.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Drupal</a>.",
+  "gav": "org.jenkins-ci.plugins:drupal-developer:0.8",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20827/drupal-developer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20827"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "drupal-developer",
+  "popularity": 14,
+  "previousTimestamp": "2015-09-05T06:41:01.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2016-08-12T18:19:45.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/drupal-developer-plugin",
+  "sha1": "xFE+F5Y8s0hSO4TBtXzHNxYEq9s=",
+  "sha256": "kLFhfHJ7K6UZx75M6pE9OsITuRd+dhLF0t6tjf+UJNI=",
+  "size": 1305191,
+  "title": "Drupal Developer",
+  "url": "https://updates.jenkins.io/download/plugins/drupal-developer/0.8/drupal-developer.hpi",
+  "version": "0.8",
+  "wiki": "https://plugins.jenkins.io/drupal-developer"
+}

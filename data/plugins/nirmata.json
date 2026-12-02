@@ -1,0 +1,50 @@
+{
+  "buildDate": "Dec 14, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dtoledo",
+      "name": "Damien Toledo"
+    }
+  ],
+  "excerpt": "Enables synchronization of YAML/JSON files stored in a Git repository with a Kubernetes application managed on the Nirmata platform",
+  "gav": "io.jenkins.plugins:nirmata:1.0.11",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23922/nirmata",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23922"
+    }
+  ],
+  "labels": [
+    "kubernetes",
+    "pipeline"
+  ],
+  "name": "nirmata",
+  "popularity": 47,
+  "previousTimestamp": "2018-11-29T06:35:43.00Z",
+  "previousVersion": "1.0.10",
+  "releaseTimestamp": "2018-12-14T19:10:36.00Z",
+  "requiredCore": "2.107.3",
+  "scm": "https://github.com/jenkinsci/nirmata-plugin",
+  "sha1": "biixU4qZYfIM5fAGFON2TpkrNN0=",
+  "sha256": "pxfz7F3vR3AIMh2Gar8VeL0Pvt0waCKoCSY5nUf7494=",
+  "size": 2883708,
+  "title": "Nirmata",
+  "url": "https://updates.jenkins.io/download/plugins/nirmata/1.0.11/nirmata.hpi",
+  "version": "1.0.11",
+  "wiki": "https://plugins.jenkins.io/nirmata"
+}

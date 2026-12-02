@@ -1,0 +1,57 @@
+{
+  "buildDate": "Mar 18, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.11.0-95.v22a_d30ee5d36"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.10.1-15.v0d99f670e0a_7"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bir",
+      "name": "bir sikander"
+    }
+  ],
+  "excerpt": "Integrates Leapwork codeless test automation with Jenkins. Run tests, get results, generate reports.",
+  "gav": "io.jenkins.plugins:leapwork:4.0.13-110.vac430703b705",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/leapwork-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/leapwork-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "leapwork",
+  "popularity": 121,
+  "previousTimestamp": "2024-08-23T11:33:20.00Z",
+  "previousVersion": "4.0.12-106.v6005e76d0560",
+  "releaseTimestamp": "2025-03-18T06:24:45.00Z",
+  "requiredCore": "2.440.1",
+  "scm": "https://github.com/jenkinsci/leapwork-plugin",
+  "sha1": "uDWRN/PvBiuO5hdjjZjsZQgb5ig=",
+  "sha256": "nov7kqT9oe98WWyJpjdOYoFcWSLLHWmTbmsf43VQSHw=",
+  "size": 5162362,
+  "title": "Leapwork",
+  "url": "https://updates.jenkins.io/download/plugins/leapwork/4.0.13-110.vac430703b705/leapwork.hpi",
+  "version": "4.0.13-110.vac430703b705",
+  "wiki": "https://plugins.jenkins.io/leapwork"
+}

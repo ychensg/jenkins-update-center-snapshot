@@ -1,0 +1,67 @@
+{
+  "buildDate": "Jun 18, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.85"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.23"
+    },
+    {
+      "name": "htmlpublisher",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "http_request",
+      "optional": false,
+      "version": "1.8.27"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.43"
+    },
+    {
+      "name": "pipeline-utility-steps",
+      "optional": false,
+      "version": "2.6.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "thabokrick",
+      "name": "Thabo Krick"
+    }
+  ],
+  "excerpt": "This plugin provides access to BTC EmbeddedPlatform test automation steps for Jenkins Pipeline.",
+  "gav": "com.btc.ep:btc-embeddedplatform:25.1.3",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24430/btc-embeddedplatform",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24430"
+    }
+  ],
+  "labels": [],
+  "name": "btc-embeddedplatform",
+  "popularity": 63,
+  "previousTimestamp": "2025-04-11T11:40:34.00Z",
+  "previousVersion": "25.1.2",
+  "releaseTimestamp": "2025-06-18T09:41:55.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/btc-embeddedplatform-plugin",
+  "sha1": "+FJdQaqQQ19+rerc/ulRR8Ioox4=",
+  "sha256": "CNX5BOcF3DIfv8g3at2Na+SGCHUaizwEwzerA4zKW/Q=",
+  "size": 1577564,
+  "title": "BTC DSL for Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/btc-embeddedplatform/25.1.3/btc-embeddedplatform.hpi",
+  "version": "25.1.3",
+  "wiki": "https://plugins.jenkins.io/btc-embeddedplatform"
+}

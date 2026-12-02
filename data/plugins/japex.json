@@ -1,0 +1,32 @@
+{
+  "buildDate": "Feb 14, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin displays various <a href=\"https://japex.dev.java.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Japex reports</a>.",
+  "gav": "org.jvnet.hudson.plugins:japex:1.7",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15551/japex",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15551"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "japex",
+  "popularity": 11,
+  "releaseTimestamp": "2011-02-14T22:06:59.00Z",
+  "requiredCore": "1.377",
+  "scm": "https://github.com/jenkinsci/japex-plugin",
+  "sha1": "Cwnz6S3GT+nNvQWAHtbW69Ymj0Y=",
+  "sha256": "PkPvty3BQN6XlunRLbEew3uqcCrUu4AMMEUMyNRfU3g=",
+  "size": 637637,
+  "title": "JAPEX",
+  "url": "https://updates.jenkins.io/download/plugins/japex/1.7/japex.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/japex"
+}

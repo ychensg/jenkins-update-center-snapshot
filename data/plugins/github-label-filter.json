@@ -1,0 +1,50 @@
+{
+  "buildDate": "May 27, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "1.14.2"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    }
+  ],
+  "excerpt": "Filter or blacklist multibranch Github Pull Requests by labels",
+  "gav": "io.jenkins.plugins:github-label-filter:1.0.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27244/github-label-filter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27244"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-label-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-label-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "github-label-filter",
+  "popularity": 364,
+  "releaseTimestamp": "2020-05-27T09:39:04.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/github-label-filter-plugin",
+  "sha1": "CDf8uF2vSStLv6ESiZ+K58cGnbU=",
+  "sha256": "3RuTQXuQfG7QRECFIYiqWh5P8iFsmEKOIMita2WpQtg=",
+  "size": 25910,
+  "title": "Github label filter",
+  "url": "https://updates.jenkins.io/download/plugins/github-label-filter/1.0.0/github-label-filter.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/github-label-filter"
+}

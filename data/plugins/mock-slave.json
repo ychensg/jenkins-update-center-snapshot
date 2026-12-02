@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jan 27, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "587.v84b_877235b_45"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    }
+  ],
+  "excerpt": "Launches an agent on the local machine to simulate a remote agent. Optionally simulates network latency problems.",
+  "gav": "org.jenkins-ci.plugins:mock-slave:217.v67c790ca_a_c31",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mock-slave-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mock-slave-plugin/issues"
+    }
+  ],
+  "labels": [
+    "slaves"
+  ],
+  "name": "mock-slave",
+  "popularity": 182,
+  "previousTimestamp": "2025-03-03T17:02:00.00Z",
+  "previousVersion": "193.v88c279d0c584",
+  "releaseTimestamp": "2026-01-27T20:18:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mock-slave-plugin",
+  "sha1": "2hTnUi0wkbkJn2oCE1xpXlVFn20=",
+  "sha256": "jw+KCVs5F2IzlZoKvBda3WiTdfy+4Lyi0DuCh6G/nhg=",
+  "size": 37722,
+  "title": "Mock Agent",
+  "url": "https://updates.jenkins.io/download/plugins/mock-slave/217.v67c790ca_a_c31/mock-slave.hpi",
+  "version": "217.v67c790ca_a_c31",
+  "wiki": "https://plugins.jenkins.io/mock-slave"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 23, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "725.ve52b_2328a_fde"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bvolpato",
+      "name": "Bruno"
+    }
+  ],
+  "excerpt": "Adds a reusable <strong>Run AI Agent</strong> build step for running Claude Code, Codex CLI, Cursor Agent, OpenCode, Antigravity CLI, Grok Build, Pi Coding Agent, Oh My Pi (OMP), and Kiro CLI with interactive conversation logs and optional ACP approval gates for supported agents.",
+  "gav": "io.jenkins.plugins:ai-agent:172.va_560211fc67e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ai-agent-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ai-agent-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ai"
+  ],
+  "name": "ai-agent",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-18T01:48:29.00Z",
+  "previousVersion": "169.vb_7320b_c93da_2",
+  "releaseTimestamp": "2026-10-23T14:01:41.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/ai-agent-plugin",
+  "sha1": "/CveOMABGbIb9CZKj5HbBMvi6xg=",
+  "sha256": "2S0b5VbcwNGyvw7Fjp87rZGAKLsfSJK+DVuCPO1QpqQ=",
+  "size": 211466,
+  "title": "AI Agent",
+  "url": "https://updates.jenkins.io/download/plugins/ai-agent/172.va_560211fc67e/ai-agent.hpi",
+  "version": "172.va_560211fc67e",
+  "wiki": "https://plugins.jenkins.io/ai-agent"
+}

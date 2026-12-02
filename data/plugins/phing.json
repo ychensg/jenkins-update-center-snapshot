@@ -1,0 +1,38 @@
+{
+  "buildDate": "Mar 25, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sogabe",
+      "name": "sogabe"
+    }
+  ],
+  "excerpt": "This plugin allows you to use <a href=\"http://phing.info/trac/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Phing</a> to build PHP Project.",
+  "gav": "org.jenkins-ci.plugins:phing:0.13.3",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15563/phing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15563"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "phing",
+  "popularity": 391,
+  "previousTimestamp": "2015-03-22T11:52:17.00Z",
+  "previousVersion": "0.13.2",
+  "releaseTimestamp": "2015-03-25T12:27:20.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/phing-plugin",
+  "sha1": "bbuXv1JO47UX3voAFlW8uVMo5eQ=",
+  "sha256": "CAhefUcS3/suL9XdFY9QTNwJ4FOvqNUunWeWfdf47iA=",
+  "size": 36215,
+  "title": "Phing",
+  "url": "https://updates.jenkins.io/download/plugins/phing/0.13.3/phing.hpi",
+  "version": "0.13.3",
+  "wiki": "https://plugins.jenkins.io/phing"
+}

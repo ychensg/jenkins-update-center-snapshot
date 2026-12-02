@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20251224-185.v0cc18490c62c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin adds Markdown support for formatted text using <a href=\"https://commonmark.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CommonMark</a>.",
+  "gav": "io.jenkins.plugins:markdown-formatter:358.v10fde711e8a_0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/markdown-formatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/markdown-formatter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "markdown-formatter",
+  "popularity": 1200,
+  "previousTimestamp": "2026-11-09T15:18:01.00Z",
+  "previousVersion": "357.v400640142b_28",
+  "releaseTimestamp": "2026-11-30T12:07:43.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/markdown-formatter-plugin",
+  "sha1": "VecIoP0snqorvsh7mmrJ+xelrmU=",
+  "sha256": "R74bkOdOWle4jxECXGLV3ySQRSvtnUjr3EFVrVDyOT8=",
+  "size": 340028,
+  "title": "Markdown Formatter",
+  "url": "https://updates.jenkins.io/download/plugins/markdown-formatter/358.v10fde711e8a_0/markdown-formatter.hpi",
+  "version": "358.v10fde711e8a_0",
+  "wiki": "https://plugins.jenkins.io/markdown-formatter"
+}

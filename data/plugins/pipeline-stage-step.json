@@ -1,0 +1,74 @@
+{
+  "buildDate": "Apr 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1336.vee415d95c521"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    }
+  ],
+  "excerpt": "Adds the Pipeline step <code>stage</code> to delineate portions of a build.",
+  "gav": "org.jenkins-ci.plugins:pipeline-stage-step:345.va_96187909426",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-stage-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-stage-step-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-stage-step",
+  "popularity": 221625,
+  "previousTimestamp": "2025-02-22T17:48:17.00Z",
+  "previousVersion": "322.vecffa_99f371c",
+  "releaseTimestamp": "2026-04-06T16:25:53.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/pipeline-stage-step-plugin",
+  "sha1": "LcNPDSmGFOGZDysFnkwCkFr7ll4=",
+  "sha256": "LrpDOyjy38kFGeIzsUJkiQ+XuTt44lxmTVZgcUH82Us=",
+  "size": 14188,
+  "title": "Pipeline: Stage Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-stage-step/345.va_96187909426/pipeline-stage-step.hpi",
+  "version": "345.va_96187909426",
+  "wiki": "https://plugins.jenkins.io/pipeline-stage-step"
+}

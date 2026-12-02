@@ -1,0 +1,52 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "oras-java-api",
+      "optional": false,
+      "version": "0.8.1-211.v1c439df970b_b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "jobcacher",
+      "optional": false,
+      "version": "842.v74b_a_026267b_6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Extension of jobcacher plugin that add ORAS for item storage.",
+  "gav": "io.jenkins.plugins:jobcacher-oras-storage:207.v1b_d44ddb_fa_8b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "jobcacher-oras-storage",
+  "popularity": 4,
+  "previousTimestamp": "2026-07-09T08:23:22.00Z",
+  "previousVersion": "163.v73c0b_2fd840a_",
+  "releaseTimestamp": "2026-11-06T10:05:11.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin",
+  "sha1": "eA4ENVtTu24c7T8OsZxSgiutZIA=",
+  "sha256": "IcIpDtBgBSet+G6Zzc/lodtlqpV5/f+rSCAizpXEm8o=",
+  "size": 109611,
+  "title": "Jobcacher ORAS Storage Extension",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher-oras-storage/207.v1b_d44ddb_fa_8b_/jobcacher-oras-storage.hpi",
+  "version": "207.v1b_d44ddb_fa_8b_",
+  "wiki": "https://plugins.jenkins.io/jobcacher-oras-storage"
+}

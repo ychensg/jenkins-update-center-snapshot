@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "shahar_eshet",
+      "name": "Shahar"
+    }
+  ],
+  "excerpt": "Scan container images during Jenkins builds using the Cortex CLI (Cortex Cloud Runtime Security). This plugin replaces the Prisma Cloud Compute (twistlock) Jenkins plugin, providing image vulnerability and compliance scanning with configurable pass/fail gating and per-build results reporting, for both freestyle and Pipeline jobs.",
+  "gav": "io.jenkins.plugins:cortex-cloud:12.v15e9985a_0545",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cortex-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cortex-cloud-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "cortex-cloud",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-14T07:05:00.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/cortex-cloud-plugin",
+  "sha1": "w9POdb9Yi+pxTyWowAxC1LwXwc4=",
+  "sha256": "JkSu7L1rCh1RJtjOmwMdFdecYqOhuQXRMqORwe25pOI=",
+  "size": 68480,
+  "title": "Cortex Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/cortex-cloud/12.v15e9985a_0545/cortex-cloud.hpi",
+  "version": "12.v15e9985a_0545",
+  "wiki": "https://plugins.jenkins.io/cortex-cloud"
+}

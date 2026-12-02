@@ -1,0 +1,55 @@
+{
+  "buildDate": "Oct 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1229.ve86b_d02b_5e56"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1824.v046257273408"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bksaville",
+      "name": "Brian Saville"
+    }
+  ],
+  "excerpt": "Allows rebuilds of multibranch PR jobs based on GitHub PR comments.",
+  "gav": "org.jenkins-ci.plugins:github-pr-comment-build:159.v10129b_7554a_e",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-pr-comment-build-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-pr-comment-build-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21958/github-pr-comment-build",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21958"
+    }
+  ],
+  "labels": [
+    "github",
+    "pipeline"
+  ],
+  "name": "github-pr-comment-build",
+  "popularity": 1904,
+  "previousTimestamp": "2026-09-30T00:13:40.00Z",
+  "previousVersion": "155.v0512a_c2f4248",
+  "releaseTimestamp": "2026-10-09T00:33:23.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/github-pr-comment-build-plugin",
+  "sha1": "uuXyK2P8faKzJzTM3dojqn1r+JA=",
+  "sha256": "PLQnHH1p+n8iNrKVkVOUj2HAa8Z71FDjZxWNuC2H/Wg=",
+  "size": 47076,
+  "title": "GitHub PR Comment Build",
+  "url": "https://updates.jenkins.io/download/plugins/github-pr-comment-build/159.v10129b_7554a_e/github-pr-comment-build.hpi",
+  "version": "159.v10129b_7554a_e",
+  "wiki": "https://plugins.jenkins.io/github-pr-comment-build"
+}

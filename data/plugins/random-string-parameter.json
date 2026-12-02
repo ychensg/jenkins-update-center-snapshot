@@ -1,0 +1,32 @@
+{
+  "buildDate": "Aug 12, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Adds a new parameter type called Random String Parameter which inserts a random string that prevents Jenkins from merging multiple job runs into one.",
+  "gav": "org.jenkins-ci.plugins:random-string-parameter:1.0",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17449/random-string-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17449"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "adopt-this-plugin"
+  ],
+  "name": "random-string-parameter",
+  "popularity": 538,
+  "releaseTimestamp": "2012-08-12T17:19:39.00Z",
+  "requiredCore": "1.409",
+  "scm": "https://github.com/jenkinsci/random-string-parameter-plugin",
+  "sha1": "SRTRxyIUjyum+CwnxEMCP9prebY=",
+  "sha256": "PzU3T9DrtMGQ3ohe+dSbbno1euKNSnGcpR8qSsvCRO0=",
+  "size": 16226,
+  "title": "Random String Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/random-string-parameter/1.0/random-string-parameter.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/random-string-parameter"
+}

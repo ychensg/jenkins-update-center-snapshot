@@ -1,0 +1,30 @@
+{
+  "buildDate": "May 21, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "surya548",
+      "name": "surya gaddipati"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "com.suryagaddipati.jenkins:slave-utilization-plugin:1.8",
+  "health": 75,
+  "labels": [
+    "slaves"
+  ],
+  "name": "slave-utilization-plugin",
+  "popularity": 441,
+  "previousTimestamp": "2014-05-21T15:38:00.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2014-05-21T20:44:38.00Z",
+  "requiredCore": "1.488",
+  "scm": "https://github.com/jenkinsci/slave-utilization-plugin",
+  "sha1": "5NptX7yYc1end1Noczu5HdJQhtQ=",
+  "sha256": "wkNMkvWPPBZmv3o+eBqBHvDxyNgn2VenUq0BAcvMY/E=",
+  "size": 9439,
+  "title": "Slave Utilization",
+  "url": "https://updates.jenkins.io/download/plugins/slave-utilization-plugin/1.8/slave-utilization-plugin.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/slave-utilization-plugin"
+}

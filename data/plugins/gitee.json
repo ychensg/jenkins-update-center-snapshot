@@ -1,0 +1,110 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jakarta-xml-bind-api",
+      "optional": false,
+      "version": "4.0.9-19.v2b_a_5b_44d9a_1c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.6.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.21.2-436.v29efdb_7418ff"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": true,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "yashin",
+      "name": "Yashin Luo"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "puffy1215",
+      "name": "Andy"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://gitee.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gitee</a> to Jenkins by faking a Gitee CI Server. This plugin allows Gitee to trigger builds in Jenkins when code is committed or pull requests are opened/updated. It can also send build status back to Gitee.",
+  "gav": "org.jenkins-ci.plugins:gitee:1304.v2702f1d71cde",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitee-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitee-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitee",
+  "popularity": 2833,
+  "previousTimestamp": "2026-08-07T00:15:10.00Z",
+  "previousVersion": "1301.v8957053c7902",
+  "releaseTimestamp": "2026-09-03T14:40:27.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/gitee-plugin",
+  "sha1": "c07rW8lQf3OjMg4D1BPDi4EAR50=",
+  "sha256": "tHGnz0WF5f6kJ+pDrR2HguGCbhHLPxQBiRoYofl73jc=",
+  "size": 7444836,
+  "title": "Gitee",
+  "url": "https://updates.jenkins.io/download/plugins/gitee/1304.v2702f1d71cde/gitee.hpi",
+  "version": "1304.v2702f1d71cde",
+  "wiki": "https://plugins.jenkins.io/gitee"
+}

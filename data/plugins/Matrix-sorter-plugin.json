@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "917.v22eda_817646e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    },
+    {
+      "developerId": "kanaduchi",
+      "name": "Andrey"
+    }
+  ],
+  "excerpt": "Sort matrix configurations by axis order or estimated build duration.",
+  "gav": "org.jenkins-ci.plugins:Matrix-sorter-plugin:80.vf5cd81178c0a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/Matrix-sorter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/Matrix-sorter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "Matrix-sorter-plugin",
+  "popularity": 209,
+  "previousTimestamp": "2026-09-24T19:23:07.00Z",
+  "previousVersion": "62.v7ea_c99373328",
+  "releaseTimestamp": "2026-11-22T19:22:52.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/Matrix-sorter-plugin",
+  "sha1": "Gt0cES32++6GJbbHc8FPvA8zY0Y=",
+  "sha256": "H53AaoPhJn426tFSAAekv/Ez4cz6W3ACmjK+MbJc1JA=",
+  "size": 16821,
+  "title": "Matrix sorter",
+  "url": "https://updates.jenkins.io/download/plugins/Matrix-sorter-plugin/80.vf5cd81178c0a_/Matrix-sorter-plugin.hpi",
+  "version": "80.vf5cd81178c0a_",
+  "wiki": "https://plugins.jenkins.io/Matrix-sorter-plugin"
+}

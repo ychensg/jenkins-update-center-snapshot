@@ -1,0 +1,33 @@
+{
+  "buildDate": "May 18, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin inserts JSON files produced as a build artifact to a MongoDB server.",
+  "gav": "org.jenkins-ci.plugins:mongodb-document-upload:1.0",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17636/mongodb-document-upload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17636"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload",
+    "adopt-this-plugin"
+  ],
+  "name": "mongodb-document-upload",
+  "popularity": 66,
+  "releaseTimestamp": "2013-05-18T20:42:03.00Z",
+  "requiredCore": "1.498",
+  "scm": "https://github.com/jenkinsci/mongodb-document-upload-plugin",
+  "sha1": "Eh3cmNWzG3EPM3uAauuDugICWro=",
+  "sha256": "VhEFcWrEZilLtCcmQkgCVmuNeTFZ82SKLLp7nPDZjao=",
+  "size": 459907,
+  "title": "mongodb-document-upload",
+  "url": "https://updates.jenkins.io/download/plugins/mongodb-document-upload/1.0/mongodb-document-upload.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/mongodb-document-upload"
+}

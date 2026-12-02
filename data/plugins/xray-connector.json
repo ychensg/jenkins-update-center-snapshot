@@ -1,0 +1,81 @@
+{
+  "buildDate": "Oct 28, 2025",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "3.2"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.10"
+    },
+    {
+      "name": "jquery",
+      "optional": false,
+      "version": "1.12.4-0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.20"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "1.11"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "xpandit",
+      "name": "Xblend"
+    },
+    {
+      "developerId": "xrayjenkins",
+      "name": "Xray Jenkins"
+    }
+  ],
+  "excerpt": "Enables CI by reporting Automated Test Results from Jenkins to Xray Test Management for Jira",
+  "gav": "org.jenkins-ci.plugins:xray-connector:2.6.2",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xray-connector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xray-connector-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devops",
+    "external",
+    "post-build",
+    "test"
+  ],
+  "name": "xray-connector",
+  "popularity": 1685,
+  "previousTimestamp": "2022-04-11T10:02:47.00Z",
+  "previousVersion": "2.6.1",
+  "releaseTimestamp": "2025-10-28T16:21:48.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/xray-connector-plugin",
+  "sha1": "wp6ktk77mBh+XnMaBSPeMOFMthM=",
+  "sha256": "e8GCKRk0pVg1GqPV/Gu56yeUY6XUWgglCP0eYJe2L3U=",
+  "size": 5728611,
+  "title": "Xray - Test Management for Jira",
+  "url": "https://updates.jenkins.io/download/plugins/xray-connector/2.6.2/xray-connector.hpi",
+  "version": "2.6.2",
+  "wiki": "https://plugins.jenkins.io/xray-connector"
+}

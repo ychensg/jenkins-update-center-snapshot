@@ -1,0 +1,74 @@
+{
+  "buildDate": "Nov 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jersey3-api",
+      "optional": false,
+      "version": "3.1.11-4.v77818819c2e1"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "baymac",
+      "name": "Parichay Barpanda"
+    },
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    },
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "jeffpearce",
+      "name": "Jeff Pearce"
+    },
+    {
+      "developerId": "justinharringa",
+      "name": "Justin Harringa"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides <a href=\"https://github.com/gitlab4j/gitlab4j-api\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">GitLab4J API</a> for other plugins.",
+  "gav": "io.jenkins.plugins:gitlab-api:6.3.0-133.v302f2e9feb_85",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "gitlab-api",
+  "popularity": 19738,
+  "previousTimestamp": "2026-11-07T10:47:14.00Z",
+  "previousVersion": "6.3.0-132.v01d298f01b_6a_",
+  "releaseTimestamp": "2026-11-07T11:02:55.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/gitlab-api-plugin",
+  "sha1": "dRBWpW6S2aZELO81mqoluqD3Cis=",
+  "sha256": "iJ6sVN6nYKOc+8ZcZmjX5qCSP0MxrJf4qIAygXT+Lvw=",
+  "size": 949511,
+  "title": "GitLab API",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-api/6.3.0-133.v302f2e9feb_85/gitlab-api.hpi",
+  "version": "6.3.0-133.v302f2e9feb_85",
+  "wiki": "https://plugins.jenkins.io/gitlab-api"
+}

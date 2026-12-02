@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 09, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "puneetchelani_sauce",
+      "name": "Puneet"
+    }
+  ],
+  "excerpt": "This plugin provides a build step to run tests on the AutonomiQ service.",
+  "gav": "io.jenkins.plugins:autonomiq:1.22",
+  "health": 89,
+  "labels": [],
+  "name": "autonomiq",
+  "popularity": 2,
+  "previousTimestamp": "2022-08-11T10:00:31.00Z",
+  "previousVersion": "1.21",
+  "releaseTimestamp": "2022-11-09T12:19:33.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/autonomiq-plugin",
+  "sha1": "H6+wRBzRtKuPpPS51aHdQPFp8Mk=",
+  "sha256": "/+wkuuuP5mrRkcKWQz9TesMbTNbi/VBrYMTjYVpFcXc=",
+  "size": 811857,
+  "title": "autonomiq",
+  "url": "https://updates.jenkins.io/download/plugins/autonomiq/1.22/autonomiq.hpi",
+  "version": "1.22",
+  "wiki": "https://plugins.jenkins.io/autonomiq"
+}

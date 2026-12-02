@@ -1,0 +1,39 @@
+{
+  "buildDate": "Feb 17, 2012",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ivy",
+      "optional": false,
+      "version": "1.15"
+    }
+  ],
+  "developers": [],
+  "excerpt": "This plugin integrates ivy reports to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:ivy-report:1.2",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17225/ivy-report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17225"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "ivy-report",
+  "popularity": 106,
+  "previousTimestamp": "2012-02-16T05:48:07.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2012-02-17T20:49:53.00Z",
+  "requiredCore": "1.420",
+  "scm": "https://github.com/jenkinsci/ivy-report-plugin",
+  "sha1": "wFYRVvmvk3JPqzMi1hEL9Uz+2fU=",
+  "sha256": "Utd8S+8SZjiSJ8XwXAemj+UDkU4EvCHQBLFPcC7lHNk=",
+  "size": 28084,
+  "title": "Ivy Report",
+  "url": "https://updates.jenkins.io/download/plugins/ivy-report/1.2/ivy-report.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/ivy-report"
+}

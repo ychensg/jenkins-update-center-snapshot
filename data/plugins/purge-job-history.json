@@ -1,0 +1,92 @@
+{
+  "buildDate": "Nov 19, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1336.vee415d95c521"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3993.v3e20a_37282f8"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1400.v7fd111b_ec82f"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "783.va_6eb_ef636fb_d"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "427.v4ca_6512e7df1"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "932.vb_555de1b_a_b_94"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.928.v7c780211d66e"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "488.v0c9639c1a_eb_3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "696.v778d637b_a_762"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "aytuncbeken",
+      "name": "Aytunc BEKEN"
+    }
+  ],
+  "excerpt": "This plugin provides the ability to purge all the build records of a job either via a CLI command or via the UI.",
+  "gav": "org.jenkins-ci.plugins:purge-job-history:74.vf21030329dda_",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20820/purge-job-history",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20820"
+    }
+  ],
+  "labels": [],
+  "name": "purge-job-history",
+  "popularity": 3595,
+  "previousTimestamp": "2020-11-08T17:34:30.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2024-11-19T00:54:07.00Z",
+  "requiredCore": "2.452.4",
+  "scm": "https://github.com/jenkinsci/purge-job-history-plugin",
+  "sha1": "oBIjHODn+s4zrxqV5ZBm1YeY8Gg=",
+  "sha256": "6c8frdwRncoTrzRkrav0Y46YfWCto0EymzmtwOj/hy8=",
+  "size": 21915,
+  "title": "Purge Job History",
+  "url": "https://updates.jenkins.io/download/plugins/purge-job-history/74.vf21030329dda_/purge-job-history.hpi",
+  "version": "74.vf21030329dda_",
+  "wiki": "https://plugins.jenkins.io/purge-job-history"
+}

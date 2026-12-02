@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin will connect Hudson to your TuxDroid. <br /> Visit the Official TuxDroid Page <a href=\"http://www.kysoh.com/tux-droid\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> kysoh.com </a>",
+  "gav": "org.jvnet.hudson.plugins:tuxdroid:1.7",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16069/tuxdroid",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16069"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "tuxdroid",
+  "popularity": 6,
+  "releaseTimestamp": "2011-11-04T14:11:30.00Z",
+  "requiredCore": "1.392",
+  "scm": "https://github.com/jenkinsci/tuxdroid-plugin",
+  "sha1": "G3Nk2Swa7PIHuHiTBP5ttfEfTDA=",
+  "sha256": "hrvxriyCCRGznccYRGfAGEhlkEXKa40/rplxO5zsNPE=",
+  "size": 77623,
+  "title": "TuxDroid",
+  "url": "https://updates.jenkins.io/download/plugins/tuxdroid/1.7/tuxdroid.hpi",
+  "version": "1.7",
+  "wiki": "https://plugins.jenkins.io/tuxdroid"
+}

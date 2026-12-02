@@ -1,0 +1,75 @@
+{
+  "buildDate": "Aug 25, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-210.v7480a_da_70b_9e"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "christiangalsterer",
+      "name": "Christian Galsterer"
+    },
+    {
+      "developerId": "darinpope",
+      "name": "Darin Pope"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "mgedmin",
+      "name": "Marius Gedminas"
+    },
+    {
+      "developerId": "thomas_dee",
+      "name": "Thomas Döring"
+    }
+  ],
+  "excerpt": "This plugin adds the embeddable build status badge to Jenkins so that you can easily hyperlink/show your build status from elsewhere.",
+  "gav": "org.jenkins-ci.plugins:embeddable-build-status:666.vcb_0de9eb_43d8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/embeddable-build-status-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/embeddable-build-status-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "embeddable-build-status",
+  "popularity": 11862,
+  "previousTimestamp": "2025-12-12T19:00:31.00Z",
+  "previousVersion": "637.vd878e68178f8",
+  "releaseTimestamp": "2026-08-25T03:23:53.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/embeddable-build-status-plugin",
+  "sha1": "7o7Ad4olI6Tcw7flr0rgRQmVUGQ=",
+  "sha256": "RK2+HOWWUNzjFYg/2vBKjH1fLtsr6wSpmL4RXATkuM0=",
+  "size": 89963,
+  "title": "Embeddable Build Status",
+  "url": "https://updates.jenkins.io/download/plugins/embeddable-build-status/666.vcb_0de9eb_43d8/embeddable-build-status.hpi",
+  "version": "666.vcb_0de9eb_43d8",
+  "wiki": "https://plugins.jenkins.io/embeddable-build-status"
+}

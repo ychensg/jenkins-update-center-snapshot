@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jul 03, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a Lingr Plugin.",
+  "gav": "org.jenkins-ci.plugins:lingr-plugin:0.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16036/lingr-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16036"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "lingr-plugin",
+  "popularity": 1,
+  "releaseTimestamp": "2011-07-03T14:14:27.00Z",
+  "requiredCore": "1.398",
+  "scm": "https://github.com/jenkinsci/lingr-plugin",
+  "sha1": "LO6eODnAR0TTzMunzjDmv9LZLk0=",
+  "sha256": "g1ojngOljIvc4ujyytn+aSIp1xY0/n8gyUI0zXDuDbY=",
+  "size": 1174651,
+  "title": "lingr-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/lingr-plugin/0.1/lingr-plugin.hpi",
+  "version": "0.1",
+  "wiki": "https://plugins.jenkins.io/lingr-plugin"
+}

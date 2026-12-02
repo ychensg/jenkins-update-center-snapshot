@@ -1,0 +1,40 @@
+{
+  "buildDate": "Nov 17, 2020",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zeenyxsupport",
+      "name": "Brian Le Suer"
+    }
+  ],
+  "excerpt": "This plugin builds the AscentialTest command line",
+  "gav": "io.jenkins.plugins:ascentialtest-cmd-line:1.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28225/ascentialtest-cmd-line",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28225"
+    }
+  ],
+  "labels": [],
+  "name": "ascentialtest-cmd-line",
+  "popularity": 3,
+  "releaseTimestamp": "2020-11-17T16:35:55.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/ascentialtest-cmd-line-plugin",
+  "sha1": "rbY44ayc8uG1bH4mnVbbz7obCwc=",
+  "sha256": "EQ4rZMQUtBQriUg72dpqPlGFcfgI/vDjPppmCrHb6uQ=",
+  "size": 17976,
+  "title": "AscentialTest",
+  "url": "https://updates.jenkins.io/download/plugins/ascentialtest-cmd-line/1.1/ascentialtest-cmd-line.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/ascentialtest-cmd-line"
+}

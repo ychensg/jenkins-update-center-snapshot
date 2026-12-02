@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    }
+  ],
+  "excerpt": "Retrieves Pipeline scripts from Gerrit using its REST API for Jenkins lightweight checkout. Add the Gerrit REST lightweight checkout behavior to a Git SCM in a Pipeline script from SCM job.",
+  "gav": "io.jenkins.plugins:gerrit-lightweight-checkout:4.ve3b_8dddca_923",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gerrit-lightweight-checkout-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gerrit-lightweight-checkout-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gerrit-lightweight-checkout",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-17T12:05:38.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/gerrit-lightweight-checkout-plugin",
+  "sha1": "VdE+VxUn+F/Ytnk8EDUwidqtBjE=",
+  "sha256": "i/oxAPP4EDzXqTMacWIbYhynuXTyY26PxYds1+bGmbU=",
+  "size": 23295,
+  "title": "Gerrit Lightweight Checkout",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-lightweight-checkout/4.ve3b_8dddca_923/gerrit-lightweight-checkout.hpi",
+  "version": "4.ve3b_8dddca_923",
+  "wiki": "https://plugins.jenkins.io/gerrit-lightweight-checkout"
+}

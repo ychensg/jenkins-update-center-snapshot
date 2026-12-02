@@ -1,0 +1,111 @@
+{
+  "buildDate": "Oct 21, 2026",
+  "compatibleSinceVersion": "391.v252da_e1dd39c",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "auth-commons",
+      "optional": false,
+      "version": "4.v3a_81b_3693e3d"
+    },
+    {
+      "name": "azure-sdk",
+      "optional": false,
+      "version": "299.v3996878fe83a_"
+    },
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.3.0-210.v71b_2985ce530"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "microsoft-graph-api",
+      "optional": false,
+      "version": "1.225181-2.v4b_0434d7d9c5"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-223.v0f4017f8d05a_"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2136.veb_3a_554550b_f"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.86.2-310.v4655f6742752"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.1106.v3a_d9a_6d2465e"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.3"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "A Jenkins authentication &amp; authorization plugin for Microsoft Entra ID (a.k.a. Azure Active Directory, Azure AD)",
+  "gav": "org.jenkins-ci.plugins:azure-ad:723.v212c114e2fb_f",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/azure-ad-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-ad-plugin/issues"
+    }
+  ],
+  "labels": [
+    "azure",
+    "security",
+    "user"
+  ],
+  "name": "azure-ad",
+  "popularity": 5423,
+  "previousTimestamp": "2026-10-14T09:14:58.00Z",
+  "previousVersion": "720.v2a_e3d48ffeb_7",
+  "releaseTimestamp": "2026-10-21T21:48:29.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/azure-ad-plugin",
+  "sha1": "SxDKLSmgq1AJooNXnBHacmB9vv4=",
+  "sha256": "ZELxqEfLU3t6sJsw5VU8Ij3KW61bstyruYFc4IKMIcs=",
+  "size": 1004478,
+  "title": "Microsoft Entra ID (previously Azure AD)",
+  "url": "https://updates.jenkins.io/download/plugins/azure-ad/723.v212c114e2fb_f/azure-ad.hpi",
+  "version": "723.v212c114e2fb_f",
+  "wiki": "https://plugins.jenkins.io/azure-ad"
+}

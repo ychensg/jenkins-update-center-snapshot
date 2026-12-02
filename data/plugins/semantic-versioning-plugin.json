@@ -1,0 +1,48 @@
+{
+  "buildDate": "Jan 13, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ciroque",
+      "name": "Steve Wagner"
+    },
+    {
+      "developerId": "schristou",
+      "name": "Steven Christou"
+    },
+    {
+      "developerId": "allan_burdajewicz",
+      "name": "Allan BURDAJEWICZ"
+    }
+  ],
+  "excerpt": "Jenkins Plugin that generates a semantic version from a build definition file (SBT, POM, Bower, Scala.build). Includes a Dashboard column plugin that displays the semantic version of the last successful build.",
+  "gav": "org.jenkins-ci.plugins:semantic-versioning-plugin:1.15",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18834/semantic-versioning-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18834"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "listview-column",
+    "ui"
+  ],
+  "name": "semantic-versioning-plugin",
+  "popularity": 233,
+  "previousTimestamp": "2022-03-08T11:00:18.00Z",
+  "previousVersion": "1.14",
+  "releaseTimestamp": "2023-01-13T02:32:36.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/semantic-versioning-plugin",
+  "sha1": "Lo/qs86/CP7l2JuKkUdcPRCr4zE=",
+  "sha256": "s/GDsdlcXj/QG1iEINszLiNOTp6lE478Zcw3XFQ3CMc=",
+  "size": 71768,
+  "title": "Semantic Versioning",
+  "url": "https://updates.jenkins.io/download/plugins/semantic-versioning-plugin/1.15/semantic-versioning-plugin.hpi",
+  "version": "1.15",
+  "wiki": "https://plugins.jenkins.io/semantic-versioning-plugin"
+}

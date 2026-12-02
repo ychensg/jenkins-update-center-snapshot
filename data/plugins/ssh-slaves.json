@@ -1,0 +1,77 @@
+{
+  "buildDate": "Feb 13, 2026",
+  "compatibleSinceVersion": "3.0.0",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1442.v292d4234d1b_f"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "2.209.v0e69b_c43c245"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "Allows to launch agents over SSH, using a Java implementation of the SSH protocol.",
+  "gav": "org.jenkins-ci.plugins:ssh-slaves:3.1097.v868116049892",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ssh-agents-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ssh-agents-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "slaves"
+  ],
+  "name": "ssh-slaves",
+  "popularity": 203134,
+  "previousTimestamp": "2026-01-13T23:51:21.00Z",
+  "previousVersion": "3.1096.v0b_cc466e4323",
+  "releaseTimestamp": "2026-02-13T05:41:12.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/ssh-agents-plugin",
+  "sha1": "h9mwb8MRqE7ObIkX3MbSpBixz4I=",
+  "sha256": "jWxJlqrSPIhZKKDQ3HQiAO2URzGJQ0qTgzuPDeMGWX8=",
+  "size": 92693,
+  "title": "SSH Build Agents",
+  "url": "https://updates.jenkins.io/download/plugins/ssh-slaves/3.1097.v868116049892/ssh-slaves.hpi",
+  "version": "3.1097.v868116049892",
+  "wiki": "https://plugins.jenkins.io/ssh-slaves"
+}

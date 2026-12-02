@@ -1,0 +1,38 @@
+{
+  "buildDate": "Aug 01, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "r2datical",
+      "name": "Robert Reeves"
+    }
+  ],
+  "excerpt": "DaticalDB4Jenkins provides a simple, intuitive way to run Datical DB during your Jenkins build.",
+  "gav": "com.datical.integration.jenkins:datical-db-plugin:2.0.41",
+  "health": 75,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17659/datical-db-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17659"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "datical-db-plugin",
+  "popularity": 4,
+  "previousTimestamp": "2015-05-18T19:41:28.00Z",
+  "previousVersion": "1.0.38",
+  "releaseTimestamp": "2017-08-01T14:57:12.00Z",
+  "requiredCore": "2.19.4",
+  "scm": "https://github.com/jenkinsci/datical-db-plugin",
+  "sha1": "mBbGQPxu9U2go9IdmxljkzybH9o=",
+  "sha256": "xZfqqp5/mAtLNKPwa0lUiGpFXpXF+KRwwqdVfU6yN+g=",
+  "size": 17008,
+  "title": "DaticalDB4Jenkins",
+  "url": "https://updates.jenkins.io/download/plugins/datical-db-plugin/2.0.41/datical-db-plugin.hpi",
+  "version": "2.0.41",
+  "wiki": "https://plugins.jenkins.io/datical-db-plugin"
+}

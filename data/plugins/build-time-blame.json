@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 13, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "timestamper",
+      "optional": false,
+      "version": "1.24"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ltegtmeier",
+      "name": "Luther Tegtmeier"
+    }
+  ],
+  "excerpt": "A Jenkins plugin for analyzing the historical console output of a Job with the goal of determining which steps are taking the most time.",
+  "gav": "org.jenkins-ci.plugins:build-time-blame:75.v44a_51cc97cdd-2.1.0",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-time-blame-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-time-blame-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report",
+    "ui"
+  ],
+  "name": "build-time-blame",
+  "popularity": 916,
+  "previousTimestamp": "2023-10-10T14:52:22.00Z",
+  "previousVersion": "74.vc523ec8ce69d-2.1.0",
+  "releaseTimestamp": "2023-10-13T14:22:31.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/build-time-blame-plugin",
+  "sha1": "SExTWEHMZv4jKJEXpvWXx6E6bZQ=",
+  "sha256": "pVe2wt6ytNhgU4LqSrIJ8EDo7N+m/3bqJedlROWskjA=",
+  "size": 2173078,
+  "title": "Build Time Blame",
+  "url": "https://updates.jenkins.io/download/plugins/build-time-blame/75.v44a_51cc97cdd-2.1.0/build-time-blame.hpi",
+  "version": "75.v44a_51cc97cdd-2.1.0",
+  "wiki": "https://plugins.jenkins.io/build-time-blame"
+}

@@ -1,0 +1,65 @@
+{
+  "buildDate": "Nov 20, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0-36.vd97de6465d5b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1153.vb_912c0e47fb_a_"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "414.vcc4c33714601"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1138.v8e727069a_025"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    }
+  ],
+  "excerpt": "This plugin will parse result files produced by the maven-invoker-plugin",
+  "gav": "org.jenkins-ci.plugins:maven-invoker-plugin:2.6",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16822/maven-invoker-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16822"
+    }
+  ],
+  "labels": [
+    "external",
+    "maven"
+  ],
+  "name": "maven-invoker-plugin",
+  "popularity": 1850,
+  "previousTimestamp": "2023-02-04T02:25:25.00Z",
+  "previousVersion": "2.5",
+  "releaseTimestamp": "2026-11-20T00:17:47.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/maven-invoker-plugin",
+  "sha1": "ru3S4PydlYmSW4VNx9huhQuxqNo=",
+  "sha256": "3u3s5gelp0jwy3vlNX0RZ1YKcPqjKfTS20KQa0my6yo=",
+  "size": 9719475,
+  "title": "Maven Invoker",
+  "url": "https://updates.jenkins.io/download/plugins/maven-invoker-plugin/2.6/maven-invoker-plugin.hpi",
+  "version": "2.6",
+  "wiki": "https://plugins.jenkins.io/maven-invoker-plugin"
+}

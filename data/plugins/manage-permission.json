@@ -1,0 +1,50 @@
+{
+  "buildDate": "Nov 28, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "escoem",
+      "name": "Emilio  Escobar "
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "ealvarez",
+      "name": "Esther Álvarez Feijoo"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    }
+  ],
+  "excerpt": "This plugin allows to enable Overall/Manage permission without the need of any JVM system property.",
+  "gav": "io.jenkins.plugins:manage-permission:20.v5e6fa_97fa_0fe",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27241/manage-permission",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27241"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "manage-permission",
+  "popularity": 191,
+  "previousTimestamp": "2020-05-27T15:00:05.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2025-11-28T13:33:37.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/manage-permission-plugin",
+  "sha1": "p7mfEKjukl+n1Vne2I5PY0rPJHM=",
+  "sha256": "Yg34KrcbLwz2KzG+fyZyp7bpq1tVdxCArbMI9kSA2+A=",
+  "size": 6453,
+  "title": "Overall/Manage permission enabler",
+  "url": "https://updates.jenkins.io/download/plugins/manage-permission/20.v5e6fa_97fa_0fe/manage-permission.hpi",
+  "version": "20.v5e6fa_97fa_0fe",
+  "wiki": "https://plugins.jenkins.io/manage-permission"
+}

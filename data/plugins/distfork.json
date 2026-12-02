@@ -1,0 +1,39 @@
+{
+  "buildDate": "Apr 25, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Turns a Jenkins cluster into a general purpose batch job execution environment through an SSH-like CLI. This plugin adds a new command &#39;distfork&#39; to Jenkins CLI, which can be used to execute arbitrary command on a agent of your choice. The distfork command is modelled after ssh, but it&#39;s Jenkins aware; for example, instead of hardcoding a machine name, you can specify a label to let Jenkins choose a agent. This opens up a Jenkins cluster for doing all kinds of things without requiring a job/build notion.",
+  "gav": "org.jenkins-ci.plugins:distfork:1.8",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15973/distfork",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15973"
+    }
+  ],
+  "labels": [
+    "cli",
+    "cluster"
+  ],
+  "name": "distfork",
+  "popularity": 268,
+  "previousTimestamp": "2018-01-30T01:01:39.00Z",
+  "previousVersion": "1.7",
+  "releaseTimestamp": "2023-04-25T17:17:23.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/distfork-plugin",
+  "sha1": "mGNzvDhEss0BzJsqOSzKyQQzx8k=",
+  "sha256": "yAZVVz+ZQ8NcLL/I2cwiJpga35oUI5Cnsy3vsg8FuPE=",
+  "size": 20516,
+  "title": "Distributed Fork",
+  "url": "https://updates.jenkins.io/download/plugins/distfork/1.8/distfork.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/distfork"
+}

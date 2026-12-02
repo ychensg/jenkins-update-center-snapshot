@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin provides the <a href=\"https://github.com/google/gson\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Gson</a> APIs (v2.15.0) for other plugins.",
+  "gav": "io.jenkins.plugins:gson-api:2.15.0-212.v085f60a_8093b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gson-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gson-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "gson-api",
+  "popularity": 179024,
+  "previousTimestamp": "2026-04-24T09:17:00.00Z",
+  "previousVersion": "2.14.0-201.v8eefe5515533",
+  "releaseTimestamp": "2026-10-24T07:44:14.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/gson-api-plugin",
+  "sha1": "QCmMQBCMKUolPvE9QyafMcJH52o=",
+  "sha256": "2zkDVhkc0BC+zPn3dceLIGtaXRMtXCztpqSd+rgt1jE=",
+  "size": 287133,
+  "title": "Gson API",
+  "url": "https://updates.jenkins.io/download/plugins/gson-api/2.15.0-212.v085f60a_8093b_/gson-api.hpi",
+  "version": "2.15.0-212.v085f60a_8093b_",
+  "wiki": "https://plugins.jenkins.io/gson-api"
+}

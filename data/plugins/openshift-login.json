@@ -1,0 +1,84 @@
+{
+  "buildDate": "Jul 10, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": false,
+      "version": "3.2.6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "apoorvaj4",
+      "name": "Apoorva"
+    },
+    {
+      "developerId": "ayushsatyam146",
+      "name": "Ayush "
+    },
+    {
+      "developerId": "coreydaley",
+      "name": "Corey Daley"
+    },
+    {
+      "developerId": "divyanshu42",
+      "name": "Divyanshu Agrawal"
+    },
+    {
+      "developerId": "jkhelil",
+      "name": "jawed khelil"
+    },
+    {
+      "developerId": "kevy",
+      "name": "Vinu"
+    },
+    {
+      "developerId": "prdhamdh",
+      "name": "Prashant"
+    },
+    {
+      "developerId": "sayan_biswas",
+      "name": "Sayan"
+    }
+  ],
+  "excerpt": "Allows you to log in to Jenkins via OAuth to an OpenShift installation",
+  "gav": "org.openshift.jenkins:openshift-login:1.1.0.263.v2e0ddecf8b_25",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21676/openshift-login",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21676"
+    }
+  ],
+  "labels": [
+    "openshift",
+    "security",
+    "user"
+  ],
+  "name": "openshift-login",
+  "popularity": 777,
+  "previousTimestamp": "2024-01-18T16:23:08.00Z",
+  "previousVersion": "1.1.0.248.v1908df5c4f5e",
+  "releaseTimestamp": "2025-07-10T13:57:41.00Z",
+  "requiredCore": "2.504.2",
+  "scm": "https://github.com/jenkinsci/openshift-login-plugin",
+  "sha1": "cD1pBwaCRu6x6sS3a7gPIXc+sQI=",
+  "sha256": "+GqwI4hQkG08BHUriVD49eGivHO82Kq7yHDMfubfsGo=",
+  "size": 3018286,
+  "title": "OpenShift Login",
+  "url": "https://updates.jenkins.io/download/plugins/openshift-login/1.1.0.263.v2e0ddecf8b_25/openshift-login.hpi",
+  "version": "1.1.0.263.v2e0ddecf8b_25",
+  "wiki": "https://plugins.jenkins.io/openshift-login"
+}

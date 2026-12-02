@@ -1,0 +1,49 @@
+{
+  "buildDate": "Mar 15, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.3.4"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mateusz",
+      "name": "Mateusz Polnik"
+    }
+  ],
+  "excerpt": "Execute TurboScripts, export images or push them to remote repository.",
+  "gav": "org.jenkinsci.plugins.spoonscript:spoonscript:1.3",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20621/spoonscript",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20621"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "spoonscript",
+  "popularity": 1,
+  "previousTimestamp": "2016-01-04T11:20:58.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2016-03-15T13:48:28.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/spoonscript-plugin",
+  "sha1": "JwU9SAAi/OzHEuRkblrPlYu1+zI=",
+  "sha256": "8UKbCJP73CLU0+vw9KjkPysOQGcZQhb66G3/9cUC1Ok=",
+  "size": 3808033,
+  "title": "TurboScript",
+  "url": "https://updates.jenkins.io/download/plugins/spoonscript/1.3/spoonscript.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/spoonscript"
+}

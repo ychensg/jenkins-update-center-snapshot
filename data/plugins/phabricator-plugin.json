@@ -1,0 +1,68 @@
+{
+  "buildDate": "Jan 25, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.22"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1.6"
+    },
+    {
+      "name": "cobertura",
+      "optional": true,
+      "version": "1.11"
+    },
+    {
+      "name": "jacoco",
+      "optional": true,
+      "version": "2.2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ai",
+      "name": "Aiden Scandella"
+    },
+    {
+      "developerId": "kageiit",
+      "name": "Gautam Korlam"
+    },
+    {
+      "developerId": "arturas",
+      "name": "Arturas Moskvinas"
+    }
+  ],
+  "excerpt": "This plugin integrates Phabricator and Harbormaster with Jenkins and Uberalls.",
+  "gav": "org.jenkins-ci.plugins:phabricator-plugin:2.1.5",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20921/phabricator-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20921"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "post-build"
+  ],
+  "name": "phabricator-plugin",
+  "popularity": 307,
+  "previousTimestamp": "2020-03-04T20:19:31.00Z",
+  "previousVersion": "2.1.3",
+  "releaseTimestamp": "2021-01-25T18:58:30.00Z",
+  "requiredCore": "2.6",
+  "scm": "https://github.com/jenkinsci/phabricator-plugin",
+  "sha1": "q/qcD/NADuBukSER75i/NBLMuck=",
+  "sha256": "PX7OEgYEOS/c4HiHn6myMRzeUrcrBqvx+VoZqXPIBdQ=",
+  "size": 1378083,
+  "title": "Phabricator Differential",
+  "url": "https://updates.jenkins.io/download/plugins/phabricator-plugin/2.1.5/phabricator-plugin.hpi",
+  "version": "2.1.5",
+  "wiki": "https://plugins.jenkins.io/phabricator-plugin"
+}

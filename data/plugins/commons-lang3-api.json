@@ -1,0 +1,46 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "nhojpatrick",
+      "name": "John Patrick"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "Jenkins Api Plugin that Bundles Apache Commons Lang v3.x. <br /> Usage will slim downstream plugin and not require dependency jar being provided by core Jenkins. <br /> Provides org.apache.commons:commons-lang3:3.21.0.",
+  "gav": "io.jenkins.plugins:commons-lang3-api:3.21.0-122.v6a_ea_4fd34049",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/commons-lang3-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/commons-lang3-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "commons-lang3-api",
+  "popularity": 200375,
+  "previousTimestamp": "2025-12-09T07:22:33.00Z",
+  "previousVersion": "3.20.0-109.ve43756e2d2b_4",
+  "releaseTimestamp": "2026-10-05T02:56:17.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/commons-lang3-api-plugin",
+  "sha1": "CNyk6YwkL9Se1Fyj39gdTIX20Gk=",
+  "sha256": "TWGU+NOz8raSZPBAP+WlGEYjakH042P2quRfgvd2Flc=",
+  "size": 681225,
+  "title": "commons-lang3 v3.x Jenkins API",
+  "url": "https://updates.jenkins.io/download/plugins/commons-lang3-api/3.21.0-122.v6a_ea_4fd34049/commons-lang3-api.hpi",
+  "version": "3.21.0-122.v6a_ea_4fd34049",
+  "wiki": "https://plugins.jenkins.io/commons-lang3-api"
+}

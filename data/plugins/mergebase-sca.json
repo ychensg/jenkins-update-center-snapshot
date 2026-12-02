@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jul 28, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "delanAtMergebase"
+    }
+  ],
+  "excerpt": "MergebaseTodo",
+  "gav": "com.mergebase:mergebase-sca:1.0.1",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mergebase-sca-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mergebase-sca-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "mergebase-sca",
+  "popularity": 3,
+  "previousTimestamp": "2022-07-27T21:55:49.00Z",
+  "previousVersion": "1-rc21.6d7cfea04562",
+  "releaseTimestamp": "2022-07-28T19:33:43.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/mergebase-sca-plugin",
+  "sha1": "lh2QtLnvFo6LcuI5FD2V0nqYfl4=",
+  "sha256": "WGyZxFp/AfQ4OAR5BYI7PYtiojrfGNZ8kLxrriRtyOA=",
+  "size": 45168,
+  "title": "MergeBase SCA",
+  "url": "https://updates.jenkins.io/download/plugins/mergebase-sca/1.0.1/mergebase-sca.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/mergebase-sca"
+}

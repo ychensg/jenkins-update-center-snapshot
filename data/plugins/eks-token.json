@@ -1,0 +1,47 @@
+{
+  "buildDate": "Jul 21, 2022",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "kubernetes-credentials-provider",
+      "optional": true,
+      "version": "0.13"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.33"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "topikachu",
+      "name": "Yi Gong "
+    }
+  ],
+  "excerpt": "EKS Token Plugin",
+  "gav": "io.jenkins.plugins:eks-token:0.0.2",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/eks-token-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eks-token-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "eks-token",
+  "popularity": 183,
+  "previousTimestamp": "2022-07-21T05:22:09.00Z",
+  "previousVersion": "0.0.1",
+  "releaseTimestamp": "2022-07-21T06:08:58.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/eks-token-plugin",
+  "sha1": "A97TRJ3tJ7vclgg7/tvEbNVjdsM=",
+  "sha256": "0Ms3cEIuXc4av7/VpvTysOcSI7CSOZzgdL7qpHjV8Sw=",
+  "size": 16018,
+  "title": "EKS Token",
+  "url": "https://updates.jenkins.io/download/plugins/eks-token/0.0.2/eks-token.hpi",
+  "version": "0.0.2",
+  "wiki": "https://plugins.jenkins.io/eks-token"
+}

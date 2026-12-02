@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jun 13, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a notifier that will send a Growl when a build is finished.",
+  "gav": "org.jenkins-ci.plugins:growl:1.1",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16080/growl",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16080"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "adopt-this-plugin"
+  ],
+  "name": "growl",
+  "popularity": 32,
+  "releaseTimestamp": "2011-06-13T01:19:34.00Z",
+  "requiredCore": "1.414",
+  "scm": "https://github.com/jenkinsci/growl-plugin",
+  "sha1": "NqahIAJnefwd9tvZ/T9mREAnh8E=",
+  "sha256": "Dis8LEDMIzx1Rwon6JYIkg3scfubgudbVBVODifeMbY=",
+  "size": 381645,
+  "title": "Growl",
+  "url": "https://updates.jenkins.io/download/plugins/growl/1.1/growl.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/growl"
+}

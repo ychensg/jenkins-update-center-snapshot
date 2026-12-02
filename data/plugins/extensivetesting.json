@@ -1,0 +1,37 @@
+{
+  "buildDate": "Jul 27, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cadorb",
+      "name": "Denis M"
+    }
+  ],
+  "excerpt": "Allow you to launch eXtensive Testing scenario",
+  "gav": "jenkins.xtc:extensivetesting:1.4.4b",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21663/extensivetesting",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21663"
+    }
+  ],
+  "labels": [
+    "external",
+    "report"
+  ],
+  "name": "extensivetesting",
+  "popularity": 7,
+  "releaseTimestamp": "2016-07-27T14:49:29.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/extensivetesting-plugin",
+  "sha1": "PeceJPOA41kKwSGJiqYbkEc1VKo=",
+  "sha256": "YMBCw56r/Bmkst7xrM6YZz3LpVbtAYCU3GqF8qNv5Jo=",
+  "size": 3441499,
+  "title": "Extensive Testing",
+  "url": "https://updates.jenkins.io/download/plugins/extensivetesting/1.4.4b/extensivetesting.hpi",
+  "version": "1.4.4b",
+  "wiki": "https://plugins.jenkins.io/extensivetesting"
+}

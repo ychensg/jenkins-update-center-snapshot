@@ -1,0 +1,42 @@
+{
+  "buildDate": "Jan 18, 2023",
+  "defaultBranch": "stable",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ghostinspector",
+      "name": "Justin Klemm"
+    }
+  ],
+  "excerpt": "Ghost Inspector Jenkins plugin to trigger external tests.",
+  "gav": "com.ghost-inspector.jenkins:ghost-inspector:3.4",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28220/ghost-inspector",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28220"
+    }
+  ],
+  "labels": [
+    "devops",
+    "monitoring",
+    "post-build",
+    "test",
+    "trigger"
+  ],
+  "name": "ghost-inspector",
+  "popularity": 92,
+  "previousTimestamp": "2021-06-15T21:47:25.00Z",
+  "previousVersion": "3.3",
+  "releaseTimestamp": "2023-01-18T23:26:56.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/ghost-inspector-plugin",
+  "sha1": "XxJZnU2OBuLeKq20quamcXYax7I=",
+  "sha256": "HhZUh9ue5AkAvDzHUju+PPM1Ue5kFC/AuL9n01fHofk=",
+  "size": 1814827,
+  "title": "Ghost Inspector",
+  "url": "https://updates.jenkins.io/download/plugins/ghost-inspector/3.4/ghost-inspector.hpi",
+  "version": "3.4",
+  "wiki": "https://plugins.jenkins.io/ghost-inspector"
+}

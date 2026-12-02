@@ -1,0 +1,55 @@
+{
+  "buildDate": "Dec 03, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.2-173.va_a_092315913c"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ibarkowski",
+      "name": "Igor"
+    }
+  ],
+  "excerpt": "Send notifications to Notifer topics from Jenkins pipelines and freestyle jobs. Supports message customization, priority levels, and tags.",
+  "gav": "io.jenkins.plugins:notifer:1.0.0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/notifer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/notifer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "notifer",
+  "popularity": 3,
+  "releaseTimestamp": "2025-12-03T19:35:55.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/notifer-plugin",
+  "sha1": "Yv4VVB9mwillm261ua5+LkDhitg=",
+  "sha256": "gqkXfwaDuIMXw3/eAu0DxJvro3RYwBS914sdLTkSADg=",
+  "size": 28170,
+  "title": "Notifer",
+  "url": "https://updates.jenkins.io/download/plugins/notifer/1.0.0/notifer.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/notifer"
+}

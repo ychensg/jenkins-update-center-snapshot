@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jan 31, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "142.v04572ca_5b_265"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alexk",
+      "name": "Alex Keen"
+    },
+    {
+      "developerId": "catlight",
+      "name": "Catlight"
+    }
+  ],
+  "excerpt": "Get build notifications and monitor your pipelines with <a href=\"https://catlight.io\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CatLight</a>. Better alternative to email and chat job notifications. See an overall build status in the tray, and use build investigations to <a href=\"https://catlight.io/a/jenkins-build-job-notifications#investigations\" target=\"_blank\" rel=\"noreferrer nofollow noopener\"> collaborate with your team to fix failed builds </a>. This plugin will enable accelerated push notifications from Jenkins to CatLight.",
+  "gav": "io.jenkins.plugins:catlight:1.7.v75b_f2d126819",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/catlight-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/catlight-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "catlight",
+  "popularity": 36,
+  "releaseTimestamp": "2023-01-31T19:52:00.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/catlight-plugin",
+  "sha1": "CJ1OuxaJ7RJki1DkSmQ1dLC0evw=",
+  "sha256": "wHJGbQRE2esk+3TDMQOi6mLGQRbnAJk76pCdJFL3T+c=",
+  "size": 47953,
+  "title": "CatLight Notification",
+  "url": "https://updates.jenkins.io/download/plugins/catlight/1.7.v75b_f2d126819/catlight.hpi",
+  "version": "1.7.v75b_f2d126819",
+  "wiki": "https://plugins.jenkins.io/catlight"
+}

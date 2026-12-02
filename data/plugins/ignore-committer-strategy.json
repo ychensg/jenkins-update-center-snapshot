@@ -1,0 +1,76 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "811.vcd33d074c2a_0"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1229.ve86b_d02b_5e56"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.1.5"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "github-api",
+      "optional": false,
+      "version": "1.321-488.v9b_c0da_9533f8"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "709.v6c27075a_b_1c7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bb3rn4rd",
+      "name": "Bernard Baltrusaitis"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides addition configuration to prevent multi branch projects from triggering new builds based on a list of ignored email addresses.",
+  "gav": "au.com.versent.jenkins.plugins:ignore-committer-strategy:63.v7e87d06b_a_30c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ignore-committer-strategy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ignore-committer-strategy-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "ignore-committer-strategy",
+  "popularity": 895,
+  "previousTimestamp": "2026-02-19T21:30:36.00Z",
+  "previousVersion": "57.v0756db_b_f6926",
+  "releaseTimestamp": "2026-09-03T14:32:42.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/ignore-committer-strategy-plugin",
+  "sha1": "ppbV5RHvmIbEZnH8I/29dTNrovA=",
+  "sha256": "U9j00yRNmJE6UltsN6yxz+h04qPF7sKdjFxAHaKX8sY=",
+  "size": 14012,
+  "title": "Ignore Committer Strategy",
+  "url": "https://updates.jenkins.io/download/plugins/ignore-committer-strategy/63.v7e87d06b_a_30c/ignore-committer-strategy.hpi",
+  "version": "63.v7e87d06b_a_30c",
+  "wiki": "https://plugins.jenkins.io/ignore-committer-strategy"
+}

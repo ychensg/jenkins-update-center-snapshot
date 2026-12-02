@@ -1,0 +1,55 @@
+{
+  "buildDate": "May 03, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "3.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gabocuadros",
+      "name": "gabriel cuadros"
+    }
+  ],
+  "excerpt": "This plugin allow to add a badge and a permalink in the ui with a customizable url that redirect the traffic to your desired docker image repository",
+  "gav": "io.jenkins.plugins:container-image-link:11.v2fee68a69c54",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28921/container-image-link",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28921"
+    }
+  ],
+  "labels": [],
+  "name": "container-image-link",
+  "popularity": 3,
+  "releaseTimestamp": "2022-05-03T20:51:35.00Z",
+  "requiredCore": "2.277.1",
+  "scm": "https://github.com/jenkinsci/container-image-link-plugin",
+  "sha1": "fDNM3l1O1o1lkFBiUPaDdMCQa5I=",
+  "sha256": "ZrQQydmA66k1mXVl8jV5nvyxh9B9zllI8d5Q+D1T3qU=",
+  "size": 10787046,
+  "title": "Container Image Link",
+  "url": "https://updates.jenkins.io/download/plugins/container-image-link/11.v2fee68a69c54/container-image-link.hpi",
+  "version": "11.v2fee68a69c54",
+  "wiki": "https://plugins.jenkins.io/container-image-link"
+}

@@ -1,0 +1,65 @@
+{
+  "buildDate": "Oct 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "loadfocus",
+      "name": "LoadFocus"
+    }
+  ],
+  "excerpt": "Cloud Load Testing for Websites and APIs with thousands of parallel connections - by LoadFocus.com.",
+  "gav": "com.loadfocus:loadfocus-loadtest:102.v4b_f386dd1d5f",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21223/loadfocus-loadtest",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21223"
+    }
+  ],
+  "labels": [
+    "external",
+    "post-build"
+  ],
+  "name": "loadfocus-loadtest",
+  "popularity": 12,
+  "previousTimestamp": "2021-02-02T10:59:27.00Z",
+  "previousVersion": "1.1.5",
+  "releaseTimestamp": "2026-10-03T17:11:18.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/loadfocus-loadtest-plugin",
+  "sha1": "QwuXam32BbI43S5GbM/XHf6UYP8=",
+  "sha256": "7RCRpIwEv6NZ+K1CL52LHlzNa30ZrPZTKtO/lvN+tAg=",
+  "size": 99210,
+  "title": "Load Testing CI/CD Plugin by LoadFocus",
+  "url": "https://updates.jenkins.io/download/plugins/loadfocus-loadtest/102.v4b_f386dd1d5f/loadfocus-loadtest.hpi",
+  "version": "102.v4b_f386dd1d5f",
+  "wiki": "https://plugins.jenkins.io/loadfocus-loadtest"
+}

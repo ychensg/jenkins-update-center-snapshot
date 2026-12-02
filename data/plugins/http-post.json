@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 25, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "christianbecker",
+      "name": "Christian Becker"
+    }
+  ],
+  "excerpt": "This plugin will allow you to publish the artifacts via HTTP POST to an URL.",
+  "gav": "org.jenkins-ci.plugins:http-post:1.2",
+  "health": 70,
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "http-post",
+  "popularity": 790,
+  "previousTimestamp": "2014-08-12T11:08:50.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2014-11-25T13:12:56.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/http-post-plugin",
+  "sha1": "CKce/+Ym5vGCPxAOWo8MVFuU5nU=",
+  "sha256": "UXLWAgFyr3D8xVZLPFXMqGWbbU/5TeVY9cySbtHyELA=",
+  "size": 319722,
+  "title": "HTTP POST",
+  "url": "https://updates.jenkins.io/download/plugins/http-post/1.2/http-post.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/http-post"
+}

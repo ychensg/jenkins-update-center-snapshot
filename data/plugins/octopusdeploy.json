@@ -1,0 +1,45 @@
+{
+  "buildDate": "Sep 14, 2026",
+  "compatibleSinceVersion": "1.612",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1400.v7fd111b_ec82f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "octopusdeploy",
+      "name": "Octopus Deploy"
+    }
+  ],
+  "excerpt": "This plugin allows integration with one or more Octopus Deploy instances.",
+  "gav": "hudson.plugins.octopusdeploy:octopusdeploy:4.1.3",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20646/octopusdeploy",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20646"
+    }
+  ],
+  "labels": [
+    "deployment"
+  ],
+  "name": "octopusdeploy",
+  "popularity": 528,
+  "previousTimestamp": "2026-04-20T07:38:59.00Z",
+  "previousVersion": "4.1.2",
+  "releaseTimestamp": "2026-09-14T21:17:07.00Z",
+  "requiredCore": "2.462.3",
+  "scm": "https://github.com/jenkinsci/octopusdeploy-plugin",
+  "sha1": "rTxul8y2IGSuJsxXJre4sQ8ZBFQ=",
+  "sha256": "kVZR31YFzQ1mI4Bfnt1QdLwekFmjzX6uhEFKP1IB2I4=",
+  "size": 1678296,
+  "title": "Octopus Deploy",
+  "url": "https://updates.jenkins.io/download/plugins/octopusdeploy/4.1.3/octopusdeploy.hpi",
+  "version": "4.1.3",
+  "wiki": "https://plugins.jenkins.io/octopusdeploy"
+}

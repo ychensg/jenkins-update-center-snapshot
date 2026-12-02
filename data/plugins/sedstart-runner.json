@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 07, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sedstart",
+      "name": "Atmaram"
+    }
+  ],
+  "excerpt": "Sedstart Jenkins Plugin This plugin allows you to run tests created on platform app.sedstart.com Getting Started Generate API Key for your project in sedstart platform under API Keys SectionStore this API Key as System Level Environment variable with any name say SEDSTART_API_KEYPass this name of environment variable to one of the inputsFor rest of the input parameters you can copy from copy icon from sedstart Run Button",
+  "gav": "io.jenkins.plugins:sedstart-runner:26.v03d4c6a_23671",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sedstart-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sedstart-runner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "sedstart-runner",
+  "popularity": 0,
+  "previousTimestamp": "2026-03-19T18:04:31.00Z",
+  "previousVersion": "25.ve48550f84084",
+  "releaseTimestamp": "2026-08-07T13:05:44.00Z",
+  "requiredCore": "2.516",
+  "scm": "https://github.com/jenkinsci/sedstart-runner-plugin",
+  "sha1": "cvKPX//tSUmEyMHkaLsQxK0vI/0=",
+  "sha256": "OqJZ6FId2af9YpNH2xq5nRxbBBaUqAhfMZeVVKn3jmk=",
+  "size": 22748,
+  "title": "Sedstart Runner",
+  "url": "https://updates.jenkins.io/download/plugins/sedstart-runner/26.v03d4c6a_23671/sedstart-runner.hpi",
+  "version": "26.v03d4c6a_23671",
+  "wiki": "https://plugins.jenkins.io/sedstart-runner"
+}

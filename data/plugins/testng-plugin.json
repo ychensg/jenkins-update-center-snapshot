@@ -1,0 +1,61 @@
+{
+  "buildDate": "Jan 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nullin",
+      "name": "Nalin Makar"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "darinpope",
+      "name": "Darin Pope"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://testng.org/doc/documentation-main.html#logging-xml-reports\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TestNG test reports</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:testng-plugin:981.v1dc64d227855",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15801/testng-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15801"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "analysis",
+    "post-build",
+    "report",
+    "test"
+  ],
+  "name": "testng-plugin",
+  "popularity": 5909,
+  "previousTimestamp": "2026-01-01T18:04:57.00Z",
+  "previousVersion": "980.v6d04f0a_e3741",
+  "releaseTimestamp": "2026-01-16T19:59:09.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/testng-plugin-plugin",
+  "sha1": "u7Xr9mCuIEKhZk1lTR1a4vnprTE=",
+  "sha256": "1smJTS6eSDXUPxTZ8AwVqNe9mjW4b82lF9z2tVt4wEM=",
+  "size": 129606,
+  "title": "TestNG Results",
+  "url": "https://updates.jenkins.io/download/plugins/testng-plugin/981.v1dc64d227855/testng-plugin.hpi",
+  "version": "981.v1dc64d227855",
+  "wiki": "https://plugins.jenkins.io/testng-plugin"
+}

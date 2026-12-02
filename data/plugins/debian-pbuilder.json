@@ -1,0 +1,47 @@
+{
+  "buildDate": "Apr 05, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rm5248",
+      "name": "Robert Middleton"
+    }
+  ],
+  "excerpt": "The DebianPbuilder plugin allows you to build Debian packages in a pbuilder environment.",
+  "gav": "com.rm5248:debian-pbuilder:1.12",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23320/debian-pbuilder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23320"
+    }
+  ],
+  "labels": [],
+  "name": "debian-pbuilder",
+  "popularity": 33,
+  "previousTimestamp": "2023-10-01T14:56:10.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2026-04-05T15:20:20.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/debian-pbuilder-plugin",
+  "sha1": "51Yw5a9mYe0SE606JY+REgMq9Rk=",
+  "sha256": "S7lDZ+cbfILBnyr4Dldqm+wl+jn+LN+31WInmkMllIA=",
+  "size": 46212,
+  "title": "Debian Pbuilder",
+  "url": "https://updates.jenkins.io/download/plugins/debian-pbuilder/1.12/debian-pbuilder.hpi",
+  "version": "1.12",
+  "wiki": "https://plugins.jenkins.io/debian-pbuilder"
+}

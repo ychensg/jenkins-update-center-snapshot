@@ -1,0 +1,60 @@
+{
+  "buildDate": "Mar 23, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "707.v71c3f0a_6ccdb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "chandar_dayakar",
+      "name": "chandar dayakar singh gadi"
+    },
+    {
+      "developerId": "jragula",
+      "name": "Jeevan Reddy Ragula"
+    },
+    {
+      "developerId": "aparnasaripaka",
+      "name": "Aparna"
+    }
+  ],
+  "excerpt": "Zscaler IaC Scanner",
+  "gav": "io.jenkins.plugins:zscaler-iac-scan:2.2.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zscaler-iac-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zscaler-iac-scan-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "zscaler-iac-scan",
+  "popularity": 4,
+  "previousTimestamp": "2023-02-27T11:23:13.00Z",
+  "previousVersion": "2.2.0",
+  "releaseTimestamp": "2023-03-23T10:18:33.00Z",
+  "requiredCore": "2.319",
+  "scm": "https://github.com/jenkinsci/zscaler-iac-scan-plugin",
+  "sha1": "e3uqLH3lo6Wt+qM59puDXOYykCk=",
+  "sha256": "MpwidAvp9bxpZRxDswRQ9TZ+Ve8/7Lm+nPuy++D8gEg=",
+  "size": 7938505,
+  "title": "Zscaler IaC Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/zscaler-iac-scan/2.2.1/zscaler-iac-scan.hpi",
+  "version": "2.2.1",
+  "wiki": "https://plugins.jenkins.io/zscaler-iac-scan"
+}

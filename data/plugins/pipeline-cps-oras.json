@@ -1,0 +1,59 @@
+{
+  "buildDate": "Jul 29, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "oras-java-api",
+      "optional": false,
+      "version": "0.8.1-211.v1c439df970b_b_"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4350.vcc65d4958821"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Allow to store a pipeline script in an OCI registry using the ORAS client",
+  "gav": "io.jenkins.plugins:pipeline-cps-oras:108.vf48534f65885",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-cps-oras-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-cps-oras-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "pipeline-cps-oras",
+  "popularity": 11,
+  "previousTimestamp": "2026-07-09T08:26:59.00Z",
+  "previousVersion": "102.v866885cf8513",
+  "releaseTimestamp": "2026-07-29T07:54:13.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/pipeline-cps-oras-plugin",
+  "sha1": "OD5tSZEKokP3Az01Ruo5Tp2PtLg=",
+  "sha256": "L04IASc0ZH9ZLs/wpCjNWpUJWUwPSORny6ynYeU4GIg=",
+  "size": 16452,
+  "title": "Pipeline CPS ORAS",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-cps-oras/108.vf48534f65885/pipeline-cps-oras.hpi",
+  "version": "108.vf48534f65885",
+  "wiki": "https://plugins.jenkins.io/pipeline-cps-oras"
+}

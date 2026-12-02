@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jun 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "Column showing the the Upstream Downstream that can be shown for a particular job.",
+  "gav": "org.jenkins-ci.plugins:upstream-downstream-view:1.006",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18933/upstream-downstream-view",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18933"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "upstream-downstream-view",
+  "popularity": 174,
+  "previousTimestamp": "2014-12-06T10:09:34.00Z",
+  "previousVersion": "1.005",
+  "releaseTimestamp": "2015-06-18T18:03:58.00Z",
+  "requiredCore": "1.517",
+  "scm": "https://github.com/jenkinsci/upstream-downstream-view-plugin",
+  "sha1": "Yr5im7JJG8N+wD7Lupf4Gq1ajDY=",
+  "sha256": "0qgGEduVhYSIobEtHD31q5gbHePsRPXRb/qPvbj9b6g=",
+  "size": 7785,
+  "title": "Upstream Downstream Column",
+  "url": "https://updates.jenkins.io/download/plugins/upstream-downstream-view/1.006/upstream-downstream-view.hpi",
+  "version": "1.006",
+  "wiki": "https://plugins.jenkins.io/upstream-downstream-view"
+}

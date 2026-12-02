@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 26, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.72"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sat_blazemeter",
+      "name": "CA BlazeMeter"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.blazemeter.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">BlazeMeter</a> - the cloud load testing service to Jenkins.",
+  "gav": "com.blazemeter.plugins:BlazeMeterJenkinsPlugin:4.27",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17508/BlazeMeterJenkinsPlugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17508"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "BlazeMeterJenkinsPlugin",
+  "popularity": 218,
+  "previousTimestamp": "2025-07-16T13:07:00.00Z",
+  "previousVersion": "4.26",
+  "releaseTimestamp": "2025-11-26T15:04:48.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/blazemeter-plugin",
+  "sha1": "CDcX00X0WJNFLssMdgvhqEtBqQY=",
+  "sha256": "rM8UrbZE43MLAdNnwjq+8pL1NxqyBzJ3BNJB0SnLkIU=",
+  "size": 6427645,
+  "title": "BlazeMeter",
+  "url": "https://updates.jenkins.io/download/plugins/BlazeMeterJenkinsPlugin/4.27/BlazeMeterJenkinsPlugin.hpi",
+  "version": "4.27",
+  "wiki": "https://plugins.jenkins.io/BlazeMeterJenkinsPlugin"
+}

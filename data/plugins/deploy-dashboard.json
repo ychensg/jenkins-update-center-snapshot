@@ -1,0 +1,57 @@
+{
+  "buildDate": "Aug 21, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "841.vec5b_9e1806ec"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vetal2409",
+      "name": "Vitalii Sydorenko"
+    },
+    {
+      "developerId": "namecheap_jenkins",
+      "name": "Namecheap Jenkins"
+    },
+    {
+      "developerId": "mykola_shestopal",
+      "name": "Mykola Shestopal"
+    }
+  ],
+  "excerpt": "This plugin is used to generate the Deploy Dashboards",
+  "gav": "io.jenkins.plugins:deploy-dashboard:0.2.1",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27224/deploy-dashboard",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27224"
+    }
+  ],
+  "labels": [
+    "deployment"
+  ],
+  "name": "deploy-dashboard",
+  "popularity": 189,
+  "previousTimestamp": "2026-08-19T08:34:03.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2026-08-21T08:52:06.00Z",
+  "requiredCore": "2.568.2",
+  "scm": "https://github.com/jenkinsci/deploy-dashboard-plugin",
+  "sha1": "9aWQAInHVtaTiqB/1qMtoHS/wbA=",
+  "sha256": "b47I/wCCEksUHLNR604TuQQ9pyI7bjPiAizIQ6K/YaU=",
+  "size": 25453,
+  "title": "Deploy Dashboard Plugin by Namecheap",
+  "url": "https://updates.jenkins.io/download/plugins/deploy-dashboard/0.2.1/deploy-dashboard.hpi",
+  "version": "0.2.1",
+  "wiki": "https://plugins.jenkins.io/deploy-dashboard"
+}

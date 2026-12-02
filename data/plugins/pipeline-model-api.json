@@ -1,0 +1,90 @@
+{
+  "buildDate": "Aug 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.14.0-194.v804a_dc3a_1b_d8"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.0-149.v1c3ce991d1b_9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "706.v518c5dcb_24c0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.19.2-408.v18248a_324cfe"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    }
+  ],
+  "excerpt": "Model API for Declarative Pipeline.",
+  "gav": "org.jenkinsci.plugins:pipeline-model-api:2.2293.v6e7193cec599",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-model-api",
+  "popularity": 220046,
+  "previousTimestamp": "2026-06-06T23:25:06.00Z",
+  "previousVersion": "2.2291.v2934911987b_6",
+  "releaseTimestamp": "2026-08-12T20:37:54.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
+  "sha1": "tYM6Vvd/xAUfJULZzwScgl1WYwU=",
+  "sha256": "zdcqab8oY6FoOygv69AlbV0mYRETTDgDqMSgUba0wTM=",
+  "size": 2366724,
+  "title": "Pipeline: Model API",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-api/2.2293.v6e7193cec599/pipeline-model-api.hpi",
+  "version": "2.2293.v6e7193cec599",
+  "wiki": "https://plugins.jenkins.io/pipeline-model-api"
+}

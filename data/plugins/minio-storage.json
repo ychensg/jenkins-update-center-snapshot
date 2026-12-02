@@ -1,0 +1,39 @@
+{
+  "buildDate": "Aug 25, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "minio",
+      "name": "Minio Inc"
+    }
+  ],
+  "excerpt": "This plugin lets you upload build artifacts to a Minio server.",
+  "gav": "org.jenkins-ci.plugins:minio-storage:0.0.3",
+  "health": 42,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21942/minio-storage",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21942"
+    }
+  ],
+  "labels": [
+    "aws",
+    "upload"
+  ],
+  "name": "minio-storage",
+  "popularity": 49,
+  "previousTimestamp": "2017-03-01T18:17:04.00Z",
+  "previousVersion": "0.0.2",
+  "releaseTimestamp": "2017-08-25T19:11:00.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/minio-storage-plugin",
+  "sha1": "dXWLJviLGdMxIHflXGBn7OdKwGg=",
+  "sha256": "OIIU16PMaB8mr8/yPjWS7suo1/iN88wFp6dEsZeUAbg=",
+  "size": 5334028,
+  "title": "Minio Storage",
+  "url": "https://updates.jenkins.io/download/plugins/minio-storage/0.0.3/minio-storage.hpi",
+  "version": "0.0.3",
+  "wiki": "https://plugins.jenkins.io/minio-storage"
+}

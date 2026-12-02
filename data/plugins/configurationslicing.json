@@ -1,0 +1,209 @@
+{
+  "buildDate": "Sep 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "PrioritySorter",
+      "optional": true,
+      "version": "1.3"
+    },
+    {
+      "name": "commons-collections4-api",
+      "optional": false,
+      "version": "4.5.0-8.va_d5448ef9011"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "jakarta-activation-api",
+      "optional": false,
+      "version": "2.1.4-1"
+    },
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.27"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": true,
+      "version": "4263.vd2edf31c1db_0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.vb_423c255d6d9"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": true,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "ant",
+      "optional": true,
+      "version": "520.vd082ecfb_16a_9"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "build-timeout",
+      "optional": true,
+      "version": "1.40"
+    },
+    {
+      "name": "claim",
+      "optional": true,
+      "version": "617.v149399f86b_de"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": true,
+      "version": "1006.vc7366c201f57"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1487.va_d001ede2c31"
+    },
+    {
+      "name": "email-ext",
+      "optional": true,
+      "version": "1933.v45cec755423f"
+    },
+    {
+      "name": "gradle",
+      "optional": true,
+      "version": "2.14"
+    },
+    {
+      "name": "groovy",
+      "optional": true,
+      "version": "497.v7b_061a_a_de65d"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.22.1-76.v9cdb_2456c0e3"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "logfilesizechecker",
+      "optional": true,
+      "version": "1.5"
+    },
+    {
+      "name": "logstash",
+      "optional": true,
+      "version": "2.5.0245.vcea_8885467f7"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "mask-passwords",
+      "optional": true,
+      "version": "212.v4967a_a_73b_506"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "870.v9db_fcfc2f45b_"
+    },
+    {
+      "name": "python",
+      "optional": true,
+      "version": "1.3"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "361.vb_f6760818e8c"
+    },
+    {
+      "name": "timestamper",
+      "optional": true,
+      "version": "1.30"
+    },
+    {
+      "name": "jython",
+      "optional": true,
+      "version": "1.9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mdonohue",
+      "name": "mdonohue"
+    },
+    {
+      "developerId": "ninian",
+      "name": "Ninian"
+    },
+    {
+      "developerId": "guysoft",
+      "name": "Guy Sheffer"
+    },
+    {
+      "developerId": "jgyprime",
+      "name": "G"
+    }
+  ],
+  "excerpt": "Allows configuration of a single property across a group of projects",
+  "gav": "org.jenkins-ci.plugins:configurationslicing:715.vcc64f669003e",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15597/configurationslicing",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15597"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/configurationslicing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/configurationslicing-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "emailext",
+    "misc"
+  ],
+  "name": "configurationslicing",
+  "popularity": 6060,
+  "previousTimestamp": "2026-08-03T10:51:52.00Z",
+  "previousVersion": "712.v727fec97b_b_b_9",
+  "releaseTimestamp": "2026-09-24T14:40:31.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/configurationslicing-plugin",
+  "sha1": "ehQPgjGMdacF7UAGZ3L/vTHNxSw=",
+  "sha256": "Ng9AunKyRHcahRaDwgZrqnBq2xIQfwABPMLVhtX775c=",
+  "size": 151041,
+  "title": "Configuration Slicing",
+  "url": "https://updates.jenkins.io/download/plugins/configurationslicing/715.vcc64f669003e/configurationslicing.hpi",
+  "version": "715.vcc64f669003e",
+  "wiki": "https://plugins.jenkins.io/configurationslicing"
+}

@@ -1,0 +1,48 @@
+{
+  "buildDate": "Nov 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "markdown-formatter",
+      "optional": false,
+      "version": "355.vecb_9dd21d0fe"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "Replaces the classic archived-artifacts directory listing with a modern, searchable tree view: lazy-loaded folders, live file search, per-file download and copy-link, and zip download of any folder.",
+  "gav": "io.jenkins.plugins:artifact-explorer:10.ve1151455a_6b_1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifact-explorer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifact-explorer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "fingerprint",
+    "post-build",
+    "report",
+    "ui",
+    "view"
+  ],
+  "name": "artifact-explorer",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-01T14:04:15.00Z",
+  "previousVersion": "9.ve5b_e4c2d0a_99",
+  "releaseTimestamp": "2026-11-04T19:04:17.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/artifact-explorer-plugin",
+  "sha1": "C58QV22AWdunx8ESY/G5JOhiJWs=",
+  "sha256": "E52LBJBkrYQF5+rtV8TGK0O6ueCyodQGqpFw5dmW5SY=",
+  "size": 65308,
+  "title": "Artifact Explorer",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-explorer/10.ve1151455a_6b_1/artifact-explorer.hpi",
+  "version": "10.ve1151455a_6b_1",
+  "wiki": "https://plugins.jenkins.io/artifact-explorer"
+}

@@ -1,0 +1,56 @@
+{
+  "buildDate": "Jan 12, 2023",
+  "compatibleSinceVersion": "1.2",
+  "defaultBranch": "develop",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.2"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "shiningpanda",
+      "optional": false,
+      "version": "0.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "MicroNovaAG"
+    },
+    {
+      "developerId": "tomasch",
+      "name": "Thomas Reinicke"
+    }
+  ],
+  "excerpt": "This plugin is to run Tests within EXAM.",
+  "gav": "org.jenkins-ci.plugins:exam:1.2.2",
+  "health": 81,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23542/exam",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23542"
+    }
+  ],
+  "labels": [],
+  "name": "exam",
+  "popularity": 10,
+  "previousTimestamp": "2020-05-05T10:30:29.00Z",
+  "previousVersion": "1.1.1",
+  "releaseTimestamp": "2023-01-12T07:37:14.00Z",
+  "requiredCore": "2.332.1",
+  "scm": "https://github.com/jenkinsci/exam-plugin",
+  "sha1": "HgMk0IjQhbzn9y+vPjUWRIx3UiU=",
+  "sha256": "MlnHM2FSOkNqizoqQEmgKmXQx6F/Zyz9O2fwek410qg=",
+  "size": 13877181,
+  "title": "MicroNova EXAM",
+  "url": "https://updates.jenkins.io/download/plugins/exam/1.2.2/exam.hpi",
+  "version": "1.2.2",
+  "wiki": "https://plugins.jenkins.io/exam"
+}

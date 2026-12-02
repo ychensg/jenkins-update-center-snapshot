@@ -1,0 +1,56 @@
+{
+  "buildDate": "Nov 08, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.94.4"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sasha_quali",
+      "name": "Oleksandr Vasyliev"
+    },
+    {
+      "developerId": "quali_integrations",
+      "name": "Quali Integrations"
+    }
+  ],
+  "excerpt": "This plugin allows using Torque API Server",
+  "gav": "io.jenkins.plugins:quali-torque:2.1.0-307.vfa_3d28f8a_8b_3",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/quali-torque-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/quali-torque-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "quali-torque",
+  "popularity": 1,
+  "previousTimestamp": "2022-10-10T19:43:20.00Z",
+  "previousVersion": "2.0.4298.v89fa_ed7f8033",
+  "releaseTimestamp": "2022-11-08T11:15:56.00Z",
+  "requiredCore": "2.319.3",
+  "scm": "https://github.com/jenkinsci/quali-torque-plugin",
+  "sha1": "sCbdt4Kvk7+a9uGSW+p5+n5ySu4=",
+  "sha256": "i3lRIfIaSCE/PXZ/Wuy1FTQx/WwAhHHGZwcmvGRklOk=",
+  "size": 4121297,
+  "title": "Quali Torque",
+  "url": "https://updates.jenkins.io/download/plugins/quali-torque/2.1.0-307.vfa_3d28f8a_8b_3/quali-torque.hpi",
+  "version": "2.1.0-307.vfa_3d28f8a_8b_3",
+  "wiki": "https://plugins.jenkins.io/quali-torque"
+}

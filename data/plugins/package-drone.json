@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 20, 2018",
+  "dependencies": [
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ctron",
+      "name": "Jens Reimann"
+    }
+  ],
+  "excerpt": "This plugin allows to deploy to Package Drone instances.",
+  "gav": "de.dentrassi.pm.jenkins:package-drone:0.6.0",
+  "health": 25,
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "package-drone",
+  "popularity": 13,
+  "previousTimestamp": "2017-10-06T08:21:30.00Z",
+  "previousVersion": "0.5.1",
+  "releaseTimestamp": "2018-08-20T06:53:20.00Z",
+  "requiredCore": "1.625.3",
+  "sha1": "6D16XjDY3tlG+jCTWTD39Gnqaqg=",
+  "sha256": "K51yag3X6sLLDKja/sFaVG98RkQSkmNzxdj+CyLcwvI=",
+  "size": 1243022,
+  "title": "Package Drone Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/package-drone/0.6.0/package-drone.hpi",
+  "version": "0.6.0",
+  "wiki": "https://plugins.jenkins.io/package-drone"
+}

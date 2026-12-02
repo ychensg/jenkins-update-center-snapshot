@@ -1,0 +1,36 @@
+{
+  "buildDate": "Dec 01, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "pierrebtz",
+      "name": "Pierre Beitz"
+    }
+  ],
+  "excerpt": "Chaos Monkey",
+  "gav": "io.jenkins.plugins:chaos-monkey:0.4.1",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26221/chaos-monkey",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26221"
+    }
+  ],
+  "labels": [],
+  "name": "chaos-monkey",
+  "popularity": 2,
+  "previousTimestamp": "2020-11-30T12:38:03.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2020-12-01T14:42:22.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/chaos-monkey-plugin",
+  "sha1": "GdZtpEh4BIlYAuRw2+8O/VN66Ws=",
+  "sha256": "wP3ww6nqA/LrJpuQSE7JisGN+fj73cJ4ODTHBIuciI4=",
+  "size": 36542,
+  "title": "Chaos Monkey",
+  "url": "https://updates.jenkins.io/download/plugins/chaos-monkey/0.4.1/chaos-monkey.hpi",
+  "version": "0.4.1",
+  "wiki": "https://plugins.jenkins.io/chaos-monkey"
+}

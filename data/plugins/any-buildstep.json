@@ -1,0 +1,49 @@
+{
+  "buildDate": "Dec 29, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "conditional-buildstep",
+      "optional": false,
+      "version": "1.4.2"
+    },
+    {
+      "name": "flexible-publish",
+      "optional": false,
+      "version": "0.16.1"
+    },
+    {
+      "name": "run-condition",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [],
+  "excerpt": "Use publishers as builders and builders as publishers",
+  "gav": "org.jenkins-ci.plugins:any-buildstep:14.ve115ec1484f0",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16136/any-buildstep",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16136"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "any-buildstep",
+  "popularity": 1343,
+  "previousTimestamp": "2011-11-14T18:43:54.00Z",
+  "previousVersion": "0.1",
+  "releaseTimestamp": "2022-12-29T21:36:07.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/any-buildstep-plugin",
+  "sha1": "XyXbQ8Otus253nZ1LYyw/BnQCNU=",
+  "sha256": "z0DHNxV9hQ6ijWBqfPwD5XYJHthRzD22K74Y+oIZ7o8=",
+  "size": 14363,
+  "title": "Any Build Step",
+  "url": "https://updates.jenkins.io/download/plugins/any-buildstep/14.ve115ec1484f0/any-buildstep.hpi",
+  "version": "14.ve115ec1484f0",
+  "wiki": "https://plugins.jenkins.io/any-buildstep"
+}

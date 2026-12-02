@@ -1,0 +1,65 @@
+{
+  "buildDate": "Oct 17, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-aggregator",
+      "optional": false,
+      "version": "2.5"
+    },
+    {
+      "name": "timestamper",
+      "optional": false,
+      "version": "1.8.8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.24"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.0.3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mohit_dharamshi",
+      "name": "Mohit Dharamshi"
+    },
+    {
+      "developerId": "vimal_infostretch",
+      "name": "Vimal Patel"
+    },
+    {
+      "developerId": "devenatis",
+      "name": "Deven Samant"
+    }
+  ],
+  "excerpt": "This plugin converts Freestyle jobs to Pipeline jobs.",
+  "gav": "org.jenkins-ci.plugins:convert-to-pipeline:1.0",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23167/convert-to-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23167"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "convert-to-pipeline",
+  "popularity": 2156,
+  "releaseTimestamp": "2017-10-17T10:17:50.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/convert-to-pipeline-plugin",
+  "sha1": "aN2Q7HpXUlpFlaECQgwlIsOmBDU=",
+  "sha256": "eNmMSz2S3ku7+7lYhBKIkixmN+jr0uKGPPLnXJMTV9s=",
+  "size": 4181571,
+  "title": "Convert To Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/convert-to-pipeline/1.0/convert-to-pipeline.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/convert-to-pipeline"
+}

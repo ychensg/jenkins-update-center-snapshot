@@ -1,0 +1,60 @@
+{
+  "buildDate": "Jan 09, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.41"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zhongjun2",
+      "name": "zhongjun2"
+    }
+  ],
+  "excerpt": "This plugins adds Jenkins pipeline steps to interact with the HuaweiCloud API",
+  "gav": "org.jenkins-ci.plugins:pipeline-huaweicloud-plugin:0.0.1",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26327/pipeline-huaweicloud-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26327"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-huaweicloud-plugin",
+  "popularity": 66,
+  "releaseTimestamp": "2020-01-09T02:24:42.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/pipeline-huaweicloud-plugin",
+  "sha1": "pvNG7bkinos4M/KRPLoIVpLDVQM=",
+  "sha256": "rfNaLV0O/ppF56FP9OBYkju97+i/gBnhIJdaTCe8TMo=",
+  "size": 15061764,
+  "title": "Pipeline: HuaweiCloud Steps",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-huaweicloud-plugin/0.0.1/pipeline-huaweicloud-plugin.hpi",
+  "version": "0.0.1",
+  "wiki": "https://plugins.jenkins.io/pipeline-huaweicloud-plugin"
+}

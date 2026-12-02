@@ -1,0 +1,69 @@
+{
+  "buildDate": "Jan 04, 2026",
+  "compatibleSinceVersion": "1.9",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "flyway-api",
+      "optional": false,
+      "version": "11.20.0-390.v5771332b_b_a_47"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1460.v48765a_c7d849"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pskumar448",
+      "name": "Suresh Kumar"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Adds support for <a href=\"https://flywaydb.org/documentation\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Flyway</a> (the open-source database migration tool) as an available build step.",
+  "gav": "sp.sd:flyway-runner:282.v7e837c0b_ff13",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/flyway-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flyway-runner-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "flyway-runner",
+  "popularity": 651,
+  "previousTimestamp": "2025-07-27T11:17:56.00Z",
+  "previousVersion": "254.vc1b_de1957ddb_",
+  "releaseTimestamp": "2026-01-04T11:28:26.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/flyway-runner-plugin",
+  "sha1": "1Zuusaa49LZlJ9IEUqOs348qt4I=",
+  "sha256": "e/aME2QkVBQxpp320ShkpZtzBJZyZAPmZfr5yq3ivrA=",
+  "size": 25344,
+  "title": "Flyway Runner",
+  "url": "https://updates.jenkins.io/download/plugins/flyway-runner/282.v7e837c0b_ff13/flyway-runner.hpi",
+  "version": "282.v7e837c0b_ff13",
+  "wiki": "https://plugins.jenkins.io/flyway-runner"
+}

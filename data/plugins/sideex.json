@@ -1,0 +1,42 @@
+{
+  "buildDate": "Apr 28, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sideexteam",
+      "name": "SideeX Team"
+    }
+  ],
+  "excerpt": "This is SideeX Web Service Plugin.",
+  "gav": "io.jenkins.plugins:sideex:1.0.3-1",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27320/sideex",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27320"
+    }
+  ],
+  "labels": [],
+  "name": "sideex",
+  "popularity": 3,
+  "previousTimestamp": "2022-04-27T17:11:43.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2022-04-28T09:20:35.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/sideex-plugin",
+  "sha1": "T+ClryYhIbzelvt7UaW0H+alhq4=",
+  "sha256": "5l9k2/QVNmc3Ack0LXM6huzj2LboWvdNTwT3/GIWE2A=",
+  "size": 449595,
+  "title": "SideeX",
+  "url": "https://updates.jenkins.io/download/plugins/sideex/1.0.3-1/sideex.hpi",
+  "version": "1.0.3-1",
+  "wiki": "https://plugins.jenkins.io/sideex"
+}

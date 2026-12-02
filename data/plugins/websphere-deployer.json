@@ -1,0 +1,39 @@
+{
+  "buildDate": "May 07, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "gpeters",
+      "name": "Greg Peters"
+    }
+  ],
+  "excerpt": "Deploys your web artifacts automatically to IBM WebSphere Application Server and IBM WebSphere Liberty Profile",
+  "gav": "org.jenkins-ci.plugins:websphere-deployer:1.6.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18153/websphere-deployer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18153"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build"
+  ],
+  "name": "websphere-deployer",
+  "popularity": 286,
+  "previousTimestamp": "2018-05-04T19:03:04.00Z",
+  "previousVersion": "1.6.0",
+  "releaseTimestamp": "2018-05-07T18:18:59.00Z",
+  "requiredCore": "1.608",
+  "scm": "https://github.com/jenkinsci/websphere-deployer-plugin",
+  "sha1": "/a7bzrKUilf5u3XMAC1qN44aBgs=",
+  "sha256": "Umwp+8LveOdta5pa3Jbbc8USq3Q7ptj74s3HJmJpTLY=",
+  "size": 323710,
+  "title": "WebSphere Deployer",
+  "url": "https://updates.jenkins.io/download/plugins/websphere-deployer/1.6.1/websphere-deployer.hpi",
+  "version": "1.6.1",
+  "wiki": "https://plugins.jenkins.io/websphere-deployer"
+}

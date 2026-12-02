@@ -1,0 +1,47 @@
+{
+  "buildDate": "Mar 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "937.2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nfalco",
+      "name": "Nikolas Falco"
+    }
+  ],
+  "excerpt": "Additional webhook implementations for Bitbucket Server.",
+  "gav": "io.jenkins.plugins:bitbucket-webhooks:1.0.1",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29734/bitbucket-webhooks",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29734"
+    }
+  ],
+  "labels": [],
+  "name": "bitbucket-webhooks",
+  "popularity": 125,
+  "previousTimestamp": "2025-10-11T16:08:24.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2026-03-18T16:54:12.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-webhooks-plugin",
+  "sha1": "RkAkC8vbZnAIVeVpqTCvcL0FHkQ=",
+  "sha256": "9pNzpq6jvxKCp5KU3owcgs6qQJdSFie7kNyCeDivI7Y=",
+  "size": 62570,
+  "title": "Bitbucket Webhooks Integration",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-webhooks/1.0.1/bitbucket-webhooks.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/bitbucket-webhooks"
+}

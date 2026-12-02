@@ -1,0 +1,69 @@
+{
+  "buildDate": "Oct 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "byte-buddy-api",
+      "optional": false,
+      "version": "1.18.14-261.v38b_e96525265"
+    },
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "jaxb",
+      "optional": false,
+      "version": "2.3.9-143.v5979df3304e6"
+    },
+    {
+      "name": "opentelemetry-api",
+      "optional": false,
+      "version": "1.54.1.102.v276c93ee966d"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "724.v538c2362b_dfb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "davidvanlaatum",
+      "name": "David van Laatum"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Library plugin that adds a database connectivity abstraction for other plugins.",
+  "gav": "org.jenkins-ci.plugins:database:343.v7fdd4652e742",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/database-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-plugin/issues"
+    }
+  ],
+  "labels": [
+    "database",
+    "library"
+  ],
+  "name": "database",
+  "popularity": 3807,
+  "previousTimestamp": "2025-11-01T17:03:54.00Z",
+  "previousVersion": "309.vf39a_d78a_cb_e8",
+  "releaseTimestamp": "2026-10-08T16:11:33.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/database-plugin",
+  "sha1": "pramPxCxnE368+4r6n0Ls5yaLyU=",
+  "sha256": "RCKzEJDN/9Jj0ceeH7QtX/COjtF5g5Ny6API/OThKqk=",
+  "size": 9417715,
+  "title": "Database",
+  "url": "https://updates.jenkins.io/download/plugins/database/343.v7fdd4652e742/database.hpi",
+  "version": "343.v7fdd4652e742",
+  "wiki": "https://plugins.jenkins.io/database"
+}

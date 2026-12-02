@@ -1,0 +1,67 @@
+{
+  "buildDate": "Jun 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.0.0-1287.vfd24c22a_3d00"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1502.v5c95e620ddfe"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1403.vd9d1413fd205"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tyanai",
+      "name": "Tal Yanai"
+    }
+  ],
+  "excerpt": "This plugin provides interactive vManager charts for Jenkins jobs, displaying build duration trends, success/failure rates, and test results over time.",
+  "gav": "io.jenkins.plugins:vmanager-charts:1.1.1-27.v531248c381f7",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/vmanager-charts-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vmanager-charts-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "vmanager-charts",
+  "popularity": 0,
+  "previousTimestamp": "2026-06-10T08:19:58.00Z",
+  "previousVersion": "1.1.1-25.va_a_487c263fb_f",
+  "releaseTimestamp": "2026-06-10T19:08:41.00Z",
+  "requiredCore": "2.555.2",
+  "scm": "https://github.com/jenkinsci/vmanager-charts-plugin",
+  "sha1": "eWnazJH1rLKfZd8hxRipUWCsc80=",
+  "sha256": "2gAFdBHpg7Z7IMV5wGq4Kq3HnFOUIlkM+AXJkVhJUys=",
+  "size": 177691,
+  "title": "vManager Charts",
+  "url": "https://updates.jenkins.io/download/plugins/vmanager-charts/1.1.1-27.v531248c381f7/vmanager-charts.hpi",
+  "version": "1.1.1-27.v531248c381f7",
+  "wiki": "https://plugins.jenkins.io/vmanager-charts"
+}

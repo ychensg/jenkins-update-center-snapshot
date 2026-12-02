@@ -1,0 +1,39 @@
+{
+  "buildDate": "Sep 30, 2019",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "vbarrier",
+      "name": "Vincent Barrier"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"http://www.icescrum.com/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">iceScrum Pro &amp; Pro Cloud</a> to Jenkins.",
+  "gav": "org.jenkins-ci.plugins:icescrum:1.1.6",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17649/icescrum",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17649"
+    }
+  ],
+  "labels": [
+    "external",
+    "report"
+  ],
+  "name": "icescrum",
+  "popularity": 7,
+  "previousTimestamp": "2019-09-22T19:30:18.00Z",
+  "previousVersion": "1.1.5",
+  "releaseTimestamp": "2019-09-30T20:53:14.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/icescrum-plugin",
+  "sha1": "m9cZaelsIjBjIFTlMYBiq9cAIpo=",
+  "sha256": "MDcA+3Mz25tpTcjtLMevqj7JGIjMou5m/waFsg+3l5Y=",
+  "size": 360354,
+  "title": "iceScrum",
+  "url": "https://updates.jenkins.io/download/plugins/icescrum/1.1.6/icescrum.hpi",
+  "version": "1.1.6",
+  "wiki": "https://plugins.jenkins.io/icescrum"
+}

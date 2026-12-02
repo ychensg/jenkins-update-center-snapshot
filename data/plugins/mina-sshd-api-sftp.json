@@ -1,0 +1,114 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-core",
+      "optional": false,
+      "version": "2.20.1-199.v8ce76b_c93542"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "allan_burdajewicz",
+      "name": "Allan BURDAJEWICZ"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Provides the SFTP module of <a href=\"https://mina.apache.org/sshd-project/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Apache Mina SSHD</a> to plugins.",
+  "gav": "io.jenkins.plugins.mina-sshd-api:mina-sshd-api-sftp:2.20.1-199.v8ce76b_c93542",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/mina-sshd-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mina-sshd-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "mina-sshd-api-sftp",
+  "popularity": 869,
+  "previousTimestamp": "2026-08-04T11:45:22.00Z",
+  "previousVersion": "2.19.0-192.v2b_a_7b_2c1dc71",
+  "releaseTimestamp": "2026-11-06T01:02:18.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mina-sshd-api-plugin",
+  "sha1": "xmfZKNyx6a7H7uh848R8iDUtUqg=",
+  "sha256": "E0xYkzNcc/yTbfhyceY7osKl8FJ+ys5ZOnIc5MiK9mg=",
+  "size": 368633,
+  "title": "Mina SSHD API :: SFTP",
+  "url": "https://updates.jenkins.io/download/plugins/mina-sshd-api-sftp/2.20.1-199.v8ce76b_c93542/mina-sshd-api-sftp.hpi",
+  "version": "2.20.1-199.v8ce76b_c93542",
+  "wiki": "https://plugins.jenkins.io/mina-sshd-api-sftp"
+}

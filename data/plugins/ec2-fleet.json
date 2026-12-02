@@ -1,0 +1,123 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "compatibleSinceVersion": "1.45",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-autoscaling",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "aws-java-sdk2-cloudformation",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "aws-java-sdk2-ec2",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "265.v8422a_f384cd9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cyberax",
+      "name": "Aleksei Besogonov"
+    },
+    {
+      "developerId": "schmutze",
+      "name": "Chad Schmutzer"
+    },
+    {
+      "developerId": "terma",
+      "name": "Artem Stasiuk"
+    },
+    {
+      "developerId": "brycahta",
+      "name": "Bryan Carter"
+    },
+    {
+      "developerId": "cjerad",
+      "name": "Jerad"
+    },
+    {
+      "developerId": "pdk27",
+      "name": "Prathibha"
+    },
+    {
+      "developerId": "likithavemulapalli",
+      "name": "Likitha"
+    },
+    {
+      "developerId": "naraharip2017",
+      "name": "Pavan"
+    },
+    {
+      "developerId": "banvinee",
+      "name": "Vineeth"
+    },
+    {
+      "developerId": "ggburris",
+      "name": "Gavin"
+    },
+    {
+      "developerId": "butter1484",
+      "name": "Brady Shober"
+    }
+  ],
+  "excerpt": "Use EC2 SpotFleet to launch builders",
+  "gav": "com.amazon.jenkins.fleet:ec2-fleet:4.5.2.571.v0932f9cd1039",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ec2-fleet-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ec2-fleet-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "ec2-fleet",
+  "popularity": 2171,
+  "previousTimestamp": "2026-10-27T06:21:22.00Z",
+  "previousVersion": "4.5.1.566.va_072ee9fa_c97",
+  "releaseTimestamp": "2026-11-15T18:42:25.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/ec2-fleet-plugin",
+  "sha1": "7lnXuylHcLvEAU9EKO8oT/+Ue40=",
+  "sha256": "cSPH6bRTPQ/9fFlEfw8v34EeipKtIiNKu1E8Mti9qvc=",
+  "size": 162963,
+  "title": "EC2 Fleet",
+  "url": "https://updates.jenkins.io/download/plugins/ec2-fleet/4.5.2.571.v0932f9cd1039/ec2-fleet.hpi",
+  "version": "4.5.2.571.v0932f9cd1039",
+  "wiki": "https://plugins.jenkins.io/ec2-fleet"
+}

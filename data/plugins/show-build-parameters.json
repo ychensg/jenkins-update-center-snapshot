@@ -1,0 +1,23 @@
+{
+  "buildDate": "Mar 06, 2011",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin shows the parameter values on the main build page",
+  "gav": "org.jenkins-ci.plugins:show-build-parameters:1.0",
+  "health": 25,
+  "labels": [
+    "ui",
+    "adopt-this-plugin"
+  ],
+  "name": "show-build-parameters",
+  "popularity": 2345,
+  "releaseTimestamp": "2011-03-06T15:20:12.00Z",
+  "requiredCore": "1.398",
+  "sha1": "ae5bAwfMkHzoDBgsyAA1yIMRucA=",
+  "sha256": "MuwKqrkx4NvmgPyxmYeG6RE+llHvt1oQLsHqmrDjcr0=",
+  "size": 6932,
+  "title": "Show Build Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/show-build-parameters/1.0/show-build-parameters.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/show-build-parameters"
+}

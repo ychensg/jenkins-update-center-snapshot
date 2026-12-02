@@ -1,0 +1,69 @@
+{
+  "buildDate": "Nov 15, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1360.vc6700e3136f5"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "756.v891d88f2cd46"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "959.vcff671a_4518b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1309.v8835d63eb_d8a_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.0"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "676.v886669a_199a_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "seanly",
+      "name": "Sean Ly"
+    }
+  ],
+  "excerpt": "A simple implementation of the Pipeline Template",
+  "gav": "cn.opsbox.jenkinsci.plugins:oes-template:1.44.v2a_1c4a_7ccfb_2",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/oes-template-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oes-template-plugin/issues"
+    }
+  ],
+  "labels": [
+    "pipeline"
+  ],
+  "name": "oes-template",
+  "popularity": 125,
+  "previousTimestamp": "2023-11-15T01:53:00.00Z",
+  "previousVersion": "1.43.v5702261f0c36",
+  "releaseTimestamp": "2023-11-15T02:21:05.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/oes-template-plugin",
+  "sha1": "vUYe1PZD0iAfwxySI4Bwz6+EAvk=",
+  "sha256": "tyueh5fbtk7BjMrtmxT/q4S77c98GAQXfPrn4RtOVSE=",
+  "size": 322423,
+  "title": "OES Template",
+  "url": "https://updates.jenkins.io/download/plugins/oes-template/1.44.v2a_1c4a_7ccfb_2/oes-template.hpi",
+  "version": "1.44.v2a_1c4a_7ccfb_2",
+  "wiki": "https://plugins.jenkins.io/oes-template"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Feb 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "xtrigger-api",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stealthdj",
+      "name": "Tony Noble"
+    }
+  ],
+  "excerpt": "The plug-in makes it possible to monitor dependencies from an Ivy descriptor.",
+  "gav": "org.jenkins-ci.plugins:ivytrigger:1.04",
+  "health": 87,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16025/ivytrigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16025"
+    }
+  ],
+  "labels": [
+    "trigger"
+  ],
+  "name": "ivytrigger",
+  "popularity": 423,
+  "previousTimestamp": "2025-01-23T20:59:08.00Z",
+  "previousVersion": "1.03",
+  "releaseTimestamp": "2025-02-19T18:39:11.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/ivytrigger-plugin",
+  "sha1": "mXhjq2TE5dyrwOGiMiAbF7bb7N8=",
+  "sha256": "BI4zU6y04MXGTqnssCId90XC6yvGJSP+rsbDv6ApILU=",
+  "size": 1325373,
+  "title": "IvyTrigger",
+  "url": "https://updates.jenkins.io/download/plugins/ivytrigger/1.04/ivytrigger.hpi",
+  "version": "1.04",
+  "wiki": "https://plugins.jenkins.io/ivytrigger"
+}

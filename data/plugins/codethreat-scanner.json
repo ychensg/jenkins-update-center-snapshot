@@ -1,0 +1,68 @@
+{
+  "buildDate": "Nov 27, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.9.3-108.v0feda04578cf"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1189.vf61b_a_5e2f62e"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.13.4.20221013-295.v8e29ea_354141"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "codethreat",
+      "name": "Oğulcan"
+    },
+    {
+      "developerId": "thyldrm",
+      "name": "Taha"
+    }
+  ],
+  "excerpt": "The Jenkins integration plugin allows users to integrate their CodeThreat SAST server. This integration enables users to automate the process of running security scans on their applications as part of their CI/CD pipeline. With the plugin, users can easily configure and trigger SAST scans from within Jenkins, receive notifications of any security vulnerabilities found, and view the results directly. This streamlines the application security testing process, reducing the time and effort required to manually run security scans and enabling developers to quickly address any security issues that are discovered.",
+  "gav": "io.jenkins.plugins:codethreat-scanner:1.53.v9a_fb_c447a_a_19",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/codethreat-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codethreat-scanner-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devsecops"
+  ],
+  "name": "codethreat-scanner",
+  "popularity": 10,
+  "previousTimestamp": "2024-08-28T14:47:31.00Z",
+  "previousVersion": "1.51.v4dce00ec199e",
+  "releaseTimestamp": "2024-11-27T10:42:03.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/codethreat-scanner-plugin",
+  "sha1": "ecnVTjphrssbPleDZQe/UZGB8P0=",
+  "sha256": "/ksKcselnWDE+0K8nnISxGqCKquOJfp2AQ/bCXDmJGY=",
+  "size": 393773,
+  "title": "CodeThreat",
+  "url": "https://updates.jenkins.io/download/plugins/codethreat-scanner/1.53.v9a_fb_c447a_a_19/codethreat-scanner.hpi",
+  "version": "1.53.v9a_fb_c447a_a_19",
+  "wiki": "https://plugins.jenkins.io/codethreat-scanner"
+}

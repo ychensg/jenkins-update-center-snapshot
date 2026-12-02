@@ -1,0 +1,42 @@
+{
+  "buildDate": "Nov 26, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "chartjs-api",
+      "optional": false,
+      "version": "4.2.1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "Plugin to show differences between files or command outputs as chart on project page or as string details on build page",
+  "gav": "io.jenkins.plugins:report-diff:4.8",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/report-diff-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/report-diff-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "report-diff",
+  "popularity": 23,
+  "previousTimestamp": "2026-06-16T12:09:58.00Z",
+  "previousVersion": "4.7",
+  "releaseTimestamp": "2026-11-26T15:22:55.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/report-diff-plugin",
+  "sha1": "nGRdMZnJZdxXIL2kbWuUKwGIzW4=",
+  "sha256": "7YHZp+Js3vQswtgv3WN56tThB1Pwade6VevaMCD7xHQ=",
+  "size": 1143018,
+  "title": "report diff",
+  "url": "https://updates.jenkins.io/download/plugins/report-diff/4.8/report-diff.hpi",
+  "version": "4.8",
+  "wiki": "https://plugins.jenkins.io/report-diff"
+}

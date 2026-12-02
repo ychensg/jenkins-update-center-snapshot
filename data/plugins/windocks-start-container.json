@@ -1,0 +1,39 @@
+{
+  "buildDate": "Dec 02, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "windocks",
+      "name": "Windocks Windocks"
+    }
+  ],
+  "excerpt": "This plugin is used to create a SQL Server container on a docker server.",
+  "gav": "org.jenkins-ci.plugins:windocks-start-container:1.4",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21934/windocks-start-container",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21934"
+    }
+  ],
+  "labels": [
+    "deployment",
+    "dotnet",
+    "external",
+    "misc"
+  ],
+  "name": "windocks-start-container",
+  "popularity": 80,
+  "releaseTimestamp": "2016-12-02T04:18:28.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/windocks-start-container-plugin",
+  "sha1": "c+CchbgPjctjibRoNI7J6ggwnOk=",
+  "sha256": "i1hxnq2aSc59nLCfTBk8HB6h9qrnGxeGtItA+whnfHQ=",
+  "size": 222182,
+  "title": "Start Windocks Containers",
+  "url": "https://updates.jenkins.io/download/plugins/windocks-start-container/1.4/windocks-start-container.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/windocks-start-container"
+}

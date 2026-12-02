@@ -1,0 +1,54 @@
+{
+  "buildDate": "Dec 11, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-389.va_5c7e45cd806"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlharper_hl",
+      "name": "Michael"
+    },
+    {
+      "developerId": "adrummond_hl",
+      "name": "Andrew"
+    },
+    {
+      "developerId": "sagrawal_hl",
+      "name": "Sru"
+    },
+    {
+      "developerId": "nhalpern_hl",
+      "name": "Noah"
+    }
+  ],
+  "excerpt": "This plugin scans ML models with HiddenLayer (https://hiddenlayer.com/)",
+  "gav": "io.jenkins.plugins:hiddenlayer-model-scanner:1.0.37.vb_5f9a_e4d8b_d8",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/hiddenlayer-model-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hiddenlayer-model-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "hiddenlayer-model-scanner",
+  "popularity": 1,
+  "previousTimestamp": "2025-01-17T22:11:38.00Z",
+  "previousVersion": "1.0.33.v65c50476ec88",
+  "releaseTimestamp": "2025-12-11T23:55:15.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/hiddenlayer-model-scanner-plugin",
+  "sha1": "290Jcxi/g4ctkBqLW2osklZLet4=",
+  "sha256": "nmPTl8eO/J8wnRXNA+UK0rwXgr7E+tdj1s+pyz1CoUs=",
+  "size": 10476424,
+  "title": "HiddenLayer Model Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/hiddenlayer-model-scanner/1.0.37.vb_5f9a_e4d8b_d8/hiddenlayer-model-scanner.hpi",
+  "version": "1.0.37.vb_5f9a_e4d8b_d8",
+  "wiki": "https://plugins.jenkins.io/hiddenlayer-model-scanner"
+}

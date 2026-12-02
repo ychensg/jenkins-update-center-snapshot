@@ -1,0 +1,57 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4165.vf547819734da_"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nekoimi",
+      "name": "nekoimi"
+    }
+  ],
+  "excerpt": "企业微信 Jenkins 插件&#xff0c;支持文本消息、Markdown消息、图片消息。",
+  "gav": "io.jenkins.plugins:wxwork-notification:1.0.2-244.v948d01fe505d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/wxwork-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wxwork-notification-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "wxwork-notification",
+  "popularity": 515,
+  "previousTimestamp": "2026-05-28T00:47:52.00Z",
+  "previousVersion": "1.0.2-232.v9d8d66ca_9476",
+  "releaseTimestamp": "2026-09-03T08:36:43.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/wxwork-notification-plugin",
+  "sha1": "ATvesC8qs14K8KmNIjmJYcNdUr8=",
+  "sha256": "JABrIEyuld8eNubwsiJJOZ4UJdEjODWMSBWRm1ZiN+g=",
+  "size": 81982,
+  "title": "WXWork Notification",
+  "url": "https://updates.jenkins.io/download/plugins/wxwork-notification/1.0.2-244.v948d01fe505d/wxwork-notification.hpi",
+  "version": "1.0.2-244.v948d01fe505d",
+  "wiki": "https://plugins.jenkins.io/wxwork-notification"
+}

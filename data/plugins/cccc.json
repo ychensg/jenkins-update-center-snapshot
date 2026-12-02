@@ -1,0 +1,34 @@
+{
+  "buildDate": "Nov 24, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin parses <a href=\"http://cccc.sourceforge.net/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CCCC</a> output files to produce project and build reports.",
+  "gav": "com.thalesgroup.jenkins-ci.plugins:cccc:0.6",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15727/cccc",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15727"
+    }
+  ],
+  "labels": [
+    "report",
+    "adopt-this-plugin"
+  ],
+  "name": "cccc",
+  "popularity": 168,
+  "previousTimestamp": "2011-08-13T21:55:08.00Z",
+  "previousVersion": "0.5",
+  "releaseTimestamp": "2011-11-24T22:28:13.00Z",
+  "requiredCore": "1.410",
+  "scm": "https://github.com/jenkinsci/cccc-plugin",
+  "sha1": "dkJsiKHW6rmqQ0VAEUqlB8kwFls=",
+  "sha256": "yzjf8+PusKtdqjH6+6b5hjzJYJj5DN7Zw0IG8SCM4ps=",
+  "size": 2070100,
+  "title": "CCCC",
+  "url": "https://updates.jenkins.io/download/plugins/cccc/0.6/cccc.hpi",
+  "version": "0.6",
+  "wiki": "https://plugins.jenkins.io/cccc"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Sep 21, 2021",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.20"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "soumya_oracle",
+      "name": "Soumya"
+    }
+  ],
+  "excerpt": "This plugin uploads artifacts to OCI artifact Repository and triggers a deployment.",
+  "gav": "io.jenkins.plugins:oracle-cloud-infrastructure-devops:1.0.1",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28630/oracle-cloud-infrastructure-devops",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28630"
+    }
+  ],
+  "labels": [
+    "cloud",
+    "devops"
+  ],
+  "name": "oracle-cloud-infrastructure-devops",
+  "popularity": 137,
+  "previousTimestamp": "2021-08-02T20:07:36.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2021-09-21T19:15:29.00Z",
+  "requiredCore": "2.263.4",
+  "scm": "https://github.com/jenkinsci/oracle-cloud-infrastructure-devops-plugin",
+  "sha1": "hWqSkNOKBn1ERv+9FW40q5Or9rU=",
+  "sha256": "AzhYeJMsGohA3XGCBMbqTEzHqOooF4N3otSsCT9wMOo=",
+  "size": 32529306,
+  "title": "Oracle Cloud Infrastructure DevOps",
+  "url": "https://updates.jenkins.io/download/plugins/oracle-cloud-infrastructure-devops/1.0.1/oracle-cloud-infrastructure-devops.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/oracle-cloud-infrastructure-devops"
+}

@@ -1,0 +1,57 @@
+{
+  "buildDate": "Jan 20, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.18"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.21"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ca_sv_plugin",
+      "name": "Petr Vlasek"
+    }
+  ],
+  "excerpt": "This plugin provides out of the box integration of <a href=\"https://www.ca.com/us/products/ca-service-virtualization.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CA Service Virtualization</a> capabilities into continuous integration pipelines.",
+  "gav": "io.jenkins.plugins:ca-service-virtualization:1.0.7",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23953/ca-service-virtualization",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23953"
+    }
+  ],
+  "labels": [],
+  "name": "ca-service-virtualization",
+  "popularity": 92,
+  "previousTimestamp": "2022-01-20T09:19:37.00Z",
+  "previousVersion": "1.0.6",
+  "releaseTimestamp": "2022-01-20T12:40:38.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/ca-service-virtualization-plugin",
+  "sha1": "s0UDBKTVSQS+JNTuBYMByjGz5IU=",
+  "sha256": "8T+3sECgX0iaN6RLl5YxNtFw71xW4yKBVaUk41j7mxc=",
+  "size": 2067410,
+  "title": "CA Service Virtualization",
+  "url": "https://updates.jenkins.io/download/plugins/ca-service-virtualization/1.0.7/ca-service-virtualization.hpi",
+  "version": "1.0.7",
+  "wiki": "https://plugins.jenkins.io/ca-service-virtualization"
+}

@@ -1,0 +1,65 @@
+{
+  "buildDate": "Jan 18, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "claim",
+      "optional": false,
+      "version": "1.7"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "5.13"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4.1"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "david_resnick",
+      "name": "David Resnick"
+    }
+  ],
+  "excerpt": "Adds a new high visibility view of project status.",
+  "gav": "org.jenkins-ci.plugins:radiatorviewplugin:1.29",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15720/radiatorviewplugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15720"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "report",
+    "ui"
+  ],
+  "name": "radiatorviewplugin",
+  "popularity": 608,
+  "previousTimestamp": "2016-11-05T23:50:18.00Z",
+  "previousVersion": "1.28",
+  "releaseTimestamp": "2017-01-18T22:35:44.00Z",
+  "requiredCore": "1.642.3",
+  "scm": "https://github.com/jenkinsci/radiatorview-plugin",
+  "sha1": "NOsj50Nuyo6Hjks5+lsgJLEoqGc=",
+  "sha256": "B5kbQpABRR80fMFvMQ6+kqjt24LzamEApoUHmYt78Vk=",
+  "size": 33079,
+  "title": "Radiator View",
+  "url": "https://updates.jenkins.io/download/plugins/radiatorviewplugin/1.29/radiatorviewplugin.hpi",
+  "version": "1.29",
+  "wiki": "https://plugins.jenkins.io/radiatorviewplugin"
+}

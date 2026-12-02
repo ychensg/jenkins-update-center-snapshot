@@ -1,0 +1,56 @@
+{
+  "buildDate": "May 10, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.24"
+    },
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.18"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.78"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vrondakis",
+      "name": "Manolis Vrondakis"
+    },
+    {
+      "developerId": "cuda_shardy",
+      "name": "Steven"
+    }
+  ],
+  "excerpt": "Control OWASP ZAP through Pipeline &amp; more",
+  "gav": "com.vrondakis.zap:zap-pipeline:1.16",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/zap-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zap-pipeline-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "zap-pipeline",
+  "popularity": 503,
+  "previousTimestamp": "2022-05-05T09:59:59.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2022-05-10T07:22:08.00Z",
+  "requiredCore": "2.303.1",
+  "scm": "https://github.com/jenkinsci/zap-pipeline-plugin",
+  "sha1": "9SuwaHySK75iCoQ/HkmJGhr4cdc=",
+  "sha256": "8wuq1JdDCOcuZ6LBHhNSalFqms6xdMjYbwW17RoS22E=",
+  "size": 2582698,
+  "title": "ZAP Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/zap-pipeline/1.16/zap-pipeline.hpi",
+  "version": "1.16",
+  "wiki": "https://plugins.jenkins.io/zap-pipeline"
+}

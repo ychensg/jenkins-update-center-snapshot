@@ -1,0 +1,60 @@
+{
+  "buildDate": "Apr 02, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1319.v7eb_51b_3a_c97b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "179.vc5cb_98f6db_38"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "337.v1b_04ea_4df7c8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tomasbjerre",
+      "name": "Tomas Bjerre"
+    }
+  ],
+  "excerpt": "Finds violations reported by code analyzers and comments Bitbucket Server (or Stash) pull requests (or commits) with them.",
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-stash:1.134",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/violation-comments-to-stash-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/violation-comments-to-stash-plugin/issues"
+    }
+  ],
+  "labels": [
+    "analysis",
+    "bitbucket",
+    "bitbucket-server",
+    "devops",
+    "post-build",
+    "report",
+    "stash"
+  ],
+  "name": "violation-comments-to-stash",
+  "popularity": 639,
+  "previousTimestamp": "2024-03-24T17:51:37.00Z",
+  "previousVersion": "1.133",
+  "releaseTimestamp": "2024-04-02T15:22:48.00Z",
+  "requiredCore": "2.414.3",
+  "scm": "https://github.com/jenkinsci/violation-comments-to-stash-plugin",
+  "sha1": "SagTV2uRf2wmali104U1KcSkFco=",
+  "sha256": "iPPhj+uRpc/ATWow1qiyvOZmHsn1pfLsVYTto4KLp+A=",
+  "size": 6263821,
+  "title": "Violation Comments to Bitbucket Server",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-stash/1.134/violation-comments-to-stash.hpi",
+  "version": "1.134",
+  "wiki": "https://plugins.jenkins.io/violation-comments-to-stash"
+}

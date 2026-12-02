@@ -1,0 +1,43 @@
+{
+  "buildDate": "Sep 20, 2023",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "idanhauser",
+      "name": "Idan"
+    },
+    {
+      "developerId": "avie",
+      "name": "Avie"
+    }
+  ],
+  "excerpt": "Appdome Validate-2secure integrates Jenkins with <a href=\"https://www.appdome.com/devsecops-release-management/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Appdome</a>",
+  "gav": "io.jenkins.plugins:appdome-validate-2secure:1.0.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/appdome-validate-2secure-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appdome-validate-2secure-plugin/issues"
+    }
+  ],
+  "labels": [
+    "android",
+    "devsecops",
+    "ios",
+    "security"
+  ],
+  "name": "appdome-validate-2secure",
+  "popularity": 2,
+  "releaseTimestamp": "2023-09-20T14:49:35.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/appdome-validate-2secure-plugin",
+  "sha1": "YIquNz/Hzeb0f+Bvo9W+lWFXxfM=",
+  "sha256": "V+naqscppjo5eNKrV6/xa9s9W0Hae8c/PjsFZoszkTo=",
+  "size": 15981,
+  "title": "Appdome Validate-2secure",
+  "url": "https://updates.jenkins.io/download/plugins/appdome-validate-2secure/1.0.0/appdome-validate-2secure.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/appdome-validate-2secure"
+}

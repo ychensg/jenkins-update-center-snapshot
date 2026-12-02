@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 28, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "jspecify-api",
+      "optional": false,
+      "version": "1.0.0-1.ve7231e6d0d15"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin add one node monitor for the Git version of agents",
+  "gav": "io.jenkins.plugins:git-version-monitor:80.v6b_812b_a_8a_4d4",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-version-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-version-monitor-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "git-version-monitor",
+  "popularity": 30,
+  "previousTimestamp": "2026-10-26T05:44:30.00Z",
+  "previousVersion": "77.v85f00a_b_d6b_b_c",
+  "releaseTimestamp": "2026-10-28T06:48:45.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/git-version-monitor-plugin",
+  "sha1": "BlYj1oz/anw7H7FP4XGDDmzHgPc=",
+  "sha256": "V92zS0qLYYfMpYXxUD3H2ZsM4b1Y7iIM+TtmpjDTW6A=",
+  "size": 14946,
+  "title": "Git Version Node Monitor",
+  "url": "https://updates.jenkins.io/download/plugins/git-version-monitor/80.v6b_812b_a_8a_4d4/git-version-monitor.hpi",
+  "version": "80.v6b_812b_a_8a_4d4",
+  "wiki": "https://plugins.jenkins.io/git-version-monitor"
+}

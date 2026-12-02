@@ -1,0 +1,44 @@
+{
+  "buildDate": "Jul 14, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.22"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zregvart",
+      "name": "zregvart"
+    }
+  ],
+  "excerpt": "This plugin starts before build, and stops after the build the <a href=\"http://www.x.org/archive/current/doc/man/man1/Xvfb.1.xhtml\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Xvfb</a> virtual framebuffer X11 server.",
+  "gav": "org.jenkins-ci.plugins:xvfb:1.2",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16424/xvfb",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16424"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "xvfb",
+  "popularity": 3845,
+  "previousTimestamp": "2016-03-20T17:13:25.00Z",
+  "previousVersion": "1.1.3",
+  "releaseTimestamp": "2021-07-14T08:55:43.00Z",
+  "requiredCore": "2.222.4",
+  "scm": "https://github.com/jenkinsci/xvfb-plugin",
+  "sha1": "JxDLP4TNOmnyMxf8/c786s7cVFg=",
+  "sha256": "R96meKC9W0pzY9SnDeW8XssJCKLktsgSFrGptwhA1w8=",
+  "size": 51866,
+  "title": "Xvfb",
+  "url": "https://updates.jenkins.io/download/plugins/xvfb/1.2/xvfb.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/xvfb"
+}

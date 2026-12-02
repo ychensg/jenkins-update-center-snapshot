@@ -1,0 +1,49 @@
+{
+  "buildDate": "Aug 04, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lkobus",
+      "name": "leonardo kobus"
+    },
+    {
+      "developerId": "slide_o_mix",
+      "name": "Alex Earl"
+    }
+  ],
+  "excerpt": "This plugin lets the user modify the AssemblyVersion and AssemblyFileVersion attributes, typically contained in the AssemblyInfo.cs file.",
+  "gav": "org.jenkinsci.plugins:change-assembly-version-plugin:1.11",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/change-assembly-version-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/change-assembly-version-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "dotnet"
+  ],
+  "name": "change-assembly-version-plugin",
+  "popularity": 832,
+  "previousTimestamp": "2018-03-13T03:07:48.00Z",
+  "previousVersion": "1.10",
+  "releaseTimestamp": "2026-08-04T17:34:57.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/change-assembly-version-plugin",
+  "sha1": "9+Ka/c0paWlKgibkZcXmnAMa6/0=",
+  "sha256": "7/MIEhXWDUrNKaJ9s11qS6my226SW/pE3aEgydYRidw=",
+  "size": 13721,
+  "title": "change-assembly-version-plugin",
+  "url": "https://updates.jenkins.io/download/plugins/change-assembly-version-plugin/1.11/change-assembly-version-plugin.hpi",
+  "version": "1.11",
+  "wiki": "https://plugins.jenkins.io/change-assembly-version-plugin"
+}

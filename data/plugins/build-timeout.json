@@ -1,0 +1,63 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "3.0.0-218.vcd4dd1355de2"
+    },
+    {
+      "name": "naginator",
+      "optional": true,
+      "version": "1.556.v14d723a_109a_c"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    }
+  ],
+  "excerpt": "This plugin allows you to automatically terminate a build if it&#39;s taking too long.",
+  "gav": "org.jenkins-ci.plugins:build-timeout:1.41",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15530/build-timeout",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15530"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-timeout-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-timeout-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "build-timeout",
+  "popularity": 189836,
+  "previousTimestamp": "2026-03-01T12:06:11.00Z",
+  "previousVersion": "1.40",
+  "releaseTimestamp": "2026-08-08T07:13:51.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/build-timeout-plugin",
+  "sha1": "xwVa9pB9YyPAG0wRnYDPj0kqsnA=",
+  "sha256": "6BdR7yhFbEOy9bU2oI22OpYKiAcmFRV+zSy7GwchYF4=",
+  "size": 110876,
+  "title": "Build Timeout",
+  "url": "https://updates.jenkins.io/download/plugins/build-timeout/1.41/build-timeout.hpi",
+  "version": "1.41",
+  "wiki": "https://plugins.jenkins.io/build-timeout"
+}

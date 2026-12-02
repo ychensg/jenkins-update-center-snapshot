@@ -1,0 +1,37 @@
+{
+  "buildDate": "Jun 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mPokornyETM"
+    }
+  ],
+  "excerpt": "This plugin adds a markup formatter that is unsafe but allows more powerful HTML manipulation.",
+  "gav": "org.jenkins-ci.plugins:anything-goes-formatter:39.v625a_b_b_d4d1a_a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17568/anything-goes-formatter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17568"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "anything-goes-formatter",
+  "popularity": 932,
+  "previousTimestamp": "2022-12-29T21:44:00.00Z",
+  "previousVersion": "19.v3e2b_1b_3e0ee5",
+  "releaseTimestamp": "2026-06-10T21:24:14.00Z",
+  "requiredCore": "2.504.1",
+  "scm": "https://github.com/jenkinsci/anything-goes-formatter-plugin",
+  "sha1": "+r8yiQH418rNrxx/0zNkp2MBXS8=",
+  "sha256": "kdMmGsUKqORGYWjy31GHcmqi4KAz9yDF4BZe7buOqe4=",
+  "size": 6812,
+  "title": "anything-goes-formatter",
+  "url": "https://updates.jenkins.io/download/plugins/anything-goes-formatter/39.v625a_b_b_d4d1a_a_/anything-goes-formatter.hpi",
+  "version": "39.v625a_b_b_d4d1a_a_",
+  "wiki": "https://plugins.jenkins.io/anything-goes-formatter"
+}

@@ -1,0 +1,70 @@
+{
+  "buildDate": "Oct 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.3-101.v69fc84453a_8e"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.86.1-306.vfc711fa_36d5f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "embiti",
+      "name": "Elkana"
+    }
+  ],
+  "excerpt": "Waits for an ALM Octane suite run to satisfy a gate before a Jenkins Pipeline or build step continues.",
+  "gav": "io.jenkins.plugins:octane-status-tracker:19.v5a_a_0a_3449e3a_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/octane-status-tracker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/octane-status-tracker-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "octane-status-tracker",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-17T14:29:48.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/octane-status-tracker-plugin",
+  "sha1": "+yuVDNuzp4NetwmnK+929oy8Hts=",
+  "sha256": "aBPD0ClgYS3iUkwbM2fVonrwwoDPgRniR3dQ5xGwL3g=",
+  "size": 646048,
+  "title": "Octane Status Tracker",
+  "url": "https://updates.jenkins.io/download/plugins/octane-status-tracker/19.v5a_a_0a_3449e3a_/octane-status-tracker.hpi",
+  "version": "19.v5a_a_0a_3449e3a_",
+  "wiki": "https://plugins.jenkins.io/octane-status-tracker"
+}

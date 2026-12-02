@@ -1,0 +1,37 @@
+{
+  "buildDate": "Dec 01, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "ricardoespsanto",
+      "name": "Ricardo Espirito Santo"
+    }
+  ],
+  "excerpt": "Sync translations from One sky",
+  "gav": "org.jenkins-ci.plugins:onesky:1.1",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21946/onesky",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21946"
+    }
+  ],
+  "labels": [
+    "external",
+    "misc"
+  ],
+  "name": "onesky",
+  "popularity": 6,
+  "releaseTimestamp": "2016-12-01T14:00:28.00Z",
+  "requiredCore": "2.7.4",
+  "scm": "https://github.com/jenkinsci/onesky-plugin",
+  "sha1": "JE9go9twUv7C0dI3g0UzhCV6Wgk=",
+  "sha256": "Em87UmOyUEz9wpo+2MuyrS2sqINLR3TO+0EXY8TjQJQ=",
+  "size": 1445925,
+  "title": "OneSky",
+  "url": "https://updates.jenkins.io/download/plugins/onesky/1.1/onesky.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/onesky"
+}

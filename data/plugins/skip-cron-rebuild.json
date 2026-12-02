@@ -1,0 +1,57 @@
+{
+  "buildDate": "Feb 15, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1505.vea_4b_20a_4a_495"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "800.v5f0a_a_660950e"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1208.vf528356feca_4"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "703.v72ff4b_259600"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "theirix",
+      "name": "Evgeny Seliverstov"
+    }
+  ],
+  "excerpt": "Allows to skip tag rebuild on cron trigger.",
+  "gav": "io.jenkins.plugins:skip-cron-rebuild:42.vb_5da_c46203d9",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/skip-cron-rebuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skip-cron-rebuild-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "skip-cron-rebuild",
+  "popularity": 32,
+  "previousTimestamp": "2021-12-10T06:53:06.00Z",
+  "previousVersion": "1.1-rc20.50497e5a8a3a",
+  "releaseTimestamp": "2025-02-15T17:50:13.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/skip-cron-rebuild-plugin",
+  "sha1": "M8yK1NsJ02VpcYSwWoL4usF0x0Y=",
+  "sha256": "JqjKo7iIok2jx3HjCsICe75J2Fux5Tb1U74bw/xUITU=",
+  "size": 10193,
+  "title": "Skip Cron Rebuild",
+  "url": "https://updates.jenkins.io/download/plugins/skip-cron-rebuild/42.vb_5da_c46203d9/skip-cron-rebuild.hpi",
+  "version": "42.vb_5da_c46203d9",
+  "wiki": "https://plugins.jenkins.io/skip-cron-rebuild"
+}

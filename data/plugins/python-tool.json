@@ -1,0 +1,51 @@
+{
+  "buildDate": "Nov 06, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "Provides automatic cross-platform Python tool installation and the withPython pipeline step for Jenkins.",
+  "gav": "io.jenkins.plugins:python-tool:38.v00c51d8748a_1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/python-tool-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/python-tool-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "builder",
+    "buildwrapper",
+    "cli",
+    "configuration-as-code",
+    "pipeline",
+    "python",
+    "windows"
+  ],
+  "name": "python-tool",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-06T01:09:54.00Z",
+  "previousVersion": "33.v238fb_f23cb_b_c",
+  "releaseTimestamp": "2026-11-06T15:07:52.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/python-tool-plugin",
+  "sha1": "wLJVgY93riGCj46njuVqxo+PpTg=",
+  "sha256": "t2Gyd8BS5utIBIemxs/qMQcLnW4pi+b8B/5h86U+Tn8=",
+  "size": 60583,
+  "title": "Python Tool and Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/python-tool/38.v00c51d8748a_1/python-tool.hpi",
+  "version": "38.v00c51d8748a_1",
+  "wiki": "https://plugins.jenkins.io/python-tool"
+}

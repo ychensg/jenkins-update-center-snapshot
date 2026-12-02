@@ -1,0 +1,91 @@
+{
+  "buildDate": "Sep 14, 2026",
+  "compatibleSinceVersion": "1.16",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-150.veb_76e719855b_"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1434.v1b_595c29ddd7"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "janario",
+      "name": "Janario Oliveira"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "leduchieu_101",
+      "name": "Hieu"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "sandi2382",
+      "name": "Sandi"
+    },
+    {
+      "developerId": "ralnoc",
+      "name": "James"
+    }
+  ],
+  "excerpt": "This plugin sends a http request to an url with some parameters",
+  "gav": "org.jenkins-ci.plugins:http_request:1.659.v1b_9d9e942a_e6",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/http-request-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/http-request-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder"
+  ],
+  "name": "http_request",
+  "popularity": 28791,
+  "previousTimestamp": "2026-09-14T00:22:35.00Z",
+  "previousVersion": "1.658.v2de13a_3d3f7a_",
+  "releaseTimestamp": "2026-09-14T03:00:57.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/http-request-plugin",
+  "sha1": "2LWMxWVatQYu7lR8LKMNZYVqqSk=",
+  "sha256": "R9TPQfavyEHNb8JqtbUPH/bpqY61+4JqwCYyHO/LdMI=",
+  "size": 86601,
+  "title": "HTTP Request",
+  "url": "https://updates.jenkins.io/download/plugins/http_request/1.659.v1b_9d9e942a_e6/http_request.hpi",
+  "version": "1.659.v1b_9d9e942a_e6",
+  "wiki": "https://plugins.jenkins.io/http_request"
+}

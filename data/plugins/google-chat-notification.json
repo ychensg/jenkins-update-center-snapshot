@@ -1,0 +1,81 @@
+{
+  "buildDate": "Sep 18, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250517-153.vc8a_a_d87c0ce3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cnaik",
+      "name": "Chirag Naik"
+    },
+    {
+      "developerId": "thiagoc",
+      "name": "ThiagoC"
+    }
+  ],
+  "excerpt": "This plugin is a post-build action that publishes build jobs execution data to Google Chat.",
+  "gav": "org.jenkins-ci.plugins:google-chat-notification:196.v328822355d78",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-chat-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-chat-notification-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24023/google-chat-notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24023"
+    }
+  ],
+  "labels": [],
+  "name": "google-chat-notification",
+  "popularity": 1845,
+  "previousTimestamp": "2025-01-14T02:51:55.00Z",
+  "previousVersion": "166.ve6b_de280f2e8",
+  "releaseTimestamp": "2026-09-18T20:27:28.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/google-chat-notification-plugin",
+  "sha1": "LzAzYOYt2JBMakyu2+DFMD/3Hag=",
+  "sha256": "30mDfKMLUYEK51QhHOHVGiI6JvP+gtIaer71B8EtFSo=",
+  "size": 55901,
+  "title": "Google Chat Notification",
+  "url": "https://updates.jenkins.io/download/plugins/google-chat-notification/196.v328822355d78/google-chat-notification.hpi",
+  "version": "196.v328822355d78",
+  "wiki": "https://plugins.jenkins.io/google-chat-notification"
+}

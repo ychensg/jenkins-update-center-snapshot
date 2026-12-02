@@ -1,0 +1,85 @@
+{
+  "buildDate": "Mar 25, 2024",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0-36.vd97de6465d5b_"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1017.vb_45b_302f0cea_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3691.v28b_14c465a_b_b_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1247.v7f9dfea_b_4fd0"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1308.v58d48a_763b_31"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1254.vb_96f366e7b_a_d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "324.va_f5d6774f3a_d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olavtar",
+      "name": "Olga"
+    },
+    {
+      "developerId": "vbelouso",
+      "name": "Vladimir Belousov"
+    },
+    {
+      "developerId": "zgrinber",
+      "name": "Zvi"
+    }
+  ],
+  "excerpt": "Add the ability to scan your dependencies and get an insight on the vulnerabilities, compliance, maintainability, popularity and more.",
+  "gav": "io.jenkins.plugins:redhat-dependency-analytics:0.9.1.134.va_886e3790140",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29221/redhat-dependency-analytics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29221"
+    }
+  ],
+  "labels": [],
+  "name": "redhat-dependency-analytics",
+  "popularity": 49,
+  "previousTimestamp": "2024-03-22T05:51:53.00Z",
+  "previousVersion": "0.9.1.133.v82e10ea_9b_9db_",
+  "releaseTimestamp": "2024-03-25T16:04:11.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/redhat-dependency-analytics-plugin",
+  "sha1": "3EglHcwT4PodhaL/npTOJf9WZmQ=",
+  "sha256": "gYbcrG5j4MF58uwblIq8nma1MR0BKyDE6MPPBFxnkRs=",
+  "size": 40804457,
+  "title": "Red Hat Dependency Analytics",
+  "url": "https://updates.jenkins.io/download/plugins/redhat-dependency-analytics/0.9.1.134.va_886e3790140/redhat-dependency-analytics.hpi",
+  "version": "0.9.1.134.va_886e3790140",
+  "wiki": "https://plugins.jenkins.io/redhat-dependency-analytics"
+}

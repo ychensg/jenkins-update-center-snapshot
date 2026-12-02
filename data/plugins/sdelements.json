@@ -1,0 +1,47 @@
+{
+  "buildDate": "Sep 19, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "securitycompass",
+      "name": "Geoffrey Whittington"
+    }
+  ],
+  "excerpt": "Jenkins integration for Security Compass SD Elements tool",
+  "gav": "io.jenkins.plugins:sdelements:1.0.2",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23940/sdelements",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23940"
+    }
+  ],
+  "labels": [],
+  "name": "sdelements",
+  "popularity": 1,
+  "previousTimestamp": "2018-08-30T16:25:52.00Z",
+  "previousVersion": "1.0.0",
+  "releaseTimestamp": "2018-09-19T17:03:40.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/sdelements-plugin",
+  "sha1": "lOOhAm7luykh5aGcjCPxs8xT3fM=",
+  "sha256": "3zSqARm48EP3ggC9bfijOyb5EbCrRQEng00LCTrudbY=",
+  "size": 1598591,
+  "title": "SD Elements",
+  "url": "https://updates.jenkins.io/download/plugins/sdelements/1.0.2/sdelements.hpi",
+  "version": "1.0.2",
+  "wiki": "https://plugins.jenkins.io/sdelements"
+}

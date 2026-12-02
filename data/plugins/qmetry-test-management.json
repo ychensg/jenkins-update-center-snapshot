@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jul 17, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "2.11.2"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "priankashah",
+      "name": "priyanka shah"
+    },
+    {
+      "developerId": "dharminsolanki",
+      "name": "Dharmin"
+    }
+  ],
+  "excerpt": "Ship high quality products, faster by linking automated test results from Jenkins to QMetry Test Management.",
+  "gav": "org.jenkins-ci.plugins:qmetry-test-management:1.16-rc305.7b_59da_5865b_5",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23449/qmetry-test-management",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23449"
+    }
+  ],
+  "labels": [],
+  "name": "qmetry-test-management",
+  "popularity": 67,
+  "previousTimestamp": "2026-06-23T07:32:20.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2026-07-17T05:40:21.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/qmetry-test-management-plugin",
+  "sha1": "Cps3jn9fEBDMhl8DiBhiPA7kI0c=",
+  "sha256": "NjRLF9k9cfQZlV0upKmcjiNnw58w/bk8x7eYBE1iOho=",
+  "size": 1393532,
+  "title": "QMetry Test Management",
+  "url": "https://updates.jenkins.io/download/plugins/qmetry-test-management/1.16-rc305.7b_59da_5865b_5/qmetry-test-management.hpi",
+  "version": "1.16-rc305.7b_59da_5865b_5",
+  "wiki": "https://plugins.jenkins.io/qmetry-test-management"
+}

@@ -1,0 +1,227 @@
+{
+  "buildDate": "Mar 19, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-api-gateway",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-autoscaling",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-cloudformation",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-cloudfront",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-cloudwatch",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-codebuild",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-codedeploy",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-ec2",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-ecr",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-ecs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-efs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-elasticbeanstalk",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-elasticloadbalancingv2",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-iam",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-kinesis",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-lambda",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-logs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-organizations",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-secretsmanager",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-sns",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-sqs",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-java-sdk-ssm",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "andresrc",
+      "name": "Andres Rodriguez"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "This plugin provides all <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AWS SDK for Java</a> modules not packaged as standalone plugins.",
+  "gav": "org.jenkins-ci.plugins:aws-java-sdk:1.12.780-480.v4a_0819121a_9e",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21126/aws-java-sdk",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21126"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "aws"
+  ],
+  "name": "aws-java-sdk",
+  "popularity": 19048,
+  "previousTimestamp": "2025-01-24T16:56:14.00Z",
+  "previousVersion": "1.12.772-477.v650d756dcf6d",
+  "releaseTimestamp": "2025-03-19T14:03:02.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/aws-java-sdk-plugin",
+  "sha1": "/eAeXxqUbCdOIDcZG2U04jW4KJY=",
+  "sha256": "z++i8t/ccGlyRTdTbaV5lgpYKjJl8yd3a2qST8l8XKw=",
+  "size": 313965024,
+  "title": "Amazon Web Services SDK :: All",
+  "url": "https://updates.jenkins.io/download/plugins/aws-java-sdk/1.12.780-480.v4a_0819121a_9e/aws-java-sdk.hpi",
+  "version": "1.12.780-480.v4a_0819121a_9e",
+  "wiki": "https://plugins.jenkins.io/aws-java-sdk"
+}

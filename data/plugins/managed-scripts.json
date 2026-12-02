@@ -1,0 +1,50 @@
+{
+  "buildDate": "Sep 26, 2026",
+  "compatibleSinceVersion": "2.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "config-file-provider",
+      "optional": false,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "flabrie",
+      "name": "Francis Labrie"
+    }
+  ],
+  "excerpt": "This plugin allows to centrally manage shell scripts and reference these as build steps in your builds.",
+  "gav": "org.jenkinsci.plugins:managed-scripts:1.6.157.v9a_ca_a_6796cf4",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/managed-scripts-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/managed-scripts-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "managed-scripts",
+  "popularity": 3013,
+  "previousTimestamp": "2022-10-20T15:13:47.00Z",
+  "previousVersion": "1.5.6",
+  "releaseTimestamp": "2026-09-26T10:38:34.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/managed-scripts-plugin",
+  "sha1": "mWfTSGYAbyPgShNYn45hHSU0wsE=",
+  "sha256": "VgqMIN0jYnV4BrNgVFmIbewXCPlbf/xuNQ6eg84fRm0=",
+  "size": 53549,
+  "title": "Managed Scripts",
+  "url": "https://updates.jenkins.io/download/plugins/managed-scripts/1.6.157.v9a_ca_a_6796cf4/managed-scripts.hpi",
+  "version": "1.6.157.v9a_ca_a_6796cf4",
+  "wiki": "https://plugins.jenkins.io/managed-scripts"
+}

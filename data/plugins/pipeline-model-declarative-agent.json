@@ -1,0 +1,66 @@
+{
+  "buildDate": "Mar 14, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "pipeline-model-extensions",
+      "optional": false,
+      "version": "1.1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    }
+  ],
+  "excerpt": "Replaced by Pipeline: Declarative Extension Points API plugin.",
+  "gav": "org.jenkinsci.plugins:pipeline-model-declarative-agent:1.1.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated",
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-model-declarative-agent",
+  "popularity": 26687,
+  "previousTimestamp": "2017-03-13T18:18:20.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2017-03-14T05:35:46.00Z",
+  "requiredCore": "2.7.1",
+  "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
+  "sha1": "iWUd9kq5vTJpAIWYxI96tUsHNag=",
+  "sha256": "1VQMOXO/X1aJEPk7OgAsQTFIudPdQhHOX69KKhIU1O8=",
+  "size": 6319,
+  "title": "Pipeline: Declarative Agent API",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-declarative-agent/1.1.1/pipeline-model-declarative-agent.hpi",
+  "version": "1.1.1",
+  "wiki": "https://plugins.jenkins.io/pipeline-model-declarative-agent"
+}

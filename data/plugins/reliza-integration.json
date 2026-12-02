@@ -1,0 +1,44 @@
+{
+  "buildDate": "May 25, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "reliza",
+      "name": "Reliza"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with Reliza Hub",
+  "gav": "io.reliza:reliza-integration:0.4.0",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/reliza-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/reliza-integration-plugin/issues"
+    }
+  ],
+  "labels": [
+    "buildwrapper"
+  ],
+  "name": "reliza-integration",
+  "popularity": 1,
+  "previousTimestamp": "2026-03-15T16:58:33.00Z",
+  "previousVersion": "0.3.6",
+  "releaseTimestamp": "2026-05-25T17:14:33.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/reliza-integration-plugin",
+  "sha1": "qwYhRgcaPZ4gfJQxlp48gCBIayM=",
+  "sha256": "9UC/aGS1dHqdnWfpdvDWhT638E6FYePPbSRVME2SB+I=",
+  "size": 12373852,
+  "title": "Reliza Integration",
+  "url": "https://updates.jenkins.io/download/plugins/reliza-integration/0.4.0/reliza-integration.hpi",
+  "version": "0.4.0",
+  "wiki": "https://plugins.jenkins.io/reliza-integration"
+}

@@ -1,0 +1,54 @@
+{
+  "buildDate": "Sep 27, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "dashboard-view",
+      "optional": true,
+      "version": "2.9.10"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.19"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "questa_vrm",
+      "name": "Questa Vrm"
+    }
+  ],
+  "excerpt": "This plugin adds the ability for Jenkins to publish results from Mentor Graphics Questa Verification Run Manager (VRM).",
+  "gav": "com.mentor.questa.vrm.jenkins:mentor-questa-vrm:1.15",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21696/mentor-questa-vrm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21696"
+    }
+  ],
+  "labels": [
+    "post-build"
+  ],
+  "name": "mentor-questa-vrm",
+  "popularity": 54,
+  "previousTimestamp": "2022-02-16T18:05:05.00Z",
+  "previousVersion": "1.14",
+  "releaseTimestamp": "2024-09-27T15:14:20.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/mentor-questa-vrm-plugin",
+  "sha1": "fIbdRpBkIA3wMibP3gGjQzg7z/Y=",
+  "sha256": "Tk1P5IuO09dPoR5F7RA9ltrFwuTcICe7fUF5DNoULsc=",
+  "size": 1282712,
+  "title": "Questa VRM",
+  "url": "https://updates.jenkins.io/download/plugins/mentor-questa-vrm/1.15/mentor-questa-vrm.hpi",
+  "version": "1.15",
+  "wiki": "https://plugins.jenkins.io/mentor-questa-vrm"
+}

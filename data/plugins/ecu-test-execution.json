@@ -1,0 +1,71 @@
+{
+  "buildDate": "May 27, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1453.v9b_a_29777a_b_fd"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1385.v7d2d9ec4d909"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "710.v3e456cc85233"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tracetronic",
+      "name": "TraceTronic GmbH"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://www.tracetronic.com/products/ecu-test/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ecu.test</a> and generates reports on automated test execution.",
+  "gav": "de.tracetronic.jenkins.plugins:ecu-test-execution:3.14",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/ecu-test-execution-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ecu-test-execution-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "external",
+    "report"
+  ],
+  "name": "ecu-test-execution",
+  "popularity": 49,
+  "previousTimestamp": "2026-05-04T16:13:15.00Z",
+  "previousVersion": "3.13",
+  "releaseTimestamp": "2026-05-27T13:02:06.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/ecu-test-execution-plugin",
+  "sha1": "tWhQ6zwoZIM+F1h2ZhJu7LIw+rQ=",
+  "sha256": "WkXfPfKyrQCjTd0ZHBBOnbiLPn+kUcvx6TUKq6Nt8Ws=",
+  "size": 4837446,
+  "title": "ecu.test execution",
+  "url": "https://updates.jenkins.io/download/plugins/ecu-test-execution/3.14/ecu-test-execution.hpi",
+  "version": "3.14",
+  "wiki": "https://plugins.jenkins.io/ecu-test-execution"
+}

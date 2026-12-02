@@ -1,0 +1,34 @@
+{
+  "buildDate": "Oct 19, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "testein",
+      "name": "Dmytro Bondarchuk"
+    }
+  ],
+  "excerpt": "This plugin helps you to run your Testein tests/suites/applications and upload custom test steps",
+  "gav": "com.testein:testein:1.0",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23165/testein",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23165"
+    }
+  ],
+  "labels": [],
+  "name": "testein",
+  "popularity": 2,
+  "releaseTimestamp": "2017-10-19T09:48:42.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/testein-plugin",
+  "sha1": "agIY5q6c9SPRdDExVC9d0SJ7Vas=",
+  "sha256": "tIpW7JgxeBf+kYnmLAqaJ4QAaTpc8k//jqzuoqty3Jo=",
+  "size": 1479977,
+  "title": "Testein",
+  "url": "https://updates.jenkins.io/download/plugins/testein/1.0/testein.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/testein"
+}

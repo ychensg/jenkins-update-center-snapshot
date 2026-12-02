@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 31, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "judovana",
+      "name": "jiri vanek"
+    }
+  ],
+  "excerpt": "This plugin do nothing by its own, but serves as provider of awesome ChartJS library, which can then be reused in other plugins, eg: report-generic-chart-columnreport-diffreport-jtreg",
+  "gav": "io.jenkins.plugins:chartjs-api:4.2.1.5",
+  "health": 88,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/chartjs-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chartjs-api-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "chartjs-api",
+  "popularity": 131,
+  "previousTimestamp": "2023-06-02T14:10:51.00Z",
+  "previousVersion": "1.0.2.6",
+  "releaseTimestamp": "2023-03-31T09:17:32.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/chartjs-api-plugin",
+  "sha1": "XjaRq6Y92bITOqBcCV4g3T9cJ1E=",
+  "sha256": "XS+r49zi60HYH0xgSRDNIJXryOkSLcHOBThDBlfzNcw=",
+  "size": 345636,
+  "title": "Chart.js API",
+  "url": "https://updates.jenkins.io/download/plugins/chartjs-api/4.2.1.5/chartjs-api.hpi",
+  "version": "4.2.1.5",
+  "wiki": "https://plugins.jenkins.io/chartjs-api"
+}

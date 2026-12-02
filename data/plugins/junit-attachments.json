@@ -1,0 +1,53 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1425.v9c7318dca_96d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin can archive certain files (attachments) together with your JUnit results. Attached files are shown in the JUnit results.",
+  "gav": "org.jenkins-ci.plugins:junit-attachments:396.v4292733a_84a_8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15688/junit-attachments",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15688"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/junit-attachments-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/junit-attachments-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "junit-attachments",
+  "popularity": 4042,
+  "previousTimestamp": "2026-10-14T18:35:15.00Z",
+  "previousVersion": "394.v3a_b_e63a_469c3",
+  "releaseTimestamp": "2026-11-15T08:57:14.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/junit-attachments-plugin",
+  "sha1": "sN/i8y9Ew3D28M/rZpVbveXCxUs=",
+  "sha256": "pUtjNh2dvLIITCIuVvE+6pKBua1xvtKFrRrxrcLZ3ko=",
+  "size": 26184,
+  "title": "JUnit Attachments",
+  "url": "https://updates.jenkins.io/download/plugins/junit-attachments/396.v4292733a_84a_8/junit-attachments.hpi",
+  "version": "396.v4292733a_84a_8",
+  "wiki": "https://plugins.jenkins.io/junit-attachments"
+}

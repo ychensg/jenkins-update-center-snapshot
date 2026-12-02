@@ -1,0 +1,41 @@
+{
+  "buildDate": "May 20, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "szcn",
+      "name": "sezai can"
+    }
+  ],
+  "excerpt": "Jenkins Validating Email Parameter Plugin",
+  "gav": "io.jenkins.plugins:validating-email-parameter:1.10",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27237/validating-email-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27237"
+    }
+  ],
+  "labels": [
+    "builder",
+    "email",
+    "emailext",
+    "parameter"
+  ],
+  "name": "validating-email-parameter",
+  "popularity": 231,
+  "previousTimestamp": "2020-05-16T14:08:38.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2020-05-20T07:01:08.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/validating-email-parameter-plugin",
+  "sha1": "crMxlLqRTRkbLbUt9MkN6KCHPwE=",
+  "sha256": "s6ajvdG9gudw/PzWFY17yCHd+VlY1HDJUtVUqBTnFnk=",
+  "size": 1220290,
+  "title": "Validating Email Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/validating-email-parameter/1.10/validating-email-parameter.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/validating-email-parameter"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 21, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vinay_bagul",
+      "name": "Vinay Bagul"
+    }
+  ],
+  "excerpt": "Xooa Jenkins",
+  "gav": "io.jenkins.plugins:xooa:0.0.7",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25427/xooa",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25427"
+    }
+  ],
+  "labels": [],
+  "name": "xooa",
+  "popularity": 1,
+  "previousTimestamp": "2019-06-05T05:57:11.00Z",
+  "previousVersion": "0.0.6",
+  "releaseTimestamp": "2019-08-21T05:44:14.00Z",
+  "requiredCore": "2.73.3",
+  "scm": "https://github.com/jenkinsci/xooa-plugin",
+  "sha1": "LsfEUF+MpJAGGQeOLGuRvv6tRVI=",
+  "sha256": "rQ4uacRj8AM2sKfP6F6a2Hh2Yxa+VEVrlOxOaiZU3r4=",
+  "size": 1437558,
+  "title": "Xooa",
+  "url": "https://updates.jenkins.io/download/plugins/xooa/0.0.7/xooa.hpi",
+  "version": "0.0.7",
+  "wiki": "https://plugins.jenkins.io/xooa"
+}

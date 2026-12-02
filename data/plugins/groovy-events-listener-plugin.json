@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jequals5",
+      "name": "Marky Jackson"
+    },
+    {
+      "developerId": "raymondwu",
+      "name": "Raymond"
+    }
+  ],
+  "excerpt": "This plugin executes Groovy code when an event occurs.",
+  "gav": "org.jenkins-ci.plugins:groovy-events-listener-plugin:2.332.vd0e0b_5d9dee8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/groovy-events-listener-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/groovy-events-listener-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20836/groovy-events-listener-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20836"
+    }
+  ],
+  "labels": [],
+  "name": "groovy-events-listener-plugin",
+  "popularity": 379,
+  "previousTimestamp": "2026-08-31T19:16:55.00Z",
+  "previousVersion": "2.313.v0de24635f440",
+  "releaseTimestamp": "2026-10-14T18:44:15.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/groovy-events-listener-plugin",
+  "sha1": "CwlF84kQnPTnTqgh0s910r1WhKM=",
+  "sha256": "YXUnRTzwWYvjUjaOsLVQMXsWmdnCe4Aa+EiReJGhM1I=",
+  "size": 7806854,
+  "title": "Groovy Events Listener",
+  "url": "https://updates.jenkins.io/download/plugins/groovy-events-listener-plugin/2.332.vd0e0b_5d9dee8/groovy-events-listener-plugin.hpi",
+  "version": "2.332.vd0e0b_5d9dee8",
+  "wiki": "https://plugins.jenkins.io/groovy-events-listener-plugin"
+}

@@ -1,0 +1,68 @@
+{
+  "buildDate": "Mar 03, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.2.1-1.1"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1307.v3757c78f17c3"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "463.vedf8358e006b_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "luis_rodriguez",
+      "name": "Luis Rodriguez"
+    },
+    {
+      "developerId": "vdlr",
+      "name": "Victor"
+    }
+  ],
+  "excerpt": "This plugin enables monitor unusual activity and integrate Xygeni Scanner and Software Attestation in a pipeline. Xygeni is a Software Supply Chain Security platform that provides visibility, security, and integrity in DevOps environments, reducing the risk of breaches and detecting potential attacks. It ensures end-to-end software development and delivery security in your software releases. Xygeni Sensor monitors user actions to identify unusual behaviour or deviations from normal patterns that indicate emerging threats. Xygeni allows you to proactively identify risky or suspicious activity, providing automated real-time alerts. (Requires Xygeni platform license)",
+  "gav": "io.jenkins.plugins:xygeni-sensor:1.4",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/xygeni-sensor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xygeni-sensor-plugin/issues"
+    }
+  ],
+  "labels": [
+    "security"
+  ],
+  "name": "xygeni-sensor",
+  "popularity": 0,
+  "previousTimestamp": "2024-05-09T09:48:49.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2025-03-03T21:20:43.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/xygeni-sensor-plugin",
+  "sha1": "WbzWtHNvqXaUPZGBBWe5qEGtClg=",
+  "sha256": "xu38LK7e7cyLELASabuhPK2pc09cwiej0bCiGYSQdk4=",
+  "size": 107239,
+  "title": "Xygeni Sensor",
+  "url": "https://updates.jenkins.io/download/plugins/xygeni-sensor/1.4/xygeni-sensor.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/xygeni-sensor"
+}

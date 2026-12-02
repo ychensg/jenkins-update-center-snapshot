@@ -1,0 +1,37 @@
+{
+  "buildDate": "Oct 28, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "This plugin provides a <a href=\"https://github.com/jenkinsci/lib-commons-httpclient\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">patched version</a> of the deprecated <a href=\"https://hc.apache.org/httpclient-legacy/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Commons HttpClient 3.x</a> library for use by other plugins.",
+  "gav": "io.jenkins.plugins:commons-httpclient3-api:3.1-3",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/commons-httpclient3-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/commons-httpclient3-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "api-plugin"
+  ],
+  "name": "commons-httpclient3-api",
+  "popularity": 15238,
+  "releaseTimestamp": "2022-10-28T13:33:21.00Z",
+  "requiredCore": "2.319.1",
+  "scm": "https://github.com/jenkinsci/commons-httpclient3-api-plugin",
+  "sha1": "cdl9y5qJarCczclhX7958ysBt68=",
+  "sha256": "tnajBGqOLMe+7f25QInr065BSIHxQ18ALSKTuH6/mC0=",
+  "size": 602659,
+  "title": "Commons HttpClient 3.x API",
+  "url": "https://updates.jenkins.io/download/plugins/commons-httpclient3-api/3.1-3/commons-httpclient3-api.hpi",
+  "version": "3.1-3",
+  "wiki": "https://plugins.jenkins.io/commons-httpclient3-api"
+}

@@ -1,0 +1,110 @@
+{
+  "buildDate": "Oct 22, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "SQS module for the <a href=\"https://aws.amazon.com/sdk-for-java/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">AWS SDK for Java</a>.",
+  "gav": "io.jenkins.plugins.aws-java-sdk2:aws-java-sdk2-sqs:2.56.0-80.v7a_7cdf2f4dc8",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29620/aws-java-sdk2-sqs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29620"
+    }
+  ],
+  "labels": [],
+  "name": "aws-java-sdk2-sqs",
+  "popularity": 82,
+  "previousTimestamp": "2026-10-22T10:13:39.00Z",
+  "previousVersion": "2.55.13-78.ve180cdfb_f321",
+  "releaseTimestamp": "2026-10-22T11:16:26.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/aws-java-sdk2-plugin",
+  "sha1": "jQr8Ww9AGBOw3clHFz2jTISqka4=",
+  "sha256": "F01e/ZR3bP7q+vl+uJVvItMhZqaumjNrIChyDlWD0XM=",
+  "size": 742137,
+  "title": "Amazon Web Services SDK 2 :: SQS",
+  "url": "https://updates.jenkins.io/download/plugins/aws-java-sdk2-sqs/2.56.0-80.v7a_7cdf2f4dc8/aws-java-sdk2-sqs.hpi",
+  "version": "2.56.0-80.v7a_7cdf2f4dc8",
+  "wiki": "https://plugins.jenkins.io/aws-java-sdk2-sqs"
+}

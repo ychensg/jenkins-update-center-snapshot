@@ -1,0 +1,42 @@
+{
+  "buildDate": "May 07, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "This plugin is a shared library. It provides the PostgreSQL jar so that other plugins can consume PostgreSQL without duplication and without classpath collisions.",
+  "gav": "io.jenkins.plugins:postgresql-api:42.7.11-94.v50c5c1c8f3b_d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/postgresql-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/postgresql-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "postgresql-api",
+  "popularity": 1250,
+  "previousTimestamp": "2025-06-12T09:06:08.00Z",
+  "previousVersion": "42.7.7-67.v70a_30b_84f58b_",
+  "releaseTimestamp": "2026-05-07T21:08:11.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/postgresql-api-plugin",
+  "sha1": "+ibxOAau+WlW3coZ5dpjP1CnFJ4=",
+  "sha256": "YNO7MzSeaWfI01+5H7wKqKnLV9xm/n1Vycz2MZomWbk=",
+  "size": 1072042,
+  "title": "PostgreSQL API",
+  "url": "https://updates.jenkins.io/download/plugins/postgresql-api/42.7.11-94.v50c5c1c8f3b_d/postgresql-api.hpi",
+  "version": "42.7.11-94.v50c5c1c8f3b_d",
+  "wiki": "https://plugins.jenkins.io/postgresql-api"
+}

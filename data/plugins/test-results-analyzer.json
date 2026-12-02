@@ -1,0 +1,68 @@
+{
+  "buildDate": "Oct 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "6.1.0-1321.v86c4c5114494"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1437.v12280a_c49b_50"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "ayyYoSam"
+    }
+  ],
+  "excerpt": "This plugin shows history of test execution results in a tabular or graphical format.",
+  "gav": "org.jenkins-ci.plugins:test-results-analyzer:353.vea_f73668d8b_5",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/test-results-analyzer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/test-results-analyzer-plugin/issues"
+    }
+  ],
+  "labels": [
+    "report"
+  ],
+  "name": "test-results-analyzer",
+  "popularity": 6093,
+  "previousTimestamp": "2026-10-10T16:12:59.00Z",
+  "previousVersion": "345.v858c49f16cf1",
+  "releaseTimestamp": "2026-10-19T22:57:25.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/test-results-analyzer-plugin",
+  "sha1": "1UuI8Re2UFGb93FxjrAxR9qD0IU=",
+  "sha256": "laEOLONcGm0r0dBb8IVfMYMlemdoJjP4NyLq7aLkbBc=",
+  "size": 479310,
+  "title": "Test Results Analyzer",
+  "url": "https://updates.jenkins.io/download/plugins/test-results-analyzer/353.vea_f73668d8b_5/test-results-analyzer.hpi",
+  "version": "353.vea_f73668d8b_5",
+  "wiki": "https://plugins.jenkins.io/test-results-analyzer"
+}

@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 06, 2017",
+  "compatibleSinceVersion": "4.0",
+  "dependencies": [
+    {
+      "name": "rake",
+      "optional": false,
+      "version": "1.8.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pkuczynski",
+      "name": "Piotr Kuczynski"
+    }
+  ],
+  "excerpt": "This plugin integrates a bunch of ruby coverage tools (Rcov, Saikuro, Rails stats...) to Jenkins. Currently it just supports Rcov reports.",
+  "gav": "org.jenkins-ci.plugins:rubyMetrics:1.6.5",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rubymetrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rubymetrics-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15573/rubyMetrics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15573"
+    }
+  ],
+  "labels": [
+    "report",
+    "ruby"
+  ],
+  "name": "rubyMetrics",
+  "popularity": 354,
+  "previousTimestamp": "2016-09-29T13:25:54.00Z",
+  "previousVersion": "1.6.4",
+  "releaseTimestamp": "2017-02-06T23:25:54.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/rubyMetrics-plugin",
+  "sha1": "i9XeJAlbyq5PZGAFdO4K80XIp+8=",
+  "sha256": "ddWEG9sm4QpXvN1v0AefOlkxQO7LKbv93wE/w3YtS9A=",
+  "size": 447549,
+  "title": "RubyMetrics",
+  "url": "https://updates.jenkins.io/download/plugins/rubyMetrics/1.6.5/rubyMetrics.hpi",
+  "version": "1.6.5",
+  "wiki": "https://plugins.jenkins.io/rubyMetrics"
+}

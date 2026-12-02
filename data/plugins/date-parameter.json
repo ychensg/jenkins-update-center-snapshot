@@ -1,0 +1,41 @@
+{
+  "buildDate": "Jan 13, 2025",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "leejaycoke",
+      "name": "JuHyun Lee"
+    }
+  ],
+  "excerpt": "This plugin allows build parameters with dynamically generated date values.",
+  "gav": "me.leejay.jenkins:date-parameter:58.v0ee8d1c59323",
+  "health": 59,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/date-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/date-parameter-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22924/date-parameter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22924"
+    }
+  ],
+  "labels": [],
+  "name": "date-parameter",
+  "popularity": 3933,
+  "previousTimestamp": "2018-10-23T00:49:24.00Z",
+  "previousVersion": "0.0.4",
+  "releaseTimestamp": "2025-01-13T09:01:01.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/date-parameter-plugin",
+  "sha1": "eHUSOvilepLoFlsAWtqcUV7cIgw=",
+  "sha256": "vcTj6y5/tE5kWf2MGAv8Di3ORHrYsrdaRXF0qEOIw9Q=",
+  "size": 533873,
+  "title": "Date Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/date-parameter/58.v0ee8d1c59323/date-parameter.hpi",
+  "version": "58.v0ee8d1c59323",
+  "wiki": "https://plugins.jenkins.io/date-parameter"
+}

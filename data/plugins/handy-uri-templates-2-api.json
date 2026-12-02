@@ -1,0 +1,52 @@
+{
+  "buildDate": "Nov 28, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.13.0-93.v9934da_29b_a_e9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jetersen",
+      "name": "Joseph Petersen"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    }
+  ],
+  "excerpt": "Bundles Handy Uri Templates 2.x and allows it to be used by Jenkins plugins",
+  "gav": "org.jenkins-ci.plugins:handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23421/handy-uri-templates-2-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23421"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "handy-uri-templates-2-api",
+  "popularity": 71537,
+  "previousTimestamp": "2025-02-25T17:36:25.00Z",
+  "previousVersion": "2.1.8-36.v85e4cb_234a_13",
+  "releaseTimestamp": "2025-11-28T16:15:16.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/handy-uri-templates-2-api-plugin",
+  "sha1": "ZQwh9ka57y0KkuzLUrL8z6Iv2nY=",
+  "sha256": "LliBQQsLymSPt4yJC/2Lg8RuT/THeCNctY4otF2JsQ4=",
+  "size": 46988,
+  "title": "Handy Uri Templates 2.x API",
+  "url": "https://updates.jenkins.io/download/plugins/handy-uri-templates-2-api/2.1.8-38.vcea_5d521d5f3/handy-uri-templates-2-api.hpi",
+  "version": "2.1.8-38.vcea_5d521d5f3",
+  "wiki": "https://plugins.jenkins.io/handy-uri-templates-2-api"
+}

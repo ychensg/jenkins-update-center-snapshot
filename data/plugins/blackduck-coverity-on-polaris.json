@@ -1,0 +1,100 @@
+{
+  "buildDate": "Mar 12, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.12.0-129.v99a_50df237f7"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.11.0-41.v019fcf6125dc"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.9.0-58.v62e3e85b_a_655"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1336.vee415d95c521"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "926.v9f4f9b_b_98c19"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-208.v438351942757"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1371.vfee6b_095f0a_3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.17.0-379.v02de8ec9f64c"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zaman_akib",
+      "name": "Akib"
+    },
+    {
+      "developerId": "saraf",
+      "name": "Rohit"
+    },
+    {
+      "developerId": "bdsoss",
+      "name": "Black Duck Software"
+    }
+  ],
+  "excerpt": "Black Duck Coverity on Polaris",
+  "gav": "io.jenkins.plugins:blackduck-coverity-on-polaris:2.0.1",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blackduck-coverity-on-polaris-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blackduck-coverity-on-polaris-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "blackduck-coverity-on-polaris",
+  "popularity": 124,
+  "previousTimestamp": "2024-12-05T07:06:23.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2025-03-12T09:48:14.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/blackduck-coverity-on-polaris-plugin",
+  "sha1": "DzT78D6UJs4dge3RcyfA5oF7Gjc=",
+  "sha256": "4XIrjdM0TCkDqxjPH0/OV74ZQeab+lwDcz87m8KjVV4=",
+  "size": 2427829,
+  "title": "Black Duck Coverity on Polaris",
+  "url": "https://updates.jenkins.io/download/plugins/blackduck-coverity-on-polaris/2.0.1/blackduck-coverity-on-polaris.hpi",
+  "version": "2.0.1",
+  "wiki": "https://plugins.jenkins.io/blackduck-coverity-on-polaris"
+}

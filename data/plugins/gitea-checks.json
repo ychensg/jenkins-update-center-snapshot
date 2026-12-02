@@ -1,0 +1,71 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "422.vc7e8b_51488c6"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1341.v039f146993d9"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4376.v30c8c00684a_3"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "gitea",
+      "optional": false,
+      "version": "288.v41a_62fb_689a_c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "viceice",
+      "name": "Michael Kriese"
+    }
+  ],
+  "excerpt": "This plugin provides Gitea commit checks API for other plugins.",
+  "gav": "io.jenkins.plugins:gitea-checks:608.685.va_cd13382c560",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitea-checks-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitea-checks-plugin/issues"
+    }
+  ],
+  "labels": [
+    "notifier",
+    "post-build",
+    "report"
+  ],
+  "name": "gitea-checks",
+  "popularity": 994,
+  "previousTimestamp": "2026-11-30T13:25:52.00Z",
+  "previousVersion": "607.684.va_2dd308888b_f",
+  "releaseTimestamp": "2026-11-30T14:10:24.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/gitea-checks-plugin",
+  "sha1": "ITzzES86Hp+fTVcgkr7S8qHzlFY=",
+  "sha256": "rVigP0xb+eOcaHuqTH9MOX033/2mHTR/jIEG2x1C5t8=",
+  "size": 26917,
+  "title": "Gitea Checks",
+  "url": "https://updates.jenkins.io/download/plugins/gitea-checks/608.685.va_cd13382c560/gitea-checks.hpi",
+  "version": "608.685.va_cd13382c560",
+  "wiki": "https://plugins.jenkins.io/gitea-checks"
+}

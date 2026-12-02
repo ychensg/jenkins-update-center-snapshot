@@ -1,0 +1,42 @@
+{
+  "buildDate": "Feb 27, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ahmed_s",
+      "name": "Ahmed"
+    }
+  ],
+  "excerpt": "This Jenkins plugin allows you to browse compressed files in the artifacts list. The decompression process is performed on the client-side for less labor on the server.",
+  "gav": "io.jenkins.plugins:compressed_files_viewer:39.v02dcd6a4a70e",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/compressed_files_viewer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compressed_files_viewer-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "compressed_files_viewer",
+  "popularity": 54,
+  "previousTimestamp": "2022-02-27T16:14:04.00Z",
+  "previousVersion": "36.vc0128e31d2d9",
+  "releaseTimestamp": "2022-02-27T21:59:31.00Z",
+  "requiredCore": "2.277.4",
+  "scm": "https://github.com/jenkinsci/compressed_files_viewer-plugin",
+  "sha1": "RuOtUQB0IS5SbLS3ZZTkNzhnJLs=",
+  "sha256": "HpjO65SOIjupvptjEnMyYpRlRL97dq/QcQUHMMw8F5c=",
+  "size": 88411,
+  "title": "Compressed Files Viewer",
+  "url": "https://updates.jenkins.io/download/plugins/compressed_files_viewer/39.v02dcd6a4a70e/compressed_files_viewer.hpi",
+  "version": "39.v02dcd6a4a70e",
+  "wiki": "https://plugins.jenkins.io/compressed_files_viewer"
+}

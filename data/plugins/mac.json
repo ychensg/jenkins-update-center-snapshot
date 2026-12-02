@@ -1,0 +1,59 @@
+{
+  "buildDate": "Oct 08, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.9"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.34"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "1.6"
+    },
+    {
+      "name": "trilead-api",
+      "optional": false,
+      "version": "1.0.8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mat1e",
+      "name": "mat1e"
+    }
+  ],
+  "excerpt": "Allows to setup Mac as Jenkins agents. It create ephemeral jenkins agent on the mac configured. All resources are removed after the build.",
+  "gav": "fr.edf.jenkins.plugins:mac:1.6.1",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26226/mac",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26226"
+    }
+  ],
+  "labels": [
+    "cloud"
+  ],
+  "name": "mac",
+  "popularity": 278,
+  "previousTimestamp": "2022-09-23T16:18:31.00Z",
+  "previousVersion": "1.5.2",
+  "releaseTimestamp": "2022-10-08T19:20:11.00Z",
+  "requiredCore": "2.235.1",
+  "scm": "https://github.com/jenkinsci/mac-plugin",
+  "sha1": "GU2ywEFLSACTg+L8WjBQK6gQlbQ=",
+  "sha256": "5bANX6DhAzbhBUMdeuz9XYb4UVd3CrVx40HUZ2IdtR8=",
+  "size": 386073,
+  "title": "Mac",
+  "url": "https://updates.jenkins.io/download/plugins/mac/1.6.1/mac.hpi",
+  "version": "1.6.1",
+  "wiki": "https://plugins.jenkins.io/mac"
+}

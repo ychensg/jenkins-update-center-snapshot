@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 05, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    }
+  ],
+  "excerpt": "This plugin is a shared library. It provides the MySQL Connector Java (v9.7.0) jar so that other plugins can consume MySQL Connector Java without duplication and without classpath collisions.",
+  "gav": "io.jenkins.plugins:mysql-api:9.7.0-93.v116e5451fd05",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25425/mysql-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25425"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "mysql-api",
+  "popularity": 1288,
+  "previousTimestamp": "2026-02-01T15:05:16.00Z",
+  "previousVersion": "9.6.0-83.v04c82b_70c653",
+  "releaseTimestamp": "2026-10-05T09:19:22.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/mysql-api-plugin",
+  "sha1": "l+GX6kbkZlls2gHFEvwH5JiFitk=",
+  "sha256": "Xmu5Yf8sZU1/+1Pr9CyiVaZPPRwNjrkKvOzHfAVNEDk=",
+  "size": 4211276,
+  "title": "MySQL API",
+  "url": "https://updates.jenkins.io/download/plugins/mysql-api/9.7.0-93.v116e5451fd05/mysql-api.hpi",
+  "version": "9.7.0-93.v116e5451fd05",
+  "wiki": "https://plugins.jenkins.io/mysql-api"
+}

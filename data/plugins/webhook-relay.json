@@ -1,0 +1,54 @@
+{
+  "buildDate": "Aug 26, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "rusenask",
+      "name": "Karolis"
+    }
+  ],
+  "excerpt": "Receives webhooks through a Webhook Relay bucket and forwards them to Jenkins over an outbound connection. Enables GitHub, GitLab, Bitbucket, and Gitea webhook integration without exposing Jenkins to the public internet, while keeping every delivery visible on the bucket&#39;s logs page.",
+  "gav": "io.jenkins.plugins:webhook-relay:27.vcd2e7fa_e00c6",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/webhook-relay-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/webhook-relay-plugin/issues"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "external",
+    "github",
+    "gitlab",
+    "trigger",
+    "webhook"
+  ],
+  "name": "webhook-relay",
+  "popularity": 0,
+  "previousTimestamp": "2026-06-25T13:46:35.00Z",
+  "previousVersion": "24.va_6f4e79b_cc96",
+  "releaseTimestamp": "2026-08-26T12:23:23.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/webhook-relay-plugin",
+  "sha1": "G8DrFDsoYvoZaU8kWBk4h3wRcvA=",
+  "sha256": "U+ZOCJXfxnf7l5GE68qM2x3xaxsKiUif4q66lTXuaD8=",
+  "size": 171873,
+  "title": "Webhook Relay",
+  "url": "https://updates.jenkins.io/download/plugins/webhook-relay/27.vcd2e7fa_e00c6/webhook-relay.hpi",
+  "version": "27.vcd2e7fa_e00c6",
+  "wiki": "https://plugins.jenkins.io/webhook-relay"
+}

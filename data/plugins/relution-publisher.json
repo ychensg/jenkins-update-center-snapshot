@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jul 12, 2016",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mway_solutions",
+      "name": "mway solutions"
+    }
+  ],
+  "excerpt": "This plugin adds the ability to automatically upload and publish build artifacts on a Relution Enterprise App Store, making them available to developers, testers and/or users.",
+  "gav": "org.jenkins-ci.plugins:relution-publisher:1.24",
+  "health": 13,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18126/relution-publisher",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18126"
+    }
+  ],
+  "labels": [
+    "post-build",
+    "upload"
+  ],
+  "name": "relution-publisher",
+  "popularity": 13,
+  "previousTimestamp": "2016-06-30T11:15:33.00Z",
+  "previousVersion": "1.23",
+  "releaseTimestamp": "2016-07-12T15:29:47.00Z",
+  "requiredCore": "1.626",
+  "scm": "https://github.com/jenkinsci/relution-publisher-plugin",
+  "sha1": "ETKwYIMtMOvS5tDN9IXLuyHh0Z4=",
+  "sha256": "CG/8nHJWs6/5nTBcPVhgT2P0roCRBfe4OnFRmOtA9rM=",
+  "size": 3597985,
+  "title": "Relution Enterprise Appstore Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/relution-publisher/1.24/relution-publisher.hpi",
+  "version": "1.24",
+  "wiki": "https://plugins.jenkins.io/relution-publisher"
+}

@@ -1,0 +1,98 @@
+{
+  "buildDate": "Sep 23, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.17.0-84.vb_b_938040b_078"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.0-153.v91dcd89e2a_22"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-2"
+    },
+    {
+      "name": "json-api",
+      "optional": false,
+      "version": "20250107-125.v28b_a_ffa_eb_f01"
+    },
+    {
+      "name": "json-path-api",
+      "optional": false,
+      "version": "2.9.0-138.vc943da_d833b_6"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-183.va_87fc7a_89810"
+    },
+    {
+      "name": "select2-api",
+      "optional": false,
+      "version": "4.0.13-8"
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "optional": true,
+      "version": "162.v0e6ec0fcfcf6"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1408.va_622a_b_f5b_1b_1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "h1dden_da3m0n",
+      "name": "K3rnelPan1c"
+    },
+    {
+      "developerId": "mymarche",
+      "name": "Mikhail Marchenko"
+    }
+  ],
+  "excerpt": "A simple Jenkins parameter plugin that offers a list of values based on a REST call response.",
+  "gav": "io.jenkins.plugins:rest-list-parameter:384.v00b_8d196d840",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/rest-list-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rest-list-parameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter"
+  ],
+  "name": "rest-list-parameter",
+  "popularity": 374,
+  "previousTimestamp": "2026-09-22T19:51:15.00Z",
+  "previousVersion": "382.v70ea_93a_81a_7e",
+  "releaseTimestamp": "2026-09-23T18:43:27.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/rest-list-parameter-plugin",
+  "sha1": "UJwmUkb5wfUiQBBfQj8in//DDck=",
+  "sha256": "Uczn96rk1ectnNTqk8Fi/plEBzNn9r2ZIjn92KjkaKA=",
+  "size": 123869,
+  "title": "REST List Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/rest-list-parameter/384.v00b_8d196d840/rest-list-parameter.hpi",
+  "version": "384.v00b_8d196d840",
+  "wiki": "https://plugins.jenkins.io/rest-list-parameter"
+}

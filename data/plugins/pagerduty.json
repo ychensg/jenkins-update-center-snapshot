@@ -1,0 +1,54 @@
+{
+  "buildDate": "Nov 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.3.7"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "359.vb_cde11682e0c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alexanderlz",
+      "name": "Alexander Leibzon"
+    }
+  ],
+  "excerpt": "This plugin can trigger PagerDuty incidents.",
+  "gav": "org.jenkins-ci.plugins:pagerduty:0.8.0",
+  "health": 95,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20842/pagerduty",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20842"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "pagerduty",
+  "popularity": 825,
+  "previousTimestamp": "2022-12-15T21:48:48.00Z",
+  "previousVersion": "0.7.1",
+  "releaseTimestamp": "2026-11-23T23:27:30.00Z",
+  "requiredCore": "2.379",
+  "scm": "https://github.com/jenkinsci/pagerduty-plugin",
+  "sha1": "o7GM4OVoT2I4/a/Hzj1WC8mVYEA=",
+  "sha256": "31oTmffu//qCzYuL928rJwnPsfNa2Nhk5uxBr/HtXq0=",
+  "size": 2192266,
+  "title": "PagerDuty",
+  "url": "https://updates.jenkins.io/download/plugins/pagerduty/0.8.0/pagerduty.hpi",
+  "version": "0.8.0",
+  "wiki": "https://plugins.jenkins.io/pagerduty"
+}

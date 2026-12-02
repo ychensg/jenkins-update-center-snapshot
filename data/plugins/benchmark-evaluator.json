@@ -1,0 +1,46 @@
+{
+  "buildDate": "Aug 01, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lehmann_fabian",
+      "name": "Fabian Lehmann"
+    },
+    {
+      "developerId": "martingrambow",
+      "name": "Martin Grambow"
+    }
+  ],
+  "excerpt": "This plugin loads benchmark results in Jenkins and evaluates them.<br /> To decide on the build status, upper and lower bounds for concrete metrics and relative changes can be set.<br /> The results can be viewed in tables and line diagrams. The configuration is done via a graphical user interface.",
+  "gav": "io.jenkins.plugins:benchmark-evaluator:99.v2b_ee548fa_f54",
+  "health": 64,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24727/benchmark-evaluator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24727"
+    }
+  ],
+  "labels": [],
+  "name": "benchmark-evaluator",
+  "popularity": 34,
+  "previousTimestamp": "2021-01-10T18:52:27.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2024-08-01T19:28:16.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/benchmark-evaluator-plugin",
+  "sha1": "nGgRWvnLSOp2Q3gk9qCBGwpvSh0=",
+  "sha256": "SsBEOMFtF/tFXRxG7msW9suArPnalFFOtY2B+Y7qDfM=",
+  "size": 467300,
+  "title": "Benchmark Evaluator",
+  "url": "https://updates.jenkins.io/download/plugins/benchmark-evaluator/99.v2b_ee548fa_f54/benchmark-evaluator.hpi",
+  "version": "99.v2b_ee548fa_f54",
+  "wiki": "https://plugins.jenkins.io/benchmark-evaluator"
+}

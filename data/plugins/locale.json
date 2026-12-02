@@ -1,0 +1,43 @@
+{
+  "buildDate": "Apr 25, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "This plugin lets you control the language of Jenkins.",
+  "gav": "io.jenkins.plugins:locale:641.v84f22d75fd8b_",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/locale-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/locale-plugin/issues"
+    }
+  ],
+  "labels": [
+    "localization",
+    "ui"
+  ],
+  "name": "locale",
+  "popularity": 22023,
+  "previousTimestamp": "2025-10-31T16:13:28.00Z",
+  "previousVersion": "614.va_6a_5a_1a_f2b_38",
+  "releaseTimestamp": "2026-04-25T08:29:01.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/locale-plugin",
+  "sha1": "i18vCsvATLY+IhCtWL/bxlYJcQo=",
+  "sha256": "vEYOlfrUrgl4PxUeRIAEmDfqAt4ZDkgxpp+2pAouCGU=",
+  "size": 19100,
+  "title": "Locale",
+  "url": "https://updates.jenkins.io/download/plugins/locale/641.v84f22d75fd8b_/locale.hpi",
+  "version": "641.v84f22d75fd8b_",
+  "wiki": "https://plugins.jenkins.io/locale"
+}

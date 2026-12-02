@@ -1,0 +1,44 @@
+{
+  "buildDate": "Feb 19, 2016",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "nested-view",
+      "optional": false,
+      "version": "1.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "todderz",
+      "name": "Alistair Todd"
+    }
+  ],
+  "excerpt": "This plugin allows custom labels and colours on view tabs to show job status information.",
+  "gav": "org.jenkins-ci.plugins:custom-view-tabs:1.3",
+  "health": 40,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18140/custom-view-tabs",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18140"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "custom-view-tabs",
+  "popularity": 566,
+  "previousTimestamp": "2016-02-19T14:49:40.00Z",
+  "previousVersion": "1.1",
+  "releaseTimestamp": "2016-02-19T15:24:40.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/custom-view-tabs-plugin",
+  "sha1": "ve6kbpCvuI7/Af9OpzjlPTKjHgk=",
+  "sha256": "xpiHvcey2EEFMNqF1y9SM0VJ6aI5DrLyXbx0TdDeCfo=",
+  "size": 23655,
+  "title": "Custom View Tabs",
+  "url": "https://updates.jenkins.io/download/plugins/custom-view-tabs/1.3/custom-view-tabs.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/custom-view-tabs"
+}

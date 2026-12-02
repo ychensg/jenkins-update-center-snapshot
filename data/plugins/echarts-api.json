@@ -1,0 +1,74 @@
+{
+  "buildDate": "Sep 10, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.8-1048.va_c299057e35c"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "7.3.1-1013.v0835a_879ec6d"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.2.2-96.v599957900a_1a_"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "7.1341.v039f146993d9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://echarts.apache.org/en/index.html\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">ECharts</a> for Jenkins Plugins, a JavaScript visualization tool to create intuitive, interactive, and highly-customizable charts.",
+  "gav": "io.jenkins.plugins:echarts-api:6.1.0-1321.v86c4c5114494",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/echarts-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/echarts-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "echarts-api",
+  "popularity": 214946,
+  "previousTimestamp": "2026-09-10T10:20:54.00Z",
+  "previousVersion": "6.1.0-1319.v4368a_b_c673b_3",
+  "releaseTimestamp": "2026-09-10T12:57:19.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/echarts-api-plugin",
+  "sha1": "0IUftsxSGoDZ9d21hwUZZ4Kl6xQ=",
+  "sha256": "KAZjgG/WU4oWKE/GFmikKvQnK36Wtm9I7IJAmXXP9Rs=",
+  "size": 5787417,
+  "title": "ECharts API",
+  "url": "https://updates.jenkins.io/download/plugins/echarts-api/6.1.0-1321.v86c4c5114494/echarts-api.hpi",
+  "version": "6.1.0-1321.v86c4c5114494",
+  "wiki": "https://plugins.jenkins.io/echarts-api"
+}

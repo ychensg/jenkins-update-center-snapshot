@@ -1,0 +1,65 @@
+{
+  "buildDate": "Sep 08, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.39"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.12"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.33"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "scoheb",
+      "name": "Scott Hebert"
+    }
+  ],
+  "excerpt": "Submit and monitor Fedora Module Build System requests",
+  "gav": "org.jenkins-ci.plugins:fedora-module-build-system:1.0.1",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23127/fedora-module-build-system",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23127"
+    }
+  ],
+  "labels": [],
+  "name": "fedora-module-build-system",
+  "popularity": 0,
+  "releaseTimestamp": "2017-09-08T21:27:26.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/fedora-module-build-system-plugin",
+  "sha1": "bMprZBckXgn/m4mqJFlErxhSC5g=",
+  "sha256": "1FAgEEP/T34WPgQQJhuS6VjtQZLPV39dNrcsyo+kmcI=",
+  "size": 1841529,
+  "title": "Fedora Module Build System",
+  "url": "https://updates.jenkins.io/download/plugins/fedora-module-build-system/1.0.1/fedora-module-build-system.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/fedora-module-build-system"
+}

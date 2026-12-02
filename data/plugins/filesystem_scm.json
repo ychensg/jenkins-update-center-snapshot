@@ -1,0 +1,59 @@
+{
+  "buildDate": "Apr 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "jdk-tool",
+      "optional": false,
+      "version": "83.v417146707a_3d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "guymeron",
+      "name": "Guy"
+    }
+  ],
+  "excerpt": "File System SCM",
+  "gav": "hudson.plugins.filesystem_scm:filesystem_scm:140.v4b_9cf7539443",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15698/filesystem_scm",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15698"
+    }
+  ],
+  "labels": [
+    "scm",
+    "scm-related"
+  ],
+  "name": "filesystem_scm",
+  "popularity": 1154,
+  "previousTimestamp": "2025-12-02T12:20:06.00Z",
+  "previousVersion": "136.v5d460f6eb_d86",
+  "releaseTimestamp": "2026-04-09T22:02:45.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/filesystem_scm-plugin",
+  "sha1": "Fb/bT4l//BhfCjhWW4574PaP8oY=",
+  "sha256": "7KVLbyWr1ZPQ1YmJIB+4DNsyxg0qwWo6BUi2MwYksv4=",
+  "size": 59972,
+  "title": "File System SCM",
+  "url": "https://updates.jenkins.io/download/plugins/filesystem_scm/140.v4b_9cf7539443/filesystem_scm.hpi",
+  "version": "140.v4b_9cf7539443",
+  "wiki": "https://plugins.jenkins.io/filesystem_scm"
+}

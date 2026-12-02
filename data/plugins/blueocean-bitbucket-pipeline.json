@@ -1,0 +1,108 @@
+{
+  "buildDate": "Aug 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "blueocean-commons",
+      "optional": false,
+      "version": "1.27.26"
+    },
+    {
+      "name": "blueocean-pipeline-api-impl",
+      "optional": false,
+      "version": "1.27.26"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "936.4.0"
+    },
+    {
+      "name": "pubsub-light",
+      "optional": false,
+      "version": "1.19"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "michaelneale",
+      "name": "Michael Neale"
+    },
+    {
+      "developerId": "vivek",
+      "name": "Vivek Pandey"
+    },
+    {
+      "developerId": "kzantow",
+      "name": "Keith Zantow"
+    },
+    {
+      "developerId": "davidbees",
+      "name": "David Lin"
+    },
+    {
+      "developerId": "richbg",
+      "name": "Benjamin RIch"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "tscherler",
+      "name": "Thorsten Scherler"
+    }
+  ],
+  "excerpt": "BlueOcean Bitbucket pipeline creator",
+  "gav": "io.jenkins.blueocean:blueocean-bitbucket-pipeline:1.27.26",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "blueocean-bitbucket-pipeline",
+  "popularity": 49413,
+  "previousTimestamp": "2025-11-26T05:38:06.00Z",
+  "previousVersion": "1.27.25",
+  "releaseTimestamp": "2026-08-08T08:18:25.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/blueocean-plugin",
+  "sha1": "++XtnZlpM6cDZyFySvhOCAbuIPk=",
+  "sha256": "dVc4obUbGFnZRM1cPWNBwd0b3VIMLKoIwVcUavtUz0U=",
+  "size": 94363,
+  "title": "Bitbucket Pipeline for Blue Ocean",
+  "url": "https://updates.jenkins.io/download/plugins/blueocean-bitbucket-pipeline/1.27.26/blueocean-bitbucket-pipeline.hpi",
+  "version": "1.27.26",
+  "wiki": "https://plugins.jenkins.io/blueocean-bitbucket-pipeline"
+}

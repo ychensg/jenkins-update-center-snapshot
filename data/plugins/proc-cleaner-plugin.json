@@ -1,0 +1,54 @@
+{
+  "buildDate": "Oct 01, 2021",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.9"
+    },
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vjuranek",
+      "name": "vjuranek"
+    },
+    {
+      "developerId": "pajasoft",
+      "name": "Pavel Janoušek"
+    }
+  ],
+  "excerpt": "Kill running processes before and after build.",
+  "gav": "org.jenkins-ci.plugins:proc-cleaner-plugin:2.4",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19321/proc-cleaner-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19321"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "proc-cleaner-plugin",
+  "popularity": 105,
+  "previousTimestamp": "2020-02-10T14:48:34.00Z",
+  "previousVersion": "2.3",
+  "releaseTimestamp": "2021-10-01T13:48:18.00Z",
+  "requiredCore": "1.642",
+  "scm": "https://github.com/jenkinsci/proc-cleaner-plugin",
+  "sha1": "kB5W4TfEnY25Ss4YDYtjGRRBzNg=",
+  "sha256": "upMO/uCFDapfZ8V6YBA6SyCQUaKIRUlE0HejF71dAAk=",
+  "size": 54947,
+  "title": "Process cleaner",
+  "url": "https://updates.jenkins.io/download/plugins/proc-cleaner-plugin/2.4/proc-cleaner-plugin.hpi",
+  "version": "2.4",
+  "wiki": "https://plugins.jenkins.io/proc-cleaner-plugin"
+}

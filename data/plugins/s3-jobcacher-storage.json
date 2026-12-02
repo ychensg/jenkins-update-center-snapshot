@@ -1,0 +1,57 @@
+{
+  "buildDate": "Oct 31, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk-minimal",
+      "optional": false,
+      "version": "1.12.780-480.v4a_0819121a_9e"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "254.v978a_5e206a_d7"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.0-420.v8a_08b_d57ca_05"
+    },
+    {
+      "name": "jobcacher",
+      "optional": false,
+      "version": "732.ve164e3059a_a_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jonesbusy",
+      "name": "Valentin Delaye"
+    }
+  ],
+  "excerpt": "Extension of jobcacher plugin that add S3 for item storage.",
+  "gav": "io.jenkins.plugins:s3-jobcacher-storage:62.v260cb_8db_5b_fa_",
+  "health": 92,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "s3-jobcacher-storage",
+  "popularity": 83,
+  "previousTimestamp": "2025-07-31T11:59:10.00Z",
+  "previousVersion": "46.v54b_1e939c810",
+  "releaseTimestamp": "2025-10-31T17:09:05.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin",
+  "sha1": "tvCa5TtOAZFRBQjFp+Iib/ghFuk=",
+  "sha256": "6B665gpBJMjHikfB3zkKx0b+1FfOZGqbvBHa+DdthDA=",
+  "size": 51037,
+  "title": "Jobcacher S3 Storage Extension",
+  "url": "https://updates.jenkins.io/download/plugins/s3-jobcacher-storage/62.v260cb_8db_5b_fa_/s3-jobcacher-storage.hpi",
+  "version": "62.v260cb_8db_5b_fa_",
+  "wiki": "https://plugins.jenkins.io/s3-jobcacher-storage"
+}

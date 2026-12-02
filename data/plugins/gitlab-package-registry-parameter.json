@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 24, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.1-443.vc91f592333c4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlinops",
+      "name": "Lina"
+    }
+  ],
+  "excerpt": "Build parameter that lists package versions from a GitLab Package Registry project.",
+  "gav": "io.jenkins.plugins:gitlab-package-registry-parameter:14.v0b_06360ed477",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-package-registry-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-package-registry-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitlab-package-registry-parameter",
+  "popularity": 0,
+  "releaseTimestamp": "2026-08-24T09:01:19.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/gitlab-package-registry-parameter-plugin",
+  "sha1": "2+w0x7quwJoXP+D0ccdeeKG1EDk=",
+  "sha256": "fZl9KEQ5SJLYZRtUg3UsJuX7e8mD5oDY/dK3nvnP9k4=",
+  "size": 43455,
+  "title": "GitLab Package Registry Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-package-registry-parameter/14.v0b_06360ed477/gitlab-package-registry-parameter.hpi",
+  "version": "14.v0b_06360ed477",
+  "wiki": "https://plugins.jenkins.io/gitlab-package-registry-parameter"
+}

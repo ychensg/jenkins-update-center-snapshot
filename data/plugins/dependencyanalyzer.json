@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 02, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.424"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ejouvin",
+      "name": "Etienne Jouvin"
+    }
+  ],
+  "excerpt": "This plugin search for the depency:analyze results into the maven build output and summarize it.",
+  "gav": "org.jenkins-ci.plugins:dependencyanalyzer:0.7",
+  "health": 56,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15535/dependencyanalyzer",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15535"
+    }
+  ],
+  "labels": [
+    "maven",
+    "report"
+  ],
+  "name": "dependencyanalyzer",
+  "popularity": 937,
+  "previousTimestamp": "2011-02-15T00:18:41.00Z",
+  "previousVersion": "0.6",
+  "releaseTimestamp": "2014-10-02T13:53:49.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/dependency-analyzer-plugin",
+  "sha1": "Nm2KEA0tL3Tu3F44diF9Ew9G0C8=",
+  "sha256": "sb2QKpGdc+i5AaGsYaHe0b47gAPtdtha7Q6siWxbqIw=",
+  "size": 32806,
+  "title": "Dependency Analyzer",
+  "url": "https://updates.jenkins.io/download/plugins/dependencyanalyzer/0.7/dependencyanalyzer.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/dependencyanalyzer"
+}

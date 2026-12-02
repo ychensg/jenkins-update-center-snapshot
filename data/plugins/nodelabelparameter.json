@@ -1,0 +1,62 @@
+{
+  "buildDate": "Jan 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "parameterized-trigger",
+      "optional": true,
+      "version": "873.v8b_e37dd8418f"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "477.vd4f0dc3cb_cf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "imod",
+      "name": "Dominik Bartholdi"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    }
+  ],
+  "excerpt": "The node and label parameter plugin allows the node for a job to be selected dynamically.",
+  "gav": "org.jenkins-ci.plugins:nodelabelparameter:851.vd94e5048d321",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/nodelabelparameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nodelabelparameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "agent",
+    "parameter",
+    "slaves",
+    "trigger"
+  ],
+  "name": "nodelabelparameter",
+  "popularity": 15092,
+  "previousTimestamp": "2025-03-02T15:12:55.00Z",
+  "previousVersion": "759.vb_b_e95db_f3251",
+  "releaseTimestamp": "2026-01-16T15:17:01.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/nodelabelparameter-plugin",
+  "sha1": "x0ciEZD1SOhgUgoNanVeYv6PNEQ=",
+  "sha256": "ahmq/wMKaRjUDAck+mhCDPS046bv6ZxT0xWjHtJw9cU=",
+  "size": 70718,
+  "title": "Node and Label parameter",
+  "url": "https://updates.jenkins.io/download/plugins/nodelabelparameter/851.vd94e5048d321/nodelabelparameter.hpi",
+  "version": "851.vd94e5048d321",
+  "wiki": "https://plugins.jenkins.io/nodelabelparameter"
+}

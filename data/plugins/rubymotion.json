@@ -1,0 +1,29 @@
+{
+  "buildDate": "Sep 21, 2016",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "watson1978",
+      "name": "Shizuo Fujita"
+    }
+  ],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.ruby-plugins:rubymotion:1.17",
+  "health": 25,
+  "labels": [
+    "builder"
+  ],
+  "name": "rubymotion",
+  "popularity": 46,
+  "previousTimestamp": "2016-02-11T08:52:01.00Z",
+  "previousVersion": "1.16",
+  "releaseTimestamp": "2016-09-21T05:24:23.00Z",
+  "requiredCore": "1.609.1",
+  "sha1": "T1NL9vtHVS7go3yDCCzxv3umoKY=",
+  "sha256": "qAeJ3W5ogp0/utqPBBy5VNL7Trs2LOlBpfbzBNgDamE=",
+  "size": 11421,
+  "title": "RubyMotion",
+  "url": "https://updates.jenkins.io/download/plugins/rubymotion/1.17/rubymotion.hpi",
+  "version": "1.17",
+  "wiki": "https://plugins.jenkins.io/rubymotion"
+}

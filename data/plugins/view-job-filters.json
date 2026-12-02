@@ -1,0 +1,160 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.26"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "cvs",
+      "optional": true,
+      "version": "476.v1a_f0c9e7e218"
+    },
+    {
+      "name": "email-ext",
+      "optional": true,
+      "version": "1916.vc954a_f86ff21"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.7.0"
+    },
+    {
+      "name": "mailer",
+      "optional": true,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "matrix-auth",
+      "optional": true,
+      "version": "3.2.6"
+    },
+    {
+      "name": "matrix-project",
+      "optional": true,
+      "version": "849.v0cd64ed7e531"
+    },
+    {
+      "name": "subversion",
+      "optional": true,
+      "version": "1287.vd2d507146906"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "svenschoenung",
+      "name": "Sven Schoenung"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "amuniz",
+      "name": "Antonio Muñiz"
+    },
+    {
+      "developerId": "aneveux",
+      "name": "Antoine Neveux"
+    },
+    {
+      "developerId": "apuig",
+      "name": "Albert"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jgarciacloudbees",
+      "name": "Javier García"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "jpochat",
+      "name": "Jérôme Pochat"
+    },
+    {
+      "developerId": "mikecirioli",
+      "name": "mike cirioli"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    },
+    {
+      "developerId": "ranjitcs",
+      "name": "Ranjit"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "twasyl",
+      "name": "Thierry Wasylczenko"
+    },
+    {
+      "developerId": "vlatombe",
+      "name": "Vincent Latombe"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "pbuenoyerbes",
+      "name": "Pedro Bueno"
+    }
+  ],
+  "excerpt": "Create smart views with exactly the jobs you want. Your smart views can automatically include or exclude jobs by using things like the SCM path or type, the job type, build statuses or trends or triggers, relevance to the logged-in user, email recipients, Maven configuration, job parameterization, and user permissions. Mix and match filters to narrow down to exactly what you want.",
+  "gav": "org.jenkins-ci.plugins:view-job-filters:408.vb_ca_5e798e5b_5",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15736/view-job-filters",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15736"
+    }
+  ],
+  "labels": [
+    "emailext",
+    "maven",
+    "scm-related",
+    "ui",
+    "user"
+  ],
+  "name": "view-job-filters",
+  "popularity": 10046,
+  "previousTimestamp": "2025-12-31T19:58:22.00Z",
+  "previousVersion": "406.va_0ec67147ee2",
+  "releaseTimestamp": "2026-08-10T10:18:18.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/view-job-filters-plugin",
+  "sha1": "EQYEGlKWj3s0/EaFqy9PCUagcIc=",
+  "sha256": "X5Vjs/lU7998GhcyXDjEmwH3PjLxeseZGRLTu4ofnwk=",
+  "size": 1243213,
+  "title": "View Job Filters",
+  "url": "https://updates.jenkins.io/download/plugins/view-job-filters/408.vb_ca_5e798e5b_5/view-job-filters.hpi",
+  "version": "408.vb_ca_5e798e5b_5",
+  "wiki": "https://plugins.jenkins.io/view-job-filters"
+}

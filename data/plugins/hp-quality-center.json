@@ -1,0 +1,45 @@
+{
+  "buildDate": "Oct 18, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "faziom",
+      "name": "Michael Fazio"
+    }
+  ],
+  "excerpt": "HP Quality Center Plugin",
+  "gav": "org.jenkins-ci.plugins.qc:hp-quality-center:1.6",
+  "health": 46,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21444/hp-quality-center",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21444"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "post-build"
+  ],
+  "name": "hp-quality-center",
+  "popularity": 70,
+  "previousTimestamp": "2017-10-17T09:46:00.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2017-10-18T11:24:42.00Z",
+  "requiredCore": "1.642.4",
+  "scm": "https://github.com/jenkinsci/hp-quality-center-plugin",
+  "sha1": "pybE13sJIPtCYNEsSkwOeyLGVyo=",
+  "sha256": "4rq3nUWOpzYKIK1h7vAHUzua1l9tkv6NS+jV7lmqYQE=",
+  "size": 3752816,
+  "title": "HP ALM Quality Center",
+  "url": "https://updates.jenkins.io/download/plugins/hp-quality-center/1.6/hp-quality-center.hpi",
+  "version": "1.6",
+  "wiki": "https://plugins.jenkins.io/hp-quality-center"
+}

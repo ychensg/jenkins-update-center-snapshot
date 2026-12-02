@@ -1,0 +1,49 @@
+{
+  "buildDate": "Dec 21, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "785.v06b_7f47b_c631"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "321.vd7cc1f2a_52c8"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "olivergondza",
+      "name": "Oliver Gondža"
+    }
+  ],
+  "excerpt": "This plug-in sets an alias to builds for easier identification and <code>url</code> access.",
+  "gav": "org.jenkins-ci.plugins:build-alias-setter:44.vb_f626d6f2734",
+  "health": 65,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17478/build-alias-setter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17478"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "build-alias-setter",
+  "popularity": 201,
+  "previousTimestamp": "2022-12-21T10:36:27.00Z",
+  "previousVersion": "42.vc1a_d84c93275",
+  "releaseTimestamp": "2022-12-21T14:05:04.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/build-alias-setter-plugin",
+  "sha1": "TcvajrDyKpfzoalrusF8dvJ408Y=",
+  "sha256": "1YnTDnVdUF34wtaZP3BaH99PBMgk3y5Rs3mCQM9ma9M=",
+  "size": 23603,
+  "title": "Build Alias Setter",
+  "url": "https://updates.jenkins.io/download/plugins/build-alias-setter/44.vb_f626d6f2734/build-alias-setter.hpi",
+  "version": "44.vb_f626d6f2734",
+  "wiki": "https://plugins.jenkins.io/build-alias-setter"
+}

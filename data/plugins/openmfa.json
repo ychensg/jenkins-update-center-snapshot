@@ -1,0 +1,47 @@
+{
+  "buildDate": "Nov 24, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hexlianine",
+      "name": "Jenkins"
+    }
+  ],
+  "excerpt": "OpenMFA is a Jenkins plugin that adds TOTP-based MFA for interactive logins. It introduces setup, verification, and management flows for user accounts inside Jenkins. It provides the following features: TOTP MFA using authenticator apps (RFC 6238 compatible), such as Google Authenticator, Authy, or Microsoft Authenticator QR-based enrollment flow for end usersGlobal admin configuration for issuer and enforcementMFA user management page for administratorsSession-based MFA/2FA verification after primary loginBasic brute-force protection on code verification attemptsSupports Jenkins dark theme for all UI elements",
+  "gav": "io.jenkins.plugins:openmfa:128.vc19e508c9f96",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/openmfa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openmfa-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "openmfa",
+  "popularity": 64,
+  "previousTimestamp": "2026-03-29T09:00:49.00Z",
+  "previousVersion": "111.v347db_32e7f24",
+  "releaseTimestamp": "2026-11-24T03:51:10.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/openmfa-plugin",
+  "sha1": "a3rgpxWxocxZSfANacmAXQ1Or1E=",
+  "sha256": "JunOHR+S/Rj13Nr9gyyFUsdkghOzr9ENWDWYOgubd1I=",
+  "size": 4463943,
+  "title": "OpenMFA",
+  "url": "https://updates.jenkins.io/download/plugins/openmfa/128.vc19e508c9f96/openmfa.hpi",
+  "version": "128.vc19e508c9f96",
+  "wiki": "https://plugins.jenkins.io/openmfa"
+}

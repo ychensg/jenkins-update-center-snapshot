@@ -1,0 +1,51 @@
+{
+  "buildDate": "Mar 10, 2025",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "2.9.3-65.v6a_47d0f4d1fe"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "gschueler",
+      "name": "Greg Schueler"
+    },
+    {
+      "developerId": "ltoledo",
+      "name": "Luis Toledo"
+    }
+  ],
+  "excerpt": "This plugin is a Notifier (Publisher) that will talk to a <a href=\"http://www.rundeck.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Rundeck</a> instance (via its HTTP API) to schedule a job execution on Rundeck after a successful build on Jenkins.<br /> It is also a Jenkins Trigger, that will schedule a build on Jenkins after a job execution on Rundeck (using Rundeck WebHook Notification).<br /> In addition, it turns Jenkins into an <a href=\"http://rundeck.org/docs/manual/jobs.html#option-model-provider\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Option provider</a> for Rundeck, if you want to use your Jenkins build artifacts as an option to a Rundeck job.",
+  "gav": "org.jenkins-ci.plugins:rundeck:3.6.14",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15941/rundeck",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15941"
+    }
+  ],
+  "labels": [
+    "external",
+    "notifier",
+    "trigger"
+  ],
+  "name": "rundeck",
+  "popularity": 655,
+  "previousTimestamp": "2022-11-14T14:52:47.00Z",
+  "previousVersion": "3.6.13",
+  "releaseTimestamp": "2025-03-10T17:11:23.00Z",
+  "requiredCore": "2.346.3",
+  "scm": "https://github.com/jenkinsci/rundeck-plugin",
+  "sha1": "THbek5LqUJkuCxdx5QfxyHSHDaQ=",
+  "sha256": "j09Cu4ETNBCmgaADhzutDL61mKL0pWGtDpy2UjZIo6U=",
+  "size": 11303929,
+  "title": "Rundeck",
+  "url": "https://updates.jenkins.io/download/plugins/rundeck/3.6.14/rundeck.hpi",
+  "version": "3.6.14",
+  "wiki": "https://plugins.jenkins.io/rundeck"
+}

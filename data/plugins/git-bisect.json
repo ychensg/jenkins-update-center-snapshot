@@ -1,0 +1,51 @@
+{
+  "buildDate": "Jan 10, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "4.10.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "dorav",
+      "name": "dor avraham"
+    },
+    {
+      "developerId": "antepenult",
+      "name": "Konstantinos Tsiligkiris"
+    }
+  ],
+  "excerpt": "Allows you to run git bisect with projects automatically",
+  "gav": "org.jenkins-ci.plugins:git-bisect:1.5",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-bisect-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-bisect-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23135/git-bisect",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23135"
+    }
+  ],
+  "labels": [],
+  "name": "git-bisect",
+  "popularity": 92,
+  "previousTimestamp": "2021-08-30T00:07:00.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2022-01-10T17:02:40.00Z",
+  "requiredCore": "2.289.1",
+  "scm": "https://github.com/jenkinsci/git-bisect-plugin",
+  "sha1": "1jCpHwHLmF23g9EQDaoOy6TVbgU=",
+  "sha256": "dF7WMZxu8aK4OFLxwS2v4EeHHNGhtMOqYeWPFFPEP90=",
+  "size": 32543,
+  "title": "Git Bisect",
+  "url": "https://updates.jenkins.io/download/plugins/git-bisect/1.5/git-bisect.hpi",
+  "version": "1.5",
+  "wiki": "https://plugins.jenkins.io/git-bisect"
+}

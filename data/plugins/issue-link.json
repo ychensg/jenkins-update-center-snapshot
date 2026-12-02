@@ -1,0 +1,25 @@
+{
+  "buildDate": "Dec 16, 2014",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "patbos",
+      "name": "Patrik Boström"
+    }
+  ],
+  "excerpt": "Create a link to a issue/bug tracker in changelog",
+  "gav": "org.jenkins-ci.plugins:issue-link:1.0.0",
+  "health": 25,
+  "labels": [],
+  "name": "issue-link",
+  "popularity": 38,
+  "releaseTimestamp": "2014-12-16T21:52:02.00Z",
+  "requiredCore": "1.509.4",
+  "sha1": "cMun5dXwpgvTCWjF1viqBrBORbA=",
+  "sha256": "9u/Opg/O6NcHPgByOQOsTgeCQTimaNfgnlSLV2jjCPY=",
+  "size": 10474,
+  "title": "Issue Link",
+  "url": "https://updates.jenkins.io/download/plugins/issue-link/1.0.0/issue-link.hpi",
+  "version": "1.0.0",
+  "wiki": "https://plugins.jenkins.io/issue-link"
+}

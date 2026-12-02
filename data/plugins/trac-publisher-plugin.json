@@ -1,0 +1,34 @@
+{
+  "buildDate": "Aug 11, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Publishes successful builds to Trac based on tickets referenced in commit messages.",
+  "gav": "org.jenkins-ci.plugins:trac-publisher-plugin:1.3",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17560/trac-publisher-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17560"
+    }
+  ],
+  "labels": [
+    "external",
+    "adopt-this-plugin"
+  ],
+  "name": "trac-publisher-plugin",
+  "popularity": 30,
+  "previousTimestamp": "2011-12-04T19:49:46.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2012-08-11T19:25:53.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/trac-publisher-plugin",
+  "sha1": "NfLwrghh5zE+e7pEeU7oiPbsAsU=",
+  "sha256": "1NpWiKusUqmsCBvB8lyTsuslF6Dw2tYNkwVjplpN7cU=",
+  "size": 266888,
+  "title": "Trac Publisher",
+  "url": "https://updates.jenkins.io/download/plugins/trac-publisher-plugin/1.3/trac-publisher-plugin.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/trac-publisher-plugin"
+}

@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "absint",
+      "name": "Technical Support"
+    }
+  ],
+  "excerpt": "Provides Jenkins integration for the AbsInt Advanced Analyzer (a³) tools.",
+  "gav": "org.jenkins-ci.plugins:absint-a3:1.1.0",
+  "health": 24,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21698/absint-a3",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21698"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "deprecated"
+  ],
+  "name": "absint-a3",
+  "popularity": 7,
+  "previousTimestamp": "2017-08-08T10:21:40.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2017-10-05T12:41:26.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/absint-a3-plugin",
+  "sha1": "nOZcdINoqJTlrtl8BwDj5U2Yadw=",
+  "sha256": "5MT0wGqK07PIxGeC1/NWXkrbATrHj2eKHzv25ZHi82o=",
+  "size": 36542,
+  "title": "AbsInt a³",
+  "url": "https://updates.jenkins.io/download/plugins/absint-a3/1.1.0/absint-a3.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/absint-a3"
+}

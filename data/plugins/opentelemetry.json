@@ -1,0 +1,168 @@
+{
+  "buildDate": "Nov 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.5-170.v023de017ccd7"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.12.0-195.vc02552c04ffd"
+    },
+    {
+      "name": "opentelemetry-api",
+      "optional": false,
+      "version": "1.54.1.102.v276c93ee966d"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "424.ved751e062911"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4218.vff679a_5c0f3a_"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1464.v2d3f5c68f84c"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1559.va_a_533730b_ea_d"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "bitbucket",
+      "optional": true,
+      "version": "273.v7b_535e8f11c2"
+    },
+    {
+      "name": "cloudbees-disk-usage-simple",
+      "optional": true,
+      "version": "241.v0ea_d9a_a_96ee8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1447.v4cb_b_539b_5321"
+    },
+    {
+      "name": "git",
+      "optional": true,
+      "version": "5.8.0"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": true,
+      "version": "1917.v9ee8a_39b_3d0d"
+    },
+    {
+      "name": "gitlab-plugin",
+      "optional": true,
+      "version": "1.9.10"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.20.1-423.v13951f6b_6532"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "571.v08a_fffd4b_0ce"
+    },
+    {
+      "name": "pipeline-graph-analysis",
+      "optional": false,
+      "version": "245.v88f03631a_b_21"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "712.v8846fdd68c88"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2277.v00573e73ddf1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cleclerc",
+      "name": "Cyrille Le Clerc"
+    },
+    {
+      "developerId": "v2v",
+      "name": "Victor Martinez"
+    },
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    }
+  ],
+  "excerpt": "Publish Jenkins metrics to an OpenTelemetry endpoint, including distributed traces of job executions and health metrics of the controller.",
+  "gav": "io.jenkins.plugins:opentelemetry:3.1605.v37c3e29857e5",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/opentelemetry-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/opentelemetry-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "observability"
+  ],
+  "name": "opentelemetry",
+  "popularity": 2009,
+  "previousTimestamp": "2026-11-11T23:47:48.00Z",
+  "previousVersion": "3.1604.vff94ecdc8a_57",
+  "releaseTimestamp": "2026-11-14T03:04:44.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/opentelemetry-plugin",
+  "sha1": "M2Vxrz1QRW/R4Ie3FQgSly0IYwQ=",
+  "sha256": "8LxHdxDSBoWOvsWmEbmBHzPDnHNiHQD6JB7Y9MK+ZLc=",
+  "size": 12489585,
+  "title": "OpenTelemetry",
+  "url": "https://updates.jenkins.io/download/plugins/opentelemetry/3.1605.v37c3e29857e5/opentelemetry.hpi",
+  "version": "3.1605.v37c3e29857e5",
+  "wiki": "https://plugins.jenkins.io/opentelemetry"
+}

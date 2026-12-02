@@ -1,0 +1,46 @@
+{
+  "buildDate": "Nov 16, 2014",
+  "dependencies": [
+    {
+      "name": "matrix-project",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "jenkins-multijob-plugin",
+      "optional": false,
+      "version": "1.9"
+    },
+    {
+      "name": "mercurial",
+      "optional": false,
+      "version": "1.46"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tonis_pool",
+      "name": "Tõnis Pool"
+    }
+  ],
+  "excerpt": "Feature branch notifier plugin is an alternative solution to launching builds dynamically on different branches. Instead of cloning projects and configuring them to work on different branches, one job's builds will run on branches that have updates.",
+  "gav": "org.jenkins-ci.plugins:feature-branch-notifier:1.4",
+  "health": 25,
+  "labels": [
+    "scm-related",
+    "trigger"
+  ],
+  "name": "feature-branch-notifier",
+  "popularity": 84,
+  "previousTimestamp": "2013-11-30T15:12:52.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2014-11-16T12:30:47.00Z",
+  "requiredCore": "1.568",
+  "sha1": "ujhUZys2PWCor8R+9r1YKUfTmc4=",
+  "sha256": "IC8Kg9DF2BBX0KMBqPqdNODa4k8KSuWwh6JiU4Pre9Q=",
+  "size": 4693426,
+  "title": "Feature branch notifier",
+  "url": "https://updates.jenkins.io/download/plugins/feature-branch-notifier/1.4/feature-branch-notifier.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/feature-branch-notifier"
+}

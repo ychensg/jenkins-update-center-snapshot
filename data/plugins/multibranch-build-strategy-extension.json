@@ -1,0 +1,61 @@
+{
+  "buildDate": "Nov 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "igalg",
+      "name": "Igal Gluh"
+    },
+    {
+      "developerId": "legall_benoit",
+      "name": "Benoit Le Gall"
+    }
+  ],
+  "excerpt": "This plugin provides additional configuration to prevent multibranch projects from triggering new builds based on a include or exclude regions in source repository or existence of a specific phrase in commit message of latest added commit.",
+  "gav": "igalg.jenkins.plugins:multibranch-build-strategy-extension:104.vda_768fd6f005",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25130/multibranch-build-strategy-extension",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25130"
+    }
+  ],
+  "labels": [],
+  "name": "multibranch-build-strategy-extension",
+  "popularity": 2751,
+  "previousTimestamp": "2026-08-04T09:12:36.00Z",
+  "previousVersion": "92.v6a_3f6939331d",
+  "releaseTimestamp": "2026-11-03T21:04:43.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/multibranch-build-strategy-extension-plugin",
+  "sha1": "G+1VC7IsxTbb2vN1muh9ExZ4/Io=",
+  "sha256": "pvsxszEUKJ0zPpSkEegzRt/eLCMNASEHiB2uv3k7Zto=",
+  "size": 32116,
+  "title": "Pipeline: Multibranch build strategy extension",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-build-strategy-extension/104.vda_768fd6f005/multibranch-build-strategy-extension.hpi",
+  "version": "104.vda_768fd6f005",
+  "wiki": "https://plugins.jenkins.io/multibranch-build-strategy-extension"
+}

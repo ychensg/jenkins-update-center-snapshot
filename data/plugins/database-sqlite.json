@@ -1,0 +1,49 @@
+{
+  "buildDate": "Jun 14, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "database",
+      "optional": false,
+      "version": "274.vea_2e859b_2661"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "jholusa",
+      "name": "Jiri Holusa"
+    }
+  ],
+  "excerpt": "Adds SQLite database connectivity to the database plugin",
+  "gav": "org.jenkins-ci.plugins:database-sqlite:1.10",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21732/database-sqlite",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21732"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "database"
+  ],
+  "name": "database-sqlite",
+  "popularity": 134,
+  "previousTimestamp": "2025-02-24T19:30:34.00Z",
+  "previousVersion": "1.9",
+  "releaseTimestamp": "2025-06-14T23:17:55.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/database-sqlite-plugin",
+  "sha1": "DnUCK6tuwzzWO9mvelxgoxcQ2gk=",
+  "sha256": "nJ0bgj1SDmztMZHTUJxdcFBgcJCGjtGUDQQB+RC6XGM=",
+  "size": 14316791,
+  "title": "SQLite Database",
+  "url": "https://updates.jenkins.io/download/plugins/database-sqlite/1.10/database-sqlite.hpi",
+  "version": "1.10",
+  "wiki": "https://plugins.jenkins.io/database-sqlite"
+}

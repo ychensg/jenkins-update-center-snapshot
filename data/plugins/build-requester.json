@@ -1,0 +1,41 @@
+{
+  "buildDate": "Oct 20, 2015",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.0"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.45"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "2.5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "vdedik",
+      "name": "Vaclav Dedik"
+    }
+  ],
+  "excerpt": "This plugin facilitates handover to productization (running Newcastle project).",
+  "gav": "com.redhat.jenkins.plugins:build-requester:0.7",
+  "health": 25,
+  "labels": [],
+  "name": "build-requester",
+  "popularity": 2,
+  "releaseTimestamp": "2015-10-20T14:17:15.00Z",
+  "requiredCore": "1.580.1",
+  "sha1": "2vYXeHkbBl6xPmHKOCHod/xGQtM=",
+  "sha256": "LgSJG8PugnxnQqFQYsKTMp/AQq6epGQ/MV+oNoE0DE8=",
+  "size": 39902,
+  "title": "Project Newcastle Build Requester",
+  "url": "https://updates.jenkins.io/download/plugins/build-requester/0.7/build-requester.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/build-requester"
+}

@@ -1,0 +1,76 @@
+{
+  "buildDate": "Oct 22, 2026",
+  "compatibleSinceVersion": "3.1.6",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "opentelemetry",
+      "optional": true,
+      "version": "2.16.0"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "704.ve4f0967e98fa_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "script-security",
+      "optional": true,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "morficus",
+      "name": "Maurice W."
+    },
+    {
+      "developerId": "cashlalala",
+      "name": "KaiHsiang Chang"
+    }
+  ],
+  "excerpt": "This plugin triggers a job on a remote Jenkins host",
+  "gav": "org.jenkins-ci.plugins:Parameterized-Remote-Trigger:3.2.3",
+  "health": 66,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18159/Parameterized-Remote-Trigger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18159"
+    }
+  ],
+  "labels": [
+    "builder",
+    "parameter",
+    "trigger"
+  ],
+  "name": "Parameterized-Remote-Trigger",
+  "popularity": 12595,
+  "previousTimestamp": "2025-08-11T17:41:54.00Z",
+  "previousVersion": "3.2.2",
+  "releaseTimestamp": "2026-10-22T16:00:34.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/parameterized-remote-trigger-plugin",
+  "sha1": "yWfqklyLfl5BZmolbmld+hFr0uE=",
+  "sha256": "GyvMLTP0bItrYNYzG2xsa0dn3luRW9NRnAEfvuYwMdM=",
+  "size": 134571,
+  "title": "Parameterized Remote Trigger",
+  "url": "https://updates.jenkins.io/download/plugins/Parameterized-Remote-Trigger/3.2.3/Parameterized-Remote-Trigger.hpi",
+  "version": "3.2.3",
+  "wiki": "https://plugins.jenkins.io/Parameterized-Remote-Trigger"
+}

@@ -1,0 +1,31 @@
+{
+  "buildDate": "Jan 04, 2011",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin provides a view where the selection of jobs to this view is attached to a user",
+  "gav": "de.fspengler.hudson.pview:hudson-pview-plugin:1.8",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16079/hudson-pview-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16079"
+    }
+  ],
+  "labels": [
+    "ui",
+    "user",
+    "adopt-this-plugin"
+  ],
+  "name": "hudson-pview-plugin",
+  "popularity": 521,
+  "releaseTimestamp": "2011-01-04T00:23:10.00Z",
+  "requiredCore": "1.357",
+  "sha1": "VKJ1X1bfi45x6w9N5rZl3kIw/Ko=",
+  "sha256": "hVEydSSnWbnm1rfMoxm0KfdwSkr3+txVekWGdcAH7HA=",
+  "size": 37364,
+  "title": "Personal View",
+  "url": "https://updates.jenkins.io/download/plugins/hudson-pview-plugin/1.8/hudson-pview-plugin.hpi",
+  "version": "1.8",
+  "wiki": "https://plugins.jenkins.io/hudson-pview-plugin"
+}

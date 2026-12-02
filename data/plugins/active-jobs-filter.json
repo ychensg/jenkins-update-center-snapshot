@@ -1,0 +1,52 @@
+{
+  "buildDate": "Aug 21, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "821.vc3b_4ea_780798"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ollehu",
+      "name": "Olle"
+    }
+  ],
+  "excerpt": "Active Jobs Filter Plugin",
+  "gav": "io.jenkins.plugins:active-jobs-filter:16.v452d3b_3b_c407",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/active-jobs-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/active-jobs-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "active-jobs-filter",
+  "popularity": 0,
+  "previousTimestamp": "2026-07-13T08:43:37.00Z",
+  "previousVersion": "14.v92e38b_64f883",
+  "releaseTimestamp": "2026-08-21T07:38:57.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/active-jobs-filter-plugin",
+  "sha1": "EOMNQWnjAL9MBQ/p9fzEC6GOoGA=",
+  "sha256": "kDQ/v9fhNCN3D3NS//HnbUKB3K9AGR4Wa7r1OPj96xc=",
+  "size": 14301,
+  "title": "Active Jobs Filter",
+  "url": "https://updates.jenkins.io/download/plugins/active-jobs-filter/16.v452d3b_3b_c407/active-jobs-filter.hpi",
+  "version": "16.v452d3b_3b_c407",
+  "wiki": "https://plugins.jenkins.io/active-jobs-filter"
+}

@@ -1,0 +1,67 @@
+{
+  "buildDate": "Jun 12, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "700.v6e45cb_a_5a_a_21"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.18.3-402.v74c4eb_f122b_2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "bdoetsch",
+      "name": "Bastian Doetsch"
+    },
+    {
+      "developerId": "jluong",
+      "name": "Jason Luong"
+    },
+    {
+      "developerId": "kspr",
+      "name": "Kaspar"
+    }
+  ],
+  "excerpt": "Add the ability to test your code dependencies for vulnerabilities against Snyk database",
+  "gav": "io.snyk.plugins:snyk-security-scanner:5.0.1",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23045/snyk-security-scanner",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23045"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/snyk-security-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/snyk-security-scanner-plugin/issues"
+    }
+  ],
+  "labels": [
+    "devsecops"
+  ],
+  "name": "snyk-security-scanner",
+  "popularity": 1894,
+  "previousTimestamp": "2025-05-21T11:35:45.00Z",
+  "previousVersion": "5.0.0",
+  "releaseTimestamp": "2025-06-12T12:13:16.00Z",
+  "requiredCore": "2.504.2",
+  "scm": "https://github.com/jenkinsci/snyk-security-scanner-plugin",
+  "sha1": "k12rfzVey4PaOYvP47YZm6f99yk=",
+  "sha256": "ZlGbJs0kimwAczTRVN+I+UXkNcpWChQbxOBaBPQhfWI=",
+  "size": 104814,
+  "title": "Snyk Security",
+  "url": "https://updates.jenkins.io/download/plugins/snyk-security-scanner/5.0.1/snyk-security-scanner.hpi",
+  "version": "5.0.1",
+  "wiki": "https://plugins.jenkins.io/snyk-security-scanner"
+}

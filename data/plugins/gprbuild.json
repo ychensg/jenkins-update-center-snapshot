@@ -1,0 +1,33 @@
+{
+  "buildDate": "Mar 09, 2018",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "FeBrex"
+    }
+  ],
+  "excerpt": "Build GNAT project using GPRbuild.",
+  "gav": "io.jenkins.plugins:gprbuild:1.0",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23522/gprbuild",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23522"
+    }
+  ],
+  "labels": [],
+  "name": "gprbuild",
+  "popularity": 2,
+  "releaseTimestamp": "2018-03-09T22:06:54.00Z",
+  "requiredCore": "2.7.3",
+  "scm": "https://github.com/jenkinsci/gprbuild-plugin",
+  "sha1": "YiM+h/zw8q/aFxS+6YfBOxlp9V4=",
+  "sha256": "ERl0S7Efg/j8e41JqqY29/5axRZcqp9HjAlJR7MZx9k=",
+  "size": 22340,
+  "title": "GPRbuild",
+  "url": "https://updates.jenkins.io/download/plugins/gprbuild/1.0/gprbuild.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/gprbuild"
+}

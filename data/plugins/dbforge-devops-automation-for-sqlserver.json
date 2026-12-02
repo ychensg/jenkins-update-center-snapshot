@@ -1,0 +1,44 @@
+{
+  "buildDate": "Dec 24, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "devart",
+      "name": "Devart DbForge"
+    }
+  ],
+  "excerpt": "Devart dbForge DevOps Automation for SQL Server is designed for establishing the Continuous Integration process in Jenkins when developing SQL Server databases.",
+  "gav": "io.jenkins.plugins:dbforge-devops-automation-for-sqlserver:1.1.14",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25420/dbforge-devops-automation-for-sqlserver",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25420"
+    }
+  ],
+  "labels": [
+    "builder"
+  ],
+  "name": "dbforge-devops-automation-for-sqlserver",
+  "popularity": 63,
+  "previousTimestamp": "2021-06-22T09:49:29.00Z",
+  "previousVersion": "1.1.9",
+  "releaseTimestamp": "2021-12-24T15:08:28.00Z",
+  "requiredCore": "2.150",
+  "scm": "https://github.com/jenkinsci/dbforge-devops-automation-for-sqlserver-plugin",
+  "sha1": "lT80vD+3N1V5FMYheNnWQcC1Ib8=",
+  "sha256": "eJZsNGYzjSmN8V9PmmksoiRsIGJyx8Ru9M1YPDO0DFw=",
+  "size": 56218,
+  "title": "dbForge DevOps Automation for SQL Server",
+  "url": "https://updates.jenkins.io/download/plugins/dbforge-devops-automation-for-sqlserver/1.1.14/dbforge-devops-automation-for-sqlserver.hpi",
+  "version": "1.1.14",
+  "wiki": "https://plugins.jenkins.io/dbforge-devops-automation-for-sqlserver"
+}

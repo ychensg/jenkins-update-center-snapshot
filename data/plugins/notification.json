@@ -1,0 +1,81 @@
+{
+  "buildDate": "Oct 03, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.11.0-41.v019fcf6125dc"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1371.vfee6b_095f0a_3"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.3.0"
+    },
+    {
+      "name": "junit",
+      "optional": true,
+      "version": "1284.vf75d778f98c5"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "183.va_de8f1dd5a_2b_"
+    },
+    {
+      "name": "s3",
+      "optional": true,
+      "version": "0.12.1"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "400.v35420b_922dcb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hagzag",
+      "name": "hagzag"
+    },
+    {
+      "developerId": "cohencil",
+      "name": "Chen Cohen"
+    },
+    {
+      "developerId": "BorisYaoA"
+    }
+  ],
+  "excerpt": "This plugin from <a href=\"http://www.tikalk.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Tikal Knowledge</a> allows sending running Jobs status notifications.",
+  "gav": "com.tikalk.hudson.plugins:notification:1.18",
+  "health": 90,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16106/notification",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16106"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "notification",
+  "popularity": 3027,
+  "previousTimestamp": "2023-04-25T15:05:07.00Z",
+  "previousVersion": "1.17",
+  "releaseTimestamp": "2024-10-03T10:05:05.00Z",
+  "requiredCore": "2.472",
+  "scm": "https://github.com/jenkinsci/notification-plugin",
+  "sha1": "nBYfZADFYfY/YVDhHfbazVV9qIk=",
+  "sha256": "E0+fqClyBNij2PKWyOuM8IN3MvaUeV06XRWUFO1mrSg=",
+  "size": 51151,
+  "title": "Notification",
+  "url": "https://updates.jenkins.io/download/plugins/notification/1.18/notification.hpi",
+  "version": "1.18",
+  "wiki": "https://plugins.jenkins.io/notification"
+}

@@ -1,0 +1,76 @@
+{
+  "buildDate": "Aug 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "6.6.0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "3.1097.v868116049892"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "ajcarter",
+      "name": "Aidan Carter"
+    }
+  ],
+  "excerpt": "Provision Jenkins agents as Proxmox VE virtual machines.",
+  "gav": "io.jenkins.plugins:proxmox-cloud:107.v4edf8d6720a_f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/proxmox-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/proxmox-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "cloud",
+    "slaves"
+  ],
+  "name": "proxmox-cloud",
+  "popularity": 0,
+  "previousTimestamp": "2026-07-17T01:32:35.00Z",
+  "previousVersion": "92.v03a_b_7e69a_1a_1",
+  "releaseTimestamp": "2026-08-30T05:47:47.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/proxmox-cloud-plugin",
+  "sha1": "LAzJaSRaUCx6nDK1GRO8hvSrmYU=",
+  "sha256": "HHxPif0kLSl5wZ16OFCYoARK6VTrkHyu1Q/LPmrve20=",
+  "size": 192946,
+  "title": "Proxmox Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/proxmox-cloud/107.v4edf8d6720a_f/proxmox-cloud.hpi",
+  "version": "107.v4edf8d6720a_f",
+  "wiki": "https://plugins.jenkins.io/proxmox-cloud"
+}

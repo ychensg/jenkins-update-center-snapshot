@@ -1,0 +1,160 @@
+{
+  "buildDate": "Oct 30, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "alauda-devops-credentials-provider",
+      "optional": false,
+      "version": "2.0.0"
+    },
+    {
+      "name": "alauda-kubernetes-support",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "blueocean-rest-impl",
+      "optional": false,
+      "version": "1.5.0"
+    },
+    {
+      "name": "blueocean-rest",
+      "optional": false,
+      "version": "1.5.0"
+    },
+    {
+      "name": "kubernetes",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.10"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.6"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "2.18"
+    },
+    {
+      "name": "badge",
+      "optional": false,
+      "version": "1.5"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.16"
+    },
+    {
+      "name": "git-client",
+      "optional": false,
+      "version": "2.7.0"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "label-linked-jobs",
+      "optional": false,
+      "version": "5.1.2"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "2.8"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.42"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "1.13"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "2.12.1"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "1.1"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "1.3.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    },
+    {
+      "developerId": "danielfbm",
+      "name": "Daniel Morinigo"
+    },
+    {
+      "developerId": "chengjingtao",
+      "name": "cheng jingtao"
+    }
+  ],
+  "excerpt": "Sync your Alauda DevOps PipelineConfigs with Jenkins jobs.",
+  "gav": "io.alauda.jenkins.plugins:alauda-devops-sync:2.4.2",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23724/alauda-devops-sync",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23724"
+    }
+  ],
+  "labels": [],
+  "name": "alauda-devops-sync",
+  "popularity": 0,
+  "previousTimestamp": "2019-10-25T03:21:36.00Z",
+  "previousVersion": "2.4.1",
+  "releaseTimestamp": "2019-10-30T11:10:30.00Z",
+  "requiredCore": "2.83",
+  "scm": "https://github.com/jenkinsci/alauda-devops-sync-plugin",
+  "sha1": "pmw2aY0gUYVpal3Vw/8+WHFZngE=",
+  "sha256": "I2epXjSsb/Ed+lmDE87wLAHCcFvTiri16/E8QXi1QKk=",
+  "size": 8068449,
+  "title": "Alauda DevOps Sync",
+  "url": "https://updates.jenkins.io/download/plugins/alauda-devops-sync/2.4.2/alauda-devops-sync.hpi",
+  "version": "2.4.2",
+  "wiki": "https://plugins.jenkins.io/alauda-devops-sync"
+}

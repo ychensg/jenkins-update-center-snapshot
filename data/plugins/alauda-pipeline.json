@@ -1,0 +1,80 @@
+{
+  "buildDate": "Jul 01, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.14"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "3.2.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.21"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.2.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.10"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "chengjingtao",
+      "name": "cheng jingtao"
+    },
+    {
+      "developerId": "danielfbm",
+      "name": "Daniel Morinigo"
+    },
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    }
+  ],
+  "excerpt": "This plugin provides Jenkins pipeline DSL interactions for Alauda.io",
+  "gav": "io.alauda.jenkins.plugins:alauda-pipeline:1.4.3",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23726/alauda-pipeline",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23726"
+    }
+  ],
+  "labels": [],
+  "name": "alauda-pipeline",
+  "popularity": 13,
+  "previousTimestamp": "2019-04-29T14:56:48.00Z",
+  "previousVersion": "1.4.2",
+  "releaseTimestamp": "2019-07-01T02:23:20.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/alauda-pipeline-plugin",
+  "sha1": "28d2fa2m/Soh/c9DU3UctN51YzQ=",
+  "sha256": "kIM+sheJBNJPGQAnpAec/ad9krlD0Yts9gE6jJ6lMUo=",
+  "size": 5194453,
+  "title": "Alauda Pipeline",
+  "url": "https://updates.jenkins.io/download/plugins/alauda-pipeline/1.4.3/alauda-pipeline.hpi",
+  "version": "1.4.3",
+  "wiki": "https://plugins.jenkins.io/alauda-pipeline"
+}

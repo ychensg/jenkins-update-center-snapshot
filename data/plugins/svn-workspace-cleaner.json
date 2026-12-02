@@ -1,0 +1,36 @@
+{
+  "buildDate": "Aug 26, 2014",
+  "dependencies": [
+    {
+      "name": "subversion",
+      "optional": false,
+      "version": "1.37"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "davidparsson",
+      "name": "David Pärsson"
+    }
+  ],
+  "excerpt": "Automatically cleans up Subversion modules removed from job configuration when enabled.",
+  "gav": "org.jenkins-ci.plugins:svn-workspace-cleaner:1.1",
+  "health": 25,
+  "labels": [
+    "buildwrapper",
+    "scm-related"
+  ],
+  "name": "svn-workspace-cleaner",
+  "popularity": 1107,
+  "previousTimestamp": "2012-05-11T12:03:42.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2014-08-26T12:59:34.00Z",
+  "requiredCore": "1.444",
+  "sha1": "P/kP6nUj/DuBDlK/7ilh8FrVsyY=",
+  "sha256": "5cMzPUzMwcoJ/ipSoDiMf7WsQihpzkitr0KOQTH7pHM=",
+  "size": 12335,
+  "title": "Subversion Workspace Cleaner",
+  "url": "https://updates.jenkins.io/download/plugins/svn-workspace-cleaner/1.1/svn-workspace-cleaner.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/svn-workspace-cleaner"
+}

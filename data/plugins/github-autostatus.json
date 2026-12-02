@@ -1,0 +1,139 @@
+{
+  "buildDate": "Aug 05, 2026",
+  "compatibleSinceVersion": "3.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6.2-199.vc3c04d033fcc"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "jnr-posix-api",
+      "optional": false,
+      "version": "3.2.1-213.v7401d99f6220"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1413.v2ff1a_5e720fa_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4360.v2020e8819a_d6"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "1015.v785e5a_b_b_8b_22"
+    },
+    {
+      "name": "cobertura",
+      "optional": false,
+      "version": "1.17"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1506.v948b_b_b_7dec44"
+    },
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "1967.1970.vd86979736546"
+    },
+    {
+      "name": "jacoco",
+      "optional": false,
+      "version": "3.3.7"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1416.vd753e036de5e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "pipeline-model-api",
+      "optional": false,
+      "version": "2.2291.v2934911987b_6"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2291.v2934911987b_6"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jeffpearce",
+      "name": "Jeff Pearce"
+    },
+    {
+      "developerId": "jimklimov",
+      "name": "Jim Klimov"
+    }
+  ],
+  "excerpt": "Watches pipeline jobs and provides job and stage stats such as time and pass/fail. Can be configured to update GitHub commit status (one status per stage) and send stats to an InfluxDB instance, or StatsD collector, for build health monitoring of job/stage timing and success rate.",
+  "gav": "org.jenkins-ci.plugins:github-autostatus:4.270.v17dcca_3c8209",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/github-autostatus-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-autostatus-plugin/issues"
+    },
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23163/github-autostatus",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23163"
+    }
+  ],
+  "labels": [
+    "github"
+  ],
+  "name": "github-autostatus",
+  "popularity": 1956,
+  "previousTimestamp": "2026-04-02T11:44:05.00Z",
+  "previousVersion": "4.259.ve0468d8b_e5f1",
+  "releaseTimestamp": "2026-08-05T21:12:03.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/github-autostatus-plugin",
+  "sha1": "eT1ZXy8KuGwBMFC04pqLvaFrFqs=",
+  "sha256": "61WW5ZDNwsPUOQh2PKQ6fbKZ9MTWMhZbEh1NFRKn8h0=",
+  "size": 286270,
+  "title": "Job and Stage monitoring",
+  "url": "https://updates.jenkins.io/download/plugins/github-autostatus/4.270.v17dcca_3c8209/github-autostatus.hpi",
+  "version": "4.270.v17dcca_3c8209",
+  "wiki": "https://plugins.jenkins.io/github-autostatus"
+}

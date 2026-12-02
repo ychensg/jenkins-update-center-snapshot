@@ -1,0 +1,76 @@
+{
+  "buildDate": "Feb 08, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.19.0-104.v12125f33a_255"
+    },
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.3-125.v4d77857a_b_402"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "aws-java-sdk-codebuild",
+      "optional": false,
+      "version": "1.12.447-382.vda_68e2007233"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "254.v978a_5e206a_d7"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "581.v299a_5609d767"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "carpnick2",
+      "name": "Nick Carpenter"
+    }
+  ],
+  "excerpt": "CodeBuild Cloud: Agents running within CodeBuild",
+  "gav": "io.jenkins.plugins:codebuild-cloud:0.9.26.v9f7a_b_dfb_21de",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/codebuild-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebuild-cloud-plugin/issues"
+    }
+  ],
+  "labels": [
+    "aws",
+    "cloud",
+    "codebuild"
+  ],
+  "name": "codebuild-cloud",
+  "popularity": 120,
+  "previousTimestamp": "2026-02-07T00:33:19.00Z",
+  "previousVersion": "0.9.25.v2a_a_9b_f85267d",
+  "releaseTimestamp": "2026-02-08T00:48:29.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/codebuild-cloud-plugin",
+  "sha1": "z47KaM9lhfv3K2JJb+ypPgxwOno=",
+  "sha256": "Pn+KGpX/HWHmbl+2mB4gdk7JOA+xHTHRYBrdpMd5alE=",
+  "size": 1729884,
+  "title": "AWS Codebuild Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/codebuild-cloud/0.9.26.v9f7a_b_dfb_21de/codebuild-cloud.hpi",
+  "version": "0.9.26.v9f7a_b_dfb_21de",
+  "wiki": "https://plugins.jenkins.io/codebuild-cloud"
+}

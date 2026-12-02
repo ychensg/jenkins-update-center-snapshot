@@ -1,0 +1,32 @@
+{
+  "buildDate": "Nov 23, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "",
+  "gav": "org.jvnet.hudson.plugins:googleanalytics:1.3",
+  "health": 55,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15545/googleanalytics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15545"
+    }
+  ],
+  "labels": [
+    "page-decorator",
+    "adopt-this-plugin"
+  ],
+  "name": "googleanalytics",
+  "popularity": 53,
+  "releaseTimestamp": "2011-11-23T17:16:46.00Z",
+  "requiredCore": "1.323",
+  "scm": "https://github.com/jenkinsci/googleanalytics-plugin",
+  "sha1": "K8jV5dPn/543wX4bX0OJTGikJ3Y=",
+  "sha256": "w/VC6XJo3IAjjQRSDwMATpP201sqpW8gI+tRm8MzVZk=",
+  "size": 7524,
+  "title": "Google Analytics",
+  "url": "https://updates.jenkins.io/download/plugins/googleanalytics/1.3/googleanalytics.hpi",
+  "version": "1.3",
+  "wiki": "https://plugins.jenkins.io/googleanalytics"
+}

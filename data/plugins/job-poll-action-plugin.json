@@ -1,0 +1,33 @@
+{
+  "buildDate": "Mar 08, 2012",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "The <a href=\"http://wiki.jenkins-ci.org/display/JENKINS/Job&#43;Poll&#43;Action&#43;Plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Job Poll Action Plugin</a> provides an easy mechanism to force a job to poll for SCM changes.",
+  "gav": "org.jenkins-ci.plugins:job-poll-action-plugin:1.0",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16527/job-poll-action-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16527"
+    }
+  ],
+  "labels": [
+    "misc",
+    "trigger",
+    "adopt-this-plugin"
+  ],
+  "name": "job-poll-action-plugin",
+  "popularity": 355,
+  "releaseTimestamp": "2012-03-08T03:26:41.00Z",
+  "requiredCore": "1.424",
+  "scm": "https://github.com/jenkinsci/job-poll-action-plugin",
+  "sha1": "qehDx0VLMjyHlb/uULkO2hKvaxU=",
+  "sha256": "mUsMaTDe/3770eDPvRY1n9gETK6NRi45T5mLX0kbwug=",
+  "size": 10646,
+  "title": "Job Poll Action",
+  "url": "https://updates.jenkins.io/download/plugins/job-poll-action-plugin/1.0/job-poll-action-plugin.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/job-poll-action-plugin"
+}

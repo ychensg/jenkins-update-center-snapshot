@@ -1,0 +1,122 @@
+{
+  "buildDate": "Dec 13, 2023",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "analysis-model-api",
+      "optional": false,
+      "version": "11.13.0"
+    },
+    {
+      "name": "bootstrap5-api",
+      "optional": false,
+      "version": "5.3.2-2"
+    },
+    {
+      "name": "checks-api",
+      "optional": false,
+      "version": "2.0.2"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.13.0-62.v7d18e55f51e2"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.10.0-78.v3e7b_ea_d5a_fe1"
+    },
+    {
+      "name": "coverage",
+      "optional": false,
+      "version": "1.6.0"
+    },
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "1.13.6-5"
+    },
+    {
+      "name": "echarts-api",
+      "optional": false,
+      "version": "5.4.0-7"
+    },
+    {
+      "name": "font-awesome-api",
+      "optional": false,
+      "version": "6.4.2-1"
+    },
+    {
+      "name": "jquery3-api",
+      "optional": false,
+      "version": "3.7.1-1"
+    },
+    {
+      "name": "plugin-util-api",
+      "optional": false,
+      "version": "3.6.0"
+    },
+    {
+      "name": "warnings-ng",
+      "optional": false,
+      "version": "10.5.2"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "3806.va_3a_6988277b_2"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1326.ve643e00e9220"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.2-350.v0c2f3f8fc595"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1240.vf9529b_881428"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Automatically grades projects based on a configurable set of metrics. Currently, you can select from the following metrics: Test statistics (e.g., number of failed tests) from the <a href=\"https://github.com/jenkinsci/junit-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">JUnit Plugin</a>. Code coverage (e.g., line coverage percentage) from the <a href=\"https://github.com/jenkinsci/code-coverage-api-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Code Coverage Plugin</a>. Mutation coverage (e.g., missed mutations&#39; percentage) from the <a href=\"https://github.com/jenkinsci/code-coverage-api-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Code Coverage Plugin</a>. Static analysis (e.g., number of warnings) from the <a href=\"https://github.com/jenkinsci/warnings-ng-plugin\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Warnings Plugin</a>.",
+  "gav": "io.jenkins.plugins:autograding:4.2.0",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/autograding-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/autograding-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "autograding",
+  "popularity": 356,
+  "previousTimestamp": "2023-10-20T09:37:21.00Z",
+  "previousVersion": "4.1.0",
+  "releaseTimestamp": "2023-12-13T10:47:15.00Z",
+  "requiredCore": "2.387.3",
+  "scm": "https://github.com/jenkinsci/autograding-plugin",
+  "sha1": "ctvSqM4zrSshLVh94DYyRg3TkfI=",
+  "sha256": "yVNWfChbNXTVl5HOE2zgif8mw9Ig0pEl5T6wSWmxveQ=",
+  "size": 97608,
+  "title": "Autograding",
+  "url": "https://updates.jenkins.io/download/plugins/autograding/4.2.0/autograding.hpi",
+  "version": "4.2.0",
+  "wiki": "https://plugins.jenkins.io/autograding"
+}

@@ -1,0 +1,42 @@
+{
+  "buildDate": "Oct 25, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "cloudbees-bitbucket-branch-source",
+      "optional": false,
+      "version": "2.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kylec_32",
+      "name": "Kyle Carter"
+    }
+  ],
+  "excerpt": "Allows the ability to filter which pull requests get built based on if the pull request is approved. The options are requiring no approval, any approval, a non-pull request author approval, or a non-pull request author approval in addition to an author approval.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-approval-filter:1.0.3",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23536/bitbucket-approval-filter",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23536"
+    }
+  ],
+  "labels": [],
+  "name": "bitbucket-approval-filter",
+  "popularity": 322,
+  "previousTimestamp": "2019-02-05T14:47:43.00Z",
+  "previousVersion": "1.0.2",
+  "releaseTimestamp": "2019-10-25T02:43:32.00Z",
+  "requiredCore": "2.60.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-approval-filter-plugin",
+  "sha1": "WpuO6ThQiVF7qnbldtJV3jFoUMc=",
+  "sha256": "0zqcqsvHYYeKDl3GiJT7ko1nk6oB6Q8ZlE6ucmsVKSY=",
+  "size": 13021,
+  "title": "Bitbucket Approval Filter",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-approval-filter/1.0.3/bitbucket-approval-filter.hpi",
+  "version": "1.0.3",
+  "wiki": "https://plugins.jenkins.io/bitbucket-approval-filter"
+}

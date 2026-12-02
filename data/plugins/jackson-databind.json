@@ -1,0 +1,52 @@
+{
+  "buildDate": "Dec 13, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.8.10.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    }
+  ],
+  "excerpt": "<b>Deprecated</b>. Plugin to pull in dependency on the Jackson parser data binding library (for JSON etc).",
+  "gav": "org.jenkins-ci.plugins:jackson-databind:2.8.10.1",
+  "health": 54,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23527/jackson-databind",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23527"
+    }
+  ],
+  "labels": [
+    "deprecated"
+  ],
+  "name": "jackson-databind",
+  "popularity": 215,
+  "previousTimestamp": "2015-03-20T13:49:14.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2017-12-13T13:20:12.00Z",
+  "requiredCore": "2.60",
+  "scm": "https://github.com/jenkinsci/jackson-databind-plugin",
+  "sha1": "VWpOEDpUUGlz+VSwH2pWEKWH2Mc=",
+  "sha256": "P6YFvXj2mFoqATHEDZEatgqFpz3Zje4dKwjyrrocSM0=",
+  "size": 6334,
+  "title": "Jackson Databind",
+  "url": "https://updates.jenkins.io/download/plugins/jackson-databind/2.8.10.1/jackson-databind.hpi",
+  "version": "2.8.10.1",
+  "wiki": "https://plugins.jenkins.io/jackson-databind"
+}

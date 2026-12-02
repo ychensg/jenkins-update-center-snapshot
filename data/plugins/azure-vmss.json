@@ -1,0 +1,50 @@
+{
+  "buildDate": "Feb 20, 2021",
+  "defaultBranch": "dev",
+  "dependencies": [
+    {
+      "name": "azure-commons",
+      "optional": false,
+      "version": "0.2.5"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": false,
+      "version": "1.6.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zooopx",
+      "name": "xu zhang"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to deploy to Azure Virtual Machine Scale Set",
+  "gav": "org.jenkins-ci.plugins:azure-vmss:0.2.4",
+  "health": 36,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23173/azure-vmss",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23173"
+    }
+  ],
+  "labels": [
+    "azure",
+    "deprecated"
+  ],
+  "name": "azure-vmss",
+  "popularity": 94,
+  "previousTimestamp": "2020-10-26T09:14:19.00Z",
+  "previousVersion": "0.2.3",
+  "releaseTimestamp": "2021-02-20T09:44:16.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/azure-vmss-plugin",
+  "sha1": "tT8Jh5SJHbFhjlITMDfcvpA175k=",
+  "sha256": "gtqgFRAiYyzvRYE5zjUgI7comaYMT3rbWW1KGxPLy2U=",
+  "size": 26723552,
+  "title": "Azure Virtual Machine Scale Set",
+  "url": "https://updates.jenkins.io/download/plugins/azure-vmss/0.2.4/azure-vmss.hpi",
+  "version": "0.2.4",
+  "wiki": "https://plugins.jenkins.io/azure-vmss"
+}

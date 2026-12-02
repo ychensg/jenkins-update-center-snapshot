@@ -1,0 +1,39 @@
+{
+  "buildDate": "Dec 22, 2022",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin can be used to set environment variables from a file.",
+  "gav": "org.jenkins-ci.plugins:envfile:43.v2644436e7d71",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16035/envfile",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16035"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/envfile-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/envfile-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "buildwrapper"
+  ],
+  "name": "envfile",
+  "popularity": 1432,
+  "previousTimestamp": "2011-08-05T22:16:36.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2022-12-22T12:18:21.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/envfile-plugin",
+  "sha1": "HJI9eTt+Upl7vmYhhXewusIIAnU=",
+  "sha256": "KuSlmyKhuvcmEht+PjLPX+5CSpVS8XHIcr8pLs5WgXs=",
+  "size": 12418,
+  "title": "Environment File",
+  "url": "https://updates.jenkins.io/download/plugins/envfile/43.v2644436e7d71/envfile.hpi",
+  "version": "43.v2644436e7d71",
+  "wiki": "https://plugins.jenkins.io/envfile"
+}

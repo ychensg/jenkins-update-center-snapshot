@@ -1,0 +1,66 @@
+{
+  "buildDate": "Jul 09, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4331.v9d06ed4658ff"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "Show all runs including pipeline that have been executed on an agent.",
+  "gav": "io.jenkins.plugins:pipeline-agent-build-history:155.va_000e6b_77c81",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-agent-build-history-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-agent-build-history-plugin/issues"
+    }
+  ],
+  "labels": [
+    "agent",
+    "pipeline",
+    "ui"
+  ],
+  "name": "pipeline-agent-build-history",
+  "popularity": 467,
+  "previousTimestamp": "2026-07-09T10:39:32.00Z",
+  "previousVersion": "148.va_92b_e6a_e2fdf",
+  "releaseTimestamp": "2026-07-09T20:51:21.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/pipeline-agent-build-history-plugin",
+  "sha1": "06VucfB3GytUfcpV1zBpkEKggYg=",
+  "sha256": "3DthNzRHNxirU23AFSidq0Z9XyeQ1rPs5PA2WvAaEXE=",
+  "size": 62579,
+  "title": "Pipeline Agent Build History",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-agent-build-history/155.va_000e6b_77c81/pipeline-agent-build-history.hpi",
+  "version": "155.va_000e6b_77c81",
+  "wiki": "https://plugins.jenkins.io/pipeline-agent-build-history"
+}

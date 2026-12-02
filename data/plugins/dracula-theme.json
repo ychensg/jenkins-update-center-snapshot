@@ -1,0 +1,45 @@
+{
+  "buildDate": "Dec 01, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "theme-manager",
+      "optional": false,
+      "version": "369.v7cc1d6d0b_601"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "swink",
+      "name": "Evghenii"
+    }
+  ],
+  "excerpt": "Dark and light themes for Jenkins based on the <a href=\"https://draculatheme.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dracula</a> color palette.",
+  "gav": "io.jenkins.plugins:dracula-theme:34.v8b_a_636c7e134",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/dracula-theme-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dracula-theme-plugin/issues"
+    }
+  ],
+  "labels": [
+    "theme",
+    "ui"
+  ],
+  "name": "dracula-theme",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-05T08:00:22.00Z",
+  "previousVersion": "23.v924e6443067c",
+  "releaseTimestamp": "2026-12-01T13:24:12.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/dracula-theme-plugin",
+  "sha1": "6l3AHojNYp0xOwd9D+Fzi85BlwI=",
+  "sha256": "ExWbBYMSXK5D6y124hCnQlLI9nlaD7XNm8U/83+PuQk=",
+  "size": 15580,
+  "title": "Dracula Theme",
+  "url": "https://updates.jenkins.io/download/plugins/dracula-theme/34.v8b_a_636c7e134/dracula-theme.hpi",
+  "version": "34.v8b_a_636c7e134",
+  "wiki": "https://plugins.jenkins.io/dracula-theme"
+}

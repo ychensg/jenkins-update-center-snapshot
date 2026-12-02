@@ -1,0 +1,154 @@
+{
+  "buildDate": "Sep 03, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "eddsa-api",
+      "optional": false,
+      "version": "0.3.0.1-19.vc432d923e5ee"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1079.vce64b_a_929c5a_"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4183.v94b_6fd39da_c1"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1546.v62a_c59c112dd"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "811.vcd33d074c2a_0"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "976.vb_d9493c2eb_09"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1229.ve86b_d02b_5e56"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1026.ve06dfa_cf31c3"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1442.v292d4234d1b_f"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.7.0"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1355.v45e2ea_65863c"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "489.vd4b_25144138f"
+    },
+    {
+      "name": "pipeline-build-step",
+      "optional": false,
+      "version": "571.v08a_fffd4b_0ce"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": false,
+      "version": "534.v352f0a_e98918"
+    },
+    {
+      "name": "pipeline-milestone-step",
+      "optional": false,
+      "version": "1.3.2"
+    },
+    {
+      "name": "pipeline-stage-step",
+      "optional": false,
+      "version": "322.vecffa_99f371c"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "707.v749f968369d4"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1378.vf25626395f49"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "2.2265.v140e610fe9d5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "atlassian_bbs",
+      "name": "Atlassian Bitbucket Server"
+    }
+  ],
+  "excerpt": "This plugin integrates <a href=\"https://www.atlassian.com/software/bitbucket/enterprise/data-center\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Bitbucket <strong>Server</strong></a> with Jenkins.",
+  "gav": "io.jenkins.plugins:atlassian-bitbucket-server-integration:6.0.2",
+  "health": 91,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25721/atlassian-bitbucket-server-integration",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25721"
+    }
+  ],
+  "labels": [
+    "scm"
+  ],
+  "name": "atlassian-bitbucket-server-integration",
+  "popularity": 6930,
+  "previousTimestamp": "2026-07-16T00:59:25.00Z",
+  "previousVersion": "6.0.1",
+  "releaseTimestamp": "2026-09-03T04:26:23.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/atlassian-bitbucket-server-integration-plugin",
+  "sha1": "4Jqbp8QbdDUcCRiwHjdtEsQsH8E=",
+  "sha256": "xyZZ5wqTqozzzepvkjkPD6XD4NVrRVwMPTkdafO7d4s=",
+  "size": 4740461,
+  "title": "Bitbucket Server Integration",
+  "url": "https://updates.jenkins.io/download/plugins/atlassian-bitbucket-server-integration/6.0.2/atlassian-bitbucket-server-integration.hpi",
+  "version": "6.0.2",
+  "wiki": "https://plugins.jenkins.io/atlassian-bitbucket-server-integration"
+}

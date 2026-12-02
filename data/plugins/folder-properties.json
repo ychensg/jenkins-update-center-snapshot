@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 10, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.1100.ve9eed61d16c4"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mig82",
+      "name": "Miguelángel Fernández"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "davidgaya",
+      "name": "David"
+    }
+  ],
+  "excerpt": "Allows defining properties for folders which are then inherited by all contained jobs.",
+  "gav": "com.mig82:folder-properties:97.v0c61a_c452eb_b_",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/folder-properties-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/folder-properties-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "folder-properties",
+  "popularity": 6890,
+  "previousTimestamp": "2026-08-07T14:58:10.00Z",
+  "previousVersion": "88.v0d4f3398e60e",
+  "releaseTimestamp": "2026-08-10T07:32:32.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/folder-properties-plugin",
+  "sha1": "h+uiQafU1ysdinvq6wqP8OEGsRc=",
+  "sha256": "DF5bLF1DDD/RtTS/jj1FEBMFQm66mcuaHobUcFAf3jc=",
+  "size": 24863,
+  "title": "Folder Properties",
+  "url": "https://updates.jenkins.io/download/plugins/folder-properties/97.v0c61a_c452eb_b_/folder-properties.hpi",
+  "version": "97.v0c61a_c452eb_b_",
+  "wiki": "https://plugins.jenkins.io/folder-properties"
+}

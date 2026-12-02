@@ -1,0 +1,41 @@
+{
+  "buildDate": "Aug 04, 2011",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jm_meessen",
+      "name": "Jean-Marc Meessen"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "Backup or restore your Hudson configuration files",
+  "gav": "org.jvnet.hudson.plugins:backup:1.6.1",
+  "health": 60,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15696/backup",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15696"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "misc"
+  ],
+  "name": "backup",
+  "popularity": 3558,
+  "releaseTimestamp": "2011-08-04T12:44:14.00Z",
+  "requiredCore": "1.375",
+  "scm": "https://github.com/jenkinsci/backup-plugin",
+  "sha1": "zJzJeZ1RJUAHLcTMCX1h6oXj3l0=",
+  "sha256": "d+MULRhiZ3eX6dojnWzmUmXrzHwjKEjAwEpmU394OUI=",
+  "size": 1060891,
+  "title": "Backup",
+  "url": "https://updates.jenkins.io/download/plugins/backup/1.6.1/backup.hpi",
+  "version": "1.6.1",
+  "wiki": "https://plugins.jenkins.io/backup"
+}

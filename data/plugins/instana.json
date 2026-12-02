@@ -1,0 +1,74 @@
+{
+  "buildDate": "Apr 30, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "2.22"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.10-2.0"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.7"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "2.6.3"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1.71"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "EWachnowezki"
+    },
+    {
+      "developerId": "cedricziel",
+      "name": "Cedric Ziel"
+    },
+    {
+      "developerId": "timoinstana",
+      "name": "Timo"
+    }
+  ],
+  "excerpt": "This plugin provides you with the possibility to inject Release Markers into Instana",
+  "gav": "com.instana.jenkins.plugins:instana:1.0.9",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25724/instana",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25724"
+    }
+  ],
+  "labels": [],
+  "name": "instana",
+  "popularity": 31,
+  "previousTimestamp": "2020-12-21T12:07:22.00Z",
+  "previousVersion": "1.0.8",
+  "releaseTimestamp": "2021-04-30T08:18:10.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/instana-plugin",
+  "sha1": "juKmFjviN0WP/LMElUIG43kvftc=",
+  "sha256": "CltudkUhP/az500SV2ybQUmA2VpLPPG2+3orKguqyq8=",
+  "size": 37310,
+  "title": "Instana integration",
+  "url": "https://updates.jenkins.io/download/plugins/instana/1.0.9/instana.hpi",
+  "version": "1.0.9",
+  "wiki": "https://plugins.jenkins.io/instana"
+}

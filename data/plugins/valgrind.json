@@ -1,0 +1,65 @@
+{
+  "buildDate": "Mar 06, 2018",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1.14"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "1.15"
+    },
+    {
+      "name": "workflow-scm-step",
+      "optional": false,
+      "version": "2.3"
+    },
+    {
+      "name": "jquery-detached",
+      "optional": false,
+      "version": "1.2"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "1.14"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "existence",
+      "name": "Johannes Ohlemacher"
+    }
+  ],
+  "excerpt": "Calls valgrind with your executables and collects information about memory leaks and errors.",
+  "gav": "org.jenkins-ci.plugins:valgrind:0.28",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16538/valgrind",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16538"
+    }
+  ],
+  "labels": [
+    "builder",
+    "report"
+  ],
+  "name": "valgrind",
+  "popularity": 513,
+  "previousTimestamp": "2016-05-22T11:09:57.00Z",
+  "previousVersion": "0.27",
+  "releaseTimestamp": "2018-03-06T18:07:35.00Z",
+  "requiredCore": "2.44",
+  "scm": "https://github.com/jenkinsci/valgrind-plugin",
+  "sha1": "mW0tX6p1eG7sEPvv0yVpkCiV2BY=",
+  "sha256": "n44D1R9NUOYursbN1/y2HUySXEzr4AG6Gj73Rhx7g6M=",
+  "size": 294938,
+  "title": "Valgrind",
+  "url": "https://updates.jenkins.io/download/plugins/valgrind/0.28/valgrind.hpi",
+  "version": "0.28",
+  "wiki": "https://plugins.jenkins.io/valgrind"
+}

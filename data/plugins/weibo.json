@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 18, 2013",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "maven-plugin",
+      "optional": false,
+      "version": "1.466"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "1.8.1"
+    },
+    {
+      "name": "javadoc",
+      "optional": false,
+      "version": "1.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "surenpi",
+      "name": "Rick"
+    }
+  ],
+  "excerpt": "This plugin allows you to publish content on Sina&#39;s microblog.",
+  "gav": "org.jenkins-ci.plugins:weibo:1.0.1",
+  "health": 31,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18142/weibo",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18142"
+    }
+  ],
+  "labels": [
+    "notifier"
+  ],
+  "name": "weibo",
+  "popularity": 5,
+  "releaseTimestamp": "2013-10-18T06:55:45.00Z",
+  "requiredCore": "1.466",
+  "scm": "https://github.com/jenkinsci/weibo-plugin",
+  "sha1": "yuq+kRG2+OYdXBXMqtBTj1jNu5o=",
+  "sha256": "lNFfZNE2go0DDGOsYqhBiQ5/XYf9Isb9E5ciipHV8KI=",
+  "size": 975706,
+  "title": "Weibo",
+  "url": "https://updates.jenkins.io/download/plugins/weibo/1.0.1/weibo.hpi",
+  "version": "1.0.1",
+  "wiki": "https://plugins.jenkins.io/weibo"
+}

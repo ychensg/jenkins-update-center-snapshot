@@ -1,0 +1,83 @@
+{
+  "buildDate": "Nov 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.0-166.v72a_6d74b_870f"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "88.va_4187cb_eddf1"
+    },
+    {
+      "name": "lockable-resources",
+      "optional": true,
+      "version": "1406.vf7b_510dfd587"
+    },
+    {
+      "name": "pipeline-rest-api",
+      "optional": false,
+      "version": "2.38"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1540.v295eccc9778f"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "anashassari",
+      "name": "Anas"
+    }
+  ],
+  "excerpt": "TV-optimised dashboard showing pipeline health, build velocity, failure tracking, and trend data across all configured pipelines. Designed for information radiators, kiosk screens, and tech-lead overviews.",
+  "gav": "io.jenkins.plugins:holistic:81.va_3d9ff77a_1f3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/holistic-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/holistic-plugin/issues"
+    }
+  ],
+  "labels": [
+    "monitoring",
+    "pipeline",
+    "report",
+    "ui",
+    "view"
+  ],
+  "name": "holistic",
+  "popularity": 0,
+  "previousTimestamp": "2026-09-18T11:48:20.00Z",
+  "previousVersion": "73.v71e5b_dd03a_92",
+  "releaseTimestamp": "2026-11-30T12:52:35.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/holistic-plugin",
+  "sha1": "cLWptCTjxbyFfQRuvJASDX8zmSE=",
+  "sha256": "QhJ0LwNSg7rI23XkpDiUSPOHTtaMxfglYnznWYrhrDc=",
+  "size": 96298,
+  "title": "Holistic",
+  "url": "https://updates.jenkins.io/download/plugins/holistic/81.va_3d9ff77a_1f3/holistic.hpi",
+  "version": "81.va_3d9ff77a_1f3",
+  "wiki": "https://plugins.jenkins.io/holistic"
+}

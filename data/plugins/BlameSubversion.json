@@ -1,0 +1,32 @@
+{
+  "buildDate": "Jan 04, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plug-in provides utilities for getting svn info and build number synchronize from upstream job to downstream job",
+  "gav": "org.jvnet.hudson.plugins:BlameSubversion:1.200",
+  "health": 25,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16008/BlameSubversion",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16008"
+    }
+  ],
+  "labels": [
+    "scm",
+    "adopt-this-plugin"
+  ],
+  "name": "BlameSubversion",
+  "popularity": 206,
+  "releaseTimestamp": "2013-01-04T16:34:43.00Z",
+  "requiredCore": "1.355",
+  "scm": "https://github.com/jenkinsci/BlameSubversion-plugin",
+  "sha1": "9tDzZ/EpFwOi4aKFTyhF4UqQU/Y=",
+  "sha256": "u+ArmZG9lVevZc/FQmvr6vyHTv/BjkCcATTJwZyfX8s=",
+  "size": 2013797,
+  "title": "Blame Subversion",
+  "url": "https://updates.jenkins.io/download/plugins/BlameSubversion/1.200/BlameSubversion.hpi",
+  "version": "1.200",
+  "wiki": "https://plugins.jenkins.io/BlameSubversion"
+}

@@ -1,0 +1,33 @@
+{
+  "buildDate": "Aug 24, 2013",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
+  "gav": "org.jenkins-ci.plugins:build-line:1.0.4",
+  "health": 61,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18037/build-line",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18037"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "build-line",
+  "popularity": 55,
+  "previousTimestamp": "2013-08-20T13:40:56.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2013-08-24T11:57:07.00Z",
+  "requiredCore": "1.457",
+  "scm": "https://github.com/jenkinsci/build-line-plugin",
+  "sha1": "p5SAHazR9HkuOhwxJjB6XVVnX24=",
+  "sha256": "6EraxtIkSGLK29wcwMIQZhV7W4cUTGvanl+dPcZ1ERE=",
+  "size": 339772,
+  "title": "Build Line",
+  "url": "https://updates.jenkins.io/download/plugins/build-line/1.0.4/build-line.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/build-line"
+}

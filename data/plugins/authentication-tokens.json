@@ -1,0 +1,71 @@
+{
+  "buildDate": "Aug 05, 2025",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "This plugin provides an API for converting credentials into authentication tokens in Jenkins.",
+  "gav": "org.jenkins-ci.plugins:authentication-tokens:1.144.v5ff4a_5ec5c33",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/authentication-tokens-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/authentication-tokens-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "authentication-tokens",
+  "popularity": 124966,
+  "previousTimestamp": "2025-02-25T17:27:26.00Z",
+  "previousVersion": "1.131.v7199556c3004",
+  "releaseTimestamp": "2025-08-05T15:10:15.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/authentication-tokens-plugin",
+  "sha1": "1TXHwJRKXpsZQfOVHDYcUsTdRKU=",
+  "sha256": "gGkHSvaIsQJwNBAEWhE5T7jS9Swswter0wZ+Ot/1/CQ=",
+  "size": 14622,
+  "title": "Authentication Tokens API",
+  "url": "https://updates.jenkins.io/download/plugins/authentication-tokens/1.144.v5ff4a_5ec5c33/authentication-tokens.hpi",
+  "version": "1.144.v5ff4a_5ec5c33",
+  "wiki": "https://plugins.jenkins.io/authentication-tokens"
+}

@@ -1,0 +1,61 @@
+{
+  "buildDate": "Feb 19, 2019",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.13"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.9"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "williamg",
+      "name": "William Gautier"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "sworisbreathing",
+      "name": "Steven Swor"
+    }
+  ],
+  "excerpt": "Pushes a project to Cloud Foundry or a CF-based platform (e.g. Stackato) at the end of a build.",
+  "gav": "org.jenkins-ci.plugins:cloudfoundry:2.3.2",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19824/cloudfoundry",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19824"
+    }
+  ],
+  "labels": [
+    "upload"
+  ],
+  "name": "cloudfoundry",
+  "popularity": 929,
+  "previousTimestamp": "2018-06-24T10:09:41.00Z",
+  "previousVersion": "2.3.1",
+  "releaseTimestamp": "2019-02-19T09:20:54.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/cloudfoundry",
+  "sha1": "kgS1v69JOem/0n2KLqqO0JCKgaM=",
+  "sha256": "gs7SNqFpPmKJq6fHeSETGQ3ghnY7F7/C1wCcpY7fImE=",
+  "size": 13945263,
+  "title": "Cloud Foundry",
+  "url": "https://updates.jenkins.io/download/plugins/cloudfoundry/2.3.2/cloudfoundry.hpi",
+  "version": "2.3.2",
+  "wiki": "https://plugins.jenkins.io/cloudfoundry"
+}

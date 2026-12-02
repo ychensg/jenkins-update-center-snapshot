@@ -1,0 +1,48 @@
+{
+  "buildDate": "Sep 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "74.v93d5eb_813d5f"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": true,
+      "version": "6.858.v898218f3609d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "AbdulRepo54"
+    }
+  ],
+  "excerpt": "This plugin adds the &#34;Copy project&#34; link into left side panel in the main project page to facilitate copying of job configuration.",
+  "gav": "org.jenkins-ci.plugins:copy-project-link:171.va_078d4fc7da_0",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16095/copy-project-link",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16095"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "copy-project-link",
+  "popularity": 1075,
+  "previousTimestamp": "2022-12-04T19:04:24.00Z",
+  "previousVersion": "106.veb_028794a_844",
+  "releaseTimestamp": "2026-09-28T22:35:01.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/copy-project-link-plugin",
+  "sha1": "c4WLGk7OkjxS8zryXSdqZjEmJzk=",
+  "sha256": "eP9NiM0VoGsM1qBALMXdv6W805P9OFnJ9JdfERfBcSE=",
+  "size": 10060,
+  "title": "Copy project link",
+  "url": "https://updates.jenkins.io/download/plugins/copy-project-link/171.va_078d4fc7da_0/copy-project-link.hpi",
+  "version": "171.va_078d4fc7da_0",
+  "wiki": "https://plugins.jenkins.io/copy-project-link"
+}

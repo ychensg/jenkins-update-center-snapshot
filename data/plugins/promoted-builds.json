@@ -1,0 +1,130 @@
+{
+  "buildDate": "Aug 03, 2026",
+  "compatibleSinceVersion": "4.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "rebuild",
+      "optional": true,
+      "version": "338.va_0a_b_50e29397"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.26"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "config-file-provider",
+      "optional": true,
+      "version": "988.v0461fcc2b_9d1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "job-dsl",
+      "optional": true,
+      "version": "1.93"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1335.v6b_a_a_e18534e1"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1373.vb_b_4a_a_c26fa_00"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "359.v2191c4cf635f"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "350.v3b_30f09f2363"
+    },
+    {
+      "name": "token-macro",
+      "optional": true,
+      "version": "444.v52de7e9c573d"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "dnozay",
+      "name": "Damien Nozay"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "wolfs",
+      "name": "Stefan Wolf"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "markewaite",
+      "name": "Mark Waite"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    }
+  ],
+  "excerpt": "This plugin implements a &#34;promoted build&#34; feature where a build of one job can be marked as &#34;promoted&#34; when it passes certain criteria.",
+  "gav": "org.jenkins-ci.plugins:promoted-builds:1029.v979cc7835e39",
+  "health": 80,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/promoted-builds-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/promoted-builds-plugin/issues"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "builder",
+    "misc",
+    "ui"
+  ],
+  "name": "promoted-builds",
+  "popularity": 7424,
+  "previousTimestamp": "2025-04-15T13:38:19.00Z",
+  "previousVersion": "992.va_00888f21b_74",
+  "releaseTimestamp": "2026-08-03T09:20:46.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/promoted-builds-plugin",
+  "sha1": "Kfi5x/2j36aaj0KmuVVBXsXolZQ=",
+  "sha256": "I0RLfTTFr+uwRrfenIRaH6dHJ1En+lr164yOs4rIThQ=",
+  "size": 222164,
+  "title": "promoted builds",
+  "url": "https://updates.jenkins.io/download/plugins/promoted-builds/1029.v979cc7835e39/promoted-builds.hpi",
+  "version": "1029.v979cc7835e39",
+  "wiki": "https://plugins.jenkins.io/promoted-builds"
+}

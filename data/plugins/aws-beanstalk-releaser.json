@@ -1,0 +1,52 @@
+{
+  "buildDate": "Oct 18, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "1.28"
+    },
+    {
+      "name": "aws-java-sdk",
+      "optional": false,
+      "version": "1.11.636"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "visiontech",
+      "name": "Deve Lopers"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:aws-beanstalk-releaser:1.0.4",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26223/aws-beanstalk-releaser",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26223"
+    }
+  ],
+  "labels": [],
+  "name": "aws-beanstalk-releaser",
+  "popularity": 39,
+  "previousTimestamp": "2019-10-16T10:42:42.00Z",
+  "previousVersion": "1.0.3",
+  "releaseTimestamp": "2019-10-18T22:07:49.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/aws-beanstalk-releaser-plugin",
+  "sha1": "gL35FD7LS1TRQZM4kDgmgM4QKqM=",
+  "sha256": "CckEOQecasCDme91cMZZHYtX44V7dMNAFe1Ym4V2LcA=",
+  "size": 16332,
+  "title": "AWS Beanstalk Releaser",
+  "url": "https://updates.jenkins.io/download/plugins/aws-beanstalk-releaser/1.0.4/aws-beanstalk-releaser.hpi",
+  "version": "1.0.4",
+  "wiki": "https://plugins.jenkins.io/aws-beanstalk-releaser"
+}

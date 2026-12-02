@@ -1,0 +1,39 @@
+{
+  "buildDate": "Oct 01, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "opicciotto",
+      "name": "Olivier Picciotto"
+    }
+  ],
+  "excerpt": "This plugin enables Jenkins to build, deploy and test Convertigo projects.",
+  "gav": "com.convertigo.jenkins.plugins:convertigo-mobile-platform:1.1",
+  "health": 50,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20837/convertigo-mobile-platform",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20837"
+    }
+  ],
+  "labels": [
+    "builder",
+    "test"
+  ],
+  "name": "convertigo-mobile-platform",
+  "popularity": 1,
+  "previousTimestamp": "2015-09-28T12:17:23.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-10-01T15:55:10.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/convertigo-mobile-platform-plugin",
+  "sha1": "tWqXUTUOXjRJSzYiJ2FzfJofMgE=",
+  "sha256": "Rqy1lrvavQ1gNe9ZBD8h7GC5VDUOtni6nywh6xz8pvE=",
+  "size": 54076,
+  "title": "Convertigo Mobile Platform",
+  "url": "https://updates.jenkins.io/download/plugins/convertigo-mobile-platform/1.1/convertigo-mobile-platform.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/convertigo-mobile-platform"
+}

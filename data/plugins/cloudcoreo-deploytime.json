@@ -1,0 +1,56 @@
+{
+  "buildDate": "Nov 28, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.1.3"
+    },
+    {
+      "name": "ssh-slaves",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "jucies",
+      "optional": true,
+      "version": "0.2.0"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "pauldallen",
+      "name": "paul allen"
+    },
+    {
+      "developerId": "armaneous",
+      "name": "Andrew Armaneous"
+    }
+  ],
+  "excerpt": "CloudCoreo is Infrastructure Testing and Security for DevOps",
+  "gav": "com.cloudcoreo.plugins:cloudcoreo-deploytime:0.2.3",
+  "health": 42,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23176/cloudcoreo-deploytime",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23176"
+    }
+  ],
+  "labels": [],
+  "name": "cloudcoreo-deploytime",
+  "popularity": 4,
+  "previousTimestamp": "2017-11-27T17:00:54.00Z",
+  "previousVersion": "0.2.1",
+  "releaseTimestamp": "2017-11-28T09:54:48.00Z",
+  "requiredCore": "1.651.3",
+  "scm": "https://github.com/jenkinsci/cloudcoreo-deploytime-plugin",
+  "sha1": "IB0TYI8kQ9FYUusnZ6/uLmV8x9M=",
+  "sha256": "JVRpW2afuThNtVjWqEI8gUh/DuytThTaxJQ49p2D5U4=",
+  "size": 1312318,
+  "title": "CloudCoreo DeployTime",
+  "url": "https://updates.jenkins.io/download/plugins/cloudcoreo-deploytime/0.2.3/cloudcoreo-deploytime.hpi",
+  "version": "0.2.3",
+  "wiki": "https://plugins.jenkins.io/cloudcoreo-deploytime"
+}

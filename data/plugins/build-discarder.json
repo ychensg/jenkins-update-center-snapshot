@@ -1,0 +1,46 @@
+{
+  "buildDate": "Jan 07, 2025",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "orjan",
+      "name": "Örjan Sjöholm"
+    },
+    {
+      "developerId": "ilana",
+      "name": "ilana"
+    },
+    {
+      "developerId": "akessoj71",
+      "name": "Jessica"
+    }
+  ],
+  "excerpt": "Adds a global build discarder that&#39;s possible to override with a project specific discarder.",
+  "gav": "io.jenkins.plugins:build-discarder:158.vce570d01ce4c",
+  "health": 99,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-discarder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-discarder-plugin/issues"
+    }
+  ],
+  "labels": [
+    "post-build"
+  ],
+  "name": "build-discarder",
+  "popularity": 3101,
+  "previousTimestamp": "2025-01-06T21:24:52.00Z",
+  "previousVersion": "156.vc0e236a_cef2c",
+  "releaseTimestamp": "2025-01-07T13:16:38.00Z",
+  "requiredCore": "2.346.3",
+  "scm": "https://github.com/jenkinsci/build-discarder-plugin",
+  "sha1": "Uxs5lfK2CzyKLQs13u+gIsGx8ng=",
+  "sha256": "u5gIXxGebfqAMjF49vQHwflj8USU2XRrtPWgCUjMPqg=",
+  "size": 8379,
+  "title": "Build Discarder",
+  "url": "https://updates.jenkins.io/download/plugins/build-discarder/158.vce570d01ce4c/build-discarder.hpi",
+  "version": "158.vce570d01ce4c",
+  "wiki": "https://plugins.jenkins.io/build-discarder"
+}

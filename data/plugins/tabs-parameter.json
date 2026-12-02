@@ -1,0 +1,39 @@
+{
+  "buildDate": "Nov 23, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "yanck",
+      "name": "Yanek"
+    }
+  ],
+  "excerpt": "This plugin provides Tabs in the &#34;Build with parameters&#34; view",
+  "gav": "io.jenkins.plugins:tabs-parameter:65.v0212d4259ea_f",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/tabs-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tabs-parameter-plugin/issues"
+    }
+  ],
+  "labels": [
+    "parameter",
+    "ui"
+  ],
+  "name": "tabs-parameter",
+  "popularity": 0,
+  "previousTimestamp": "2026-10-29T08:42:43.00Z",
+  "previousVersion": "63.v3b_90eb_04b_fff",
+  "releaseTimestamp": "2026-11-23T06:53:30.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/tabs-parameter-plugin",
+  "sha1": "xYbBSLVsvhEpUW9Kmk+WebFgV+k=",
+  "sha256": "PxAMINLbQ8vui7nO0X0YEDmAmeKlHrapR/JM+GWWJ9k=",
+  "size": 22649,
+  "title": "Tab Parameters",
+  "url": "https://updates.jenkins.io/download/plugins/tabs-parameter/65.v0212d4259ea_f/tabs-parameter.hpi",
+  "version": "65.v0212d4259ea_f",
+  "wiki": "https://plugins.jenkins.io/tabs-parameter"
+}

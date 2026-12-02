@@ -1,0 +1,45 @@
+{
+  "buildDate": "Jul 14, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "hykim0227",
+      "name": "kim"
+    }
+  ],
+  "excerpt": "Z-BOM integration plugin.",
+  "gav": "io.jenkins.plugins:z-bom:9.v8a_71d1f8c5e4",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/z-bom-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/z-bom-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "z-bom",
+  "popularity": 0,
+  "releaseTimestamp": "2026-07-14T00:47:15.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/z-bom-plugin",
+  "sha1": "a1zrwu27wCs/4GpncQp1HcC3oMQ=",
+  "sha256": "0TaKj1dHYbhzXxwn7FoqpeDlZMr3xdi+39HoTZ57C8Q=",
+  "size": 27821,
+  "title": "Z-BOM",
+  "url": "https://updates.jenkins.io/download/plugins/z-bom/9.v8a_71d1f8c5e4/z-bom.hpi",
+  "version": "9.v8a_71d1f8c5e4",
+  "wiki": "https://plugins.jenkins.io/z-bom"
+}

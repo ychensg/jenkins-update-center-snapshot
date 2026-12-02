@@ -1,0 +1,33 @@
+{
+  "buildDate": "Jul 12, 2018",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jgalego",
+      "name": "João Galego"
+    }
+  ],
+  "excerpt": "Docker Compose plugin for Jenkins",
+  "gav": "org.jenkins-ci.plugins:docker-compose-build-step:1.0",
+  "health": 84,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23935/docker-compose-build-step",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23935"
+    }
+  ],
+  "labels": [],
+  "name": "docker-compose-build-step",
+  "popularity": 4019,
+  "releaseTimestamp": "2018-07-12T18:40:00.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/docker-compose-plugin",
+  "sha1": "a05OBew9Gw9Fkoh2UQjAKlyTPf8=",
+  "sha256": "KihPS34FCz8ljtdjn2Kvt4p34yEvGXOfgsKKgXSSths=",
+  "size": 26980,
+  "title": "Docker Compose Build Step",
+  "url": "https://updates.jenkins.io/download/plugins/docker-compose-build-step/1.0/docker-compose-build-step.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/docker-compose-build-step"
+}

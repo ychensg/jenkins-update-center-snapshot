@@ -1,0 +1,46 @@
+{
+  "buildDate": "Apr 06, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "bstick12",
+      "name": "Brendan Nolan"
+    },
+    {
+      "developerId": "hashar",
+      "name": "Antoine Musso"
+    },
+    {
+      "developerId": "sag47",
+      "name": "Sam Gleske"
+    }
+  ],
+  "excerpt": "Changes Jenkins to use a LoadBalancer that prefers least loaded nodes.",
+  "gav": "org.jenkins-ci.plugins:leastload:71.vb_585f7a_dc4f5",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17653/leastload",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17653"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "leastload",
+  "popularity": 2256,
+  "previousTimestamp": "2026-02-14T04:29:54.00Z",
+  "previousVersion": "66.v8720e4713836",
+  "releaseTimestamp": "2026-04-06T14:27:24.00Z",
+  "requiredCore": "2.361",
+  "scm": "https://github.com/jenkinsci/leastload-plugin",
+  "sha1": "wrCEzHhOedDyDSQN5h3GL9SWIUY=",
+  "sha256": "Nv+HbdsM+dDXN4UMoj3Y26M9L5t6DTER9W9bqE1KunI=",
+  "size": 15553,
+  "title": "Least Load",
+  "url": "https://updates.jenkins.io/download/plugins/leastload/71.vb_585f7a_dc4f5/leastload.hpi",
+  "version": "71.vb_585f7a_dc4f5",
+  "wiki": "https://plugins.jenkins.io/leastload"
+}

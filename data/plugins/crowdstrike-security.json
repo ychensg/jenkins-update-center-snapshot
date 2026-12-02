@@ -1,0 +1,55 @@
+{
+  "buildDate": "Nov 20, 2025",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "622.vb_8e7c15b_c95a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1074.v60e6c29b_b_44b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "crwd_etatarevic",
+      "name": "Elvir Tatarevic"
+    },
+    {
+      "developerId": "crwdlemos",
+      "name": "Ricardo"
+    },
+    {
+      "developerId": "crwdasarja",
+      "name": "Abhiram"
+    }
+  ],
+  "excerpt": "Enables assessment of Docker container images for vulnerabilities by sending them to CrowdStrike&#39;s Falcon Image Assessment module, pulling the report of vulnerabilities found, and optionally blocking the build based on configured IA Policy.",
+  "gav": "io.jenkins.plugins:crowdstrike-security:1.3.1",
+  "health": 86,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/crowdstrike-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/crowdstrike-security-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "crowdstrike-security",
+  "popularity": 47,
+  "previousTimestamp": "2024-11-26T21:21:04.00Z",
+  "previousVersion": "1.2.2",
+  "releaseTimestamp": "2025-11-20T19:44:34.00Z",
+  "requiredCore": "2.332.3",
+  "scm": "https://github.com/jenkinsci/crowdstrike-security-plugin",
+  "sha1": "U0rzDBpBfA16b4//OXVWY8YtKmM=",
+  "sha256": "yUAaE19f85UECvMyFzS/hPbyKlTOooNeyztP6vMTL6Q=",
+  "size": 1939846,
+  "title": "CrowdStrike Security",
+  "url": "https://updates.jenkins.io/download/plugins/crowdstrike-security/1.3.1/crowdstrike-security.hpi",
+  "version": "1.3.1",
+  "wiki": "https://plugins.jenkins.io/crowdstrike-security"
+}

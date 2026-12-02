@@ -1,0 +1,99 @@
+{
+  "buildDate": "Nov 28, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "authentication-tokens",
+      "optional": false,
+      "version": "1.144.v5ff4a_5ec5c33"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1303.v9f3b_95dc329d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "display-url-api",
+      "optional": false,
+      "version": "2.217.va_6b_de84cc74b_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.11.0"
+    },
+    {
+      "name": "handy-uri-templates-2-api",
+      "optional": false,
+      "version": "2.1.8-38.vcea_5d521d5f3"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.4-449.v4ee9f4ec4123"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "lafriks",
+      "name": "Lauris BH"
+    },
+    {
+      "developerId": "justusbunsi",
+      "name": "Steven"
+    }
+  ],
+  "excerpt": "SCM API implementation for Gitea",
+  "gav": "org.jenkins-ci.plugins:gitea:291.vcf54f1934a_84",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23121/gitea",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23121"
+    }
+  ],
+  "labels": [
+    "git",
+    "scm"
+  ],
+  "name": "gitea",
+  "popularity": 4426,
+  "previousTimestamp": "2026-11-28T13:55:00.00Z",
+  "previousVersion": "288.v41a_62fb_689a_c",
+  "releaseTimestamp": "2026-11-28T15:01:32.00Z",
+  "requiredCore": "2.580.2",
+  "scm": "https://github.com/jenkinsci/gitea-plugin",
+  "sha1": "+wWet+PKd6egyahtIDrEojyX/yk=",
+  "sha256": "jUcGpLmZ3GUienSNQ0pkwfRBx61eZSz//fJlIRCS8+E=",
+  "size": 298601,
+  "title": "Gitea",
+  "url": "https://updates.jenkins.io/download/plugins/gitea/291.vcf54f1934a_84/gitea.hpi",
+  "version": "291.vcf54f1934a_84",
+  "wiki": "https://plugins.jenkins.io/gitea"
+}

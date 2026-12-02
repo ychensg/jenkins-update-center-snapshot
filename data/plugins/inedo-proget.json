@@ -1,0 +1,38 @@
+{
+  "buildDate": "Feb 27, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "andrewsumner",
+      "name": "Andrew Sumner"
+    }
+  ],
+  "excerpt": "This plugin adds support for Inedo ProGet to Jenkins.",
+  "gav": "com.inedo.proget:inedo-proget:1.4",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21464/inedo-proget",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21464"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "inedo-proget",
+  "popularity": 55,
+  "previousTimestamp": "2019-09-14T05:37:00.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2020-02-27T10:21:19.00Z",
+  "requiredCore": "2.138.4",
+  "scm": "https://github.com/jenkinsci/inedo-proget-plugin",
+  "sha1": "9BXSUvOuluPY1d4VXMYSWszo798=",
+  "sha256": "1ky8ke3yoSVJEoO0VJ6ojTQJbGfDdwXjXqzPXAr+yyI=",
+  "size": 3039584,
+  "title": "Inedo ProGet Plugin",
+  "url": "https://updates.jenkins.io/download/plugins/inedo-proget/1.4/inedo-proget.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/inedo-proget"
+}

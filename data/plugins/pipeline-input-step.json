@@ -1,0 +1,92 @@
+{
+  "buildDate": "Nov 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1336.vee415d95c521"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "678.v3ee58b_469476"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "936.v9fa_77211ca_e1"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1405.vb_cda_74a_f8974"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Adds the Pipeline step <code>input</code> to wait for human input or approval.",
+  "gav": "org.jenkins-ci.plugins:pipeline-input-step:568.v0c9db_2652741",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-input-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-input-step-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc"
+  ],
+  "name": "pipeline-input-step",
+  "popularity": 221142,
+  "previousTimestamp": "2026-07-02T14:17:17.00Z",
+  "previousVersion": "560.v56198a_642157",
+  "releaseTimestamp": "2026-11-09T20:25:30.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/pipeline-input-step-plugin",
+  "sha1": "IMrm2+5wN7sZvzq2kH52ZiHF/1E=",
+  "sha256": "HLuzvMyyVPhffjPRQWtH1of97OuF/5542Js7ukHHaUs=",
+  "size": 40247,
+  "title": "Pipeline: Input Step",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-input-step/568.v0c9db_2652741/pipeline-input-step.hpi",
+  "version": "568.v0c9db_2652741",
+  "wiki": "https://plugins.jenkins.io/pipeline-input-step"
+}

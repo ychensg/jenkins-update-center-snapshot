@@ -1,0 +1,87 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "aws-java-sdk2-core",
+      "optional": false,
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.20.0-109.ve43756e2d2b_4"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "javax-activation-api",
+      "optional": false,
+      "version": "1.2.0-8"
+    },
+    {
+      "name": "oidc-provider",
+      "optional": false,
+      "version": "219.v598fcf17d4b_c"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "265.v8422a_f384cd9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.22.2-445.vdc613f1d8012"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "inspector_opensource",
+      "name": "Inspector"
+    }
+  ],
+  "excerpt": "This Plugin scans container images built in Jenkins.",
+  "gav": "io.jenkins.plugins:amazon-inspector-image-scanner:663.v6a_8281f2c57e",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/amazon-inspector-image-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/amazon-inspector-image-scanner-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "amazon-inspector-image-scanner",
+  "popularity": 111,
+  "previousTimestamp": "2026-10-08T15:53:25.00Z",
+  "previousVersion": "659.v2a_3582369fe5",
+  "releaseTimestamp": "2026-11-16T17:57:39.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/amazon-inspector-image-scanner-plugin",
+  "sha1": "jgH8OkQvvIaLMXLKCuNuYozku6g=",
+  "sha256": "f/x2u9UfazGwNHqgHCLhK3ACKEJruCxIg5grlBuHCvg=",
+  "size": 6600104,
+  "title": "Amazon Inspector Scanner",
+  "url": "https://updates.jenkins.io/download/plugins/amazon-inspector-image-scanner/663.v6a_8281f2c57e/amazon-inspector-image-scanner.hpi",
+  "version": "663.v6a_8281f2c57e",
+  "wiki": "https://plugins.jenkins.io/amazon-inspector-image-scanner"
+}

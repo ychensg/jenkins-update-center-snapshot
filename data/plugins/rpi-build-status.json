@@ -1,0 +1,27 @@
+{
+  "buildDate": "Mar 05, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "havelaptopwillcode",
+      "name": "laptop code"
+    }
+  ],
+  "excerpt": "This plugin reflects the latest build state using <a href=\"https://www.piborg.org/ledborg\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">LedBorg</a> ,an ultra bright RGB LED add on board for the Raspberry Pi.",
+  "gav": "net.sleepymouse.jenkins.plugins:rpi-build-status:0.7",
+  "health": 70,
+  "labels": [],
+  "name": "rpi-build-status",
+  "popularity": 1,
+  "releaseTimestamp": "2017-03-05T17:27:32.00Z",
+  "requiredCore": "1.658",
+  "scm": "https://github.com/jenkinsci/rpi-build-status-plugin",
+  "sha1": "DbP+wAfMcEp8Kh6oPxI/TTGjoaM=",
+  "sha256": "aCtgebpnCvuuSuMOY3Tfw6ImBofP2qpqnM/wx4Tei/A=",
+  "size": 524380,
+  "title": "Raspberry Pi Build Status",
+  "url": "https://updates.jenkins.io/download/plugins/rpi-build-status/0.7/rpi-build-status.hpi",
+  "version": "0.7",
+  "wiki": "https://plugins.jenkins.io/rpi-build-status"
+}

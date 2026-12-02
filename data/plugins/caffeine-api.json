@@ -1,0 +1,58 @@
+{
+  "buildDate": "Oct 19, 2026",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "olamy",
+      "name": "Olivier Lamy"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    }
+  ],
+  "excerpt": "<a href=\"https://github.com/ben-manes/caffeine/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Caffeine</a> api plugin for use by other Jenkins plugins.",
+  "gav": "io.jenkins.plugins:caffeine-api:3.3.1-214.v18eb_56b_34920",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28622/caffeine-api",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28622"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "caffeine-api",
+  "popularity": 216268,
+  "previousTimestamp": "2026-10-07T20:37:39.00Z",
+  "previousVersion": "3.3.0-210.v71b_2985ce530",
+  "releaseTimestamp": "2026-10-19T22:05:26.00Z",
+  "requiredCore": "2.479.1",
+  "scm": "https://github.com/jenkinsci/caffeine-api-plugin",
+  "sha1": "a2bK9gUs7pHonUEYtmP/UAigU6Q=",
+  "sha256": "do7QV3TxLYW/js/11QnwN4ENE1nei0+xOFYk9vVHyQs=",
+  "size": 906539,
+  "title": "Caffeine API",
+  "url": "https://updates.jenkins.io/download/plugins/caffeine-api/3.3.1-214.v18eb_56b_34920/caffeine-api.hpi",
+  "version": "3.3.1-214.v18eb_56b_34920",
+  "wiki": "https://plugins.jenkins.io/caffeine-api"
+}

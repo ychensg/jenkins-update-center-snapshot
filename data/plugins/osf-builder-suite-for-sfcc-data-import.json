@@ -1,0 +1,57 @@
+{
+  "buildDate": "Apr 06, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.6.1.1"
+    },
+    {
+      "name": "osf-builder-suite-for-sfcc-credentials",
+      "optional": false,
+      "version": "1.0.8"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.23"
+    },
+    {
+      "name": "token-macro",
+      "optional": false,
+      "version": "2.13"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "danechitoaie",
+      "name": "Daniel Anechitoaie"
+    }
+  ],
+  "excerpt": "Import your site data to a Salesforce Commerce Cloud instance",
+  "gav": "org.jenkins-ci.plugins:osf-builder-suite-for-sfcc-data-import:1.1.9",
+  "health": 79,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-data-import-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-data-import-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "osf-builder-suite-for-sfcc-data-import",
+  "popularity": 51,
+  "previousTimestamp": "2023-04-06T09:00:45.00Z",
+  "previousVersion": "1.1.8",
+  "releaseTimestamp": "2023-04-06T14:20:52.00Z",
+  "requiredCore": "2.263.4",
+  "scm": "https://github.com/jenkinsci/osf-builder-suite-for-sfcc-data-import-plugin",
+  "sha1": "59gmh5+075E7MJBpxcqFZy1hFAA=",
+  "sha256": "TvyaQ8XsgFDZAvOmfj5km5nSjVzA08aPnQXPRiutWlU=",
+  "size": 8598027,
+  "title": "OSF Builder Suite For Salesforce Commerce Cloud :: Data Import",
+  "url": "https://updates.jenkins.io/download/plugins/osf-builder-suite-for-sfcc-data-import/1.1.9/osf-builder-suite-for-sfcc-data-import.hpi",
+  "version": "1.1.9",
+  "wiki": "https://plugins.jenkins.io/osf-builder-suite-for-sfcc-data-import"
+}

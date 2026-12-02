@@ -1,0 +1,65 @@
+{
+  "buildDate": "Aug 12, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    }
+  ],
+  "excerpt": "Library plugin for Pipeline stage tag metadata.",
+  "gav": "org.jenkinsci.plugins:pipeline-stage-tags-metadata:2.2293.v6e7193cec599",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21706/pipeline-stage-tags-metadata",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21706"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "pipeline-stage-tags-metadata",
+  "popularity": 220264,
+  "previousTimestamp": "2026-06-06T23:25:06.00Z",
+  "previousVersion": "2.2291.v2934911987b_6",
+  "releaseTimestamp": "2026-08-12T20:37:53.00Z",
+  "requiredCore": "2.504.3",
+  "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
+  "sha1": "4y1S3Aua/dv2esUPl3TeGfRPAfs=",
+  "sha256": "Ay8BH8UMsnOzANRPtsKADj298NeFSLFeDxkrp8yV0Xg=",
+  "size": 10451,
+  "title": "Pipeline: Stage Tags Metadata",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-stage-tags-metadata/2.2293.v6e7193cec599/pipeline-stage-tags-metadata.hpi",
+  "version": "2.2293.v6e7193cec599",
+  "wiki": "https://plugins.jenkins.io/pipeline-stage-tags-metadata"
+}

@@ -1,0 +1,44 @@
+{
+  "buildDate": "Sep 09, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "zbynek",
+      "name": "Zbynek Konecny"
+    }
+  ],
+  "excerpt": "Displays a report for Google&#39;s <a href=\"https://developers.google.com/web/tools/lighthouse/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Lighthouse tool</a>",
+  "gav": "io.jenkins.plugins:lighthouse-report:161.va_c1efa_a_25c7f",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26225/lighthouse-report",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26225"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "lighthouse-report",
+  "popularity": 257,
+  "previousTimestamp": "2026-09-09T22:10:58.00Z",
+  "previousVersion": "155.v82da_425e541d",
+  "releaseTimestamp": "2026-09-09T23:06:04.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/lighthouse-report-plugin",
+  "sha1": "9iJAJropcyOKZvjgq21Q5dcAnPc=",
+  "sha256": "Fjj1i+DxX0AppF05Tj4xRj3qCx+UqWhi9fXoXm/o7Eg=",
+  "size": 16540,
+  "title": "Lighthouse Report",
+  "url": "https://updates.jenkins.io/download/plugins/lighthouse-report/161.va_c1efa_a_25c7f/lighthouse-report.hpi",
+  "version": "161.va_c1efa_a_25c7f",
+  "wiki": "https://plugins.jenkins.io/lighthouse-report"
+}

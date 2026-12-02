@@ -1,0 +1,65 @@
+{
+  "buildDate": "Jan 16, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1.3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "antoine_aumjaud",
+      "name": "Antoine Aumjaud"
+    },
+    {
+      "developerId": "lessonz",
+      "name": "Ricardo Torres"
+    },
+    {
+      "developerId": "CSLTech"
+    },
+    {
+      "developerId": "jaruzafa",
+      "name": "jaruzafa"
+    },
+    {
+      "developerId": "jruzafa",
+      "name": "JUAN ANTONIO RUZAFA SALA"
+    }
+  ],
+  "excerpt": "This plugin can launch <a href=\"http://fitnesse.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">fitnesse</a> tests as a build step and display reports as a post-build step.",
+  "gav": "org.jenkins-ci.plugins:fitnesse:1.36",
+  "health": 53,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15734/fitnesse",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15734"
+    }
+  ],
+  "labels": [
+    "builder",
+    "report"
+  ],
+  "name": "fitnesse",
+  "popularity": 422,
+  "previousTimestamp": "2022-01-12T11:44:37.00Z",
+  "previousVersion": "1.35",
+  "releaseTimestamp": "2022-01-16T11:59:41.00Z",
+  "requiredCore": "2.60.1",
+  "scm": "https://github.com/jenkinsci/fitnesse-plugin",
+  "sha1": "3v1MCeBoF6DAlCo//ZXCPTrk/Zw=",
+  "sha256": "TcJ/bqMA2AKedCqNVXKWWv2PYgqN0uNIeOLaT7sY9UI=",
+  "size": 150004,
+  "title": "FitNesse",
+  "url": "https://updates.jenkins.io/download/plugins/fitnesse/1.36/fitnesse.hpi",
+  "version": "1.36",
+  "wiki": "https://plugins.jenkins.io/fitnesse"
+}

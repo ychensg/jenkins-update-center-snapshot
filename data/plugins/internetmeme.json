@@ -1,0 +1,36 @@
+{
+  "buildDate": "Jan 06, 2014",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "harpreet1002",
+      "name": "Harpreet Singh"
+    }
+  ],
+  "excerpt": "Internet Meme plugin displays an Internet Meme on a Jenkins build page.",
+  "gav": "org.jenkins-ci.plugins:internetmeme:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18329/internetmeme",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18329"
+    }
+  ],
+  "labels": [
+    "ui"
+  ],
+  "name": "internetmeme",
+  "popularity": 82,
+  "releaseTimestamp": "2014-01-06T21:33:28.00Z",
+  "requiredCore": "1.434",
+  "scm": "https://github.com/jenkinsci/internet-meme-plugin",
+  "sha1": "avjW+4ZdSgxdh4aacnxCecKz9Lo=",
+  "sha256": "ZESQoMFR6Atl4dKKjwGZ2+oPgaHI8fAtSSbYSMFOl/4=",
+  "size": 2366143,
+  "title": "InternetMeme",
+  "url": "https://updates.jenkins.io/download/plugins/internetmeme/1.0/internetmeme.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/internetmeme"
+}

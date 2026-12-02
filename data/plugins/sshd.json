@@ -1,0 +1,65 @@
+{
+  "buildDate": "Feb 04, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "mina-sshd-api-common",
+      "optional": false,
+      "version": "2.14.0-143.v2b_362fc39576"
+    },
+    {
+      "name": "mina-sshd-api-core",
+      "optional": false,
+      "version": "2.14.0-143.v2b_362fc39576"
+    },
+    {
+      "name": "instance-identity",
+      "optional": false,
+      "version": "203.v15e81a_1b_7a_38"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jvz",
+      "name": "Matt Sicker"
+    },
+    {
+      "developerId": "oleg_nenashev",
+      "name": "Oleg Nenashev"
+    },
+    {
+      "developerId": "timja",
+      "name": "Tim Jacomb"
+    }
+  ],
+  "excerpt": "Adds SSH server functionality to Jenkins, exposing CLI commands through it.",
+  "gav": "org.jenkins-ci.modules:sshd:3.384.vc89b_5e138cf9",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/sshd-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sshd-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "sshd",
+  "popularity": 149458,
+  "previousTimestamp": "2025-08-10T10:53:03.00Z",
+  "previousVersion": "3.374.v19b_d59ce6610",
+  "releaseTimestamp": "2026-02-04T22:40:17.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/sshd-plugin",
+  "sha1": "77qgJxeGzyzNQjQDfoZY/37f8bw=",
+  "sha256": "quYfOd+b/UaySta5+M7xCzwj2F56ucx7Olt6At6jXDw=",
+  "size": 35681,
+  "title": "SSH server",
+  "url": "https://updates.jenkins.io/download/plugins/sshd/3.384.vc89b_5e138cf9/sshd.hpi",
+  "version": "3.384.vc89b_5e138cf9",
+  "wiki": "https://plugins.jenkins.io/sshd"
+}

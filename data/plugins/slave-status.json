@@ -1,0 +1,33 @@
+{
+  "buildDate": "Dec 22, 2022",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Visit a url like http://myjenkins:3141 to see an XML document giving the agent&#39;s status. Use automated tools like curl or nagios to check this data periodically, if you want to.",
+  "gav": "org.jvnet.hudson.plugins:slave-status:56.v1798df8ff586",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15981/slave-status",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15981"
+    }
+  ],
+  "labels": [
+    "slaves",
+    "adopt-this-plugin"
+  ],
+  "name": "slave-status",
+  "popularity": 1491,
+  "previousTimestamp": "2011-11-03T01:21:08.00Z",
+  "previousVersion": "1.6",
+  "releaseTimestamp": "2022-12-22T14:43:48.00Z",
+  "requiredCore": "2.361.4",
+  "scm": "https://github.com/jenkinsci/slave-status-plugin",
+  "sha1": "MKdphuwpIFsB8RsLnOA2HbU/NKc=",
+  "sha256": "qWvrl3o2RCKqnpcaFqHGPCBs/f1EAlBy0HUywsXdfqg=",
+  "size": 18969,
+  "title": "Agent Status",
+  "url": "https://updates.jenkins.io/download/plugins/slave-status/56.v1798df8ff586/slave-status.hpi",
+  "version": "56.v1798df8ff586",
+  "wiki": "https://plugins.jenkins.io/slave-status"
+}

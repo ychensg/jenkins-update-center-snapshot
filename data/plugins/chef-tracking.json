@@ -1,0 +1,40 @@
+{
+  "buildDate": "Mar 31, 2014",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "deployment-notification",
+      "optional": false,
+      "version": "1.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    }
+  ],
+  "excerpt": "This plugin accepts submissions from chef_handler_jenkins and tracks how files are getting deployed.",
+  "gav": "org.jenkins-ci.plugins:chef-tracking:1.0",
+  "health": 70,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18825/chef-tracking",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18825"
+    }
+  ],
+  "labels": [],
+  "name": "chef-tracking",
+  "popularity": 31,
+  "releaseTimestamp": "2014-03-31T17:16:58.00Z",
+  "requiredCore": "1.509.4",
+  "scm": "https://github.com/jenkinsci/chef-tracking-plugin",
+  "sha1": "Cj/OVnOlCfaFD7O0c/cidYrEZ3c=",
+  "sha256": "e5fK9rhe5t1eYyJFiJpEW3fA+QcFItBYTCbz8b/7Z2E=",
+  "size": 67428,
+  "title": "chef-tracking",
+  "url": "https://updates.jenkins.io/download/plugins/chef-tracking/1.0/chef-tracking.hpi",
+  "version": "1.0",
+  "wiki": "https://plugins.jenkins.io/chef-tracking"
+}

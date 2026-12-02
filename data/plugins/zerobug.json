@@ -1,0 +1,46 @@
+{
+  "buildDate": "Feb 02, 2021",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.7"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cvfelipeoliveira",
+      "name": "Felipe Oliveira"
+    },
+    {
+      "developerId": "fernandomengali",
+      "name": "Fernando Mengalli"
+    }
+  ],
+  "excerpt": "Plugin for starting zerobug.",
+  "gav": "io.jenkins.plugins:zerobug:1.14",
+  "health": 85,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27526/zerobug",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27526"
+    }
+  ],
+  "labels": [],
+  "name": "zerobug",
+  "popularity": 0,
+  "previousTimestamp": "2020-08-16T02:45:41.00Z",
+  "previousVersion": "1.13",
+  "releaseTimestamp": "2021-02-02T02:58:16.00Z",
+  "requiredCore": "2.164.3",
+  "scm": "https://github.com/jenkinsci/zerobug-plugin",
+  "sha1": "LRIE48x/aqOMWUIkIfYjqGyK+No=",
+  "sha256": "QehJtLa3VfmgPJCUhYabH+wTjaQXV+INUsFSN6SnSzc=",
+  "size": 3017801,
+  "title": "zerobug",
+  "url": "https://updates.jenkins.io/download/plugins/zerobug/1.14/zerobug.hpi",
+  "version": "1.14",
+  "wiki": "https://plugins.jenkins.io/zerobug"
+}

@@ -1,0 +1,25 @@
+{
+  "buildDate": "Nov 06, 2014",
+  "dependencies": [],
+  "developers": [],
+  "excerpt": "Run builds inside a docker container, defined by Dockerfile from project SCM",
+  "gav": "com.cloudbees.jenkins.plugins:oki-docki:1.1",
+  "health": 65,
+  "labels": [
+    "adopt-this-plugin"
+  ],
+  "name": "oki-docki",
+  "popularity": 64,
+  "previousTimestamp": "2014-08-20T12:22:26.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2014-11-06T12:54:11.00Z",
+  "requiredCore": "1.580",
+  "scm": "https://github.com/jenkinsci/oki-docki-plugin",
+  "sha1": "xnVpX2yC3Eeqmv2917BeYo7D2t8=",
+  "sha256": "McaWYVAON76uLyCkAPQFXrsE0MjsHKO3cv3Y/mehqM4=",
+  "size": 26316,
+  "title": "oki-docki",
+  "url": "https://updates.jenkins.io/download/plugins/oki-docki/1.1/oki-docki.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/oki-docki"
+}

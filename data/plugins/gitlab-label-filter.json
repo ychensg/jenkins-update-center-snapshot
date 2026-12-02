@@ -1,0 +1,55 @@
+{
+  "buildDate": "Sep 17, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gitlab-api",
+      "optional": false,
+      "version": "6.3.0-126.vd066b_d896159"
+    },
+    {
+      "name": "gitlab-branch-source",
+      "optional": false,
+      "version": "743.ve0c8154a_8da_b_"
+    },
+    {
+      "name": "branch-api",
+      "optional": false,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "728.vc30dcf7a_0df5"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "barakvalzer",
+      "name": "barak valzer"
+    }
+  ],
+  "excerpt": "Adds label-based merge request discovery filtering to the native GitLab Branch Source plugin.",
+  "gav": "io.jenkins.plugins:gitlab-label-filter:10.v79a_6e6e253a_3",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/gitlab-label-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-label-filter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "gitlab-label-filter",
+  "popularity": 0,
+  "releaseTimestamp": "2026-09-17T09:00:24.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/gitlab-label-filter-plugin",
+  "sha1": "LSx6BNNbc8MsFKxxnIKR+EdJkng=",
+  "sha256": "S8rj4jPc24lIIuvWhbxASKAFP/6QyrNc4c5bMjWNxGg=",
+  "size": 11958,
+  "title": "GitLab Label Filter",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-label-filter/10.v79a_6e6e253a_3/gitlab-label-filter.hpi",
+  "version": "10.v79a_6e6e253a_3",
+  "wiki": "https://plugins.jenkins.io/gitlab-label-filter"
+}

@@ -1,0 +1,53 @@
+{
+  "buildDate": "Oct 21, 2019",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "git",
+      "optional": false,
+      "version": "2.4.1"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "nishio_dens",
+      "name": "Shinsuke Nishio"
+    },
+    {
+      "developerId": "damovsky",
+      "name": "Martin Damovsky"
+    },
+    {
+      "developerId": "codemonky",
+      "name": "David Frascone"
+    }
+  ],
+  "excerpt": "This plugin polls BitBucket to determine whether there are Pull Requests that should be built.",
+  "gav": "org.jenkins-ci.plugins:bitbucket-pullrequest-builder:1.5.0",
+  "health": 76,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18932/bitbucket-pullrequest-builder",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18932"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "trigger"
+  ],
+  "name": "bitbucket-pullrequest-builder",
+  "popularity": 3185,
+  "previousTimestamp": "2019-02-25T18:55:31.00Z",
+  "previousVersion": "1.4.30",
+  "releaseTimestamp": "2019-10-21T19:04:57.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/bitbucket-pullrequest-builder-plugin",
+  "sha1": "/TzqeVxH5J0oS415mcPSsqQj5LY=",
+  "sha256": "jlpb9XTktVXEBJvUENe5vTPT7ns8AF+oVsms3cITOnU=",
+  "size": 4613539,
+  "title": "Bitbucket Pullrequest Builder",
+  "url": "https://updates.jenkins.io/download/plugins/bitbucket-pullrequest-builder/1.5.0/bitbucket-pullrequest-builder.hpi",
+  "version": "1.5.0",
+  "wiki": "https://plugins.jenkins.io/bitbucket-pullrequest-builder"
+}

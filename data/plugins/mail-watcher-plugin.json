@@ -1,0 +1,55 @@
+{
+  "buildDate": "Aug 29, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "jakarta-mail-api",
+      "optional": false,
+      "version": "2.1.5-1"
+    },
+    {
+      "name": "jobConfigHistory",
+      "optional": true,
+      "version": "1367.vc8fa_b_15101dc"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "stefan_spieker",
+      "name": "Stefan Spieker"
+    }
+  ],
+  "excerpt": "This plugin notifies configured email recipients on various events.",
+  "gav": "org.jenkins-ci.plugins:mail-watcher-plugin:1.22",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17450/mail-watcher-plugin",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17450"
+    }
+  ],
+  "labels": [
+    "email",
+    "notifier"
+  ],
+  "name": "mail-watcher-plugin",
+  "popularity": 3355,
+  "previousTimestamp": "2025-08-12T12:21:22.00Z",
+  "previousVersion": "1.21",
+  "releaseTimestamp": "2026-08-29T15:43:19.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/mail-watcher-plugin",
+  "sha1": "NDW2rPqkETwyU+UuViBNFUZTUWM=",
+  "sha256": "DHBNPHOoIIAoqfkxSFcUi7WuS0c0s9B9WVpb/XfbYB8=",
+  "size": 30899,
+  "title": "Mail Watcher",
+  "url": "https://updates.jenkins.io/download/plugins/mail-watcher-plugin/1.22/mail-watcher-plugin.hpi",
+  "version": "1.22",
+  "wiki": "https://plugins.jenkins.io/mail-watcher-plugin"
+}

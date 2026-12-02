@@ -1,0 +1,66 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "compatibleSinceVersion": "2.6.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1373.v7b_813f10efa_b_"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1549.vc8d7f497b_22f"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": true,
+      "version": "710.v3e456cc85233"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "353.v261ea_40a_80fb_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "15knots",
+      "name": "Martin Weber"
+    },
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
+  "excerpt": "Integrates the <a href=\"https://cmake.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">CMake tool suite</a> to Jenkins. Supports to build cmake based projects.",
+  "gav": "org.jenkins-ci.plugins:cmakebuilder:394.v3c7c474cb_44c",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/cmakebuilder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cmakebuilder-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline",
+    "test"
+  ],
+  "name": "cmakebuilder",
+  "popularity": 1864,
+  "previousTimestamp": "2026-11-15T23:45:58.00Z",
+  "previousVersion": "389.v8fc906f193a_2",
+  "releaseTimestamp": "2026-11-16T15:39:24.00Z",
+  "requiredCore": "2.492.3",
+  "scm": "https://github.com/jenkinsci/cmakebuilder-plugin",
+  "sha1": "Iy7ITKdyHK9N+CiJ8mChubUMBZg=",
+  "sha256": "oBBtKCs7DmNgWM7xgcPK1j/QnsQa+8IWDIQJMp4w7pA=",
+  "size": 81097,
+  "title": "CMake",
+  "url": "https://updates.jenkins.io/download/plugins/cmakebuilder/394.v3c7c474cb_44c/cmakebuilder.hpi",
+  "version": "394.v3c7c474cb_44c",
+  "wiki": "https://plugins.jenkins.io/cmakebuilder"
+}

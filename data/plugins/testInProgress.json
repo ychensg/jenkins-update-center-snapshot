@@ -1,0 +1,43 @@
+{
+  "buildDate": "Feb 18, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "cchabanois",
+      "name": "cchabanois"
+    },
+    {
+      "developerId": "menonvarun",
+      "name": "Varun Menon"
+    }
+  ],
+  "excerpt": "This plugin allows you to see how the junit tests progress during a build.",
+  "gav": "org.jenkins-ci.plugins:testInProgress:1.4",
+  "health": 68,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17325/testInProgress",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17325"
+    }
+  ],
+  "labels": [
+    "buildwrapper",
+    "misc"
+  ],
+  "name": "testInProgress",
+  "popularity": 490,
+  "previousTimestamp": "2014-08-05T09:20:48.00Z",
+  "previousVersion": "1.3",
+  "releaseTimestamp": "2015-02-18T21:01:34.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/testInProgress-plugin",
+  "sha1": "K7eiifFfMdGQ9ZeI0DjZ8prcA3o=",
+  "sha256": "E/kXe55C8hUdqhYFJRMIMdTE+PtSP14yQNUJj09nDdY=",
+  "size": 6800288,
+  "title": "Test In Progress",
+  "url": "https://updates.jenkins.io/download/plugins/testInProgress/1.4/testInProgress.hpi",
+  "version": "1.4",
+  "wiki": "https://plugins.jenkins.io/testInProgress"
+}

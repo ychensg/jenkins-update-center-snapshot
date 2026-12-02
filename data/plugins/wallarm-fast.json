@@ -1,0 +1,40 @@
+{
+  "buildDate": "Oct 08, 2020",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mkirichenko",
+      "name": "Mark Kirichenko"
+    }
+  ],
+  "excerpt": "This plugin allows you to run Wallarm FAST security tests",
+  "gav": "io.jenkins.plugins:wallarm-fast:0.4.2",
+  "health": 82,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26520/wallarm-fast",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26520"
+    }
+  ],
+  "labels": [
+    "docker",
+    "pipeline",
+    "security"
+  ],
+  "name": "wallarm-fast",
+  "popularity": 12,
+  "previousTimestamp": "2020-10-07T15:29:34.00Z",
+  "previousVersion": "0.4.1",
+  "releaseTimestamp": "2020-10-08T15:03:52.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/wallarm-fast-plugin",
+  "sha1": "Wgvb7rDmR7hP2I/CwlBmVOmM04I=",
+  "sha256": "oXOWtGtVvUiwGuJJjNpIV+BRJ3aGmGLVsaHZZwT/18w=",
+  "size": 17732,
+  "title": "Wallarm Fast",
+  "url": "https://updates.jenkins.io/download/plugins/wallarm-fast/0.4.2/wallarm-fast.hpi",
+  "version": "0.4.2",
+  "wiki": "https://plugins.jenkins.io/wallarm-fast"
+}

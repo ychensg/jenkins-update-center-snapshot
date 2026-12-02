@@ -1,0 +1,45 @@
+{
+  "buildDate": "Nov 12, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1514.vb_01eb_014e7d4"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "eduardocerqueira",
+      "name": "Eduardo Cerqueira"
+    }
+  ],
+  "excerpt": "Helps people find their way around this Jenkins instance: a welcome page, learning paths and guided tours built from the instance&#39;s own jobs, plus an optional AI assistant using your own Anthropic, OpenAI, xAI Grok, DeepSeek or local model. Everyone sees only what they are already allowed to see.",
+  "gav": "io.jenkins.plugins:concierge:57.vf67b_e430a_4c1",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/concierge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/concierge-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "concierge",
+  "popularity": 0,
+  "releaseTimestamp": "2026-11-12T13:57:00.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/concierge-plugin",
+  "sha1": "zgvP8qAgo0jPfKFyFHcwnW3JDg8=",
+  "sha256": "BkZyUp63weWFXDVWxjpJHqQR7+fLUWfKhUyjbZSvNys=",
+  "size": 186364,
+  "title": "Concierge",
+  "url": "https://updates.jenkins.io/download/plugins/concierge/57.vf67b_e430a_4c1/concierge.hpi",
+  "version": "57.vf67b_e430a_4c1",
+  "wiki": "https://plugins.jenkins.io/concierge"
+}

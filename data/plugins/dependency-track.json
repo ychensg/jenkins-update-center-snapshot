@@ -1,0 +1,62 @@
+{
+  "buildDate": "Oct 09, 2026",
+  "compatibleSinceVersion": "7.0.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-200.vedb_720a_cf1f8"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "sephirothj",
+      "name": "Ronny Perinke"
+    }
+  ],
+  "excerpt": "This plug-in publishes Software Bill-of-Materials (SBOM) to Dependency-Track for continuous analysis. <a href=\"https://dependencytrack.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Dependency-Track</a> is an intelligent Software Supply Chain Component Analysis platform that allows organizations to identify and reduce risk from the use of third-party and open source components.",
+  "gav": "org.jenkins-ci.plugins:dependency-track:7.2.0",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24428"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/dependency-track-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dependency-track-plugin/issues"
+    }
+  ],
+  "labels": [
+    "builder",
+    "pipeline",
+    "report",
+    "security"
+  ],
+  "name": "dependency-track",
+  "popularity": 4008,
+  "previousTimestamp": "2026-07-12T15:16:44.00Z",
+  "previousVersion": "7.1.0",
+  "releaseTimestamp": "2026-10-09T18:31:17.00Z",
+  "requiredCore": "2.555.1",
+  "scm": "https://github.com/jenkinsci/dependency-track-plugin",
+  "sha1": "lLrqbeHf93RYbwtE047A7eeM1yo=",
+  "sha256": "YHzX8l7tbAOqs0LKLGu/FuCYsuoeOdFOGMJTIQypF2s=",
+  "size": 968164,
+  "title": "OWASP Dependency-Track",
+  "url": "https://updates.jenkins.io/download/plugins/dependency-track/7.2.0/dependency-track.hpi",
+  "version": "7.2.0",
+  "wiki": "https://plugins.jenkins.io/dependency-track"
+}

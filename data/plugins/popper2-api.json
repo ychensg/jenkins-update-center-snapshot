@@ -1,0 +1,50 @@
+{
+  "buildDate": "Jul 04, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.12.0-36.vd97de6465d5b_"
+    },
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.10.0-36.vc008c8fcda_7b_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "drulli",
+      "name": "Ulli Hafner"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://popper.js.org\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Popper.js</a> for Jenkins Plugins. Popper can easily position tooltips, popovers or anything else with just a line of code.",
+  "gav": "io.jenkins.plugins:popper2-api:2.11.6-5",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/popper2-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/popper2-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin",
+    "deprecated"
+  ],
+  "name": "popper2-api",
+  "popularity": 55783,
+  "previousTimestamp": "2023-10-23T19:52:33.00Z",
+  "previousVersion": "2.11.6-4",
+  "releaseTimestamp": "2024-07-04T15:54:07.00Z",
+  "requiredCore": "2.387.1",
+  "scm": "https://github.com/jenkinsci/popper2-api-plugin",
+  "sha1": "wbSgnwdsGw6kYZozy3VaK8XfwL8=",
+  "sha256": "/wGNbFsBT2THJ0yuDZi3WKpr5fJjl78Ba/xjZq/YlCg=",
+  "size": 237038,
+  "title": "Popper.js 2 API",
+  "url": "https://updates.jenkins.io/download/plugins/popper2-api/2.11.6-5/popper2-api.hpi",
+  "version": "2.11.6-5",
+  "wiki": "https://plugins.jenkins.io/popper2-api"
+}

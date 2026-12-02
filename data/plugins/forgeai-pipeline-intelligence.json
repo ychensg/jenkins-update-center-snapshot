@@ -1,0 +1,99 @@
+{
+  "buildDate": "Nov 15, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.3.2-200.vedb_720a_cf1f8"
+    },
+    {
+      "name": "workflow-basic-steps",
+      "optional": false,
+      "version": "1098.v808b_fd7f8cf4"
+    },
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "4331.v9d06ed4658ff"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.10.1"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "saurabh_oss",
+      "name": "Saurabh"
+    }
+  ],
+  "excerpt": "<b>ForgeAI Pipeline Intelligence</b> — AI-powered code reviews, vulnerability analysis, architecture drift detection, test gap analysis, dependency risk scoring, commit intelligence, pipeline optimization, and release readiness scoring. Supports OpenAI, Anthropic Claude, Ollama (local), LM Studio, and any OpenAI-compatible endpoint.",
+  "gav": "io.jenkins.plugins:forgeai-pipeline-intelligence:65.v030f1e5633a_2",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/forgeai-pipeline-intelligence-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/forgeai-pipeline-intelligence-plugin/issues"
+    }
+  ],
+  "labels": [
+    "ai",
+    "analysis",
+    "devsecops",
+    "pipeline",
+    "report",
+    "security"
+  ],
+  "name": "forgeai-pipeline-intelligence",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-14T17:21:30.00Z",
+  "previousVersion": "59.vc08c4891a_70c",
+  "releaseTimestamp": "2026-11-15T05:09:31.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/forgeai-pipeline-intelligence-plugin",
+  "sha1": "QcaS8aeyJqHClW6V6EOrzZoFlDM=",
+  "sha256": "NDD6+546VmRIuHEYKCgPzPYu4/KEzx7zHHgMqskcKLo=",
+  "size": 112445,
+  "title": "ForgeAI Pipeline Intelligence",
+  "url": "https://updates.jenkins.io/download/plugins/forgeai-pipeline-intelligence/65.v030f1e5633a_2/forgeai-pipeline-intelligence.hpi",
+  "version": "65.v030f1e5633a_2",
+  "wiki": "https://plugins.jenkins.io/forgeai-pipeline-intelligence"
+}

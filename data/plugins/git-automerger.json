@@ -1,0 +1,43 @@
+{
+  "buildDate": "Dec 03, 2021",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "neworldlt",
+      "name": "Andrius Semionovas"
+    }
+  ],
+  "excerpt": "Tool for merging release branches into master.",
+  "gav": "com.vinted.automerger:git-automerger:0.6.3",
+  "health": 71,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25431/git-automerger",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25431"
+    },
+    {
+      "reportUrl": "https://github.com/jenkinsci/git-automerger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-automerger-plugin/issues"
+    }
+  ],
+  "labels": [
+    "git"
+  ],
+  "name": "git-automerger",
+  "popularity": 156,
+  "previousTimestamp": "2021-12-03T13:44:44.00Z",
+  "previousVersion": "0.6.2",
+  "releaseTimestamp": "2021-12-03T22:38:42.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/git-automerger-plugin",
+  "sha1": "2lK6WT8GEEHHwZfvCR/h6rOoF+s=",
+  "sha256": "VAy3yjH6t9zxoThW79vZ9Bp0uNJQdTt0cLEHPzRahIo=",
+  "size": 5222765,
+  "title": "Git Automerger",
+  "url": "https://updates.jenkins.io/download/plugins/git-automerger/0.6.3/git-automerger.hpi",
+  "version": "0.6.3",
+  "wiki": "https://plugins.jenkins.io/git-automerger"
+}

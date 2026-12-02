@@ -1,0 +1,42 @@
+{
+  "buildDate": "Aug 08, 2023",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "308.v852b473a2b8c"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "mlasevich",
+      "name": "Michael Lasevich"
+    }
+  ],
+  "excerpt": "Allow creation of Items that are Shortcuts to other jobs or URLs",
+  "gav": "io.jenkins.plugins:shortcut-job:0.5",
+  "health": 93,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/shortcut-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shortcut-job-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "shortcut-job",
+  "popularity": 29,
+  "previousTimestamp": "2022-02-22T23:53:04.00Z",
+  "previousVersion": "0.4",
+  "releaseTimestamp": "2023-08-08T19:21:44.00Z",
+  "requiredCore": "2.303.3",
+  "scm": "https://github.com/jenkinsci/shortcut-job-plugin",
+  "sha1": "uP87zZ92BJNg34IN0wEOTx4d5rg=",
+  "sha256": "n3qgn5WuU15zcazcMlkX60ummwRYjc25q655P+1HH9o=",
+  "size": 17754,
+  "title": "Shortcut Job",
+  "url": "https://updates.jenkins.io/download/plugins/shortcut-job/0.5/shortcut-job.hpi",
+  "version": "0.5",
+  "wiki": "https://plugins.jenkins.io/shortcut-job"
+}

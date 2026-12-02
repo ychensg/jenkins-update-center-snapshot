@@ -1,0 +1,38 @@
+{
+  "buildDate": "Dec 30, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "rishisaraf11",
+      "name": "Rishi Saraf"
+    }
+  ],
+  "excerpt": "This plugin adds CodeStream support to Jenkins",
+  "gav": "com.vmware.vcac:vmware-vrealize-codestream:1.2",
+  "health": 42,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20654/vmware-vrealize-codestream",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20654"
+    }
+  ],
+  "labels": [
+    "external"
+  ],
+  "name": "vmware-vrealize-codestream",
+  "popularity": 11,
+  "previousTimestamp": "2015-07-24T14:17:53.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2015-12-30T09:01:26.00Z",
+  "requiredCore": "1.580.1",
+  "scm": "https://github.com/jenkinsci/vmware-vrealize-codestream-plugin",
+  "sha1": "WUhqEgLlCWoSW0i+/g2V1ruF2Zs=",
+  "sha256": "uAHUtXAX6Il74AsDSQwujH2TnwiGyL13Q0TFGx5YVaw=",
+  "size": 2244376,
+  "title": "Vmware vRealize CodeStream",
+  "url": "https://updates.jenkins.io/download/plugins/vmware-vrealize-codestream/1.2/vmware-vrealize-codestream.hpi",
+  "version": "1.2",
+  "wiki": "https://plugins.jenkins.io/vmware-vrealize-codestream"
+}

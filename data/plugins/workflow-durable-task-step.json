@@ -1,0 +1,112 @@
+{
+  "buildDate": "May 12, 2026",
+  "compatibleSinceVersion": "2.40",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1363.v03f731255494"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "686.v603d058a_e148"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "944.v5a_859593b_98a_"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "581.v299a_5609d767"
+    },
+    {
+      "name": "scm-api",
+      "optional": false,
+      "version": "703.v72ff4b_259600"
+    },
+    {
+      "name": "script-security",
+      "optional": false,
+      "version": "1369.v9b_98a_4e95b_2d"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "338.v848422169819"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "jglick",
+      "name": "Jesse Glick"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "abayer",
+      "name": "Andrew Bayer"
+    },
+    {
+      "developerId": "dnusbaum",
+      "name": "Devin Nusbaum"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "bitwiseman",
+      "name": "Liam Newman"
+    },
+    {
+      "developerId": "kshultz",
+      "name": "Karl Shultz"
+    },
+    {
+      "developerId": "jtaboada",
+      "name": "Jose Blas Camacho Taboada"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    }
+  ],
+  "excerpt": "Pipeline steps locking agents and workspaces, and running external processes that may survive a Jenkins restart or agent reconnection.",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-durable-task-step:1479.v56e587f413a_7",
+  "health": 97,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/workflow-durable-task-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-durable-task-step-plugin/issues"
+    }
+  ],
+  "labels": [
+    "misc",
+    "pipeline"
+  ],
+  "name": "workflow-durable-task-step",
+  "popularity": 223001,
+  "previousTimestamp": "2026-04-06T17:05:13.00Z",
+  "previousVersion": "1475.ved562f6ec8b_3",
+  "releaseTimestamp": "2026-05-12T16:21:28.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/workflow-durable-task-step-plugin",
+  "sha1": "x7NHRypdOEebYQEHMZLQ7st+epc=",
+  "sha256": "oPDxRkzjWS920PAHnOn8LUJyWU+ZW/PRp+3kzVAxRS4=",
+  "size": 146195,
+  "title": "Pipeline: Nodes and Processes",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-durable-task-step/1479.v56e587f413a_7/workflow-durable-task-step.hpi",
+  "version": "1479.v56e587f413a_7",
+  "wiki": "https://plugins.jenkins.io/workflow-durable-task-step"
+}

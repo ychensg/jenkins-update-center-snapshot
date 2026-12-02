@@ -1,0 +1,36 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "jaychang1989",
+      "name": "jay"
+    }
+  ],
+  "excerpt": "Lightweight searchable Jenkins build parameter with single-select and multi-select modes.",
+  "gav": "io.jenkins.plugins:smart-select-parameter:1.34.v0a_1219e0cded",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/smart-select-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/smart-select-parameter-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "smart-select-parameter",
+  "popularity": 0,
+  "previousTimestamp": "2026-11-14T03:46:45.00Z",
+  "previousVersion": "1.32.v0d0a_7d390794",
+  "releaseTimestamp": "2026-11-16T01:40:45.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/smart-select-parameter-plugin",
+  "sha1": "0u+j/QGqmqEf4F6FcCVXoQayi34=",
+  "sha256": "VMj7Wb7IHcmfsBSa22BPhjx0Th2uKXVRVZvQmOavpiw=",
+  "size": 55400,
+  "title": "Smart Select Parameter",
+  "url": "https://updates.jenkins.io/download/plugins/smart-select-parameter/1.34.v0a_1219e0cded/smart-select-parameter.hpi",
+  "version": "1.34.v0a_1219e0cded",
+  "wiki": "https://plugins.jenkins.io/smart-select-parameter"
+}

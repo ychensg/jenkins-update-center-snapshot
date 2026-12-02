@@ -1,0 +1,38 @@
+{
+  "buildDate": "Oct 16, 2024",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "sonicwind",
+      "name": "Paul Buckley"
+    }
+  ],
+  "excerpt": "A Jenkins plugin to purge jobs from the build queue if there is no agent available to take it.",
+  "gav": "org.jenkins-ci.plugins:no-agent-job-purge:24.vb_2e4b_b_e0e938",
+  "health": 98,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21972/no-agent-job-purge",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21972"
+    }
+  ],
+  "labels": [
+    "queue"
+  ],
+  "name": "no-agent-job-purge",
+  "popularity": 207,
+  "previousTimestamp": "2017-02-20T20:28:21.00Z",
+  "previousVersion": "1.2",
+  "releaseTimestamp": "2024-10-16T21:12:40.00Z",
+  "requiredCore": "2.440.3",
+  "scm": "https://github.com/jenkinsci/no-agent-job-purge-plugin",
+  "sha1": "KLc4fML8rJZmzC963pxlhfvDtAQ=",
+  "sha256": "zgu0/fCQEF189n67ueVY7pYGB7dACcGcDQMOjYI8a0Y=",
+  "size": 6990,
+  "title": "No Agent Job Purge",
+  "url": "https://updates.jenkins.io/download/plugins/no-agent-job-purge/24.vb_2e4b_b_e0e938/no-agent-job-purge.hpi",
+  "version": "24.vb_2e4b_b_e0e938",
+  "wiki": "https://plugins.jenkins.io/no-agent-job-purge"
+}

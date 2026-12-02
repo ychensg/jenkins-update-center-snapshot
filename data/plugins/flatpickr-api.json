@@ -1,0 +1,38 @@
+{
+  "buildDate": "Jan 18, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "mawinter69",
+      "name": "Markus Winter"
+    }
+  ],
+  "excerpt": "Provides <a href=\"https://flatpickr.js.org/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">flatpickr.js</a> for Jenkins plugins. flatpickr.js is a lightweight javascript library for selecting dates and times.",
+  "gav": "io.jenkins.plugins:flatpickr-api:4.6.13-32.v60a_51029c136",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/flatpickr-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flatpickr-api-plugin/issues"
+    }
+  ],
+  "labels": [
+    "api-plugin"
+  ],
+  "name": "flatpickr-api",
+  "popularity": 10678,
+  "previousTimestamp": "2025-02-26T18:13:45.00Z",
+  "previousVersion": "4.6.13-18.vcf5f6a_5b_8468",
+  "releaseTimestamp": "2026-01-18T18:07:46.00Z",
+  "requiredCore": "2.516.3",
+  "scm": "https://github.com/jenkinsci/flatpickr-api-plugin",
+  "sha1": "/YNL2POoSfC99OHDNLw8h1fR7IU=",
+  "sha256": "nb3a2Uv51CgwWdj8722GONOj+pLajdbRj+8iETBxvlA=",
+  "size": 23112,
+  "title": "Flatpickr API",
+  "url": "https://updates.jenkins.io/download/plugins/flatpickr-api/4.6.13-32.v60a_51029c136/flatpickr-api.hpi",
+  "version": "4.6.13-32.v60a_51029c136",
+  "wiki": "https://plugins.jenkins.io/flatpickr-api"
+}

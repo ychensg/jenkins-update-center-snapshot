@@ -1,0 +1,36 @@
+{
+  "buildDate": "Mar 22, 2015",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "w_kazunori",
+      "name": "kazunori wakamatsu"
+    }
+  ],
+  "excerpt": "This Plugin disable Job when Build failed.",
+  "gav": "org.jenkins-ci.plugins:disable-failed-job:1.15",
+  "health": 72,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18135/disable-failed-job",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18135"
+    }
+  ],
+  "labels": [],
+  "name": "disable-failed-job",
+  "popularity": 312,
+  "previousTimestamp": "2014-05-16T11:28:06.00Z",
+  "previousVersion": "1.11",
+  "releaseTimestamp": "2015-03-22T04:02:58.00Z",
+  "requiredCore": "1.605",
+  "scm": "https://github.com/jenkinsci/disable-failed-job-plugin",
+  "sha1": "WruzRTcGD1w1oI232VMBryFACkM=",
+  "sha256": "FplNg6cGrnZy90sPnCaaO3eZdLYFlyq/BvuVJxiGClA=",
+  "size": 13899,
+  "title": "Disable Failed Job",
+  "url": "https://updates.jenkins.io/download/plugins/disable-failed-job/1.15/disable-failed-job.hpi",
+  "version": "1.15",
+  "wiki": "https://plugins.jenkins.io/disable-failed-job"
+}

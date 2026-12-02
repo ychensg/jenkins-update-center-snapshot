@@ -1,0 +1,65 @@
+{
+  "buildDate": "Sep 11, 2020",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.76"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "2.22"
+    },
+    {
+      "name": "cloudbees-folder",
+      "optional": false,
+      "version": "6.9"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "2.3.0"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "1.20"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "d3camp0s",
+      "name": "Diego Campos"
+    }
+  ],
+  "excerpt": "Permite a los usuarios enviar informacion (en formato JSON) directamemte a un servidor redis desde un pipeline de tipo declarativo.",
+  "gav": "io.jenkins.plugins:redis-notifier:0.1.6-RELEASE",
+  "health": 77,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27022/redis-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27022"
+    }
+  ],
+  "labels": [
+    "pipeline",
+    "redis"
+  ],
+  "name": "redis-notifier",
+  "popularity": 27,
+  "previousTimestamp": "2020-09-11T18:49:47.00Z",
+  "previousVersion": "0.1.6",
+  "releaseTimestamp": "2020-09-11T18:41:50.00Z",
+  "requiredCore": "2.164.1",
+  "scm": "https://github.com/jenkinsci/redis-notifier-plugin",
+  "sha1": "Uq9DhzhmL0VgTzwPjS/yvAblJjk=",
+  "sha256": "E2gqfEfZkipjpDd6hQQsf6gviZpqbfMPML7k2aFlzO0=",
+  "size": 1655698,
+  "title": "JRedis Notifier",
+  "url": "https://updates.jenkins.io/download/plugins/redis-notifier/0.1.6-RELEASE/redis-notifier.hpi",
+  "version": "0.1.6-RELEASE",
+  "wiki": "https://plugins.jenkins.io/redis-notifier"
+}

@@ -1,0 +1,59 @@
+{
+  "buildDate": "Nov 15, 2022",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-httpclient3-api",
+      "optional": false,
+      "version": "3.1-3"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "639.v6eca_cd8c04a_a_"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "garethjevans",
+      "name": "Gareth Evans"
+    },
+    {
+      "developerId": "ffrangipane",
+      "name": "Franco Frangipane"
+    },
+    {
+      "developerId": "alecharp",
+      "name": "Adrien Lecharpentier"
+    }
+  ],
+  "excerpt": "This plugins posts summarised Cucumber report information to Slack",
+  "gav": "org.jenkins-ci.plugins:cucumber-slack-notifier:0.10.0",
+  "health": 74,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21035/cucumber-slack-notifier",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21035"
+    }
+  ],
+  "labels": [
+    "adopt-this-plugin",
+    "notifier",
+    "slack"
+  ],
+  "name": "cucumber-slack-notifier",
+  "popularity": 528,
+  "previousTimestamp": "2016-07-19T21:09:35.00Z",
+  "previousVersion": "0.8.3",
+  "releaseTimestamp": "2022-11-15T17:39:19.00Z",
+  "requiredCore": "2.346.3",
+  "scm": "https://github.com/jenkinsci/cucumber-slack-notifier-plugin",
+  "sha1": "zxznUx6VkJ2PMKFYZtWKTBZKQF8=",
+  "sha256": "RXwAOEGKAt0R1DUjtmkHqx03CfvM2bfiQLhxEcyfhX4=",
+  "size": 281159,
+  "title": "cucumber-slack-notifier",
+  "url": "https://updates.jenkins.io/download/plugins/cucumber-slack-notifier/0.10.0/cucumber-slack-notifier.hpi",
+  "version": "0.10.0",
+  "wiki": "https://plugins.jenkins.io/cucumber-slack-notifier"
+}

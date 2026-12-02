@@ -1,0 +1,49 @@
+{
+  "buildDate": "Oct 13, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.14.0-201.v8eefe5515533"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tlmanz",
+      "name": "Tharuka"
+    }
+  ],
+  "excerpt": "Security realm that signs users in with Google OAuth and turns their direct Google Group memberships into Jenkins authorities, so authorization strategies such as Role Strategy can bind roles to Google Group emails instead of local users. Group resolution uses the logged-in user&#39;s own OAuth token via the Cloud Identity API; no service account or Workspace admin grant is required. Note: only direct (non-nested) group memberships resolve.",
+  "gav": "io.jenkins.plugins:google-groups-oauth:16.va_934847d3a_3d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/google-groups-oauth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-groups-oauth-plugin/issues"
+    }
+  ],
+  "labels": [
+    "configuration-as-code",
+    "security",
+    "user"
+  ],
+  "name": "google-groups-oauth",
+  "popularity": 0,
+  "releaseTimestamp": "2026-10-13T19:28:30.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/google-groups-oauth-plugin",
+  "sha1": "Bd3q07UDujoXfkARhIMDaFt5euo=",
+  "sha256": "sspN7dAxZ8xzL4wD3scDQGVFAcu2nJwHvGWo1Wx49wk=",
+  "size": 1281154,
+  "title": "Google Groups OAuth Security Realm",
+  "url": "https://updates.jenkins.io/download/plugins/google-groups-oauth/16.va_934847d3a_3d/google-groups-oauth.hpi",
+  "version": "16.va_934847d3a_3d",
+  "wiki": "https://plugins.jenkins.io/google-groups-oauth"
+}

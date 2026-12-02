@@ -1,0 +1,50 @@
+{
+  "buildDate": "Oct 27, 2017",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "github-branch-source",
+      "optional": false,
+      "version": "2.2.3"
+    },
+    {
+      "name": "jira",
+      "optional": false,
+      "version": "2.4.2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "askalski85",
+      "name": "Arkadiusz Skalski"
+    }
+  ],
+  "excerpt": "Adds a filtering trait according to the pull request title (enforcing it contains a single and open jira ticket) to an existing GitHub Branch Source Plugin configuration.",
+  "gav": "org.jenkins-ci.plugins:github-scm-filter-jira-validator:0.1.0",
+  "health": 69,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23157/github-scm-filter-jira-validator",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23157"
+    }
+  ],
+  "labels": [
+    "bitbucket",
+    "github",
+    "jira",
+    "pipeline"
+  ],
+  "name": "github-scm-filter-jira-validator",
+  "popularity": 232,
+  "releaseTimestamp": "2017-10-27T08:43:53.00Z",
+  "requiredCore": "2.32.3",
+  "scm": "https://github.com/jenkinsci/scm-filter-jira-validator-plugin",
+  "sha1": "z/wsQpHXV0PmCMGlMhmCzQX3XRQ=",
+  "sha256": "YvY5KVli7NhakjMF117KAivJV8UzbUFTKh7nVXtW6do=",
+  "size": 13726,
+  "title": "GitHub Jira Validator SCM Filter",
+  "url": "https://updates.jenkins.io/download/plugins/github-scm-filter-jira-validator/0.1.0/github-scm-filter-jira-validator.hpi",
+  "version": "0.1.0",
+  "wiki": "https://plugins.jenkins.io/github-scm-filter-jira-validator"
+}

@@ -1,0 +1,62 @@
+{
+  "buildDate": "Nov 16, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.80-261.v00c0e2618ec3"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "raylax",
+      "name": "raylax"
+    }
+  ],
+  "excerpt": "jenkins阿里云OSS上传插件",
+  "gav": "io.jenkins.plugins:aliyun-oss-uploader:2.1.0",
+  "health": 96,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25436/aliyun-oss-uploader",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25436"
+    }
+  ],
+  "labels": [],
+  "name": "aliyun-oss-uploader",
+  "popularity": 670,
+  "previousTimestamp": "2026-11-16T05:58:28.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2026-11-16T08:38:42.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/aliyun-oss-uploader-plugin",
+  "sha1": "TZzRCoehXlV/QBGkZ1kD9aKoQYY=",
+  "sha256": "PAAGt7a3sJBv1BQF4gg2k+sv7AV3OBVJbJMTmxFgUUQ=",
+  "size": 3731239,
+  "title": "Aliyun OSS Uploader",
+  "url": "https://updates.jenkins.io/download/plugins/aliyun-oss-uploader/2.1.0/aliyun-oss-uploader.hpi",
+  "version": "2.1.0",
+  "wiki": "https://plugins.jenkins.io/aliyun-oss-uploader"
+}

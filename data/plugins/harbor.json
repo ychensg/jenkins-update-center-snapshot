@@ -1,0 +1,77 @@
+{
+  "buildDate": "Nov 03, 2024",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "4.11.0-157.v6852a_a_fa_ec11"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1283.v99c10937efcb_"
+    },
+    {
+      "name": "workflow-support",
+      "optional": false,
+      "version": "865.v43e78cc44e0d"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1307.v3757c78f17c3"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.2.0"
+    },
+    {
+      "name": "handy-uri-templates-2-api",
+      "optional": false,
+      "version": "2.1.8-22.v77d5b_75e6953"
+    },
+    {
+      "name": "jackson2-api",
+      "optional": false,
+      "version": "2.15.2-350.v0c2f3f8fc595"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "143.v1b_df8b_d3b_e48"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "cnhttpd",
+      "name": "Jian Sun"
+    }
+  ],
+  "excerpt": "This plugin integrates Jenkins with <a href=\"https://goharbor.io/\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Harbor</a>",
+  "gav": "io.jenkins.plugins:harbor:50.v6d91243ee335",
+  "health": 89,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/harbor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/harbor-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "harbor",
+  "popularity": 398,
+  "previousTimestamp": "2024-03-11T23:55:12.00Z",
+  "previousVersion": "32.vc848ea_c101d6",
+  "releaseTimestamp": "2024-11-03T05:01:03.00Z",
+  "requiredCore": "2.479",
+  "scm": "https://github.com/jenkinsci/harbor-plugin",
+  "sha1": "IebDn/MBbN7rS5Ithx3jYQBUCMA=",
+  "sha256": "zSMUMH1TR88PrHd7qXhm5MwB2xeBcZ7LUASc/iV9RO4=",
+  "size": 377897,
+  "title": "Harbor",
+  "url": "https://updates.jenkins.io/download/plugins/harbor/50.v6d91243ee335/harbor.hpi",
+  "version": "50.v6d91243ee335",
+  "wiki": "https://plugins.jenkins.io/harbor"
+}

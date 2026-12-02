@@ -1,0 +1,40 @@
+{
+  "buildDate": "Apr 03, 2015",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1.21"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "weiyin",
+      "name": "Weiyin He"
+    }
+  ],
+  "excerpt": "Stream iOS &amp; Android builds directly within Jenkins via <a href=\"https://appetize.io/demo\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">Appetize.io&#39;s</a> cloud-based iOS Simulators &amp; Android Emulators.",
+  "gav": "org.jenkins-ci.plugins:appetize:1.1.0",
+  "health": 31,
+  "labels": [
+    "android",
+    "deprecated",
+    "ios",
+    "upload"
+  ],
+  "name": "appetize",
+  "popularity": 31,
+  "previousTimestamp": "2015-01-27T05:32:50.00Z",
+  "previousVersion": "1.0.1",
+  "releaseTimestamp": "2015-04-03T05:06:18.00Z",
+  "requiredCore": "1.480",
+  "scm": "https://github.com/jenkinsci/appetize-plugin",
+  "sha1": "x71X40lVbvwe2Zzd6SKWkrogA+o=",
+  "sha256": "+YmsnxjLdO9AV2sdm2LYTFpviGvjleoXRAjE+JzoXwU=",
+  "size": 219130,
+  "title": "Appetize.io",
+  "url": "https://updates.jenkins.io/download/plugins/appetize/1.1.0/appetize.hpi",
+  "version": "1.1.0",
+  "wiki": "https://plugins.jenkins.io/appetize"
+}

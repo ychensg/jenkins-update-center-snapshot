@@ -1,0 +1,96 @@
+{
+  "buildDate": "Sep 30, 2026",
+  "compatibleSinceVersion": "2.0",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "caffeine-api",
+      "optional": false,
+      "version": "3.2.3-194.v31a_b_f7a_b_5a_81"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "2080.vd4d4535f0ec8"
+    },
+    {
+      "name": "mailer",
+      "optional": false,
+      "version": "534.v1b_36f5864073"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    },
+    {
+      "developerId": "fbelzunc",
+      "name": "Félix  Belzunce Arcos"
+    },
+    {
+      "developerId": "kohsuke",
+      "name": "Kohsuke Kawaguchi"
+    },
+    {
+      "developerId": "batmat",
+      "name": "Baptiste Mathus"
+    },
+    {
+      "developerId": "egutierrez",
+      "name": "Evaristo Gutierrez"
+    },
+    {
+      "developerId": "fcojfernandez",
+      "name": "Francisco Fernández"
+    },
+    {
+      "developerId": "rsandell",
+      "name": "rsandell"
+    },
+    {
+      "developerId": "carroll",
+      "name": "Carroll Chiou"
+    },
+    {
+      "developerId": "teilo",
+      "name": "James Nord"
+    },
+    {
+      "developerId": "rarabaolaza",
+      "name": "Raul Arabaolaza"
+    }
+  ],
+  "excerpt": "This plugin enables authentication through Active Directory.",
+  "gav": "org.jenkins-ci.plugins:active-directory:2.971.v653d8b_6e5548",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/active-directory-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/active-directory-plugin/issues"
+    }
+  ],
+  "labels": [
+    "user"
+  ],
+  "name": "active-directory",
+  "popularity": 26877,
+  "previousTimestamp": "2026-07-29T13:40:52.00Z",
+  "previousVersion": "2.967.vf4e254546a_b_3",
+  "releaseTimestamp": "2026-09-30T13:42:39.00Z",
+  "requiredCore": "2.541.3",
+  "scm": "https://github.com/jenkinsci/active-directory-plugin",
+  "sha1": "FCrwT5k0Er7trNmpA1xuHosYjpA=",
+  "sha256": "Pzdjd1mdtXhv5lAptE9RjsV/1dNFl2Fzij9/Q9U4Cfc=",
+  "size": 588055,
+  "title": "Active Directory",
+  "url": "https://updates.jenkins.io/download/plugins/active-directory/2.971.v653d8b_6e5548/active-directory.hpi",
+  "version": "2.971.v653d8b_6e5548",
+  "wiki": "https://plugins.jenkins.io/active-directory"
+}

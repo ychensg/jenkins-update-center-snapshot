@@ -1,0 +1,39 @@
+{
+  "buildDate": "Jun 08, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "popingalex",
+      "name": "Alex"
+    }
+  ],
+  "excerpt": "Preview image artifacts (PNG, JPG, JPEG, GIF, WebP) with thumbnails and hover-to-zoom in Jenkins build pages. GIF animations play automatically on hover.",
+  "gav": "io.jenkins.plugins:artifact-image-preview:23.vb_b_4e79fa_13a_0",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/artifact-image-preview-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifact-image-preview-plugin/issues"
+    }
+  ],
+  "labels": [
+    "page-decorator",
+    "ui"
+  ],
+  "name": "artifact-image-preview",
+  "popularity": 0,
+  "previousTimestamp": "2026-06-08T08:53:20.00Z",
+  "previousVersion": "21.v8c039a_834130",
+  "releaseTimestamp": "2026-06-08T11:59:13.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/artifact-image-preview-plugin",
+  "sha1": "BHimjKpr0shpi9h8jHCnkBeZqcI=",
+  "sha256": "omUyYggW2Men/+sqTw1r38R+V7FzSFaVYdvxEwcyai8=",
+  "size": 9949,
+  "title": "Artifact Image Preview",
+  "url": "https://updates.jenkins.io/download/plugins/artifact-image-preview/23.vb_b_4e79fa_13a_0/artifact-image-preview.hpi",
+  "version": "23.vb_b_4e79fa_13a_0",
+  "wiki": "https://plugins.jenkins.io/artifact-image-preview"
+}

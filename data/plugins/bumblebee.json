@@ -1,0 +1,32 @@
+{
+  "buildDate": "Mar 19, 2023",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "agiletestware",
+      "name": "Ali Raza"
+    }
+  ],
+  "excerpt": "This plugin allows you to publish result files that are created in build step in HP ALM. It also allows you to trigger HP ALM test set execution.",
+  "gav": "org.jenkins-ci.plugins:bumblebee:4.1.9",
+  "health": 78,
+  "labels": [
+    "post-build",
+    "report"
+  ],
+  "name": "bumblebee",
+  "popularity": 27,
+  "previousTimestamp": "2021-05-12T09:46:24.00Z",
+  "previousVersion": "4.1.8",
+  "releaseTimestamp": "2023-03-19T20:11:09.00Z",
+  "requiredCore": "2.32.1",
+  "scm": "https://github.com/jenkinsci/bumblebee-plugin",
+  "sha1": "2QifnjWuWEXuU//bInV3aDaz9sw=",
+  "sha256": "Q6VEIQMjtDQ40Mk4VYLncixvCkoyqdxPiiZg6ivRN3w=",
+  "size": 4622315,
+  "title": "Bumblebee HP ALM",
+  "url": "https://updates.jenkins.io/download/plugins/bumblebee/4.1.9/bumblebee.hpi",
+  "version": "4.1.9",
+  "wiki": "https://plugins.jenkins.io/bumblebee"
+}

@@ -1,0 +1,36 @@
+{
+  "buildDate": "May 17, 2017",
+  "defaultBranch": "master",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "applatix_jenkins",
+      "name": "Applatix Jenkins"
+    }
+  ],
+  "excerpt": "This plugin allows you to run jobs on Applatix system",
+  "gav": "com.applatix.jenkins:applatix:1.1",
+  "health": 45,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22722/applatix",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22722"
+    }
+  ],
+  "labels": [],
+  "name": "applatix",
+  "popularity": 0,
+  "previousTimestamp": "2017-05-17T22:28:14.00Z",
+  "previousVersion": "1.0",
+  "releaseTimestamp": "2017-05-17T23:18:41.00Z",
+  "requiredCore": "1.625.3",
+  "scm": "https://github.com/jenkinsci/applatix-plugin",
+  "sha1": "vfyaxp8/SqFOTIO0IwAgfOUbLHk=",
+  "sha256": "08Vv5rc+wui3Aqe9XtTb2/6H78Jexz9ZnrItIeWf8Uk=",
+  "size": 1567163,
+  "title": "Applatix",
+  "url": "https://updates.jenkins.io/download/plugins/applatix/1.1/applatix.hpi",
+  "version": "1.1",
+  "wiki": "https://plugins.jenkins.io/applatix"
+}

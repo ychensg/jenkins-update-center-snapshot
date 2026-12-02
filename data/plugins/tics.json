@@ -1,0 +1,73 @@
+{
+  "buildDate": "Aug 21, 2026",
+  "compatibleSinceVersion": "2020.3.0.6",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "commons-text-api",
+      "optional": false,
+      "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "gson-api",
+      "optional": false,
+      "version": "2.13.1-139.v4569c2ef303f"
+    },
+    {
+      "name": "joda-time-api",
+      "optional": false,
+      "version": "2.14.0-127.v7d9da_295a_d51"
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "optional": false,
+      "version": "4.5.14-269.vfa_2321039a_83"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1415.v831096eb_5534"
+    },
+    {
+      "name": "jsoup",
+      "optional": false,
+      "version": "1.21.1-52.v96e4041b_60fd"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tiobe",
+      "name": "Dev TIOBE"
+    }
+  ],
+  "excerpt": "This plugin from <a href=\"http://www.tiobe.com\" target=\"_blank\" rel=\"noreferrer nofollow noopener\">TIOBE</a> adds a TICS analysis build step for running TICSQServer and a post-build step that extracts TICS Quality Indicators and Quality Gate results from the TICS Viewer, and publishes them in Jenkins.",
+  "gav": "io.jenkins.plugins:tics:2026.1.0",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28121/tics",
+      "type": "jira",
+      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28121"
+    }
+  ],
+  "labels": [],
+  "name": "tics",
+  "popularity": 29,
+  "previousTimestamp": "2025-08-01T10:17:00.00Z",
+  "previousVersion": "2025.1.1",
+  "releaseTimestamp": "2026-08-21T07:42:23.00Z",
+  "requiredCore": "2.479.3",
+  "scm": "https://github.com/jenkinsci/tics-plugin",
+  "sha1": "P/Zec1hxMdX1g6bTeQ3vfMYCV2o=",
+  "sha256": "jDeMH4CUvOc2CGCuUAmulDt3J4HphWHF/O+7AKbUDD8=",
+  "size": 287128,
+  "title": "TICS",
+  "url": "https://updates.jenkins.io/download/plugins/tics/2026.1.0/tics.hpi",
+  "version": "2026.1.0",
+  "wiki": "https://plugins.jenkins.io/tics"
+}
