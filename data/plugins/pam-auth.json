@@ -98,7 +98,7 @@
   ],
   "excerpt": "Adds Unix Pluggable Authentication Module (PAM) support to Jenkins",
   "gav": "org.jenkins-ci.plugins:pam-auth:1.12",
-  "health": 89,
+  "health": 88,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17502/pam-auth",

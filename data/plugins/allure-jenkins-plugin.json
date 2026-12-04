@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 07, 2026",
+  "buildDate": "Dec 02, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     {
       "name": "bouncycastle-api",
       "optional": false,
-      "version": "2.30.1.84-291.v9f17b_21896e2"
+      "version": "2.30.1.85.2-304.v4b_5b_62e59a_a_7"
     },
     {
       "name": "display-url-api",
@@ -30,7 +30,7 @@
     {
       "name": "job-dsl",
       "optional": true,
-      "version": "1.83"
+      "version": "1.93"
     },
     {
       "name": "matrix-project",
@@ -59,7 +59,7 @@
     }
   ],
   "excerpt": "Generate and publish Allure reports from Jenkins builds.",
-  "gav": "org.allurereport.jenkins:allure-jenkins-plugin:3.0.0",
+  "gav": "org.allurereport.jenkins:allure-jenkins-plugin:3.1.0",
   "health": 91,
   "issueTrackers": [
     {
@@ -73,16 +73,16 @@
   ],
   "name": "allure-jenkins-plugin",
   "popularity": 15040,
-  "previousTimestamp": "2026-08-28T16:54:41.00Z",
-  "previousVersion": "2.37.0",
-  "releaseTimestamp": "2026-09-07T16:11:14.00Z",
+  "previousTimestamp": "2026-09-07T16:11:14.00Z",
+  "previousVersion": "3.0.0",
+  "releaseTimestamp": "2026-12-02T11:39:03.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/allure-plugin",
-  "sha1": "h3E7iosrEn5HAUREjGXjkbYnHbU=",
-  "sha256": "nVs2AcDPXOT+hurofj7YdSi2IYhXZ2pAiISaXBderCQ=",
-  "size": 24495309,
+  "sha1": "PxALjspah9d8OgD9IC/e3YggHyc=",
+  "sha256": "AlWJWqTRx4ZiyVkdhA8Id+NhY43tfYA4X34oQF8/aaI=",
+  "size": 17529707,
   "title": "Allure",
-  "url": "https://updates.jenkins.io/download/plugins/allure-jenkins-plugin/3.0.0/allure-jenkins-plugin.hpi",
-  "version": "3.0.0",
+  "url": "https://updates.jenkins.io/download/plugins/allure-jenkins-plugin/3.1.0/allure-jenkins-plugin.hpi",
+  "version": "3.1.0",
   "wiki": "https://plugins.jenkins.io/allure-jenkins-plugin"
 }

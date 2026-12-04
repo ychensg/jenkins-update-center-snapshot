@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 08, 2026",
+  "buildDate": "Dec 02, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "nimbus-jose-jwt-api",
       "optional": false,
-      "version": "10.10-12.vd4e6d651b_7f7"
+      "version": "10.11-15.v24b_c5b_fddeb_d"
     },
     {
       "name": "mailer",
@@ -25,7 +25,7 @@
     }
   ],
   "excerpt": "JWT Auth Filter Plugin provides an auth/authz filter that validate incoming JWT tokens (as Bearer token) and authenticate/authorize users based on access token content.",
-  "gav": "io.jenkins.plugins:jwt-auth-filter:84.v389143081edd",
+  "gav": "io.jenkins.plugins:jwt-auth-filter:94.v6a_a_43806c7a_1",
   "health": 100,
   "issueTrackers": [
     {
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "jwt-auth-filter",
   "popularity": 0,
-  "previousTimestamp": "2026-10-08T14:57:40.00Z",
-  "previousVersion": "82.v038d50f33833",
-  "releaseTimestamp": "2026-10-08T15:48:17.00Z",
+  "previousTimestamp": "2026-10-08T15:48:17.00Z",
+  "previousVersion": "84.v389143081edd",
+  "releaseTimestamp": "2026-12-02T09:38:50.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/jwt-auth-filter-plugin",
-  "sha1": "xZYmLPrII94/TisROtAJXagWS3E=",
-  "sha256": "/GJCa5WTfN/vot3hf8kIz2vomFUo+kvyqOZjEUuhF5Y=",
-  "size": 36877,
+  "sha1": "OSVLtChqW2qwl0pP6e4IU5RE5zg=",
+  "sha256": "3OgyuXNCn1dcj8fU91UjmvtNIq5jLdy7/KM2ksCrmX0=",
+  "size": 38292,
   "title": "JWT Auth Filter",
-  "url": "https://updates.jenkins.io/download/plugins/jwt-auth-filter/84.v389143081edd/jwt-auth-filter.hpi",
-  "version": "84.v389143081edd",
+  "url": "https://updates.jenkins.io/download/plugins/jwt-auth-filter/94.v6a_a_43806c7a_1/jwt-auth-filter.hpi",
+  "version": "94.v6a_a_43806c7a_1",
   "wiki": "https://plugins.jenkins.io/jwt-auth-filter"
 }

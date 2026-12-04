@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jan 20, 2026",
+  "buildDate": "Dec 02, 2026",
   "compatibleSinceVersion": "1.5.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -16,8 +16,8 @@
     }
   ],
   "excerpt": "Extensible Choice Parameter provides several ways to retrieve choices, including the way to share choices among all jobs.",
-  "gav": "jp.ikedam.jenkins.plugins:extensible-choice-parameter:255.vfa_41f46828ef",
-  "health": 97,
+  "gav": "jp.ikedam.jenkins.plugins:extensible-choice-parameter:265.vdd26b_27b_a_d52",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/extensible-choice-parameter-plugin/issues/new/choose",
@@ -30,16 +30,16 @@
   ],
   "name": "extensible-choice-parameter",
   "popularity": 12336,
-  "previousTimestamp": "2025-12-06T15:29:11.00Z",
-  "previousVersion": "250.va_1cf60782b_1a_",
-  "releaseTimestamp": "2026-01-20T12:55:39.00Z",
-  "requiredCore": "2.479.1",
+  "previousTimestamp": "2026-01-20T12:55:39.00Z",
+  "previousVersion": "255.vfa_41f46828ef",
+  "releaseTimestamp": "2026-12-02T21:44:01.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/extensible-choice-parameter-plugin",
-  "sha1": "Fs5fOxC5ziPy3Fepej2QfZ4jiJk=",
-  "sha256": "EyfeUgEpAcuPgXGbRGkARgwJxxhu8f9Wel4meuAEzHs=",
-  "size": 86588,
+  "sha1": "ptBSB3YNQLuBCI9RThVq/GlTRuc=",
+  "sha256": "tUxbhWUXg9WTL6vc0ZRVwnAuLsBko7qK0s4mSTu0vI8=",
+  "size": 87441,
   "title": "Extensible Choice Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/extensible-choice-parameter/255.vfa_41f46828ef/extensible-choice-parameter.hpi",
-  "version": "255.vfa_41f46828ef",
+  "url": "https://updates.jenkins.io/download/plugins/extensible-choice-parameter/265.vdd26b_27b_a_d52/extensible-choice-parameter.hpi",
+  "version": "265.vdd26b_27b_a_d52",
   "wiki": "https://plugins.jenkins.io/extensible-choice-parameter"
 }

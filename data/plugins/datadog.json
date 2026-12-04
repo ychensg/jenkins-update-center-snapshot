@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 02, 2026",
   "compatibleSinceVersion": "1.0.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -91,7 +91,7 @@
     }
   ],
   "excerpt": "This plugin is used to forward metrics, events, and service checks to your account at Datadog, automatically.",
-  "gav": "org.datadog.jenkins.plugins:datadog:10.1.0",
+  "gav": "org.datadog.jenkins.plugins:datadog:10.1.1",
   "health": 96,
   "issueTrackers": [
     {
@@ -112,16 +112,16 @@
   ],
   "name": "datadog",
   "popularity": 2323,
-  "previousTimestamp": "2026-10-15T13:48:49.00Z",
-  "previousVersion": "10.0.0",
-  "releaseTimestamp": "2026-11-30T16:17:01.00Z",
+  "previousTimestamp": "2026-11-30T16:17:01.00Z",
+  "previousVersion": "10.1.0",
+  "releaseTimestamp": "2026-12-02T17:15:01.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/datadog-plugin",
-  "sha1": "Ikteih6LDSV/VNwT2iIvz8PRs7o=",
-  "sha256": "Awv1yRA9MKPAeejwxLTIseLqtFKNY3kPesmXQ1PEQuY=",
-  "size": 2648456,
+  "sha1": "NbTR3UkaKv/sNXkwUxEJqoYsL5c=",
+  "sha256": "zO6oDeb1wDcStyLQFP1uJGVP3/a4wQrtadJncoX5JjE=",
+  "size": 2656290,
   "title": "Datadog",
-  "url": "https://updates.jenkins.io/download/plugins/datadog/10.1.0/datadog.hpi",
-  "version": "10.1.0",
+  "url": "https://updates.jenkins.io/download/plugins/datadog/10.1.1/datadog.hpi",
+  "version": "10.1.1",
   "wiki": "https://plugins.jenkins.io/datadog"
 }

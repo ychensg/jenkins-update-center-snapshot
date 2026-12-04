@@ -1,21 +1,21 @@
 {
-  "buildDate": "Jul 02, 2025",
+  "buildDate": "Dec 02, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.17.0-87.v5cf526e63b_8b_"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "workflow-api",
       "optional": false,
-      "version": "1373.v7b_813f10efa_b_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "700.v6e45cb_a_5a_a_21"
+      "version": "724.v538c2362b_dfb_"
     },
     {
       "name": "antisamy-markup-formatter",
@@ -38,8 +38,8 @@
     }
   ],
   "excerpt": "Adds timestamps to the Console Output",
-  "gav": "org.jenkins-ci.plugins:timestamper:1.30",
-  "health": 94,
+  "gav": "org.jenkins-ci.plugins:timestamper:1.31",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/timestamper-plugin/issues/new/choose",
@@ -52,16 +52,16 @@
   ],
   "name": "timestamper",
   "popularity": 202007,
-  "previousTimestamp": "2025-05-19T17:16:47.00Z",
-  "previousVersion": "1.29",
-  "releaseTimestamp": "2025-07-02T15:59:21.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2025-07-02T15:59:21.00Z",
+  "previousVersion": "1.30",
+  "releaseTimestamp": "2026-12-02T20:35:51.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/timestamper-plugin",
-  "sha1": "JscpNPPEYzzaU4o05ic+b0TdhzY=",
-  "sha256": "tNZYnnoWnwaya8fhW8N+8vs5htwgtQLLkcKpkY6vmAs=",
-  "size": 93711,
+  "sha1": "lFe+9XhNwjr3xNH/uHUQQkdwA+U=",
+  "sha256": "CEeVShkrjXUPWUE4JQB9dGrSS7HMKkTdmu1TjqXG+FU=",
+  "size": 93804,
   "title": "Timestamper",
-  "url": "https://updates.jenkins.io/download/plugins/timestamper/1.30/timestamper.hpi",
-  "version": "1.30",
+  "url": "https://updates.jenkins.io/download/plugins/timestamper/1.31/timestamper.hpi",
+  "version": "1.31",
   "wiki": "https://plugins.jenkins.io/timestamper"
 }

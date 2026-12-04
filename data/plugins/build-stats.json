@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 03, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "Build counts, duration, queue time, success rate, triggers, and pipeline stage time.",
-  "gav": "io.jenkins.plugins:build-stats:31.v4c91985f1182",
+  "gav": "io.jenkins.plugins:build-stats:33.ve5b_d5fa_53b_81",
   "health": 100,
   "issueTrackers": [
     {
@@ -27,14 +27,16 @@
   "labels": [],
   "name": "build-stats",
   "popularity": 0,
-  "releaseTimestamp": "2026-12-01T08:43:50.00Z",
+  "previousTimestamp": "2026-12-01T08:43:50.00Z",
+  "previousVersion": "31.v4c91985f1182",
+  "releaseTimestamp": "2026-12-03T08:50:28.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/build-stats-plugin",
-  "sha1": "uJN+ydAV6aKpGLA56vPRkLHul7Q=",
-  "sha256": "mH1hbl4KkhbVW5TpGZMuHzqchRyDjpO37y96qwr2j2U=",
-  "size": 2117715,
+  "sha1": "WwCHPwFP5wWMZBYIDWdOjfpKPJM=",
+  "sha256": "AhCN6k8nFrVXb5ZN70+foRk/wYgICvORB1Wbgv2BW5o=",
+  "size": 2148638,
   "title": "Build Stats",
-  "url": "https://updates.jenkins.io/download/plugins/build-stats/31.v4c91985f1182/build-stats.hpi",
-  "version": "31.v4c91985f1182",
+  "url": "https://updates.jenkins.io/download/plugins/build-stats/33.ve5b_d5fa_53b_81/build-stats.hpi",
+  "version": "33.ve5b_d5fa_53b_81",
   "wiki": "https://plugins.jenkins.io/build-stats"
 }

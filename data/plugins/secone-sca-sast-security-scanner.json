@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 28, 2026",
+  "buildDate": "Dec 03, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     }
   ],
   "excerpt": "Integrates Sec1 Security scanning into your CI/CD pipeline, enabling teams to identify vulnerabilities and security issues early in the development lifecycle.",
-  "gav": "io.jenkins.plugins:secone-sca-sast-security-scanner:59.v969f47044fb_1",
+  "gav": "io.jenkins.plugins:secone-sca-sast-security-scanner:62.v275f21568858",
   "health": 100,
   "issueTrackers": [
     {
@@ -44,16 +44,16 @@
   ],
   "name": "secone-sca-sast-security-scanner",
   "popularity": 6,
-  "previousTimestamp": "2026-11-27T13:38:01.00Z",
-  "previousVersion": "57.vb_f8f52a_d2133",
-  "releaseTimestamp": "2026-11-28T14:24:00.00Z",
+  "previousTimestamp": "2026-11-28T14:24:00.00Z",
+  "previousVersion": "59.v969f47044fb_1",
+  "releaseTimestamp": "2026-12-03T09:30:39.00Z",
   "requiredCore": "2.462.1",
   "scm": "https://github.com/jenkinsci/secone-security-scanner-plugin",
-  "sha1": "OXny3fRPFayDRYE/3UOqKt1qRrw=",
-  "sha256": "LSMucktisdcRiYeXqF1oMFzAwoxyV5BzqSWTDeX0Jyo=",
-  "size": 113222,
+  "sha1": "uoNndxlL8NEDe5r0LtlAwuviwC8=",
+  "sha256": "Vj+e+XeSD9UYYNjmqhpxhRTOsSw26K7XgpPQyDc7AeI=",
+  "size": 114064,
   "title": "Sec1 Security Scanner",
-  "url": "https://updates.jenkins.io/download/plugins/secone-sca-sast-security-scanner/59.v969f47044fb_1/secone-sca-sast-security-scanner.hpi",
-  "version": "59.v969f47044fb_1",
+  "url": "https://updates.jenkins.io/download/plugins/secone-sca-sast-security-scanner/62.v275f21568858/secone-sca-sast-security-scanner.hpi",
+  "version": "62.v275f21568858",
   "wiki": "https://plugins.jenkins.io/secone-sca-sast-security-scanner"
 }

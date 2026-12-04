@@ -1,12 +1,12 @@
 {
-  "buildDate": "Aug 05, 2026",
+  "buildDate": "Dec 02, 2026",
   "compatibleSinceVersion": "3.0",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "apache-httpcomponents-client-5-api",
       "optional": false,
-      "version": "5.6.2-199.vc3c04d033fcc"
+      "version": "5.6.4-204.vfa_29df89ffcf"
     },
     {
       "name": "commons-lang3-api",
@@ -21,7 +21,7 @@
     {
       "name": "jnr-posix-api",
       "optional": false,
-      "version": "3.2.1-213.v7401d99f6220"
+      "version": "3.2.2-218.vd6064f4fa_0a_d"
     },
     {
       "name": "workflow-api",
@@ -31,7 +31,7 @@
     {
       "name": "workflow-cps",
       "optional": false,
-      "version": "4360.v2020e8819a_d6"
+      "version": "4376.v30c8c00684a_3"
     },
     {
       "name": "workflow-durable-task-step",
@@ -61,12 +61,12 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1506.v948b_b_b_7dec44"
+      "version": "1511.v2e3cb_0008ef0"
     },
     {
       "name": "github-branch-source",
       "optional": false,
-      "version": "1967.1970.vd86979736546"
+      "version": "1983.vfa_27ed961853"
     },
     {
       "name": "jacoco",
@@ -76,7 +76,7 @@
     {
       "name": "junit",
       "optional": false,
-      "version": "1416.vd753e036de5e"
+      "version": "1425.v9c7318dca_96d"
     },
     {
       "name": "plain-credentials",
@@ -86,12 +86,12 @@
     {
       "name": "pipeline-model-api",
       "optional": false,
-      "version": "2.2291.v2934911987b_6"
+      "version": "2.2293.v6e7193cec599"
     },
     {
       "name": "pipeline-model-definition",
       "optional": false,
-      "version": "2.2291.v2934911987b_6"
+      "version": "2.2293.v6e7193cec599"
     }
   ],
   "developers": [
@@ -105,7 +105,7 @@
     }
   ],
   "excerpt": "Watches pipeline jobs and provides job and stage stats such as time and pass/fail. Can be configured to update GitHub commit status (one status per stage) and send stats to an InfluxDB instance, or StatsD collector, for build health monitoring of job/stage timing and success rate.",
-  "gav": "org.jenkins-ci.plugins:github-autostatus:4.270.v17dcca_3c8209",
+  "gav": "org.jenkins-ci.plugins:github-autostatus:5.292.va_7a_31979d9ec",
   "health": 96,
   "issueTrackers": [
     {
@@ -124,16 +124,16 @@
   ],
   "name": "github-autostatus",
   "popularity": 1956,
-  "previousTimestamp": "2026-04-02T11:44:05.00Z",
-  "previousVersion": "4.259.ve0468d8b_e5f1",
-  "releaseTimestamp": "2026-08-05T21:12:03.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-12-02T15:58:02.00Z",
+  "previousVersion": "4.285.va_ce208e76e66",
+  "releaseTimestamp": "2026-12-02T20:08:19.00Z",
+  "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/github-autostatus-plugin",
-  "sha1": "eT1ZXy8KuGwBMFC04pqLvaFrFqs=",
-  "sha256": "61WW5ZDNwsPUOQh2PKQ6fbKZ9MTWMhZbEh1NFRKn8h0=",
-  "size": 286270,
+  "sha1": "DRM/fFrobH26DbJvUoe3LaloFug=",
+  "sha256": "VhlTTdWxPr8SQBp1XwicRx8gYMBWS+59dXl/8N+sY20=",
+  "size": 217950,
   "title": "Job and Stage monitoring",
-  "url": "https://updates.jenkins.io/download/plugins/github-autostatus/4.270.v17dcca_3c8209/github-autostatus.hpi",
-  "version": "4.270.v17dcca_3c8209",
+  "url": "https://updates.jenkins.io/download/plugins/github-autostatus/5.292.va_7a_31979d9ec/github-autostatus.hpi",
+  "version": "5.292.va_7a_31979d9ec",
   "wiki": "https://plugins.jenkins.io/github-autostatus"
 }

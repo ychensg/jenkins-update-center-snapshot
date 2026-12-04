@@ -21,7 +21,7 @@
   ],
   "excerpt": "Adds a filtering trait according to a ref date to an existing GitHub Branch Source Plugin configuration.",
   "gav": "org.jenkins-ci.plugins:github-scm-filter-aged-refs:59.vc6b_39c26988c",
-  "health": 93,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues/new/choose",

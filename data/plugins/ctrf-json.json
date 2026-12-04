@@ -21,7 +21,7 @@
   ],
   "excerpt": "Allows CTRF JSON test results to be published.",
   "gav": "io.jenkins.plugins:ctrf-json:36.vb_8c67b_f1dc07",
-  "health": 93,
+  "health": 92,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/ctrf-json-plugin/issues/new/choose",

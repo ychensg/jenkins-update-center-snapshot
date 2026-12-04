@@ -1,0 +1,73 @@
+{
+  "buildDate": "Dec 02, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1384.vdc05a_48f535f"
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1496.vf6821f162d4e"
+    },
+    {
+      "name": "junit",
+      "optional": false,
+      "version": "1369.v15da_00283f06"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "krisstern",
+      "name": "Kris Stern"
+    },
+    {
+      "developerId": "shivaylamba",
+      "name": "Shivay Lamba"
+    },
+    {
+      "developerId": "chiruu12",
+      "name": "Chirag"
+    }
+  ],
+  "excerpt": "TODO",
+  "gav": "io.jenkins.plugins:user-guide-ai-chatbot:125.v99dc70ec72a_f",
+  "health": 94,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "user-guide-ai-chatbot",
+  "popularity": 0,
+  "releaseTimestamp": "2026-12-02T10:23:14.00Z",
+  "requiredCore": "2.528.3",
+  "scm": "https://github.com/jenkinsci/user-guide-ai-chatbot-plugin",
+  "sha1": "Xudbeomt+dOdXtHSA/TIpae4OS8=",
+  "sha256": "0237VkZfzAOSyyYykOhPsEaZJ786V7CT/FM/PvLNzlM=",
+  "size": 2668648,
+  "title": "AI Chatbot to Guide User Workflow",
+  "url": "https://updates.jenkins.io/download/plugins/user-guide-ai-chatbot/125.v99dc70ec72a_f/user-guide-ai-chatbot.hpi",
+  "version": "125.v99dc70ec72a_f",
+  "wiki": "https://plugins.jenkins.io/user-guide-ai-chatbot"
+}

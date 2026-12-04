@@ -1,11 +1,11 @@
 {
-  "buildDate": "Jan 27, 2021",
+  "buildDate": "Dec 02, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "structs",
       "optional": false,
-      "version": "1.20"
+      "version": "362.va_b_695ef4fdf9"
     }
   ],
   "developers": [
@@ -19,8 +19,8 @@
     }
   ],
   "excerpt": "Automatically installs and sets up the Go programming language (golang) tools for a build.",
-  "gav": "org.jenkins-ci.plugins:golang:1.4",
-  "health": 74,
+  "gav": "org.jenkins-ci.plugins:golang:50.v64612d249642",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18768/golang",
@@ -33,16 +33,16 @@
   ],
   "name": "golang",
   "popularity": 4109,
-  "previousTimestamp": "2020-12-20T16:23:13.00Z",
-  "previousVersion": "1.3",
-  "releaseTimestamp": "2021-01-27T20:50:09.00Z",
-  "requiredCore": "2.190.3",
+  "previousTimestamp": "2021-01-27T20:50:09.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2026-12-02T21:46:33.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/golang-plugin",
-  "sha1": "yqJfWO3nqxR3u0sI657T3dgV/xA=",
-  "sha256": "n/p0ymsxAaDRFQ/DBKjfGhIqyCQKLcgU91h3WH5ccuM=",
-  "size": 21066,
+  "sha1": "Bp9Rm8OwdraRZ7hxDTdL7UndzjA=",
+  "sha256": "qnmtqG2O1Bw1sc+9+ObLO8VSo42se5QfHPeCy0tS8pY=",
+  "size": 21859,
   "title": "Go",
-  "url": "https://updates.jenkins.io/download/plugins/golang/1.4/golang.hpi",
-  "version": "1.4",
+  "url": "https://updates.jenkins.io/download/plugins/golang/50.v64612d249642/golang.hpi",
+  "version": "50.v64612d249642",
   "wiki": "https://plugins.jenkins.io/golang"
 }

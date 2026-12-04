@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 02, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -11,12 +11,12 @@
     {
       "name": "workflow-support",
       "optional": false,
-      "version": "1028.vc22910142650"
+      "version": "1035.v6a_23b_e298a_5d"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1514.vb_01eb_014e7d4"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "mailer",
@@ -31,7 +31,7 @@
     {
       "name": "script-security",
       "optional": false,
-      "version": "1436.v1082791135e4"
+      "version": "1436.1438.v3dc5ef7d16f2"
     },
     {
       "name": "structs",
@@ -75,7 +75,7 @@
     }
   ],
   "excerpt": "This plugin allows to define external resources (such as printers, phones, computers) that can be locked by builds. If a build requires an external resource which is already locked, it will wait for the resource to be free.",
-  "gav": "org.6wind.jenkins:lockable-resources:1612.ve6a_40d240718",
+  "gav": "org.6wind.jenkins:lockable-resources:1615.vda_dd7556473b_",
   "health": 100,
   "issueTrackers": [
     {
@@ -91,16 +91,16 @@
   ],
   "name": "lockable-resources",
   "popularity": 73217,
-  "previousTimestamp": "2026-11-24T17:32:28.00Z",
-  "previousVersion": "1611.vd91dca_329d61",
-  "releaseTimestamp": "2026-11-30T13:21:11.00Z",
+  "previousTimestamp": "2026-11-30T13:21:11.00Z",
+  "previousVersion": "1612.ve6a_40d240718",
+  "releaseTimestamp": "2026-12-02T07:33:46.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/lockable-resources-plugin",
-  "sha1": "RQrUYZb1k1ZZnvywKbAOY4W8gYQ=",
-  "sha256": "8iYF3p61OBY1+fgBXiZo+Smdc2aSGstLo0fTsO5jw9A=",
-  "size": 386139,
+  "sha1": "EmZEWLYt0A5H8EKs9aKw7RS5W70=",
+  "sha256": "h/+9Q/VrCRvOyFlKmWHn5E2jstq5OeSheWa1azS4vi4=",
+  "size": 387056,
   "title": "Lockable Resources",
-  "url": "https://updates.jenkins.io/download/plugins/lockable-resources/1612.ve6a_40d240718/lockable-resources.hpi",
-  "version": "1612.ve6a_40d240718",
+  "url": "https://updates.jenkins.io/download/plugins/lockable-resources/1615.vda_dd7556473b_/lockable-resources.hpi",
+  "version": "1615.vda_dd7556473b_",
   "wiki": "https://plugins.jenkins.io/lockable-resources"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 27, 2026",
+  "buildDate": "Dec 03, 2026",
   "compatibleSinceVersion": "12.0.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "Black Duck Detect",
-  "gav": "com.blackducksoftware.integration:blackduck-detect:12.0.0",
+  "gav": "com.blackducksoftware.integration:blackduck-detect:12.0.1",
   "health": 82,
   "issueTrackers": [
     {
@@ -61,16 +61,16 @@
   "labels": [],
   "name": "blackduck-detect",
   "popularity": 2372,
-  "previousTimestamp": "2025-11-25T17:00:44.00Z",
-  "previousVersion": "11.0.0",
-  "releaseTimestamp": "2026-08-27T19:00:40.00Z",
+  "previousTimestamp": "2026-08-27T19:00:40.00Z",
+  "previousVersion": "12.0.0",
+  "releaseTimestamp": "2026-12-03T15:23:05.00Z",
   "requiredCore": "2.462.3",
   "scm": "https://github.com/jenkinsci/blackduck-detect-plugin",
-  "sha1": "p2ofirByTdyVBjt+gKjqIvwBvVE=",
-  "sha256": "rJuBOzvyaNbb38vway570NBlnvNkoZ8tGiFcf2KiTdA=",
-  "size": 22950377,
+  "sha1": "TY3bmsK+PawmFg+EEQZr2HibSIo=",
+  "sha256": "HU8Cz81tCSio4SmTgFXj9PmVKUJ0WSfy7Jg+xpJWpAo=",
+  "size": 23020768,
   "title": "Black Duck Detect",
-  "url": "https://updates.jenkins.io/download/plugins/blackduck-detect/12.0.0/blackduck-detect.hpi",
-  "version": "12.0.0",
+  "url": "https://updates.jenkins.io/download/plugins/blackduck-detect/12.0.1/blackduck-detect.hpi",
+  "version": "12.0.1",
   "wiki": "https://plugins.jenkins.io/blackduck-detect"
 }

@@ -1,5 +1,6 @@
 {
-  "buildDate": "Jul 08, 2016",
+  "buildDate": "Dec 02, 2026",
+  "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -11,9 +12,9 @@
       "developerId": "mPokornyETM"
     }
   ],
-  "excerpt": "This plugin show ACI reports.",
-  "gav": "org.jenkins-ci.plugins:summary_report:1.15",
-  "health": 49,
+  "excerpt": "Extend build and project page with extended results in XML format",
+  "gav": "org.jenkins-ci.plugins:summary_report:118.v25d6ca_98b_e73",
+  "health": 75,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17534/summary_report",
@@ -31,16 +32,16 @@
   ],
   "name": "summary_report",
   "popularity": 1248,
-  "previousTimestamp": "2016-01-29T13:02:23.00Z",
-  "previousVersion": "1.14",
-  "releaseTimestamp": "2016-07-08T11:39:56.00Z",
-  "requiredCore": "1.580.1",
+  "previousTimestamp": "2016-07-08T11:39:56.00Z",
+  "previousVersion": "1.15",
+  "releaseTimestamp": "2026-12-02T10:12:19.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/summary_report-plugin",
-  "sha1": "PUzq4VeQD8EIw5rdUqyY7UPLWDM=",
-  "sha256": "DZBW6HR0Tum7dgmT9IJd8jOx7NsTHojBjuc5N2ucxwA=",
-  "size": 277300,
+  "sha1": "+8O8pUZtqgUH42nE2X8RKq9TU80=",
+  "sha256": "NCxMiWNwl1jzsf85nWWfFaEDWopegDxUU4f52rY5oxg=",
+  "size": 285687,
   "title": "Summary Display",
-  "url": "https://updates.jenkins.io/download/plugins/summary_report/1.15/summary_report.hpi",
-  "version": "1.15",
+  "url": "https://updates.jenkins.io/download/plugins/summary_report/118.v25d6ca_98b_e73/summary_report.hpi",
+  "version": "118.v25d6ca_98b_e73",
   "wiki": "https://plugins.jenkins.io/summary_report"
 }
