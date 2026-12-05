@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 26, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "Infer redundant labels automatically based on user declaration.",
-  "gav": "org.jenkins-ci.plugins:implied-labels:474.v9cc136153955",
+  "gav": "org.jenkins-ci.plugins:implied-labels:478.va_e7c2b_611d31",
   "health": 100,
   "issueTrackers": [
     {
@@ -27,16 +27,16 @@
   "labels": [],
   "name": "implied-labels",
   "popularity": 61,
-  "previousTimestamp": "2025-11-23T13:42:55.00Z",
-  "previousVersion": "439.v4900744249a_3",
-  "releaseTimestamp": "2026-09-26T22:08:36.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-09-26T22:08:36.00Z",
+  "previousVersion": "474.v9cc136153955",
+  "releaseTimestamp": "2026-12-04T22:12:50.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/implied-labels-plugin",
-  "sha1": "4t7NQTbEmUN9n604Y+2xEQNuSJY=",
-  "sha256": "N67HJLfdLvCAyXE9wbwlGv/LMiCsMnTuU/uCTd1B5AM=",
-  "size": 22060,
+  "sha1": "oPac5efVY2wViXpruoXtDGRx6ng=",
+  "sha256": "ZyJVOHTSUG1/HxJDu3DfmnhSbZATKs82zhHY/F2OVeY=",
+  "size": 21887,
   "title": "Implied Labels",
-  "url": "https://updates.jenkins.io/download/plugins/implied-labels/474.v9cc136153955/implied-labels.hpi",
-  "version": "474.v9cc136153955",
+  "url": "https://updates.jenkins.io/download/plugins/implied-labels/478.va_e7c2b_611d31/implied-labels.hpi",
+  "version": "478.va_e7c2b_611d31",
   "wiki": "https://plugins.jenkins.io/implied-labels"
 }

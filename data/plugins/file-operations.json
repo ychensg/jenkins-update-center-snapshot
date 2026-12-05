@@ -1,21 +1,21 @@
 {
-  "buildDate": "Mar 01, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "apache-httpcomponents-client-5-api",
       "optional": false,
-      "version": "5.6-183.ve5a_8a_b_e71e59"
+      "version": "5.6.5-209.vd1010d57ee17"
     },
     {
       "name": "jackson3-api",
       "optional": false,
-      "version": "3.0.3-29.v1fda_758ca_92b_"
+      "version": "3.3.0-106.v7fce5d2b_e547"
     },
     {
       "name": "job-dsl",
       "optional": true,
-      "version": "1.93"
+      "version": "3752.vb_199526b_20c3"
     }
   ],
   "developers": [
@@ -29,8 +29,8 @@
     }
   ],
   "excerpt": "This plugin&#39;s main goal is to provide File Operations as Build Step.",
-  "gav": "sp.sd:file-operations:439.vdc9d3b_d74b_d9",
-  "health": 97,
+  "gav": "sp.sd:file-operations:461.v73163153c6b_a_",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/file-operations-plugin/issues/new/choose",
@@ -43,16 +43,16 @@
   ],
   "name": "file-operations",
   "popularity": 7429,
-  "previousTimestamp": "2025-12-17T05:10:14.00Z",
-  "previousVersion": "409.v90cc23075442",
-  "releaseTimestamp": "2026-03-01T19:35:23.00Z",
-  "requiredCore": "2.516.3",
+  "previousTimestamp": "2026-03-01T19:35:23.00Z",
+  "previousVersion": "439.vdc9d3b_d74b_d9",
+  "releaseTimestamp": "2026-12-04T14:36:44.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/file-operations-plugin",
-  "sha1": "3iLFo0f1mHDnD7hCsgoFGeRjA10=",
-  "sha256": "iAH28/efrVKixezdkc9rmDXcLoXKgiffkwBEBcTRw98=",
-  "size": 79490,
+  "sha1": "JoCMyNNG+ybp+ifpM4y26vbZcZI=",
+  "sha256": "jYXcW5oqxLVl7/INByo6SRAxyiUZqSoDafgSLDOW7eA=",
+  "size": 79057,
   "title": "File Operations",
-  "url": "https://updates.jenkins.io/download/plugins/file-operations/439.vdc9d3b_d74b_d9/file-operations.hpi",
-  "version": "439.vdc9d3b_d74b_d9",
+  "url": "https://updates.jenkins.io/download/plugins/file-operations/461.v73163153c6b_a_/file-operations.hpi",
+  "version": "461.v73163153c6b_a_",
   "wiki": "https://plugins.jenkins.io/file-operations"
 }

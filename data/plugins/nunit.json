@@ -1,16 +1,16 @@
 {
-  "buildDate": "Apr 28, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.20.0-109.ve43756e2d2b_4"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "junit",
       "optional": false,
-      "version": "1369.v15da_00283f06"
+      "version": "1458.v38661c0638e2"
     },
     {
       "name": "structs",
@@ -33,8 +33,8 @@
     }
   ],
   "excerpt": "This plugin transforms <a href=\"http://www.nunit.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">NUnit</a> test reports so they can be recorded by Jenkins&#39; JUnit features.",
-  "gav": "org.jenkins-ci.plugins:nunit:648.vdc8c6431f464",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:nunit:663.v245706e72266",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/nunit-plugin/issues/new/choose",
@@ -47,16 +47,16 @@
   ],
   "name": "nunit",
   "popularity": 3814,
-  "previousTimestamp": "2025-11-02T11:53:41.00Z",
-  "previousVersion": "617.vb_152b_0a_7d168",
-  "releaseTimestamp": "2026-04-28T03:51:24.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-04-28T03:51:24.00Z",
+  "previousVersion": "648.vdc8c6431f464",
+  "releaseTimestamp": "2026-12-04T14:32:53.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/nunit-plugin",
-  "sha1": "fUpf1Np3it1+BADczswtOcrh4UE=",
-  "sha256": "32DNbP4bGT7wggixCVdm3DFD5PxvnMqUL1+kug6rqbM=",
-  "size": 26453,
+  "sha1": "Gp747FJZnANs2ojec/22FCqJfTk=",
+  "sha256": "rl4Di2C0J+2UxNkOSxVGCi/jf7IZm5jk6ONsyLv1/C0=",
+  "size": 26461,
   "title": "NUnit",
-  "url": "https://updates.jenkins.io/download/plugins/nunit/648.vdc8c6431f464/nunit.hpi",
-  "version": "648.vdc8c6431f464",
+  "url": "https://updates.jenkins.io/download/plugins/nunit/663.v245706e72266/nunit.hpi",
+  "version": "663.v245706e72266",
   "wiki": "https://plugins.jenkins.io/nunit"
 }

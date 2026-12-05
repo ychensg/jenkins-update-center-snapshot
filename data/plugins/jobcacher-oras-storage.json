@@ -1,21 +1,21 @@
 {
-  "buildDate": "Nov 06, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "oras-java-api",
       "optional": false,
-      "version": "0.8.1-211.v1c439df970b_b_"
+      "version": "0.9.4-237.v256758868421"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1506.v948b_b_b_7dec44"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "jobcacher",
       "optional": false,
-      "version": "842.v74b_a_026267b_6"
+      "version": "847.v4db_09c58b_7b_3"
     }
   ],
   "developers": [
@@ -25,7 +25,7 @@
     }
   ],
   "excerpt": "Extension of jobcacher plugin that add ORAS for item storage.",
-  "gav": "io.jenkins.plugins:jobcacher-oras-storage:207.v1b_d44ddb_fa_8b_",
+  "gav": "io.jenkins.plugins:jobcacher-oras-storage:221.v3f8680f6a_2d0",
   "health": 100,
   "issueTrackers": [
     {
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "jobcacher-oras-storage",
   "popularity": 4,
-  "previousTimestamp": "2026-07-09T08:23:22.00Z",
-  "previousVersion": "163.v73c0b_2fd840a_",
-  "releaseTimestamp": "2026-11-06T10:05:11.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-11-06T10:05:11.00Z",
+  "previousVersion": "207.v1b_d44ddb_fa_8b_",
+  "releaseTimestamp": "2026-12-04T14:32:55.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin",
-  "sha1": "eA4ENVtTu24c7T8OsZxSgiutZIA=",
-  "sha256": "IcIpDtBgBSet+G6Zzc/lodtlqpV5/f+rSCAizpXEm8o=",
-  "size": 109611,
+  "sha1": "sumM8lo2ytXJ2zEx0YgIR631uYI=",
+  "sha256": "3uSogGrKFBef7v2mXupE+j8CAworITaJ09NvlQiYd6w=",
+  "size": 109575,
   "title": "Jobcacher ORAS Storage Extension",
-  "url": "https://updates.jenkins.io/download/plugins/jobcacher-oras-storage/207.v1b_d44ddb_fa_8b_/jobcacher-oras-storage.hpi",
-  "version": "207.v1b_d44ddb_fa_8b_",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher-oras-storage/221.v3f8680f6a_2d0/jobcacher-oras-storage.hpi",
+  "version": "221.v3f8680f6a_2d0",
   "wiki": "https://plugins.jenkins.io/jobcacher-oras-storage"
 }

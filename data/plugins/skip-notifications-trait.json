@@ -1,16 +1,16 @@
 {
-  "buildDate": "Apr 25, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "cloudbees-bitbucket-branch-source",
       "optional": true,
-      "version": "937.2.6"
+      "version": "937.4.0"
     },
     {
       "name": "github-branch-source",
       "optional": true,
-      "version": "1917.v9ee8a_39b_3d0d"
+      "version": "1988.v87ea_66346560"
     },
     {
       "name": "variant",
@@ -29,8 +29,8 @@
     }
   ],
   "excerpt": "This is an extension plugin which adds custom feature to the Bitbucket and GitHub Branch Source plugins, allowing to disable build status notifications.",
-  "gav": "org.jenkins-ci.plugins:skip-notifications-trait:625.vb_f5e11e9b_158",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:skip-notifications-trait:640.v68720f046463",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/skip-notifications-trait-plugin/issues/new/choose",
@@ -41,16 +41,16 @@
   "labels": [],
   "name": "skip-notifications-trait",
   "popularity": 1232,
-  "previousTimestamp": "2025-10-31T16:17:24.00Z",
-  "previousVersion": "576.v7a_67396e2e0b_",
-  "releaseTimestamp": "2026-04-25T17:07:56.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-04-25T17:07:56.00Z",
+  "previousVersion": "625.vb_f5e11e9b_158",
+  "releaseTimestamp": "2026-12-04T09:50:27.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/skip-notifications-trait-plugin",
-  "sha1": "D4SB0JRAuWZ6/fNSQaACpJ8ZvBI=",
-  "sha256": "twGNMKhPbLXuNxv31/M2AyzxDE/A2aCcqj6tFtOSLEE=",
-  "size": 11256,
+  "sha1": "kYSikda4XgAXJDSvWZWHu75BmKg=",
+  "sha256": "3teRSJbXydxL2Wb24I+acI38vWKJRfoQpJGcxHBEwTc=",
+  "size": 11234,
   "title": "Skip Notifications Trait",
-  "url": "https://updates.jenkins.io/download/plugins/skip-notifications-trait/625.vb_f5e11e9b_158/skip-notifications-trait.hpi",
-  "version": "625.vb_f5e11e9b_158",
+  "url": "https://updates.jenkins.io/download/plugins/skip-notifications-trait/640.v68720f046463/skip-notifications-trait.hpi",
+  "version": "640.v68720f046463",
   "wiki": "https://plugins.jenkins.io/skip-notifications-trait"
 }

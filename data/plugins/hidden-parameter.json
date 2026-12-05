@@ -1,11 +1,11 @@
 {
-  "buildDate": "Nov 15, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "rebuild",
       "optional": true,
-      "version": "338.va_0a_b_50e29397"
+      "version": "344.v805899551b_13"
     }
   ],
   "developers": [
@@ -23,7 +23,7 @@
     }
   ],
   "excerpt": "This plugin adds support for hidden parameter. After the plugin is installed, in job configuration&#39;s page,you can see hidden parameter.",
-  "gav": "org.jenkins-ci.plugins:hidden-parameter:562.v8994966553fc",
+  "gav": "org.jenkins-ci.plugins:hidden-parameter:563.v853db_b_738b_f4",
   "health": 100,
   "issueTrackers": [
     {
@@ -37,16 +37,16 @@
   ],
   "name": "hidden-parameter",
   "popularity": 8257,
-  "previousTimestamp": "2026-04-25T08:29:32.00Z",
-  "previousVersion": "546.vdeec4ce8b_26f",
-  "releaseTimestamp": "2026-11-15T09:55:28.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-11-15T09:55:28.00Z",
+  "previousVersion": "562.v8994966553fc",
+  "releaseTimestamp": "2026-12-04T14:38:52.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/hidden-parameter-plugin",
-  "sha1": "lQy2jMuxGk2FQuAMMaWx2VL5bpQ=",
-  "sha256": "vgHP99OELomvK5/aBkTlnE7g4qLawUrfXwO0PuvQYXQ=",
-  "size": 14238,
+  "sha1": "2JX1hiHy7TtZsUr/1ryoFKvMJSY=",
+  "sha256": "FER6fHOUfxzxBbXpCM1IO4acpujrtYRWmtZSUjIPt1w=",
+  "size": 12125,
   "title": "Hidden Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/hidden-parameter/562.v8994966553fc/hidden-parameter.hpi",
-  "version": "562.v8994966553fc",
+  "url": "https://updates.jenkins.io/download/plugins/hidden-parameter/563.v853db_b_738b_f4/hidden-parameter.hpi",
+  "version": "563.v853db_b_738b_f4",
   "wiki": "https://plugins.jenkins.io/hidden-parameter"
 }

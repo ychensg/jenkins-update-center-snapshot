@@ -30,7 +30,7 @@
   ],
   "excerpt": "Trilead API Plugin provides the Trilead library to any dependent plugins in an easily update-able manner.",
   "gav": "org.jenkins-ci.plugins:trilead-api:2.284.v1974ea_324382",
-  "health": 97,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/trilead-api-plugin/issues/new/choose",

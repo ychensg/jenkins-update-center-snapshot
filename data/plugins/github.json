@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jun 10, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -73,7 +73,7 @@
     }
   ],
   "excerpt": "This plugin integrates <a href=\"http://github.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a> to Jenkins.",
-  "gav": "com.coravy.hudson.plugins.github:github:1.47.0",
+  "gav": "com.coravy.hudson.plugins.github:github:1.48.0",
   "health": 97,
   "issueTrackers": [
     {
@@ -88,16 +88,16 @@
   ],
   "name": "github",
   "popularity": 198332,
-  "previousTimestamp": "2026-04-22T14:37:43.00Z",
-  "previousVersion": "1.46.0.1",
-  "releaseTimestamp": "2026-06-10T20:10:33.00Z",
+  "previousTimestamp": "2026-06-10T20:10:33.00Z",
+  "previousVersion": "1.47.0",
+  "releaseTimestamp": "2026-12-04T02:16:42.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/github-plugin",
-  "sha1": "pXE8zzbKU6AOeQ/qfyUm7XbkfOE=",
-  "sha256": "ufBAoygJd/IBLABXtI23EpWcZl5oW3Tnn6HPQ4M4eNo=",
-  "size": 229545,
+  "sha1": "b6SeLYVGmYcCHMsEuFT9PJnbpT4=",
+  "sha256": "1rNE+m7YfRis2x8PbN9htDplDke9x3yOhXwp0Ch/lKE=",
+  "size": 229351,
   "title": "GitHub",
-  "url": "https://updates.jenkins.io/download/plugins/github/1.47.0/github.hpi",
-  "version": "1.47.0",
+  "url": "https://updates.jenkins.io/download/plugins/github/1.48.0/github.hpi",
+  "version": "1.48.0",
   "wiki": "https://plugins.jenkins.io/github"
 }

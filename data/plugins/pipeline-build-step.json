@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 11, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -63,7 +63,7 @@
     }
   ],
   "excerpt": "Adds the Pipeline step <code>build</code> to trigger builds of other jobs.",
-  "gav": "org.jenkins-ci.plugins:pipeline-build-step:605.v00486e8f4b_3e",
+  "gav": "org.jenkins-ci.plugins:pipeline-build-step:609.v509153b_3e9ed",
   "health": 100,
   "issueTrackers": [
     {
@@ -77,16 +77,16 @@
   ],
   "name": "pipeline-build-step",
   "popularity": 219603,
-  "previousTimestamp": "2026-08-26T08:10:16.00Z",
-  "previousVersion": "601.v6d4c6d1a_9dc7",
-  "releaseTimestamp": "2026-11-11T21:52:29.00Z",
+  "previousTimestamp": "2026-11-11T21:52:29.00Z",
+  "previousVersion": "605.v00486e8f4b_3e",
+  "releaseTimestamp": "2026-12-04T19:09:47.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/pipeline-build-step-plugin",
-  "sha1": "iWKpv3ikM3kLf2XTmAOJJ5Roayc=",
-  "sha256": "wdm7orKwwHLrqHcLWNRkko/MudsHrMbxxRZem4qfOP4=",
-  "size": 55571,
+  "sha1": "87fA+ttntfWuCI16jvkR2OJrCpQ=",
+  "sha256": "diONGMgsGO7YNpb5vE82JBKAzBa6D21a6WLKQopcqGQ=",
+  "size": 55403,
   "title": "Pipeline: Build Step",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-build-step/605.v00486e8f4b_3e/pipeline-build-step.hpi",
-  "version": "605.v00486e8f4b_3e",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-build-step/609.v509153b_3e9ed/pipeline-build-step.hpi",
+  "version": "609.v509153b_3e9ed",
   "wiki": "https://plugins.jenkins.io/pipeline-build-step"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Apr 25, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -13,8 +13,8 @@
     }
   ],
   "excerpt": "This plugin lets you control the language of Jenkins.",
-  "gav": "io.jenkins.plugins:locale:641.v84f22d75fd8b_",
-  "health": 97,
+  "gav": "io.jenkins.plugins:locale:655.v64b_c7da_95d92",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/locale-plugin/issues/new/choose",
@@ -28,16 +28,16 @@
   ],
   "name": "locale",
   "popularity": 22023,
-  "previousTimestamp": "2025-10-31T16:13:28.00Z",
-  "previousVersion": "614.va_6a_5a_1a_f2b_38",
-  "releaseTimestamp": "2026-04-25T08:29:01.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-04-25T08:29:01.00Z",
+  "previousVersion": "641.v84f22d75fd8b_",
+  "releaseTimestamp": "2026-12-04T14:33:45.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/locale-plugin",
-  "sha1": "i18vCsvATLY+IhCtWL/bxlYJcQo=",
-  "sha256": "vEYOlfrUrgl4PxUeRIAEmDfqAt4ZDkgxpp+2pAouCGU=",
-  "size": 19100,
+  "sha1": "ReV5O7mqT4eyI96HY8QWhXAxH/g=",
+  "sha256": "UxMlaRowkxwx72Tg0NcbnjIzUpeullTUQRCVYDj+1QU=",
+  "size": 19109,
   "title": "Locale",
-  "url": "https://updates.jenkins.io/download/plugins/locale/641.v84f22d75fd8b_/locale.hpi",
-  "version": "641.v84f22d75fd8b_",
+  "url": "https://updates.jenkins.io/download/plugins/locale/655.v64b_c7da_95d92/locale.hpi",
+  "version": "655.v64b_c7da_95d92",
   "wiki": "https://plugins.jenkins.io/locale"
 }

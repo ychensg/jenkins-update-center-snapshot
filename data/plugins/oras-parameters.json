@@ -1,26 +1,31 @@
 {
-  "buildDate": "Nov 06, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "caffeine-api",
       "optional": false,
-      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+      "version": "3.3.1-214.v18eb_56b_34920"
     },
     {
       "name": "oras-java-api",
       "optional": false,
-      "version": "0.8.1-211.v1c439df970b_b_"
+      "version": "0.9.4-237.v256758868421"
     },
     {
       "name": "workflow-api",
       "optional": false,
-      "version": "1413.v2ff1a_5e720fa_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1506.v948b_b_b_7dec44"
+      "version": "1521.v1e4763284417"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": true,
+      "version": "568.v0c9db_2652741"
     }
   ],
   "developers": [
@@ -30,7 +35,7 @@
     }
   ],
   "excerpt": "ORAS Tags Parameter plugin",
-  "gav": "io.jenkins.plugins:oras-parameters:50.v2e55a_84cdd0d",
+  "gav": "io.jenkins.plugins:oras-parameters:57.v51b_175e3db_c9",
   "health": 100,
   "issueTrackers": [
     {
@@ -42,16 +47,16 @@
   "labels": [],
   "name": "oras-parameters",
   "popularity": 0,
-  "previousTimestamp": "2026-07-09T08:24:36.00Z",
-  "previousVersion": "38.vc7452dd055d3",
-  "releaseTimestamp": "2026-11-06T12:23:35.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-11-06T12:23:35.00Z",
+  "previousVersion": "50.v2e55a_84cdd0d",
+  "releaseTimestamp": "2026-12-04T20:04:10.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/oras-parameters-plugin",
-  "sha1": "oTzs+rUSrazLivyEpnIWMktUBWk=",
-  "sha256": "THX7LwA10lZEZ+J1uRZQkmXekcop+1WLGpb55hasKlE=",
-  "size": 46043,
+  "sha1": "3CtcRAivpNIsheRp0i9+fQOmF5k=",
+  "sha256": "7fMlUR47gYnOCrMmTYdClpfMo+2a8lMMYNksmx3N4k4=",
+  "size": 50602,
   "title": "ORAS Parameters",
-  "url": "https://updates.jenkins.io/download/plugins/oras-parameters/50.v2e55a_84cdd0d/oras-parameters.hpi",
-  "version": "50.v2e55a_84cdd0d",
+  "url": "https://updates.jenkins.io/download/plugins/oras-parameters/57.v51b_175e3db_c9/oras-parameters.hpi",
+  "version": "57.v51b_175e3db_c9",
   "wiki": "https://plugins.jenkins.io/oras-parameters"
 }

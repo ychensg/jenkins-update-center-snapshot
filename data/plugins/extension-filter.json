@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 31, 2025",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -9,8 +9,8 @@
     }
   ],
   "excerpt": "Allow to define a list of <a href=\"https://jenkins.io/doc/developer/extensions/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">extensions</a> to be disabled on this instance.",
-  "gav": "org.jenkins-ci.plugins:extension-filter:268.v953673b_16e81",
-  "health": 95,
+  "gav": "org.jenkins-ci.plugins:extension-filter:319.v4b_1ef98b_c351",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/extension-filter-plugin/issues/new/choose",
@@ -21,16 +21,16 @@
   "labels": [],
   "name": "extension-filter",
   "popularity": 31,
-  "previousTimestamp": "2025-07-27T11:21:08.00Z",
-  "previousVersion": "250.v5f608d54f27d",
-  "releaseTimestamp": "2025-10-31T15:39:30.00Z",
-  "requiredCore": "2.504.3",
+  "previousTimestamp": "2025-10-31T15:39:30.00Z",
+  "previousVersion": "268.v953673b_16e81",
+  "releaseTimestamp": "2026-12-04T08:11:05.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/extension-filter-plugin",
-  "sha1": "croWz2ASkL7cICMb9pX7iLJ4yX4=",
-  "sha256": "3pxFWNTrt5wF+4T/g7f/7vEGnHkgx4ISgNRXyvnXxt4=",
-  "size": 14680,
+  "sha1": "c6T1DIzsGlPwEH00d98euXaGQ0s=",
+  "sha256": "mNrIxsmTGUh7ZT96G3VJGQQkKpEdVKLsqf0GmqEEfdE=",
+  "size": 14698,
   "title": "Extension Filter",
-  "url": "https://updates.jenkins.io/download/plugins/extension-filter/268.v953673b_16e81/extension-filter.hpi",
-  "version": "268.v953673b_16e81",
+  "url": "https://updates.jenkins.io/download/plugins/extension-filter/319.v4b_1ef98b_c351/extension-filter.hpi",
+  "version": "319.v4b_1ef98b_c351",
   "wiki": "https://plugins.jenkins.io/extension-filter"
 }

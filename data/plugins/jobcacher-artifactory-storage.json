@@ -1,21 +1,21 @@
 {
-  "buildDate": "Jun 08, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "artifactory-client-api",
       "optional": false,
-      "version": "2.19.0-158.ve20b_86b_a_d36a_"
+      "version": "2.21.2-166.v56e395cd41e0"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1496.vf6821f162d4e"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "jobcacher",
       "optional": false,
-      "version": "826.v5e8436d03083"
+      "version": "847.v4db_09c58b_7b_3"
     }
   ],
   "developers": [
@@ -25,7 +25,7 @@
     }
   ],
   "excerpt": "Extension of jobcacher plugin that add JFrog artifactory for item storage.",
-  "gav": "io.jenkins.plugins:jobcacher-artifactory-storage:250.v0d119ef70b_87",
+  "gav": "io.jenkins.plugins:jobcacher-artifactory-storage:263.va_5b_c63ddf76d",
   "health": 100,
   "issueTrackers": [
     {
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "jobcacher-artifactory-storage",
   "popularity": 104,
-  "previousTimestamp": "2026-04-25T08:31:53.00Z",
-  "previousVersion": "247.vd0519179835b_",
-  "releaseTimestamp": "2026-06-08T11:58:45.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-06-08T11:58:45.00Z",
+  "previousVersion": "250.v0d119ef70b_87",
+  "releaseTimestamp": "2026-12-04T14:32:55.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/jobcacher-artifactory-storage-plugin",
-  "sha1": "C7yrejk4jFSbEmTxMbjdkPwcc2k=",
-  "sha256": "ctl6oUofFbslxzJ5iG2gW9fK8fH8TY74m8wQ6GmYjAA=",
-  "size": 24314,
+  "sha1": "uYIsoTsxzmcuj99BoDxlNBqs0fI=",
+  "sha256": "KPRhfSQ++mJCF6rqa2ED7sSaja3tw8C/vJ6rzmvb9d0=",
+  "size": 24309,
   "title": "Jobcacher Artifactory Storage Extension",
-  "url": "https://updates.jenkins.io/download/plugins/jobcacher-artifactory-storage/250.v0d119ef70b_87/jobcacher-artifactory-storage.hpi",
-  "version": "250.v0d119ef70b_87",
+  "url": "https://updates.jenkins.io/download/plugins/jobcacher-artifactory-storage/263.va_5b_c63ddf76d/jobcacher-artifactory-storage.hpi",
+  "version": "263.va_5b_c63ddf76d",
   "wiki": "https://plugins.jenkins.io/jobcacher-artifactory-storage"
 }

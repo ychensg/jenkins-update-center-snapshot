@@ -23,15 +23,10 @@
       "version": "732.ve164e3059a_a_a_"
     }
   ],
-  "developers": [
-    {
-      "developerId": "jonesbusy",
-      "name": "Valentin Delaye"
-    }
-  ],
+  "developers": [],
   "excerpt": "Extension of jobcacher plugin that add S3 for item storage.",
   "gav": "io.jenkins.plugins:s3-jobcacher-storage:62.v260cb_8db_5b_fa_",
-  "health": 92,
+  "health": 77,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/issues/new/choose",
@@ -39,7 +34,9 @@
       "viewUrl": "https://github.com/jenkinsci/s3-jobcacher-storage-plugin/issues"
     }
   ],
-  "labels": [],
+  "labels": [
+    "adopt-this-plugin"
+  ],
   "name": "s3-jobcacher-storage",
   "popularity": 83,
   "previousTimestamp": "2025-07-31T11:59:10.00Z",

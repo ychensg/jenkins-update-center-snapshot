@@ -1,11 +1,11 @@
 {
-  "buildDate": "Jan 18, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-text-api",
       "optional": false,
-      "version": "1.15.0-210.v7480a_da_70b_9e"
+      "version": "1.15.0-218.va_61573470393"
     }
   ],
   "developers": [
@@ -23,8 +23,8 @@
     }
   ],
   "excerpt": "Allows organizing build parameters into sections, using stylizable visual separators.",
-  "gav": "org.jenkins-ci.plugins:parameter-separator:334.v1fc0e534c71d",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:parameter-separator:362.v320cccb_33c3a_",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/parameter-separator-plugin/issues/new/choose",
@@ -38,16 +38,16 @@
   ],
   "name": "parameter-separator",
   "popularity": 7231,
-  "previousTimestamp": "2026-01-04T10:52:47.00Z",
-  "previousVersion": "322.vc4a_ff1cde55a_",
-  "releaseTimestamp": "2026-01-18T14:33:09.00Z",
-  "requiredCore": "2.516.3",
+  "previousTimestamp": "2026-01-18T14:33:09.00Z",
+  "previousVersion": "334.v1fc0e534c71d",
+  "releaseTimestamp": "2026-12-04T14:31:38.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/parameter-separator-plugin",
-  "sha1": "3do1LcRkwsmkHuxxVp4rrwhxe0U=",
-  "sha256": "olVTsFJOCIomP1nEqQ9K6SZJeIwQ+gtogfzr+2lIPDw=",
-  "size": 15126,
+  "sha1": "k2RnlBNCdN5lNDc8IXj7Yt4Q91w=",
+  "sha256": "zmPmcVtcF55We/UmIyngt+tkdEkObi2lONRwYg5c1Uk=",
+  "size": 15121,
   "title": "Parameter Separator",
-  "url": "https://updates.jenkins.io/download/plugins/parameter-separator/334.v1fc0e534c71d/parameter-separator.hpi",
-  "version": "334.v1fc0e534c71d",
+  "url": "https://updates.jenkins.io/download/plugins/parameter-separator/362.v320cccb_33c3a_/parameter-separator.hpi",
+  "version": "362.v320cccb_33c3a_",
   "wiki": "https://plugins.jenkins.io/parameter-separator"
 }

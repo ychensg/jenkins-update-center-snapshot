@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 01, 2026",
+  "buildDate": "Dec 04, 2026",
   "compatibleSinceVersion": "78",
   "defaultBranch": "main",
   "dependencies": [],
@@ -14,7 +14,7 @@
     }
   ],
   "excerpt": "This plugin allows extending and overriding the default theme used on the login and signup pages.",
-  "gav": "io.jenkins.plugins:login-theme:339.v8f0b_a_5695303",
+  "gav": "io.jenkins.plugins:login-theme:348.v4513ef978b_71",
   "health": 100,
   "issueTrackers": [
     {
@@ -28,16 +28,16 @@
   ],
   "name": "login-theme",
   "popularity": 5430,
-  "previousTimestamp": "2026-08-01T09:38:18.00Z",
-  "previousVersion": "337.vf8d01ca_1e783",
-  "releaseTimestamp": "2026-08-01T10:08:33.00Z",
-  "requiredCore": "2.574",
+  "previousTimestamp": "2026-08-01T10:08:33.00Z",
+  "previousVersion": "339.v8f0b_a_5695303",
+  "releaseTimestamp": "2026-12-04T14:35:30.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/login-theme-plugin",
-  "sha1": "SP6utWU0Vm0+2Ggo40bN3xwAxlw=",
-  "sha256": "DRgpY+9ZP7KdN2WuBp6MChDpT70HWtBagg1ppKH8T3k=",
-  "size": 16757,
+  "sha1": "O19KNnZRYHwIutHcH8S+MBB65Bk=",
+  "sha256": "lUCaKV4/YpdmHsFJmWBpAh45DW/8ao7mZ/s/e6KA+qE=",
+  "size": 16752,
   "title": "Login Theme",
-  "url": "https://updates.jenkins.io/download/plugins/login-theme/339.v8f0b_a_5695303/login-theme.hpi",
-  "version": "339.v8f0b_a_5695303",
+  "url": "https://updates.jenkins.io/download/plugins/login-theme/348.v4513ef978b_71/login-theme.hpi",
+  "version": "348.v4513ef978b_71",
   "wiki": "https://plugins.jenkins.io/login-theme"
 }

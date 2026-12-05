@@ -42,7 +42,7 @@
   ],
   "excerpt": "This is a plugin to manage oak9 security scans for your IaC.",
   "gav": "io.jenkins.plugins:oak9:1.0.9",
-  "health": 88,
+  "health": 87,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28631/oak9",

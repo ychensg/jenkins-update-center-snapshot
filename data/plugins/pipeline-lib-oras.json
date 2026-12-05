@@ -1,21 +1,21 @@
 {
-  "buildDate": "Jul 09, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "oras-java-api",
       "optional": false,
-      "version": "0.8.0-206.v293960d77b_a_b_"
+      "version": "0.9.4-237.v256758868421"
     },
     {
       "name": "pipeline-groovy-lib",
       "optional": false,
-      "version": "798.v5cc688825312"
+      "version": "806.v408277b_33d1d"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1502.v5c95e620ddfe"
+      "version": "1521.v1e4763284417"
     }
   ],
   "developers": [
@@ -25,7 +25,7 @@
     }
   ],
   "excerpt": "A Jenkins plugin that can fetch Jenkins libraries from an OCI registry. Uses ORAS Java API under the hood to get artifacts from OCI registries.",
-  "gav": "io.jenkins.plugins:pipeline-lib-oras:105.v0413172a_ec91",
+  "gav": "io.jenkins.plugins:pipeline-lib-oras:121.v591eb_dc6dd65",
   "health": 100,
   "issueTrackers": [
     {
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "pipeline-lib-oras",
   "popularity": 2,
-  "previousTimestamp": "2026-03-13T10:38:20.00Z",
-  "previousVersion": "90.vecb_55543088a_",
-  "releaseTimestamp": "2026-07-09T08:24:59.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-07-09T08:24:59.00Z",
+  "previousVersion": "105.v0413172a_ec91",
+  "releaseTimestamp": "2026-12-04T14:26:23.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/pipeline-lib-oras-plugin",
-  "sha1": "6qz+voqqj2DL9xNZi/tRBmDxA4o=",
-  "sha256": "25ShaOFabZgdDB6fuHRq9h3Xi4tF+HSHnNA7/a2Zmds=",
-  "size": 15070,
+  "sha1": "CVZrZpNy/AJaxzUGjpiotrNszrE=",
+  "sha256": "Fgc/lG6hnRomaydAUCcK/s+WQv1DpQifHGAIS8hJuq0=",
+  "size": 15046,
   "title": "Pipeline Lib ORAS Retriever",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-lib-oras/105.v0413172a_ec91/pipeline-lib-oras.hpi",
-  "version": "105.v0413172a_ec91",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-lib-oras/121.v591eb_dc6dd65/pipeline-lib-oras.hpi",
+  "version": "121.v591eb_dc6dd65",
   "wiki": "https://plugins.jenkins.io/pipeline-lib-oras"
 }

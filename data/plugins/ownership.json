@@ -78,7 +78,7 @@
   ],
   "excerpt": "Provides ownership management engine for Jobs, Nodes and Folders (UI, security integration, etc.)",
   "gav": "com.synopsys.jenkinsci:ownership:373.vb_41d439617c2",
-  "health": 71,
+  "health": 69,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17721/ownership",

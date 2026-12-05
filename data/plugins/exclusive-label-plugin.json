@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jan 15, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -9,8 +9,8 @@
     }
   ],
   "excerpt": "Enable to determine exclusive labels for agents.",
-  "gav": "jenkins.ci.plugins.exclusive.label:exclusive-label-plugin:19.v40532946d413",
-  "health": 97,
+  "gav": "jenkins.ci.plugins.exclusive.label:exclusive-label-plugin:51.v05b_0ce050e22",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/exclusive-labels-plugin/issues/new/choose",
@@ -21,16 +21,16 @@
   "labels": [],
   "name": "exclusive-label-plugin",
   "popularity": 37,
-  "previousTimestamp": "2026-01-15T07:58:53.00Z",
-  "previousVersion": "13.v82d52e0eb_438",
-  "releaseTimestamp": "2026-01-15T09:54:58.00Z",
-  "requiredCore": "2.516.3",
+  "previousTimestamp": "2026-01-15T09:54:58.00Z",
+  "previousVersion": "19.v40532946d413",
+  "releaseTimestamp": "2026-12-04T08:10:26.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/exclusive-labels-plugin",
-  "sha1": "h0LEo3GdxbglmISLE+TupExn8os=",
-  "sha256": "1cwkgvI2P2xi8snBq2MbiMAQcFx6JwBS1wStWIptoFw=",
-  "size": 12522,
+  "sha1": "6USD5Fgig//Og0V3p3Ofhuba+yI=",
+  "sha256": "UM432WbHZblyI23LVSKaKvZfJB22+84pVPpkFOcOWXA=",
+  "size": 12535,
   "title": "Exclusive label",
-  "url": "https://updates.jenkins.io/download/plugins/exclusive-label-plugin/19.v40532946d413/exclusive-label-plugin.hpi",
-  "version": "19.v40532946d413",
+  "url": "https://updates.jenkins.io/download/plugins/exclusive-label-plugin/51.v05b_0ce050e22/exclusive-label-plugin.hpi",
+  "version": "51.v05b_0ce050e22",
   "wiki": "https://plugins.jenkins.io/exclusive-label-plugin"
 }

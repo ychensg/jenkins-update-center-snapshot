@@ -38,7 +38,7 @@
   ],
   "excerpt": "This plugin adds the ability to upload Android, iOS, and Windows apps. <a href=\"https://www.arxan.com/apperian/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apperian platform info</a>",
   "gav": "org.jenkins-ci.plugins:ease-plugin:2.7",
-  "health": 79,
+  "health": 78,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18833/ease-plugin",

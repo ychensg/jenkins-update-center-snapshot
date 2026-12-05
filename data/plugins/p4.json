@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 09, 2026",
+  "buildDate": "Dec 04, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.20.0-109.ve43756e2d2b_4"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "commons-text-api",
@@ -25,7 +25,7 @@
     {
       "name": "gson-api",
       "optional": false,
-      "version": "2.14.0-201.v8eefe5515533"
+      "version": "2.15.0-212.v085f60a_8093b_"
     },
     {
       "name": "jakarta-mail-api",
@@ -35,22 +35,22 @@
     {
       "name": "json-api",
       "optional": false,
-      "version": "20251224-185.v0cc18490c62c"
+      "version": "20260814-226.v20f9685d642c"
     },
     {
       "name": "workflow-api",
       "optional": false,
-      "version": "1384.vdc05a_48f535f"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-multibranch",
       "optional": false,
-      "version": "821.vc3b_4ea_780798"
+      "version": "842.v3a_b_59b_57b_e6e"
     },
     {
       "name": "workflow-scm-step",
       "optional": false,
-      "version": "466.va_d69e602552b_"
+      "version": "487.v41313a_96b_65d"
     },
     {
       "name": "workflow-step-api",
@@ -60,7 +60,7 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1496.vf6821f162d4e"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "mailer",
@@ -70,7 +70,7 @@
     {
       "name": "matrix-project",
       "optional": false,
-      "version": "870.v9db_fcfc2f45b_"
+      "version": "917.v22eda_817646e"
     },
     {
       "name": "multiple-scms",
@@ -80,12 +80,12 @@
     {
       "name": "scm-api",
       "optional": false,
-      "version": "728.vc30dcf7a_0df5"
+      "version": "732.v830c71a_cfed3"
     },
     {
       "name": "script-security",
       "optional": false,
-      "version": "1422.v06869826dd9b_"
+      "version": "1436.1438.v3dc5ef7d16f2"
     }
   ],
   "developers": [
@@ -107,7 +107,7 @@
     }
   ],
   "excerpt": "P4 Client plugin for the Jenkins SCM provider. The plugin includes extension points for: P4 Password and Ticket Credentials storeWorkspace management for static, manual, template and streamAction point for Review Builds",
-  "gav": "org.jenkins-ci.plugins:p4:1.18.1",
+  "gav": "org.jenkins-ci.plugins:p4:1.18.2",
   "health": 91,
   "issueTrackers": [
     {
@@ -121,16 +121,16 @@
   ],
   "name": "p4",
   "popularity": 5054,
-  "previousTimestamp": "2026-07-09T10:40:39.00Z",
-  "previousVersion": "1.18.0",
-  "releaseTimestamp": "2026-10-09T16:25:12.00Z",
-  "requiredCore": "2.528.3",
+  "previousTimestamp": "2026-10-09T16:25:12.00Z",
+  "previousVersion": "1.18.1",
+  "releaseTimestamp": "2026-12-04T05:53:28.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/p4-plugin",
-  "sha1": "uKl/Nt818nY07aSyeM6hA4A/0AA=",
-  "sha256": "QOLcBTvRO4hJsMfdvEBlMpHQX3CpCTK40cnjEv+9JBo=",
-  "size": 1915843,
+  "sha1": "ObhcUInk44jhYXoKZdqwY96tb68=",
+  "sha256": "F9FV/jNeQmhQM4GZqn9bBZ7sg0ETX0VTklcHgyOzqco=",
+  "size": 1915814,
   "title": "P4",
-  "url": "https://updates.jenkins.io/download/plugins/p4/1.18.1/p4.hpi",
-  "version": "1.18.1",
+  "url": "https://updates.jenkins.io/download/plugins/p4/1.18.2/p4.hpi",
+  "version": "1.18.2",
   "wiki": "https://plugins.jenkins.io/p4"
 }
