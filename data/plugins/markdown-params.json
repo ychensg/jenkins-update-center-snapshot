@@ -21,7 +21,7 @@
   ],
   "excerpt": "This plugins adds Jenkins pipeline steps to interact markdown list and checkboxes",
   "gav": "io.jenkins.plugins:markdown-params:71.v576911a_6e3b_c",
-  "health": 97,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/markdown-params-plugin/issues/new/choose",

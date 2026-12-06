@@ -30,7 +30,7 @@
   ],
   "excerpt": "This plugin integrates <a href=\"https://www.mathworks.com/products/polyspace.html/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Polyspace (R)</a> products with Jenkins for automated analysis. <a href=\"https://www.mathworks.com/products/polyspace.html/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Polyspace (R)</a> static code analysis products can prove absence of critical run-time errors using formal methods, find hundreds of classes of bugs, and check for adherence to coding rules (MISRA C, MISRA C&#43;&#43;, JSF&#43;&#43;) and security rules (CWE, CERT-C, CERT-C&#43;&#43;, ISO/IEC 17961).",
   "gav": "io.jenkins.plugins:mathworks-polyspace:1.0.12",
-  "health": 97,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24931/mathworks-polyspace",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 05, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -27,7 +27,7 @@
     }
   ],
   "excerpt": "Adds a dark theme to Jenkins, respecting browser and OS themes if configured.",
-  "gav": "io.jenkins.plugins:dark-theme:719.v705d3d907c71",
+  "gav": "io.jenkins.plugins:dark-theme:720.vb_5f22549e48a_",
   "health": 96,
   "issueTrackers": [
     {
@@ -42,16 +42,16 @@
   ],
   "name": "dark-theme",
   "popularity": 103109,
-  "previousTimestamp": "2026-11-29T18:35:20.00Z",
-  "previousVersion": "718.ve3a_e9f46de71",
-  "releaseTimestamp": "2026-12-01T11:50:16.00Z",
+  "previousTimestamp": "2026-12-01T11:50:16.00Z",
+  "previousVersion": "719.v705d3d907c71",
+  "releaseTimestamp": "2026-12-05T10:07:07.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/dark-theme-plugin",
-  "sha1": "XtimebPqVFFhVlRrZ/Ya/dUWzpA=",
-  "sha256": "XwJQ9SdcaemjFen2PPLZ1xeqmkQ9zz7NOcazPvSx0nA=",
-  "size": 9789,
+  "sha1": "OMoLe9m5TVqRezB6MSU5hMCQ3EU=",
+  "sha256": "ErmSqgBVCrQ6EvOTqgVpBA8861BdAJZTFme7DCET5lk=",
+  "size": 11679,
   "title": "Dark Theme",
-  "url": "https://updates.jenkins.io/download/plugins/dark-theme/719.v705d3d907c71/dark-theme.hpi",
-  "version": "719.v705d3d907c71",
+  "url": "https://updates.jenkins.io/download/plugins/dark-theme/720.vb_5f22549e48a_/dark-theme.hpi",
+  "version": "720.vb_5f22549e48a_",
   "wiki": "https://plugins.jenkins.io/dark-theme"
 }

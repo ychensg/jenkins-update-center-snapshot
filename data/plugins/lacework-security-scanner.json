@@ -10,7 +10,7 @@
   ],
   "excerpt": "Enables Lacework container image assurance scans.",
   "gav": "io.jenkins.plugins:lacework-security-scanner:1.1.2",
-  "health": 95,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/lacework-security-scanner-plugin/issues/new/choose",

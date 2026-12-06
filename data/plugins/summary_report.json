@@ -5,11 +5,17 @@
   "dependencies": [],
   "developers": [
     {
-      "developerId": "deruyter",
-      "name": "deruyter"
+      "developerId": "mPokornyETM"
     },
     {
-      "developerId": "mPokornyETM"
+      "developerId": "vidhumahajan"
+    },
+    {
+      "developerId": "ambarox",
+      "name": "Lasitha"
+    },
+    {
+      "developerId": "ayyYoSam"
     }
   ],
   "excerpt": "Extend build and project page with extended results in XML format",

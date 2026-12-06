@@ -40,10 +40,12 @@
       "name": "Dheeraj"
     },
     {
-      "developerId": "fzhengbd"
+      "developerId": "fzhengbd",
+      "name": "Feng"
     },
     {
-      "developerId": "dterrybd"
+      "developerId": "dterrybd",
+      "name": "David"
     }
   ],
   "excerpt": "Black Duck Detect",

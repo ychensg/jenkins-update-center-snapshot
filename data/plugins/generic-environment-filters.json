@@ -24,7 +24,7 @@
   ],
   "excerpt": "Generic filters for environment variables.",
   "gav": "io.jenkins.plugins:generic-environment-filters:1.22.vc8fb_fb_c169e5",
-  "health": 100,
+  "health": 99,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/generic-environment-filters-plugin/issues/new/choose",
