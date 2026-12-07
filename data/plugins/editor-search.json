@@ -10,7 +10,7 @@
   ],
   "excerpt": "Adds a modern find widget to Jenkins code editors, including Pipeline Replay, Script Console, and other CodeMirror, Ace, or large textarea-based editor surfaces.",
   "gav": "io.jenkins.plugins:editor-search:1.14.va_da_f1195699b_",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/editor-search-plugin/issues/new/choose",

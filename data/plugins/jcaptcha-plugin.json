@@ -10,7 +10,7 @@
   ],
   "excerpt": "JCaptcha provider of Jenkins CaptchaSupport.",
   "gav": "org.jenkins-ci.plugins:jcaptcha-plugin:124.v3c115a_d0d494",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/jcaptcha-plugin/issues/new/choose",
@@ -19,6 +19,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "misc"
   ],
   "name": "jcaptcha-plugin",

@@ -26,7 +26,7 @@
   ],
   "excerpt": "Active Jobs Filter Plugin",
   "gav": "io.jenkins.plugins:active-jobs-filter:16.v452d3b_3b_c407",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/active-jobs-filter-plugin/issues/new/choose",

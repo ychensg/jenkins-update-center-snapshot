@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 05, 2026",
+  "buildDate": "Dec 06, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     }
   ],
   "excerpt": "Send build artifacts to a windows share (CIFS/SMB/samba)",
-  "gav": "org.jenkins-ci.plugins:publish-over-cifs:212.vf6ec0854efa_d",
+  "gav": "org.jenkins-ci.plugins:publish-over-cifs:216.v058a_e254d4a_c",
   "health": 96,
   "issueTrackers": [
     {
@@ -43,16 +43,16 @@
   ],
   "name": "publish-over-cifs",
   "popularity": 2920,
-  "previousTimestamp": "2026-08-15T09:47:03.00Z",
-  "previousVersion": "208.vb_7d942070b_0e",
-  "releaseTimestamp": "2026-09-05T16:48:49.00Z",
+  "previousTimestamp": "2026-09-05T16:48:49.00Z",
+  "previousVersion": "212.vf6ec0854efa_d",
+  "releaseTimestamp": "2026-12-06T19:29:23.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/publish-over-cifs-plugin",
-  "sha1": "A2G5SYQw5N7rMz3Jj+0pehLGPY8=",
-  "sha256": "RfBx2f6Ea+R1p/LB7T7pgpteG0J1gr1+X0eXV8v7J7Y=",
-  "size": 891684,
+  "sha1": "voqj7I+4BBInRJqToSD6Y89ik0Y=",
+  "sha256": "MPsvMVFl59gD6b3ViqttjdhGLYsNCOk+eE+aZxMr5pw=",
+  "size": 892674,
   "title": "Publish Over CIFS",
-  "url": "https://updates.jenkins.io/download/plugins/publish-over-cifs/212.vf6ec0854efa_d/publish-over-cifs.hpi",
-  "version": "212.vf6ec0854efa_d",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-cifs/216.v058a_e254d4a_c/publish-over-cifs.hpi",
+  "version": "216.v058a_e254d4a_c",
   "wiki": "https://plugins.jenkins.io/publish-over-cifs"
 }

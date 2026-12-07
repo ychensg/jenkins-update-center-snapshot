@@ -46,7 +46,7 @@
   ],
   "excerpt": "This plugin publishes HTML reports.",
   "gav": "org.jenkins-ci.plugins:htmlpublisher:429",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/htmlpublisher-plugin/issues/new/choose",

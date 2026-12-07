@@ -535,6 +535,7 @@
   "covcomplplot": "covcomplplot.json",
   "coverage": "coverage.json",
   "coverage-badges-extension": "coverage-badges-extension.json",
+  "coverage-model-api": "coverage-model-api.json",
   "coverity": "coverity.json",
   "cppcheck": "cppcheck.json",
   "cppncss": "cppncss.json",

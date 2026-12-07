@@ -46,7 +46,7 @@
   ],
   "excerpt": "A Jenkins plugin to keep artifacts and Pipeline stashes in JFrog Artifactory",
   "gav": "io.jenkins.plugins:artifactory-artifact-manager:333.v2d4063b_35b_8d",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/issues/new/choose",

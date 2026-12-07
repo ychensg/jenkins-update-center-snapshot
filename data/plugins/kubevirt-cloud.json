@@ -45,7 +45,7 @@
     },
     {
       "developerId": "github_hareldev",
-      "name": "Harel"
+      "name": "Harel Hadad"
     }
   ],
   "excerpt": "This plugin provides cloud integration for KubeVirt (and OpenShift Virtualization), allowing Jenkins to dynamically provision build agents as virtual machines running on Kubernetes clusters with KubeVirt installed.",

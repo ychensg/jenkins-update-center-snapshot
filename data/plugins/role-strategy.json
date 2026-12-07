@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 29, 2026",
+  "buildDate": "Dec 07, 2026",
   "compatibleSinceVersion": "640",
   "defaultBranch": "master",
   "dependencies": [
@@ -50,7 +50,7 @@
     }
   ],
   "excerpt": "Enables user authorization using a Role-Based strategy. Roles can be defined globally or for particular jobs or nodes selected by regular expressions.",
-  "gav": "org.jenkins-ci.plugins:role-strategy:933.veec76415202f",
+  "gav": "org.jenkins-ci.plugins:role-strategy:941.v7014b_a_79b_9a_7",
   "health": 100,
   "issueTrackers": [
     {
@@ -65,16 +65,16 @@
   ],
   "name": "role-strategy",
   "popularity": 81740,
-  "previousTimestamp": "2026-10-21T17:21:53.00Z",
-  "previousVersion": "928.vc60b_edb_fea_e1",
-  "releaseTimestamp": "2026-11-29T22:24:41.00Z",
+  "previousTimestamp": "2026-12-06T22:27:46.00Z",
+  "previousVersion": "940.v869e1a_a_8eeb_2",
+  "releaseTimestamp": "2026-12-07T00:48:49.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/role-strategy-plugin",
-  "sha1": "j1joRgv0iFp2DsGNthFvAKuKKFg=",
-  "sha256": "fdefoxndKeRrC/Ez6Y9t/ztVW4ynX2kFQDmjOrsaPCs=",
-  "size": 554346,
+  "sha1": "pXZycltA3J8kOjXQT1wTza/A9mk=",
+  "sha256": "SXUCp4skpJ2KJiRxCh8Dxu4E4fRf1lzBccWYeMM3jgM=",
+  "size": 639559,
   "title": "Role-based Authorization Strategy",
-  "url": "https://updates.jenkins.io/download/plugins/role-strategy/933.veec76415202f/role-strategy.hpi",
-  "version": "933.veec76415202f",
+  "url": "https://updates.jenkins.io/download/plugins/role-strategy/941.v7014b_a_79b_9a_7/role-strategy.hpi",
+  "version": "941.v7014b_a_79b_9a_7",
   "wiki": "https://plugins.jenkins.io/role-strategy"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 15, 2026",
+  "buildDate": "Dec 06, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -11,6 +11,11 @@
       "name": "commons-text-api",
       "optional": false,
       "version": "1.13.1-176.v74d88f22034b_"
+    },
+    {
+      "name": "configuration-as-code",
+      "optional": true,
+      "version": "1963.v24e046127a_3f"
     },
     {
       "name": "jackson2-api",
@@ -44,7 +49,7 @@
     }
   ],
   "excerpt": "Send build artifacts over SSH",
-  "gav": "org.jenkins-ci.plugins:publish-over-ssh:409.v73ca_23a_5b_48e",
+  "gav": "org.jenkins-ci.plugins:publish-over-ssh:414.v613c7a_6e5a_d9",
   "health": 94,
   "issueTrackers": [
     {
@@ -59,16 +64,16 @@
   ],
   "name": "publish-over-ssh",
   "popularity": 50852,
-  "previousTimestamp": "2026-08-08T18:24:16.00Z",
-  "previousVersion": "406.v3a_d4c0a_5f233",
-  "releaseTimestamp": "2026-08-15T09:26:49.00Z",
+  "previousTimestamp": "2026-08-15T09:26:49.00Z",
+  "previousVersion": "409.v73ca_23a_5b_48e",
+  "releaseTimestamp": "2026-12-06T19:20:39.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/publish-over-ssh-plugin",
-  "sha1": "8AUsLEdT60NJ3FMdBfXBWjWsCFY=",
-  "sha256": "F4xDXzQljakt3RUyk4CZtsV1RLSmBFSKKaqhfvcp8ec=",
-  "size": 740825,
+  "sha1": "upWzKDv8bhHKym7JRk5hxchgmfc=",
+  "sha256": "42sEozVeLHVhsZ0EBxVWMzbKBbfqBTW8cVcCNeAnR9E=",
+  "size": 746077,
   "title": "Publish Over SSH",
-  "url": "https://updates.jenkins.io/download/plugins/publish-over-ssh/409.v73ca_23a_5b_48e/publish-over-ssh.hpi",
-  "version": "409.v73ca_23a_5b_48e",
+  "url": "https://updates.jenkins.io/download/plugins/publish-over-ssh/414.v613c7a_6e5a_d9/publish-over-ssh.hpi",
+  "version": "414.v613c7a_6e5a_d9",
   "wiki": "https://plugins.jenkins.io/publish-over-ssh"
 }

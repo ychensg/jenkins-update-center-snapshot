@@ -21,7 +21,7 @@
   ],
   "excerpt": "This plugin allows Jenkins to communicate with a <a href=\"https://matrix.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Matrix</a> server.",
   "gav": "io.jenkins.plugins:matrix-communication:13.vdcfb_b_44ce852",
-  "health": 86,
+  "health": 85,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/matrix-communication-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 03, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -21,6 +21,11 @@
       "name": "commons-text-api",
       "optional": false,
       "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "coverage-model-api",
+      "optional": false,
+      "version": "0.86.0-13.v16ea_05ef2429"
     },
     {
       "name": "data-tables-api",
@@ -105,7 +110,7 @@
     }
   ],
   "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
-  "gav": "io.jenkins.plugins:coverage:4.3656.v4dcd9f3b_9d61",
+  "gav": "io.jenkins.plugins:coverage:4.3658.v99c44c55d30c",
   "health": 96,
   "issueTrackers": [
     {
@@ -117,16 +122,16 @@
   "labels": [],
   "name": "coverage",
   "popularity": 16940,
-  "previousTimestamp": "2026-11-30T15:11:20.00Z",
-  "previousVersion": "4.3648.v5e77ec1a_a_664",
-  "releaseTimestamp": "2026-12-03T15:15:10.00Z",
+  "previousTimestamp": "2026-12-03T15:15:10.00Z",
+  "previousVersion": "4.3656.v4dcd9f3b_9d61",
+  "releaseTimestamp": "2026-12-07T08:21:04.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-plugin",
-  "sha1": "Qoys0FvuLIONGHrEM6F4XFsrSRM=",
-  "sha256": "SWQx2w14AM1t3sIqUTd2A833ek0w6ZqKYBVa8BhgirE=",
-  "size": 624910,
+  "sha1": "UkRUmBlj6RJ7VBlQ/YR2u9naeHk=",
+  "sha256": "GZ8cNfy4FakjH8VY1P/11IwNDmxiZ4jOpVA0wqXTmrI=",
+  "size": 441455,
   "title": "Coverage",
-  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3656.v4dcd9f3b_9d61/coverage.hpi",
-  "version": "4.3656.v4dcd9f3b_9d61",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3658.v99c44c55d30c/coverage.hpi",
+  "version": "4.3658.v99c44c55d30c",
   "wiki": "https://plugins.jenkins.io/coverage"
 }

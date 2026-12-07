@@ -16,7 +16,7 @@
   ],
   "excerpt": "The Gruvbox theme for Jenkins.",
   "gav": "io.jenkins.plugins:gruvbox-theme:26.v8f76899816c3",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/gruvbox-theme-plugin/issues/new/choose",

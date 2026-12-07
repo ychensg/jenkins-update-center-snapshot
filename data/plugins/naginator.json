@@ -1,11 +1,16 @@
 {
-  "buildDate": "Nov 15, 2026",
+  "buildDate": "Dec 06, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "ionicons-api",
       "optional": false,
       "version": "88.va_4187cb_eddf1"
+    },
+    {
+      "name": "jspecify-api",
+      "optional": false,
+      "version": "1.0.0-1.ve7231e6d0d15"
     },
     {
       "name": "buildtriggerbadge",
@@ -33,7 +38,7 @@
     }
   ],
   "excerpt": "This plugin reschedules failed jobs.",
-  "gav": "org.jenkins-ci.plugins:naginator:1.562.ve5f2cfb_04d45",
+  "gav": "org.jenkins-ci.plugins:naginator:1.568.v06f71cc12a_fd",
   "health": 100,
   "issueTrackers": [
     {
@@ -47,16 +52,16 @@
   ],
   "name": "naginator",
   "popularity": 9150,
-  "previousTimestamp": "2026-02-26T03:49:22.00Z",
-  "previousVersion": "1.556.v14d723a_109a_c",
-  "releaseTimestamp": "2026-11-15T17:35:08.00Z",
+  "previousTimestamp": "2026-11-15T17:35:08.00Z",
+  "previousVersion": "1.562.ve5f2cfb_04d45",
+  "releaseTimestamp": "2026-12-06T18:31:48.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/naginator-plugin",
-  "sha1": "yEg6jC154T1KZEpqkQA6BZQizRY=",
-  "sha256": "CM289CaDem13/gdzZxWkk324+vBhmY6IWR5jplYtoZE=",
-  "size": 44962,
+  "sha1": "Vzv5qSQcX1KKnQuDJHT0mJ1Kpm8=",
+  "sha256": "Qcz9OrCNa7MWuUQTl4D6Q7xcPUUcTap/A1IxdC7dkDE=",
+  "size": 44598,
   "title": "Naginator",
-  "url": "https://updates.jenkins.io/download/plugins/naginator/1.562.ve5f2cfb_04d45/naginator.hpi",
-  "version": "1.562.ve5f2cfb_04d45",
+  "url": "https://updates.jenkins.io/download/plugins/naginator/1.568.v06f71cc12a_fd/naginator.hpi",
+  "version": "1.568.v06f71cc12a_fd",
   "wiki": "https://plugins.jenkins.io/naginator"
 }

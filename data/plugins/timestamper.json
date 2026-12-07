@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 02, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -38,7 +38,7 @@
     }
   ],
   "excerpt": "Adds timestamps to the Console Output",
-  "gav": "org.jenkins-ci.plugins:timestamper:1.31",
+  "gav": "org.jenkins-ci.plugins:timestamper:1.32",
   "health": 100,
   "issueTrackers": [
     {
@@ -52,16 +52,16 @@
   ],
   "name": "timestamper",
   "popularity": 202007,
-  "previousTimestamp": "2025-07-02T15:59:21.00Z",
-  "previousVersion": "1.30",
-  "releaseTimestamp": "2026-12-02T20:35:51.00Z",
+  "previousTimestamp": "2026-12-02T20:35:51.00Z",
+  "previousVersion": "1.31",
+  "releaseTimestamp": "2026-12-07T00:58:14.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/timestamper-plugin",
-  "sha1": "lFe+9XhNwjr3xNH/uHUQQkdwA+U=",
-  "sha256": "CEeVShkrjXUPWUE4JQB9dGrSS7HMKkTdmu1TjqXG+FU=",
-  "size": 93804,
+  "sha1": "MP6dGWxYUwRjeVisby+dBG2V7mk=",
+  "sha256": "3XRiscitoorBYRm01GX1zO3pZoSu+WxM5X0gU+aN64w=",
+  "size": 93916,
   "title": "Timestamper",
-  "url": "https://updates.jenkins.io/download/plugins/timestamper/1.31/timestamper.hpi",
-  "version": "1.31",
+  "url": "https://updates.jenkins.io/download/plugins/timestamper/1.32/timestamper.hpi",
+  "version": "1.32",
   "wiki": "https://plugins.jenkins.io/timestamper"
 }

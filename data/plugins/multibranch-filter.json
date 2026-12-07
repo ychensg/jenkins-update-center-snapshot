@@ -16,7 +16,7 @@
   ],
   "excerpt": "Multibranch Filter Plugin adds a trait that can exclude inactive branches and old tags.",
   "gav": "io.jenkins.plugins:multibranch-filter:63.v88b_ff338c77d",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/multibranch-filter-plugin/issues/new/choose",

@@ -82,7 +82,7 @@
   ],
   "excerpt": "Netty NIO Http Client API",
   "gav": "io.jenkins.plugins:netty-api:4.2.18.Final-34.v861b_21a_78c0f",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29724/netty-api",

@@ -16,7 +16,7 @@
   ],
   "excerpt": "Adds the &#34;View as plain text&#34; link back to the sidepanel of builds (removed in Jenkins 2.460&#43;)",
   "gav": "io.jenkins.plugins:plain-text-console-link:9.vd340b_6d6312a_",
-  "health": 97,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/plain-text-console-link-plugin/issues/new/choose",

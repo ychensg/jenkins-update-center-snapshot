@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 28, 2026",
+  "buildDate": "Dec 06, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -20,7 +20,7 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1514.vb_01eb_014e7d4"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "display-url-api",
@@ -50,7 +50,7 @@
     {
       "name": "scm-api",
       "optional": false,
-      "version": "728.vc30dcf7a_0df5"
+      "version": "732.v830c71a_cfed3"
     },
     {
       "name": "structs",
@@ -69,7 +69,7 @@
     }
   ],
   "excerpt": "SCM API implementation for Gitea",
-  "gav": "org.jenkins-ci.plugins:gitea:291.vcf54f1934a_84",
+  "gav": "org.jenkins-ci.plugins:gitea:293.vf54f803cf161",
   "health": 96,
   "issueTrackers": [
     {
@@ -84,16 +84,16 @@
   ],
   "name": "gitea",
   "popularity": 4426,
-  "previousTimestamp": "2026-11-28T13:55:00.00Z",
-  "previousVersion": "288.v41a_62fb_689a_c",
-  "releaseTimestamp": "2026-11-28T15:01:32.00Z",
+  "previousTimestamp": "2026-11-28T15:01:32.00Z",
+  "previousVersion": "291.vcf54f1934a_84",
+  "releaseTimestamp": "2026-12-06T16:12:34.00Z",
   "requiredCore": "2.580.2",
   "scm": "https://github.com/jenkinsci/gitea-plugin",
-  "sha1": "+wWet+PKd6egyahtIDrEojyX/yk=",
-  "sha256": "jUcGpLmZ3GUienSNQ0pkwfRBx61eZSz//fJlIRCS8+E=",
-  "size": 298601,
+  "sha1": "Y5dJFkaU8hxOwv/3Z2zr+G4oEKA=",
+  "sha256": "i9eFd0fKkbjdzHnJb+r8SQp2qzsxdXLpDTTyJSdxISo=",
+  "size": 298538,
   "title": "Gitea",
-  "url": "https://updates.jenkins.io/download/plugins/gitea/291.vcf54f1934a_84/gitea.hpi",
-  "version": "291.vcf54f1934a_84",
+  "url": "https://updates.jenkins.io/download/plugins/gitea/293.vf54f803cf161/gitea.hpi",
+  "version": "293.vf54f803cf161",
   "wiki": "https://plugins.jenkins.io/gitea"
 }

@@ -64,7 +64,7 @@
   ],
   "excerpt": "Adds the Pipeline step <code>input</code> to wait for human input or approval.",
   "gav": "org.jenkins-ci.plugins:pipeline-input-step:568.v0c9db_2652741",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/pipeline-input-step-plugin/issues/new/choose",

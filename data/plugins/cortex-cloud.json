@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 14, 2026",
+  "buildDate": "Dec 06, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -14,8 +14,8 @@
       "name": "Shahar"
     }
   ],
-  "excerpt": "Scan container images during Jenkins builds using the Cortex CLI (Cortex Cloud Runtime Security). This plugin replaces the Prisma Cloud Compute (twistlock) Jenkins plugin, providing image vulnerability and compliance scanning with configurable pass/fail gating and per-build results reporting, for both freestyle and Pipeline jobs.",
-  "gav": "io.jenkins.plugins:cortex-cloud:12.v15e9985a_0545",
+  "excerpt": "Scan container images and source code during Jenkins builds using the Cortex Cloud CLI. This plugin replaces the Prisma Cloud Compute (twistlock) Jenkins plugin, providing image vulnerability and compliance scanning, code scanning (IaC, secrets, SCA and licenses), configurable pass/fail gating and per-build results reporting, for both freestyle and Pipeline jobs.",
+  "gav": "io.jenkins.plugins:cortex-cloud:19.vc7b_6a_b_d1eea_9",
   "health": 100,
   "issueTrackers": [
     {
@@ -27,14 +27,16 @@
   "labels": [],
   "name": "cortex-cloud",
   "popularity": 0,
-  "releaseTimestamp": "2026-10-14T07:05:00.00Z",
+  "previousTimestamp": "2026-10-14T07:05:00.00Z",
+  "previousVersion": "12.v15e9985a_0545",
+  "releaseTimestamp": "2026-12-06T11:53:50.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/cortex-cloud-plugin",
-  "sha1": "w9POdb9Yi+pxTyWowAxC1LwXwc4=",
-  "sha256": "JkSu7L1rCh1RJtjOmwMdFdecYqOhuQXRMqORwe25pOI=",
-  "size": 68480,
+  "sha1": "qNJpY7V6IvqZqYummOI8L4y3Jlc=",
+  "sha256": "Q9ZrC6AmvM2svh+NzVtrYfoOTToYSEoMxO1eeVT5hFg=",
+  "size": 167280,
   "title": "Cortex Cloud",
-  "url": "https://updates.jenkins.io/download/plugins/cortex-cloud/12.v15e9985a_0545/cortex-cloud.hpi",
-  "version": "12.v15e9985a_0545",
+  "url": "https://updates.jenkins.io/download/plugins/cortex-cloud/19.vc7b_6a_b_d1eea_9/cortex-cloud.hpi",
+  "version": "19.vc7b_6a_b_d1eea_9",
   "wiki": "https://plugins.jenkins.io/cortex-cloud"
 }

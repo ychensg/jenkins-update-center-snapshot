@@ -18,7 +18,7 @@
   ],
   "excerpt": "Adds a global build discarder that&#39;s possible to override with a project specific discarder.",
   "gav": "io.jenkins.plugins:build-discarder:158.vce570d01ce4c",
-  "health": 99,
+  "health": 98,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/build-discarder-plugin/issues/new/choose",
