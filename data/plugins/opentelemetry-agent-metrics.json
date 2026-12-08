@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 15, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     }
   ],
   "excerpt": "This plugin allows monitoring of Jenkins agents by deploying Prometheus node exporters and Otel collectors to them and linking to a Grafana dashboard displaying those gathered metrics.",
-  "gav": "io.jenkins.plugins:opentelemetry-agent-metrics:2.0.4",
+  "gav": "io.jenkins.plugins:opentelemetry-agent-metrics:2.1.0",
   "health": 100,
   "issueTrackers": [
     {
@@ -40,16 +40,16 @@
   ],
   "name": "opentelemetry-agent-metrics",
   "popularity": 219,
-  "previousTimestamp": "2026-09-13T19:02:59.00Z",
-  "previousVersion": "2.0.3",
-  "releaseTimestamp": "2026-11-15T21:40:38.00Z",
+  "previousTimestamp": "2026-11-15T21:40:38.00Z",
+  "previousVersion": "2.0.4",
+  "releaseTimestamp": "2026-12-07T21:32:17.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/opentelemetry-agent-metrics-plugin",
-  "sha1": "ET9J6YeNT3eX65sMh/RkwkITx5o=",
-  "sha256": "pUvyodZo4uZQ2vwvx59fPQF/cAK3v8TrHrYMNZ1IA+k=",
-  "size": 2316745,
+  "sha1": "sfy2w4FeOON3mNKM4xQ5ssb/+Ns=",
+  "sha256": "dnfb8Q/YgvhNsVlkwiJT6OVYHh42eKs9aJwwRJXQ7Zg=",
+  "size": 2398107,
   "title": "Otel agent host metrics monitoring",
-  "url": "https://updates.jenkins.io/download/plugins/opentelemetry-agent-metrics/2.0.4/opentelemetry-agent-metrics.hpi",
-  "version": "2.0.4",
+  "url": "https://updates.jenkins.io/download/plugins/opentelemetry-agent-metrics/2.1.0/opentelemetry-agent-metrics.hpi",
+  "version": "2.1.0",
   "wiki": "https://plugins.jenkins.io/opentelemetry-agent-metrics"
 }

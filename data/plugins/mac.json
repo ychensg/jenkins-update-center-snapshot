@@ -31,7 +31,7 @@
   ],
   "excerpt": "Allows to setup Mac as Jenkins agents. It create ephemeral jenkins agent on the mac configured. All resources are removed after the build.",
   "gav": "fr.edf.jenkins.plugins:mac:1.6.1",
-  "health": 79,
+  "health": 78,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26226/mac",

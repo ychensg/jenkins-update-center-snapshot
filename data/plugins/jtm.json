@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 18, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -40,7 +40,7 @@
     }
   ],
   "excerpt": "Jenkins JTM Testmanagement (JTM) — Production-grade test case management, test run tracking, quality gates, and pipeline integration for Jenkins.",
-  "gav": "io.jenkins.plugins:jtm:1.29.v01e57755f044",
+  "gav": "io.jenkins.plugins:jtm:1.54.v426f04a_44eb_6",
   "health": 100,
   "issueTrackers": [
     {
@@ -52,14 +52,16 @@
   "labels": [],
   "name": "jtm",
   "popularity": 0,
-  "releaseTimestamp": "2026-11-18T15:19:09.00Z",
+  "previousTimestamp": "2026-11-18T15:19:09.00Z",
+  "previousVersion": "1.29.v01e57755f044",
+  "releaseTimestamp": "2026-12-07T22:49:54.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/jtm-plugin",
-  "sha1": "ahBza+uoUgFV034e/QBcXClB8xA=",
-  "sha256": "1fSKy0iancrctJ2VHVRcG9f602YV4i81gEjODCZT07E=",
-  "size": 3714756,
+  "sha1": "F3ls8Lj3oIEzntThAWzYXF9Y910=",
+  "sha256": "i5cf1kqoLTaSaN/9Zo8HySRdaoR9PQOPfSCyVGzUBVg=",
+  "size": 3718929,
   "title": "Test Management (JTM)",
-  "url": "https://updates.jenkins.io/download/plugins/jtm/1.29.v01e57755f044/jtm.hpi",
-  "version": "1.29.v01e57755f044",
+  "url": "https://updates.jenkins.io/download/plugins/jtm/1.54.v426f04a_44eb_6/jtm.hpi",
+  "version": "1.54.v426f04a_44eb_6",
   "wiki": "https://plugins.jenkins.io/jtm"
 }

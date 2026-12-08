@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -9,7 +9,7 @@
     }
   ],
   "excerpt": "Bundles <a href=\"https://hc.apache.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache HttpComponents Client 5.6.5</a> and allows it to be used by Jenkins plugins.",
-  "gav": "io.jenkins.plugins:apache-httpcomponents-client-5-api:5.6.5-210.vb_95c2c3fa_6c7",
+  "gav": "io.jenkins.plugins:apache-httpcomponents-client-5-api:5.6.5-212.v736928cef226",
   "health": 100,
   "issueTrackers": [
     {
@@ -23,16 +23,16 @@
   ],
   "name": "apache-httpcomponents-client-5-api",
   "popularity": 77592,
-  "previousTimestamp": "2026-11-02T03:59:50.00Z",
-  "previousVersion": "5.6.5-209.vd1010d57ee17",
-  "releaseTimestamp": "2026-11-30T06:58:36.00Z",
-  "requiredCore": "2.492.3",
+  "previousTimestamp": "2026-11-30T06:58:36.00Z",
+  "previousVersion": "5.6.5-210.vb_95c2c3fa_6c7",
+  "releaseTimestamp": "2026-12-07T21:31:32.00Z",
+  "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/apache-httpcomponents-client-5-api-plugin",
-  "sha1": "31e8SwC6UKTRog2VadDdmnCx08o=",
-  "sha256": "R9n5Rvk57i85UnASEeE1j1uFqKGk+nkHhi0U3GzonMk=",
-  "size": 2433461,
+  "sha1": "lPxIDvGIIP2RZUMkTfEttYDpU2Q=",
+  "sha256": "KBzK0rNb2bJXJoX+/jUm20lpoYR80Z6sWCjB983F8xk=",
+  "size": 2433429,
   "title": "Apache HttpComponents Client 5.x API",
-  "url": "https://updates.jenkins.io/download/plugins/apache-httpcomponents-client-5-api/5.6.5-210.vb_95c2c3fa_6c7/apache-httpcomponents-client-5-api.hpi",
-  "version": "5.6.5-210.vb_95c2c3fa_6c7",
+  "url": "https://updates.jenkins.io/download/plugins/apache-httpcomponents-client-5-api/5.6.5-212.v736928cef226/apache-httpcomponents-client-5-api.hpi",
+  "version": "5.6.5-212.v736928cef226",
   "wiki": "https://plugins.jenkins.io/apache-httpcomponents-client-5-api"
 }

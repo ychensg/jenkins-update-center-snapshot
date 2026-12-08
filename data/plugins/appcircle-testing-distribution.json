@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jul 27, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -19,8 +19,8 @@
       "name": "appcircle"
     }
   ],
-  "excerpt": "Appcircle Testing Distribution enables the binary distribution of Android (.apk, .aab) and iOS (.ipa) files, allowing teams to create test groups and share builds using enterprise authentication methods such as SSO and LDAP.",
-  "gav": "io.jenkins.plugins:appcircle-testing-distribution:93.v4da_e73a_ef94d",
+  "excerpt": "Share iOS (.ipa) and Android (.apk) builds with testers from your CI/CD pipeline. Mobile beta testing without TestFlight or Google Play Internal Testing, with SSO and LDAP login.",
+  "gav": "io.jenkins.plugins:appcircle-testing-distribution:106.ve8578235f70a_",
   "health": 100,
   "issueTrackers": [
     {
@@ -36,16 +36,16 @@
   ],
   "name": "appcircle-testing-distribution",
   "popularity": 5,
-  "previousTimestamp": "2026-06-29T13:54:04.00Z",
-  "previousVersion": "2.0.0-rc87.0a_72542fc721",
-  "releaseTimestamp": "2026-07-27T15:44:39.00Z",
+  "previousTimestamp": "2026-07-27T15:44:39.00Z",
+  "previousVersion": "93.v4da_e73a_ef94d",
+  "releaseTimestamp": "2026-12-07T09:35:30.00Z",
   "requiredCore": "2.440.3",
   "scm": "https://github.com/jenkinsci/appcircle-testing-distribution-plugin",
-  "sha1": "rX6Z3ZzGDgyvSnGGea4gYCnC8FI=",
-  "sha256": "9t570KTtrg9eKLkyqCZScHDGghI/NkjDljJrOphiKNo=",
-  "size": 25422,
+  "sha1": "hqqKEbOTa3uQ+48dghO/J5MTLto=",
+  "sha256": "k1ZlRwbCiwXOtK860cSk+UbkXwB1YUwoH8uJFfb9kxA=",
+  "size": 36143,
   "title": "Appcircle Testing Distribution",
-  "url": "https://updates.jenkins.io/download/plugins/appcircle-testing-distribution/93.v4da_e73a_ef94d/appcircle-testing-distribution.hpi",
-  "version": "93.v4da_e73a_ef94d",
+  "url": "https://updates.jenkins.io/download/plugins/appcircle-testing-distribution/106.ve8578235f70a_/appcircle-testing-distribution.hpi",
+  "version": "106.ve8578235f70a_",
   "wiki": "https://plugins.jenkins.io/appcircle-testing-distribution"
 }

@@ -2,12 +2,7 @@
   "buildDate": "Dec 04, 2026",
   "defaultBranch": "main",
   "dependencies": [],
-  "developers": [
-    {
-      "developerId": "jonesbusy",
-      "name": "Valentin Delaye"
-    }
-  ],
+  "developers": [],
   "excerpt": "JCaptcha provider of Jenkins CaptchaSupport.",
   "gav": "org.jenkins-ci.plugins:jcaptcha-plugin:124.v3c115a_d0d494",
   "health": 80,

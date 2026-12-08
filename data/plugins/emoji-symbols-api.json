@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 10, 2025",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -9,8 +9,8 @@
     }
   ],
   "excerpt": "This plugin provides <a href=\"https://unicode.org/emoji/charts/full-emoji-list.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Unicode Emojis</a> v17.0 as symbols to be used by other plugins.",
-  "gav": "io.jenkins.plugins:emoji-symbols-api:17.0-57.v8d44b_9a_b_d5ea_",
-  "health": 94,
+  "gav": "io.jenkins.plugins:emoji-symbols-api:17.0-91.v71fa_e2cf11d1",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/emoji-symbols-api-plugin/issues/new/choose",
@@ -23,16 +23,16 @@
   ],
   "name": "emoji-symbols-api",
   "popularity": 10729,
-  "previousTimestamp": "2025-01-13T13:20:16.00Z",
-  "previousVersion": "16.0-26.v9818ff7423f0",
-  "releaseTimestamp": "2025-09-10T09:58:08.00Z",
-  "requiredCore": "2.492.1",
+  "previousTimestamp": "2025-09-10T09:58:08.00Z",
+  "previousVersion": "17.0-57.v8d44b_9a_b_d5ea_",
+  "releaseTimestamp": "2026-12-07T21:36:38.00Z",
+  "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/emoji-symbols-api-plugin",
-  "sha1": "m8mqRQ5ObPyIXkLnNvctvsstHJo=",
-  "sha256": "7FvF/BVbmGsZCAyAi+Sk3JoOsR1esWC/2KXBSyBqC1M=",
-  "size": 298113,
+  "sha1": "p96zRIVyw+d98LO8gKy3384vfXI=",
+  "sha256": "W8gl0hyDgGOuiCUipBnLMKH8/PW8vSxW0zr32dBp7B0=",
+  "size": 297893,
   "title": "Emoji Symbols API",
-  "url": "https://updates.jenkins.io/download/plugins/emoji-symbols-api/17.0-57.v8d44b_9a_b_d5ea_/emoji-symbols-api.hpi",
-  "version": "17.0-57.v8d44b_9a_b_d5ea_",
+  "url": "https://updates.jenkins.io/download/plugins/emoji-symbols-api/17.0-91.v71fa_e2cf11d1/emoji-symbols-api.hpi",
+  "version": "17.0-91.v71fa_e2cf11d1",
   "wiki": "https://plugins.jenkins.io/emoji-symbols-api"
 }

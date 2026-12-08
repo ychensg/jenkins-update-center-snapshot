@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 08, 2026",
   "compatibleSinceVersion": "1.28",
   "defaultBranch": "master",
   "dependencies": [
@@ -37,6 +37,11 @@
       "name": "snakeyaml-api",
       "optional": false,
       "version": "2.5-149.v72471e9c6371"
+    },
+    {
+      "name": "bouncycastle-api",
+      "optional": false,
+      "version": "2.30.1.83-289.v8426fcd19371"
     }
   ],
   "developers": [
@@ -58,7 +63,7 @@
     }
   ],
   "excerpt": "This plugin allows configuration of Jenkins based on human-readable declarative configuration files.",
-  "gav": "io.jenkins:configuration-as-code:2153.v419360f1db_66",
+  "gav": "io.jenkins:configuration-as-code:2156.v7733a_d4c8366",
   "health": 100,
   "issueTrackers": [
     {
@@ -72,16 +77,16 @@
   ],
   "name": "configuration-as-code",
   "popularity": 36592,
-  "previousTimestamp": "2026-11-26T12:11:41.00Z",
-  "previousVersion": "2151.va_012b_08f3cc4",
-  "releaseTimestamp": "2026-12-01T00:48:28.00Z",
+  "previousTimestamp": "2026-12-08T00:05:17.00Z",
+  "previousVersion": "2154.v69dc2305a_a_4a_",
+  "releaseTimestamp": "2026-12-08T10:45:12.00Z",
   "requiredCore": "2.541.1",
   "scm": "https://github.com/jenkinsci/configuration-as-code-plugin",
-  "sha1": "RUnMeLb8wr0afzbVEelOdtBpGig=",
-  "sha256": "A8SD6YqluaW7AOLoYWYhNBhAXmsIybv+pz8pubH59XU=",
-  "size": 1300225,
+  "sha1": "n6+87RTM4IuOmuzbZLMpndsNxLk=",
+  "sha256": "DbEUrSY6xgyqHv+xostdTDNLkYlqN7kcu63XfC1p7W4=",
+  "size": 1310602,
   "title": "Configuration as Code",
-  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2153.v419360f1db_66/configuration-as-code.hpi",
-  "version": "2153.v419360f1db_66",
+  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2156.v7733a_d4c8366/configuration-as-code.hpi",
+  "version": "2156.v7733a_d4c8366",
   "wiki": "https://plugins.jenkins.io/configuration-as-code"
 }

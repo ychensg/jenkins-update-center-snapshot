@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jul 27, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -19,8 +19,8 @@
       "name": "appcircle"
     }
   ],
-  "excerpt": "Upload an application binary to an Appcircle Publish profile and/or trigger its publish flow (app store publishing) directly from your Jenkins pipeline.",
-  "gav": "io.jenkins.plugins:appcircle-publish:13.vd48d2ea_10805",
+  "excerpt": "Upload iOS and Android builds from your CI/CD pipeline to Appcircle Publish to Stores and publish them to the App Store, TestFlight, Google Play, Huawei AppGallery and Microsoft Intune.",
+  "gav": "io.jenkins.plugins:appcircle-publish:24.veb_187e3fa_a_9e",
   "health": 100,
   "issueTrackers": [
     {
@@ -29,19 +29,24 @@
       "viewUrl": "https://github.com/jenkinsci/appcircle-publish-plugin/issues"
     }
   ],
-  "labels": [],
+  "labels": [
+    "android",
+    "deployment",
+    "ios",
+    "upload"
+  ],
   "name": "appcircle-publish",
   "popularity": 0,
-  "previousTimestamp": "2026-07-09T19:43:39.00Z",
-  "previousVersion": "9.vdc759013a_228",
-  "releaseTimestamp": "2026-07-27T15:47:03.00Z",
+  "previousTimestamp": "2026-07-27T15:47:03.00Z",
+  "previousVersion": "13.vd48d2ea_10805",
+  "releaseTimestamp": "2026-12-07T09:41:56.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/appcircle-publish-plugin",
-  "sha1": "yYc2UODNLD+gaV++VNPxFb0YQnY=",
-  "sha256": "gbGURAOsMkaqA3yFSI+9ENHtl/t2Io5RkTM09tDa9RI=",
-  "size": 26096,
-  "title": "Appcircle Publish",
-  "url": "https://updates.jenkins.io/download/plugins/appcircle-publish/13.vd48d2ea_10805/appcircle-publish.hpi",
-  "version": "13.vd48d2ea_10805",
+  "sha1": "AUhZHcsDPrwB9TmCvwXFqLhJQLw=",
+  "sha256": "u7Bc0gko1k+kePA0f4pC4lG50nj1fQloHpf5kY6gYR8=",
+  "size": 36879,
+  "title": "Appcircle Publish to Stores",
+  "url": "https://updates.jenkins.io/download/plugins/appcircle-publish/24.veb_187e3fa_a_9e/appcircle-publish.hpi",
+  "version": "24.veb_187e3fa_a_9e",
   "wiki": "https://plugins.jenkins.io/appcircle-publish"
 }

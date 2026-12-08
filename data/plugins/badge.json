@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 24, 2026",
+  "buildDate": "Dec 07, 2026",
   "compatibleSinceVersion": "3.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -16,12 +16,12 @@
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "724.v538c2362b_dfb_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "script-security",
       "optional": false,
-      "version": "1412.v7737b_3405f86"
+      "version": "1436.1438.v3dc5ef7d16f2"
     }
   ],
   "developers": [
@@ -42,7 +42,7 @@
     }
   ],
   "excerpt": "Add Badges for a build and extend the build summary",
-  "gav": "org.jenkins-ci.plugins:badge:3.615.vb_ed967ca_b_e93",
+  "gav": "org.jenkins-ci.plugins:badge:3.621.vfc40d38538e9",
   "health": 100,
   "issueTrackers": [
     {
@@ -57,16 +57,16 @@
   ],
   "name": "badge",
   "popularity": 17242,
-  "previousTimestamp": "2026-07-21T13:49:00.00Z",
-  "previousVersion": "3.605.v7a_3387b_97a_b_6",
-  "releaseTimestamp": "2026-09-24T11:52:43.00Z",
-  "requiredCore": "2.541.3",
+  "previousTimestamp": "2026-09-24T11:52:43.00Z",
+  "previousVersion": "3.615.vb_ed967ca_b_e93",
+  "releaseTimestamp": "2026-12-07T21:26:31.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/badge-plugin",
-  "sha1": "Awo26PQbp6++HskoxtiXYcrxxXU=",
-  "sha256": "HX6bD3+5lDwptw3zpKmNW/R57DvcGQ1X0J4MWH3nasg=",
-  "size": 57419,
+  "sha1": "MC5NW2bVRtWRbkFunzT3eQgBS60=",
+  "sha256": "YUbmPK0g0KRZ/6oMZOBPl0oNRYvxWHK2vIwRshBUuYg=",
+  "size": 57766,
   "title": "Badge",
-  "url": "https://updates.jenkins.io/download/plugins/badge/3.615.vb_ed967ca_b_e93/badge.hpi",
-  "version": "3.615.vb_ed967ca_b_e93",
+  "url": "https://updates.jenkins.io/download/plugins/badge/3.621.vfc40d38538e9/badge.hpi",
+  "version": "3.621.vfc40d38538e9",
   "wiki": "https://plugins.jenkins.io/badge"
 }

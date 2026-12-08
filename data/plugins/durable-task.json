@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jul 10, 2026",
+  "buildDate": "Dec 07, 2026",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "Library offering an extension point for processes which can run outside of Jenkins yet be monitored.",
-  "gav": "org.jenkins-ci.plugins:durable-task:686.v80ff80875b_82",
+  "gav": "org.jenkins-ci.plugins:durable-task:691.v5cfa_3c3da_a_03",
   "health": 100,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "durable-task",
   "popularity": 224347,
-  "previousTimestamp": "2026-07-07T20:10:41.00Z",
-  "previousVersion": "683.vc64df45d8780",
-  "releaseTimestamp": "2026-07-10T23:03:43.00Z",
+  "previousTimestamp": "2026-07-10T23:03:43.00Z",
+  "previousVersion": "686.v80ff80875b_82",
+  "releaseTimestamp": "2026-12-07T14:08:20.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/durable-task-plugin",
-  "sha1": "0wWvzLNJRngwVRyEa7/bGUQhk7Q=",
-  "sha256": "H1u5LuV4TuAaTk4DB+gG+h4mDbis66Vv6NJ36Tknjfo=",
-  "size": 7109258,
+  "sha1": "T1T2VOPrgx3LTEr36016lwT6m54=",
+  "sha256": "Q7FOzH6B/ozuvdgq3Ukhg0vA1PfZP5GO4PAf1HXAXME=",
+  "size": 7109763,
   "title": "Durable Task",
-  "url": "https://updates.jenkins.io/download/plugins/durable-task/686.v80ff80875b_82/durable-task.hpi",
-  "version": "686.v80ff80875b_82",
+  "url": "https://updates.jenkins.io/download/plugins/durable-task/691.v5cfa_3c3da_a_03/durable-task.hpi",
+  "version": "691.v5cfa_3c3da_a_03",
   "wiki": "https://plugins.jenkins.io/durable-task"
 }
