@@ -1,11 +1,11 @@
 {
-  "buildDate": "Nov 04, 2026",
+  "buildDate": "Dec 08, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "bootstrap5-api",
       "optional": false,
-      "version": "5.3.8-1048.va_c299057e35c"
+      "version": "5.3.9-1156.va_4c7fef67c56"
     },
     {
       "name": "commons-lang3-api",
@@ -25,7 +25,7 @@
     {
       "name": "jackson3-api",
       "optional": false,
-      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+      "version": "3.3.0-106.v7fce5d2b_e547"
     },
     {
       "name": "jquery3-api",
@@ -45,7 +45,7 @@
     }
   ],
   "excerpt": "Provides <a href=\"https://datatables.net\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">jQuery DataTables</a> for Jenkins Plugins. It is a highly flexible tool, built upon the foundations of progressive enhancement, that adds several advanced features to any HTML table.",
-  "gav": "io.jenkins.plugins:data-tables-api:2.3.8-1647.vb_492e141cc87",
+  "gav": "io.jenkins.plugins:data-tables-api:2.3.8-1673.vf661a_d2c895c",
   "health": 96,
   "issueTrackers": [
     {
@@ -59,16 +59,16 @@
   ],
   "name": "data-tables-api",
   "popularity": 60165,
-  "previousTimestamp": "2026-05-05T13:34:44.00Z",
-  "previousVersion": "2.3.8-1570.v1cb_1cd2a_0fb_c",
-  "releaseTimestamp": "2026-11-04T21:01:02.00Z",
+  "previousTimestamp": "2026-11-04T21:01:02.00Z",
+  "previousVersion": "2.3.8-1647.vb_492e141cc87",
+  "releaseTimestamp": "2026-12-08T18:59:07.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/data-tables-api-plugin",
-  "sha1": "n4wmyuIiBtEiO7Ramo1/yXmeJ28=",
-  "sha256": "boKL9R2Twt5cLhoL4cLUco54NPR/6NwriZuFnusVa4Q=",
-  "size": 590830,
+  "sha1": "vQu3FbCcezF0s2ek5u6mNOVSpmQ=",
+  "sha256": "YQRdZtgpRe5Fzqq1KAouiwyluot1SEgITrgNGzRhsio=",
+  "size": 592587,
   "title": "DataTables.net API",
-  "url": "https://updates.jenkins.io/download/plugins/data-tables-api/2.3.8-1647.vb_492e141cc87/data-tables-api.hpi",
-  "version": "2.3.8-1647.vb_492e141cc87",
+  "url": "https://updates.jenkins.io/download/plugins/data-tables-api/2.3.8-1673.vf661a_d2c895c/data-tables-api.hpi",
+  "version": "2.3.8-1673.vf661a_d2c895c",
   "wiki": "https://plugins.jenkins.io/data-tables-api"
 }

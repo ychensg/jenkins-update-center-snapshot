@@ -26,7 +26,7 @@
   ],
   "excerpt": "This plugin allow users to download Endevor, PDS, or Code Pipeline members from the mainframe to the PC",
   "gav": "com.compuware.jenkins:compuware-scm-downloader:2.2.0",
-  "health": 82,
+  "health": 77,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21125/compuware-scm-downloader",

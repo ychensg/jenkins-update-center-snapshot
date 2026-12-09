@@ -31,7 +31,9 @@
   ],
   "labels": [
     "android",
-    "ios"
+    "deployment",
+    "ios",
+    "upload"
   ],
   "name": "appcircle-enterprise-store",
   "popularity": 5,

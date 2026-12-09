@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 09, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -39,8 +39,8 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/oras-project/oras-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ORAS Java</a> SDK (v0.9.5) for other plugins.",
-  "gav": "io.jenkins.plugins:oras-java-api:0.9.5-239.v02f52d6d60fa_",
+  "excerpt": "This plugin provides the <a href=\"https://github.com/oras-project/oras-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ORAS Java</a> SDK (v0.10.0) for other plugins.",
+  "gav": "io.jenkins.plugins:oras-java-api:0.10.0-243.va_f81710818fb_",
   "health": 100,
   "issueTrackers": [
     {
@@ -54,16 +54,16 @@
   ],
   "name": "oras-java-api",
   "popularity": 21,
-  "previousTimestamp": "2026-11-25T16:30:27.00Z",
-  "previousVersion": "0.9.4-237.v256758868421",
-  "releaseTimestamp": "2026-11-30T08:20:20.00Z",
+  "previousTimestamp": "2026-11-30T08:20:20.00Z",
+  "previousVersion": "0.9.5-239.v02f52d6d60fa_",
+  "releaseTimestamp": "2026-12-09T03:17:35.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/oras-java-api-plugin",
-  "sha1": "s+Tn4M5cXsgVEDGS9VyG2KIA1Xk=",
-  "sha256": "vd4MPRzqoHHau46/BY2L6ADVkzpwYgwG+L1tuuFhMeE=",
-  "size": 233352,
+  "sha1": "Eyz6M5V6whXJfVzUi09E14iz+28=",
+  "sha256": "IhxLCi8UVaa4ja9eChC+0gzHRWfoVll8Vj15wOcwmP4=",
+  "size": 236888,
   "title": "ORAS Java API",
-  "url": "https://updates.jenkins.io/download/plugins/oras-java-api/0.9.5-239.v02f52d6d60fa_/oras-java-api.hpi",
-  "version": "0.9.5-239.v02f52d6d60fa_",
+  "url": "https://updates.jenkins.io/download/plugins/oras-java-api/0.10.0-243.va_f81710818fb_/oras-java-api.hpi",
+  "version": "0.10.0-243.va_f81710818fb_",
   "wiki": "https://plugins.jenkins.io/oras-java-api"
 }

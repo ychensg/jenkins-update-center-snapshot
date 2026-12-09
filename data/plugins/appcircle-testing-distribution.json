@@ -31,8 +31,10 @@
   ],
   "labels": [
     "android",
+    "deployment",
     "ios",
-    "test"
+    "test",
+    "upload"
   ],
   "name": "appcircle-testing-distribution",
   "popularity": 5,

@@ -58,7 +58,7 @@
   ],
   "excerpt": "This plugin allows for the build queue to be sorted based on pre-assigned priorities for each job.",
   "gav": "org.jenkins-ci.plugins:PrioritySorter:936.937.v5581d0b_2ccb_a_",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/priority-sorter-plugin/issues/new/choose",

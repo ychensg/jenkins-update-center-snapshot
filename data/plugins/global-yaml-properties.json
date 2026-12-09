@@ -59,7 +59,7 @@
   ],
   "excerpt": "Define globally accessible variables in YAML format to handle environment-related data.",
   "gav": "io.jenkins.plugins:global-yaml-properties:1.26.v4a_6b_6f3b_ee51",
-  "health": 96,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29132/global-yaml-properties",
