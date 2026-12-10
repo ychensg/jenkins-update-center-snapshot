@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 04, 2026",
+  "buildDate": "Dec 09, 2026",
   "compatibleSinceVersion": "2.0.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -54,7 +54,7 @@
     }
   ],
   "excerpt": "This plugin provides integration with Veertu Anka infrastructure",
-  "gav": "io.jenkins.plugins:anka-build:3.4.2",
+  "gav": "io.jenkins.plugins:anka-build:3.5.0",
   "health": 100,
   "issueTrackers": [
     {
@@ -70,16 +70,16 @@
   ],
   "name": "anka-build",
   "popularity": 45,
-  "previousTimestamp": "2026-12-01T21:10:18.00Z",
-  "previousVersion": "3.4.1",
-  "releaseTimestamp": "2026-12-04T22:41:53.00Z",
+  "previousTimestamp": "2026-12-04T22:41:53.00Z",
+  "previousVersion": "3.4.2",
+  "releaseTimestamp": "2026-12-09T19:43:01.00Z",
   "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/anka-build-plugin",
-  "sha1": "7eF0/AgGA5RcN5mOryWsxCi5E7g=",
-  "sha256": "Kidbg1xbJCl87vmhLGw3QogHxtlPMvKUj5dWXu3XNAY=",
-  "size": 234306,
+  "sha1": "a4WHSX1AkH5RTN7pRKH10dICp10=",
+  "sha256": "UOp6c1yMBqXhbcm6+Mvtd1mniHD+RsM5DLGUixEoXko=",
+  "size": 235018,
   "title": "Anka",
-  "url": "https://updates.jenkins.io/download/plugins/anka-build/3.4.2/anka-build.hpi",
-  "version": "3.4.2",
+  "url": "https://updates.jenkins.io/download/plugins/anka-build/3.5.0/anka-build.hpi",
+  "version": "3.5.0",
   "wiki": "https://plugins.jenkins.io/anka-build"
 }

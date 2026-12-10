@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 09, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "This plugin will allow you to manage global hudson build stats concerning build failures",
-  "gav": "org.jenkins-ci.plugins:global-build-stats:360.vd08338d06c53",
+  "gav": "org.jenkins-ci.plugins:global-build-stats:364.v9a_3a_c3a_b_1b_27",
   "health": 100,
   "issueTrackers": [
     {
@@ -29,16 +29,16 @@
   ],
   "name": "global-build-stats",
   "popularity": 4756,
-  "previousTimestamp": "2025-09-02T08:41:21.00Z",
-  "previousVersion": "347.v32a_eb_0493c4f",
-  "releaseTimestamp": "2026-08-09T06:27:19.00Z",
+  "previousTimestamp": "2026-08-09T06:27:19.00Z",
+  "previousVersion": "360.vd08338d06c53",
+  "releaseTimestamp": "2026-12-10T12:23:06.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/global-build-stats-plugin",
-  "sha1": "UrMQ05FyrrlF3mx6gPYs6dlvlrw=",
-  "sha256": "j1IrVrL4mUmbM7RhGK0w72l/xCnhtNIeE7/LjxgIK7g=",
-  "size": 149344,
+  "sha1": "or9CikHd5VngJVG7Ic0J1fJgyoo=",
+  "sha256": "sZ+QUQEg2v59i+M930CKFhMN82bPBeL5LE89SnY5+lM=",
+  "size": 149320,
   "title": "global-build-stats",
-  "url": "https://updates.jenkins.io/download/plugins/global-build-stats/360.vd08338d06c53/global-build-stats.hpi",
-  "version": "360.vd08338d06c53",
+  "url": "https://updates.jenkins.io/download/plugins/global-build-stats/364.v9a_3a_c3a_b_1b_27/global-build-stats.hpi",
+  "version": "364.v9a_3a_c3a_b_1b_27",
   "wiki": "https://plugins.jenkins.io/global-build-stats"
 }

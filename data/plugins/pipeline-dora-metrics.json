@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 08, 2026",
+  "buildDate": "Dec 09, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -55,7 +55,7 @@
     }
   ],
   "excerpt": "DORA metrics and pipeline metrics for Jenkins, worked out from the builds you already run. Tracks deployment frequency, lead time, time to restore and change failure rate, ranks failing and slow pipelines and stages, and keeps everything in an embedded database with a REST API and CSV export.",
-  "gav": "io.jenkins.plugins:pipeline-dora-metrics:72.ve3e177484b_ea_",
+  "gav": "io.jenkins.plugins:pipeline-dora-metrics:96.vcf7d6a_78eb_3e",
   "health": 100,
   "issueTrackers": [
     {
@@ -71,16 +71,16 @@
   ],
   "name": "pipeline-dora-metrics",
   "popularity": 0,
-  "previousTimestamp": "2026-12-03T17:25:14.00Z",
-  "previousVersion": "65.vd3d7fedf5339",
-  "releaseTimestamp": "2026-12-08T20:40:22.00Z",
+  "previousTimestamp": "2026-12-08T20:40:22.00Z",
+  "previousVersion": "72.ve3e177484b_ea_",
+  "releaseTimestamp": "2026-12-09T21:14:39.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/pipeline-dora-metrics-plugin",
-  "sha1": "fFpE3+FG5T3Yz7ES7BvGPoCO2Yo=",
-  "sha256": "55G0cDP7zHmXoVkq5KXSICFc3aat523rsdTHMQtB0JI=",
-  "size": 12324365,
+  "sha1": "hXaknr90qWpIAL/SGCaVKJWjcDQ=",
+  "sha256": "r59YY20kHeN4UsVlDCVzdqrFKbM6wGQgqOvLjRXTvVM=",
+  "size": 12368688,
   "title": "Pipeline DORA Metrics",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-dora-metrics/72.ve3e177484b_ea_/pipeline-dora-metrics.hpi",
-  "version": "72.ve3e177484b_ea_",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-dora-metrics/96.vcf7d6a_78eb_3e/pipeline-dora-metrics.hpi",
+  "version": "96.vcf7d6a_78eb_3e",
   "wiki": "https://plugins.jenkins.io/pipeline-dora-metrics"
 }

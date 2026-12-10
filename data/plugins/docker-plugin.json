@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 28, 2026",
+  "buildDate": "Dec 09, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -20,7 +20,7 @@
     {
       "name": "workflow-api",
       "optional": true,
-      "version": "1413.v2ff1a_5e720fa_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-step-api",
@@ -35,7 +35,7 @@
     {
       "name": "bouncycastle-api",
       "optional": false,
-      "version": "2.30.1.86.1-306.vfc711fa_36d5f"
+      "version": "2.30.1.86.2-310.v4655f6742752"
     },
     {
       "name": "cloud-stats",
@@ -60,7 +60,7 @@
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.22.3-447.v6a_93ce7d2c82"
+      "version": "2.22.4-449.v4ee9f4ec4123"
     },
     {
       "name": "ssh-slaves",
@@ -89,7 +89,7 @@
     }
   ],
   "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docker</a> containers. Runs builds in isolated, disposable environments.",
-  "gav": "io.jenkins.docker:docker-plugin:1337.v3ca_fd1b_b_25ef",
+  "gav": "io.jenkins.docker:docker-plugin:1342.vc8ff127c2759",
   "health": 100,
   "issueTrackers": [
     {
@@ -105,16 +105,16 @@
   ],
   "name": "docker-plugin",
   "popularity": 35353,
-  "previousTimestamp": "2026-10-12T01:33:50.00Z",
-  "previousVersion": "1336.v3711dec712de",
-  "releaseTimestamp": "2026-10-28T04:17:08.00Z",
+  "previousTimestamp": "2026-12-09T14:40:31.00Z",
+  "previousVersion": "1341.vec85b_688e83b_",
+  "releaseTimestamp": "2026-12-09T16:35:27.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/docker-plugin",
-  "sha1": "gcOs9hU0pm8E3Wl6Bimsm60r9iQ=",
-  "sha256": "OO7Aju+8jALIxWCFN8pEq78IJMRiIYL4zys4b/6vFjw=",
-  "size": 3336670,
+  "sha1": "KLkvTS2jfENWqX3zAZqkoC6iZNg=",
+  "sha256": "feSR/TAXMX7Xmdgi12IXtSLAXwHyNPqqWpRiLJCUNjg=",
+  "size": 3339437,
   "title": "Docker",
-  "url": "https://updates.jenkins.io/download/plugins/docker-plugin/1337.v3ca_fd1b_b_25ef/docker-plugin.hpi",
-  "version": "1337.v3ca_fd1b_b_25ef",
+  "url": "https://updates.jenkins.io/download/plugins/docker-plugin/1342.vc8ff127c2759/docker-plugin.hpi",
+  "version": "1342.vc8ff127c2759",
   "wiki": "https://plugins.jenkins.io/docker-plugin"
 }

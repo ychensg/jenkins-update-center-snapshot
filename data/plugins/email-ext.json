@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jun 03, 2026",
+  "buildDate": "Dec 09, 2026",
   "compatibleSinceVersion": "2.57.2",
   "defaultBranch": "main",
   "dependencies": [
@@ -91,7 +91,7 @@
     }
   ],
   "excerpt": "This plugin is a replacement for Jenkins&#39;s email publisher. It allows to configure every aspect of email notifications: when an email is sent, who should receive it and what the email says",
-  "gav": "org.jenkins-ci.plugins:email-ext:2038.v7b_8817a_499d9",
+  "gav": "org.jenkins-ci.plugins:email-ext:2094.v5302a_239e72c",
   "health": 100,
   "issueTrackers": [
     {
@@ -107,16 +107,16 @@
   ],
   "name": "email-ext",
   "popularity": 193679,
-  "previousTimestamp": "2026-05-20T12:01:12.00Z",
-  "previousVersion": "1933.1935.v276319e3cc47",
-  "releaseTimestamp": "2026-06-03T15:49:58.00Z",
+  "previousTimestamp": "2026-12-02T11:55:45.00Z",
+  "previousVersion": "2038.2044.v80df5262e03a_",
+  "releaseTimestamp": "2026-12-09T17:04:39.00Z",
   "requiredCore": "2.516.3",
   "scm": "https://github.com/jenkinsci/email-ext-plugin",
-  "sha1": "9YgNFpl086ni3rDV7TVJjjO3aqQ=",
-  "sha256": "BY1JokU3vBNmtYVWYoYdfxHzpIJDDseleSqpu74r1H0=",
-  "size": 570889,
+  "sha1": "hAaRp/+9SaH6BgnHu2pyfJhAXr4=",
+  "sha256": "K3EmrzhvDSpzjXHtZqQknE1JLxC2lHUZlI58AQ/Sdsg=",
+  "size": 577653,
   "title": "Email Extension",
-  "url": "https://updates.jenkins.io/download/plugins/email-ext/2038.v7b_8817a_499d9/email-ext.hpi",
-  "version": "2038.v7b_8817a_499d9",
+  "url": "https://updates.jenkins.io/download/plugins/email-ext/2094.v5302a_239e72c/email-ext.hpi",
+  "version": "2094.v5302a_239e72c",
   "wiki": "https://plugins.jenkins.io/email-ext"
 }

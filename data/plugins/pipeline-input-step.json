@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 09, 2026",
+  "buildDate": "Dec 01, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -63,7 +63,7 @@
     }
   ],
   "excerpt": "Adds the Pipeline step <code>input</code> to wait for human input or approval.",
-  "gav": "org.jenkins-ci.plugins:pipeline-input-step:568.v0c9db_2652741",
+  "gav": "org.jenkins-ci.plugins:pipeline-input-step:569.v0f8e151653c2",
   "health": 97,
   "issueTrackers": [
     {
@@ -77,16 +77,16 @@
   ],
   "name": "pipeline-input-step",
   "popularity": 221142,
-  "previousTimestamp": "2026-07-02T14:17:17.00Z",
-  "previousVersion": "560.v56198a_642157",
-  "releaseTimestamp": "2026-11-09T20:25:30.00Z",
+  "previousTimestamp": "2026-11-09T20:25:30.00Z",
+  "previousVersion": "568.v0c9db_2652741",
+  "releaseTimestamp": "2026-12-01T11:05:28.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/pipeline-input-step-plugin",
-  "sha1": "IMrm2+5wN7sZvzq2kH52ZiHF/1E=",
-  "sha256": "HLuzvMyyVPhffjPRQWtH1of97OuF/5542Js7ukHHaUs=",
-  "size": 40247,
+  "sha1": "RFnm1PtJGSt8qt4Q8J2w+L6pj/o=",
+  "sha256": "NiYiG5dy4QqiQ7znJ0souVZp0/tRnV390WV/kkPjzg4=",
+  "size": 40503,
   "title": "Pipeline: Input Step",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-input-step/568.v0c9db_2652741/pipeline-input-step.hpi",
-  "version": "568.v0c9db_2652741",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-input-step/569.v0f8e151653c2/pipeline-input-step.hpi",
+  "version": "569.v0f8e151653c2",
   "wiki": "https://plugins.jenkins.io/pipeline-input-step"
 }

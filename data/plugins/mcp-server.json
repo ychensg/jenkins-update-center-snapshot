@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 26, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -23,6 +23,11 @@
       "version": "1571.1580.v18e46842c125"
     },
     {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1280.v0d4e5b_b_460ef"
+    },
+    {
       "name": "git",
       "optional": false,
       "version": "5.10.1"
@@ -44,7 +49,7 @@
     }
   ],
   "excerpt": "The <a href=\"https://modelcontextprotocol.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MCP (Model Context Protocol)</a> Server Plugin for Jenkins implements the server-side component of the Model Context Protocol. This plugin enables Jenkins to act as an MCP server, providing context, tools, and capabilities to MCP clients, such as LLM-powered applications or IDEs.",
-  "gav": "io.jenkins.plugins:mcp-server:0.231.v79b_26fb_c8182",
+  "gav": "io.jenkins.plugins:mcp-server:0.237.v3fb_f0eb_81a_94",
   "health": 100,
   "issueTrackers": [
     {
@@ -59,16 +64,16 @@
   ],
   "name": "mcp-server",
   "popularity": 1500,
-  "previousTimestamp": "2026-11-16T10:21:01.00Z",
-  "previousVersion": "0.228.vfa_37b_2127d97",
-  "releaseTimestamp": "2026-11-26T10:30:43.00Z",
+  "previousTimestamp": "2026-11-26T10:30:43.00Z",
+  "previousVersion": "0.231.v79b_26fb_c8182",
+  "releaseTimestamp": "2026-12-10T05:25:21.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/mcp-server-plugin",
-  "sha1": "QPSoDkjxzUXLlXKqmCsVuE8BK8A=",
-  "sha256": "NTVLJHQ3tXVsfMU8GNKtDApSRLfsEeMG9fwB3ZjH4ic=",
-  "size": 3444157,
+  "sha1": "qleFJLZI5rhUlshyUV6NihUxTNA=",
+  "sha256": "ZQdg3eyM1WV8pbNuSt7/JkcBaGsADTpzOC3j0KL+W2I=",
+  "size": 3453675,
   "title": "MCP Server",
-  "url": "https://updates.jenkins.io/download/plugins/mcp-server/0.231.v79b_26fb_c8182/mcp-server.hpi",
-  "version": "0.231.v79b_26fb_c8182",
+  "url": "https://updates.jenkins.io/download/plugins/mcp-server/0.237.v3fb_f0eb_81a_94/mcp-server.hpi",
+  "version": "0.237.v3fb_f0eb_81a_94",
   "wiki": "https://plugins.jenkins.io/mcp-server"
 }

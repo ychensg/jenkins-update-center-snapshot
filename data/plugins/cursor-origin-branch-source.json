@@ -1,16 +1,16 @@
 {
-  "buildDate": "Oct 12, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "checks-api",
       "optional": false,
-      "version": "415.vf022234a_931d"
+      "version": "441.v54e82638ca_71"
     },
     {
       "name": "jackson3-api",
       "optional": false,
-      "version": "3.2.2-96.v599957900a_1a_"
+      "version": "3.3.0-106.v7fce5d2b_e547"
     },
     {
       "name": "jjwt-api",
@@ -20,17 +20,17 @@
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1341.v039f146993d9"
+      "version": "7.1403.vd380b_c42e90c"
     },
     {
       "name": "workflow-multibranch",
       "optional": true,
-      "version": "841.vec5b_9e1806ec"
+      "version": "842.v3a_b_59b_57b_e6e"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1511.v2e3cb_0008ef0"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "git",
@@ -40,7 +40,7 @@
     {
       "name": "scm-api",
       "optional": false,
-      "version": "728.vc30dcf7a_0df5"
+      "version": "732.v830c71a_cfed3"
     }
   ],
   "developers": [
@@ -53,8 +53,8 @@
       "name": "Jesse Glick"
     }
   ],
-  "excerpt": "Multibranch projects and namespace folders from <a href=\"https://cursor.com/origin?utm_source&#61;jenkins-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Cursor Origin</a>. Origin is currently in <b>early beta</b>, so plugin features may break after service changes.",
-  "gav": "io.jenkins.plugins:cursor-origin-branch-source:0.224.v1564880a_c619",
+  "excerpt": "Multibranch projects and namespace folders from <a href=\"https://cursor.com/origin?utm_source&#61;jenkins-plugin\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Grok Origin</a>. Origin is currently in <b>early beta</b>, so plugin features may break after service changes.",
+  "gav": "io.jenkins.plugins:cursor-origin-branch-source:0.240.v02f77b_3a_1fb_8",
   "health": 100,
   "issueTrackers": [
     {
@@ -68,16 +68,16 @@
   ],
   "name": "cursor-origin-branch-source",
   "popularity": 0,
-  "previousTimestamp": "2026-09-25T13:15:08.00Z",
-  "previousVersion": "0.196.v4cfc50f1c7a_5",
-  "releaseTimestamp": "2026-10-12T18:39:24.00Z",
-  "requiredCore": "2.568.1",
+  "previousTimestamp": "2026-10-12T18:39:24.00Z",
+  "previousVersion": "0.224.v1564880a_c619",
+  "releaseTimestamp": "2026-12-10T13:40:45.00Z",
+  "requiredCore": "2.594",
   "scm": "https://github.com/jenkinsci/cursor-origin-branch-source-plugin",
-  "sha1": "ZsH9x9eQA9Ewso9RZtyT0OkdmRw=",
-  "sha256": "5J6jEThyKt+jGY7rp+g/np+GBjN3FlZZExxdhcs3AWU=",
-  "size": 1102525,
-  "title": "Cursor Origin Branch Source Plugin (beta)",
-  "url": "https://updates.jenkins.io/download/plugins/cursor-origin-branch-source/0.224.v1564880a_c619/cursor-origin-branch-source.hpi",
-  "version": "0.224.v1564880a_c619",
+  "sha1": "xpdS4hCDHYDK4uX8wS2r5hCHuEY=",
+  "sha256": "X0y5oflsQiQhMf1KTu6CSVu76f89wxTIPWK3QQRVU3g=",
+  "size": 1106286,
+  "title": "Grok Origin Branch Source Plugin (beta)",
+  "url": "https://updates.jenkins.io/download/plugins/cursor-origin-branch-source/0.240.v02f77b_3a_1fb_8/cursor-origin-branch-source.hpi",
+  "version": "0.240.v02f77b_3a_1fb_8",
   "wiki": "https://plugins.jenkins.io/cursor-origin-branch-source"
 }

@@ -60,6 +60,8 @@
   "labels": [],
   "name": "user-guide-ai-chatbot",
   "popularity": 0,
+  "previousTimestamp": "2026-12-09T16:37:00.00Z",
+  "previousVersion": "1.131.v615040f492e6",
   "releaseTimestamp": "2026-12-02T10:23:14.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/user-guide-ai-chatbot-plugin",

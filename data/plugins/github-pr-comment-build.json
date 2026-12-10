@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 09, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -20,8 +20,8 @@
     }
   ],
   "excerpt": "Allows rebuilds of multibranch PR jobs based on GitHub PR comments.",
-  "gav": "org.jenkins-ci.plugins:github-pr-comment-build:159.v10129b_7554a_e",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:github-pr-comment-build:165.v1ef310f7e696",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/github-pr-comment-build-plugin/issues/new/choose",
@@ -40,16 +40,16 @@
   ],
   "name": "github-pr-comment-build",
   "popularity": 1904,
-  "previousTimestamp": "2026-09-30T00:13:40.00Z",
-  "previousVersion": "155.v0512a_c2f4248",
-  "releaseTimestamp": "2026-10-09T00:33:23.00Z",
+  "previousTimestamp": "2026-10-09T00:33:23.00Z",
+  "previousVersion": "159.v10129b_7554a_e",
+  "releaseTimestamp": "2026-12-10T00:08:49.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/github-pr-comment-build-plugin",
-  "sha1": "uuXyK2P8faKzJzTM3dojqn1r+JA=",
-  "sha256": "PLQnHH1p+n8iNrKVkVOUj2HAa8Z71FDjZxWNuC2H/Wg=",
-  "size": 47076,
+  "sha1": "Ga3TbYQ0mZk35RjDeMlrVlXhboQ=",
+  "sha256": "bkZe5xO4VVJTICHTCd7o99P6oLLwJgCCwJOeVihZ2iU=",
+  "size": 51695,
   "title": "GitHub PR Comment Build",
-  "url": "https://updates.jenkins.io/download/plugins/github-pr-comment-build/159.v10129b_7554a_e/github-pr-comment-build.hpi",
-  "version": "159.v10129b_7554a_e",
+  "url": "https://updates.jenkins.io/download/plugins/github-pr-comment-build/165.v1ef310f7e696/github-pr-comment-build.hpi",
+  "version": "165.v1ef310f7e696",
   "wiki": "https://plugins.jenkins.io/github-pr-comment-build"
 }

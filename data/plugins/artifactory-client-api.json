@@ -26,7 +26,7 @@
   ],
   "excerpt": "This plugin provides the <a href=\"https://github.com/jfrog/artifactory-client-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Artifactory Client</a> (v2.21.2) for other plugins.",
   "gav": "io.jenkins.plugins:artifactory-client-api:2.21.2-166.v56e395cd41e0",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/artifactory-client-api-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 19, 2026",
+  "buildDate": "Dec 01, 2026",
   "compatibleSinceVersion": "2.2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -101,7 +101,7 @@
     }
   ],
   "excerpt": "Multibranch projects and organization folders from GitHub. Maintained by CloudBees, Inc.",
-  "gav": "org.jenkins-ci.plugins:github-branch-source:1988.v87ea_66346560",
+  "gav": "org.jenkins-ci.plugins:github-branch-source:1989.v8b_98b_d4859b_7",
   "health": 97,
   "issueTrackers": [
     {
@@ -117,16 +117,16 @@
   ],
   "name": "github-branch-source",
   "popularity": 194152,
-  "previousTimestamp": "2026-10-12T08:05:12.00Z",
-  "previousVersion": "1986.v801e40614d00",
-  "releaseTimestamp": "2026-11-19T14:52:17.00Z",
+  "previousTimestamp": "2026-11-19T14:52:17.00Z",
+  "previousVersion": "1988.v87ea_66346560",
+  "releaseTimestamp": "2026-12-01T12:15:55.00Z",
   "requiredCore": "2.541.1",
   "scm": "https://github.com/jenkinsci/github-branch-source-plugin",
-  "sha1": "lSEvm+8jMg5tMJ/Zus2DqqRhFos=",
-  "sha256": "6cVxpDeLncgAtb3tvhPjCxF7ObV3xT7XmNEneHit2UU=",
-  "size": 350104,
+  "sha1": "dZYSRNG+8aw8EIlbgsgveiDr5KI=",
+  "sha256": "lyPazZ+At4AgGenD27lhkTFxb9yXyjrGKK+NV7nkX7E=",
+  "size": 351448,
   "title": "GitHub Branch Source",
-  "url": "https://updates.jenkins.io/download/plugins/github-branch-source/1988.v87ea_66346560/github-branch-source.hpi",
-  "version": "1988.v87ea_66346560",
+  "url": "https://updates.jenkins.io/download/plugins/github-branch-source/1989.v8b_98b_d4859b_7/github-branch-source.hpi",
+  "version": "1989.v8b_98b_d4859b_7",
   "wiki": "https://plugins.jenkins.io/github-branch-source"
 }

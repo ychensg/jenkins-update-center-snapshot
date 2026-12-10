@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 03, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -34,7 +34,7 @@
     }
   ],
   "excerpt": "This plugin provides additional configuration to prevent multibranch projects from triggering new builds based on a include or exclude regions in source repository or existence of a specific phrase in commit message of latest added commit.",
-  "gav": "igalg.jenkins.plugins:multibranch-build-strategy-extension:104.vda_768fd6f005",
+  "gav": "igalg.jenkins.plugins:multibranch-build-strategy-extension:107.v0fe4838a_1a_f5",
   "health": 100,
   "issueTrackers": [
     {
@@ -46,16 +46,16 @@
   "labels": [],
   "name": "multibranch-build-strategy-extension",
   "popularity": 2751,
-  "previousTimestamp": "2026-08-04T09:12:36.00Z",
-  "previousVersion": "92.v6a_3f6939331d",
-  "releaseTimestamp": "2026-11-03T21:04:43.00Z",
+  "previousTimestamp": "2026-11-03T21:04:43.00Z",
+  "previousVersion": "104.vda_768fd6f005",
+  "releaseTimestamp": "2026-12-10T11:46:54.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/multibranch-build-strategy-extension-plugin",
-  "sha1": "G+1VC7IsxTbb2vN1muh9ExZ4/Io=",
-  "sha256": "pvsxszEUKJ0zPpSkEegzRt/eLCMNASEHiB2uv3k7Zto=",
-  "size": 32116,
+  "sha1": "yGwB+gN9d4xi/f1bN54kCeNE4wY=",
+  "sha256": "EskLdVjmTBWZowuaH/bafB9VFTG1dPNxX8N2a6BbyvY=",
+  "size": 33082,
   "title": "Pipeline: Multibranch build strategy extension",
-  "url": "https://updates.jenkins.io/download/plugins/multibranch-build-strategy-extension/104.vda_768fd6f005/multibranch-build-strategy-extension.hpi",
-  "version": "104.vda_768fd6f005",
+  "url": "https://updates.jenkins.io/download/plugins/multibranch-build-strategy-extension/107.v0fe4838a_1a_f5/multibranch-build-strategy-extension.hpi",
+  "version": "107.v0fe4838a_1a_f5",
   "wiki": "https://plugins.jenkins.io/multibranch-build-strategy-extension"
 }

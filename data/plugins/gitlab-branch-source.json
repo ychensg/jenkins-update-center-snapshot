@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 07, 2026",
+  "buildDate": "Dec 01, 2026",
   "compatibleSinceVersion": "685",
   "defaultBranch": "master",
   "dependencies": [
@@ -80,7 +80,7 @@
     }
   ],
   "excerpt": "Provides branch source and folder organization functionality for GitLab Repositories in Jenkins",
-  "gav": "io.jenkins.plugins:gitlab-branch-source:750.v73c84b_04428f",
+  "gav": "io.jenkins.plugins:gitlab-branch-source:751.v1c8069c57e13",
   "health": 96,
   "issueTrackers": [
     {
@@ -92,16 +92,16 @@
   "labels": [],
   "name": "gitlab-branch-source",
   "popularity": 10772,
-  "previousTimestamp": "2026-10-29T14:06:56.00Z",
-  "previousVersion": "749.v63a_c68676751",
-  "releaseTimestamp": "2026-11-07T10:54:33.00Z",
+  "previousTimestamp": "2026-11-07T10:54:33.00Z",
+  "previousVersion": "750.v73c84b_04428f",
+  "releaseTimestamp": "2026-12-01T10:57:41.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/gitlab-branch-source-plugin",
-  "sha1": "t2Q4RRHgvd0Pe3GtwdILdkgjjzk=",
-  "sha256": "Wr0Q9zIvSSqkn2yWtA3oB1ZWXdIc0QjUl2dOeJkSkHI=",
-  "size": 287398,
+  "sha1": "voYGI5etqWMb0DJl3XCsEY1ZpdU=",
+  "sha256": "fYcdKTl49QVH6ebJbirq2dRF9WBTF2ce6VvxLewI0pg=",
+  "size": 287465,
   "title": "GitLab Branch Source",
-  "url": "https://updates.jenkins.io/download/plugins/gitlab-branch-source/750.v73c84b_04428f/gitlab-branch-source.hpi",
-  "version": "750.v73c84b_04428f",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-branch-source/751.v1c8069c57e13/gitlab-branch-source.hpi",
+  "version": "751.v1c8069c57e13",
   "wiki": "https://plugins.jenkins.io/gitlab-branch-source"
 }

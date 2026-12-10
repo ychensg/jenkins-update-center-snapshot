@@ -25,7 +25,7 @@
   ],
   "excerpt": "Maintains a cache of the upstream / downstream build relationships and makes it available for other plugins.",
   "gav": "com.axis.system.jenkins.plugins.downstream:downstream-build-cache:1.7",
-  "health": 78,
+  "health": 77,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24535/downstream-build-cache",

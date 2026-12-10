@@ -1,66 +1,66 @@
 {
-  "buildDate": "Mar 16, 2020",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
-      "name": "bootstrap4-api",
+      "name": "commons-lang3-api",
       "optional": false,
-      "version": "4.4.1-10"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
-      "name": "code-coverage-api",
+      "name": "commons-text-api",
       "optional": false,
-      "version": "1.1.2"
+      "version": "1.15.0-218.va_61573470393"
+    },
+    {
+      "name": "coverage-model-api",
+      "optional": false,
+      "version": "0.86.0-13.v16ea_05ef2429"
+    },
+    {
+      "name": "coverage",
+      "optional": true,
+      "version": "4.3658.v99c44c55d30c"
     },
     {
       "name": "data-tables-api",
       "optional": false,
-      "version": "1.10.20-13"
+      "version": "2.3.8-1673.vf661a_d2c895c"
     },
     {
       "name": "echarts-api",
       "optional": false,
-      "version": "4.6.0-7"
-    },
-    {
-      "name": "font-awesome-api",
-      "optional": false,
-      "version": "5.12.0-7"
+      "version": "6.1.0-1321.v86c4c5114494"
     },
     {
       "name": "forensics-api",
-      "optional": false,
-      "version": "0.7.0"
+      "optional": true,
+      "version": "4.1977.v0f55b_7ee93a_4"
     },
     {
-      "name": "jquery3-api",
+      "name": "ionicons-api",
       "optional": false,
-      "version": "3.4.1-10"
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "jackson3-api",
+      "optional": false,
+      "version": "3.3.0-106.v7fce5d2b_e547"
     },
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "1.0.1"
+      "version": "7.1403.vd380b_c42e90c"
     },
     {
       "name": "warnings-ng",
-      "optional": false,
-      "version": "8.0.0"
+      "optional": true,
+      "version": "13.10365.10367.v2db_e2de17661"
     },
     {
-      "name": "workflow-api",
+      "name": "variant",
       "optional": false,
-      "version": "2.37"
-    },
-    {
-      "name": "workflow-step-api",
-      "optional": false,
-      "version": "2.20"
-    },
-    {
-      "name": "structs",
-      "optional": false,
-      "version": "1.20"
+      "version": "70.va_d9f17f859e0"
     }
   ],
   "developers": [
@@ -73,9 +73,9 @@
       "name": "Ulli Hafner"
     }
   ],
-  "excerpt": "The Metrics Aggregation plugin collects and visualizes metrics from different sources",
-  "gav": "io.jenkins.plugins:metrics-aggregation:0.2.0",
-  "health": 74,
+  "excerpt": "Collects the metrics of different sources (coverage, static analysis, source control) and visualizes them.",
+  "gav": "io.jenkins.plugins:metrics-aggregation:2.182.va_79a_ca_172e88",
+  "health": 76,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/metrics-aggregation-plugin/issues/new/choose",
@@ -86,16 +86,16 @@
   "labels": [],
   "name": "metrics-aggregation",
   "popularity": 36,
-  "previousTimestamp": "2020-03-09T16:52:02.00Z",
-  "previousVersion": "0.1.2",
-  "releaseTimestamp": "2020-03-16T15:41:01.00Z",
-  "requiredCore": "2.150.3",
+  "previousTimestamp": "2020-03-16T15:41:01.00Z",
+  "previousVersion": "0.2.0",
+  "releaseTimestamp": "2026-12-10T14:45:43.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
-  "sha1": "xSIcW0gYiFuYjxkwKiqeZAMkbPo=",
-  "sha256": "fy/7hVnE1QXpn8p5/+kWL+TNRbayYDIRRGz0DaNhoVI=",
-  "size": 17352133,
+  "sha1": "L8SyJr56QxiNoi2d0GlDcAb27IY=",
+  "sha256": "T5jDNNwpas7fhRRbsbZyXX1eQlCoEFtzRX28VF6H89M=",
+  "size": 55889,
   "title": "Metrics Aggregation",
-  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/0.2.0/metrics-aggregation.hpi",
-  "version": "0.2.0",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.182.va_79a_ca_172e88/metrics-aggregation.hpi",
+  "version": "2.182.va_79a_ca_172e88",
   "wiki": "https://plugins.jenkins.io/metrics-aggregation"
 }

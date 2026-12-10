@@ -10,7 +10,7 @@
   ],
   "excerpt": "This plugin is used to call VAddy API from Jenkins.",
   "gav": "org.jenkins-ci.plugins:vaddy-plugin:1.2.8",
-  "health": 50,
+  "health": 11,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19720/vaddy-plugin",
@@ -19,6 +19,7 @@
     }
   ],
   "labels": [
+    "deprecated",
     "external",
     "notifier"
   ],

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 06, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -110,7 +110,7 @@
     }
   ],
   "excerpt": "Allows JUnit-format test results to be published.",
-  "gav": "org.jenkins-ci.plugins:junit:1468.v4c2819b_c82de",
+  "gav": "org.jenkins-ci.plugins:junit:1469.v02de3db_35324",
   "health": 100,
   "issueTrackers": [
     {
@@ -124,16 +124,16 @@
   ],
   "name": "junit",
   "popularity": 226476,
-  "previousTimestamp": "2026-12-01T00:27:23.00Z",
-  "previousVersion": "1467.v1b_59deb_c0280",
-  "releaseTimestamp": "2026-12-06T09:30:13.00Z",
+  "previousTimestamp": "2026-12-06T09:30:13.00Z",
+  "previousVersion": "1468.v4c2819b_c82de",
+  "releaseTimestamp": "2026-12-10T14:28:16.00Z",
   "requiredCore": "2.589",
   "scm": "https://github.com/jenkinsci/junit-plugin",
-  "sha1": "/HF70AlBGZsUCI2gp0NcI/HYzwU=",
-  "sha256": "7R/HBKUtpdc/fNacQcR73qrD+dTGGaqKf+Bmc/KbVq8=",
-  "size": 626442,
+  "sha1": "ER6Xd9MApxPhGwWUH0QNuu3PhjA=",
+  "sha256": "7t9k6aPxXBUivucv+oAi562bhruf09pqQgAJDnmg4Vs=",
+  "size": 626385,
   "title": "JUnit",
-  "url": "https://updates.jenkins.io/download/plugins/junit/1468.v4c2819b_c82de/junit.hpi",
-  "version": "1468.v4c2819b_c82de",
+  "url": "https://updates.jenkins.io/download/plugins/junit/1469.v02de3db_35324/junit.hpi",
+  "version": "1469.v02de3db_35324",
   "wiki": "https://plugins.jenkins.io/junit"
 }

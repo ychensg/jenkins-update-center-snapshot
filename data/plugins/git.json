@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 11, 2026",
+  "buildDate": "Dec 01, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -103,7 +103,7 @@
     }
   ],
   "excerpt": "This plugin integrates <a href=\"https://git-scm.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Git</a> with Jenkins.",
-  "gav": "org.jenkins-ci.plugins:git:5.11.0",
+  "gav": "org.jenkins-ci.plugins:git:5.11.1",
   "health": 100,
   "issueTrackers": [
     {
@@ -118,16 +118,16 @@
   ],
   "name": "git",
   "popularity": 224942,
-  "previousTimestamp": "2026-03-25T20:14:00.00Z",
-  "previousVersion": "5.10.1",
-  "releaseTimestamp": "2026-10-11T11:34:36.00Z",
+  "previousTimestamp": "2026-10-11T11:34:36.00Z",
+  "previousVersion": "5.11.0",
+  "releaseTimestamp": "2026-12-01T14:41:02.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/git-plugin",
-  "sha1": "n05WP6P68Kf3wizo/VouRXy9hBA=",
-  "sha256": "v0Y5q7ZebKIQvQ18ubZXDpNxeJS9zQCLLn5akW3YGPY=",
-  "size": 625223,
+  "sha1": "ad4BFsvg/0KqzoJbMjSd+7uL7dQ=",
+  "sha256": "udfXLZZ7vzXW1RIt5xu2wDDAFWDNPXLQv/MQrRxt9A0=",
+  "size": 627105,
   "title": "Git",
-  "url": "https://updates.jenkins.io/download/plugins/git/5.11.0/git.hpi",
-  "version": "5.11.0",
+  "url": "https://updates.jenkins.io/download/plugins/git/5.11.1/git.hpi",
+  "version": "5.11.1",
   "wiki": "https://plugins.jenkins.io/git"
 }

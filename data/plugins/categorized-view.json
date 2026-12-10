@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 02, 2026",
+  "buildDate": "Dec 09, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -26,7 +26,7 @@
     }
   ],
   "excerpt": "This plugin introduces a new view on which you can create collapsible groups of jobs based on regular expressions.",
-  "gav": "org.jenkins-ci.plugins:categorized-view:253.v8b_9b_e9943885",
+  "gav": "org.jenkins-ci.plugins:categorized-view:254.v85dda_4fb_6c8e",
   "health": 100,
   "issueTrackers": [
     {
@@ -45,16 +45,16 @@
   ],
   "name": "categorized-view",
   "popularity": 3477,
-  "previousTimestamp": "2026-11-26T18:33:12.00Z",
-  "previousVersion": "252.v006658cc05b_b_",
-  "releaseTimestamp": "2026-12-02T07:08:34.00Z",
+  "previousTimestamp": "2026-12-02T07:08:34.00Z",
+  "previousVersion": "253.v8b_9b_e9943885",
+  "releaseTimestamp": "2026-12-09T18:52:12.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/categorized-view-plugin",
-  "sha1": "rmWmQiCRLoj83x1BHSH2SEZthB8=",
-  "sha256": "MJCr+5QvNoYgZcmz1hK5jvvYCO+9V4YvnJhY7P3Tohk=",
-  "size": 52593,
+  "sha1": "/rMJp9sObzu0r0N9Kj15l4Hm8qY=",
+  "sha256": "XYeqffoKnKKXmTM6Y2k70T/A4ov5OyMpihNP3z4VCmA=",
+  "size": 54810,
   "title": "categorized-view",
-  "url": "https://updates.jenkins.io/download/plugins/categorized-view/253.v8b_9b_e9943885/categorized-view.hpi",
-  "version": "253.v8b_9b_e9943885",
+  "url": "https://updates.jenkins.io/download/plugins/categorized-view/254.v85dda_4fb_6c8e/categorized-view.hpi",
+  "version": "254.v85dda_4fb_6c8e",
   "wiki": "https://plugins.jenkins.io/categorized-view"
 }

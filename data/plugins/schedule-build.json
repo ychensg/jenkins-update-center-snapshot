@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jan 16, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -32,8 +32,8 @@
     }
   ],
   "excerpt": "Adds capability to schedule a build for a later point in time.",
-  "gav": "org.jenkins-ci.plugins:schedule-build:696.v0a_b_ec7334c89",
-  "health": 95,
+  "gav": "org.jenkins-ci.plugins:schedule-build:718.v2a_419473b_1a_7",
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/schedule-build-plugin/issues/new/choose",
@@ -46,16 +46,16 @@
   ],
   "name": "schedule-build",
   "popularity": 5632,
-  "previousTimestamp": "2025-05-29T10:42:25.00Z",
-  "previousVersion": "667.vda_a_fe31e1659",
-  "releaseTimestamp": "2026-01-16T19:39:48.00Z",
+  "previousTimestamp": "2026-01-16T19:39:48.00Z",
+  "previousVersion": "696.v0a_b_ec7334c89",
+  "releaseTimestamp": "2026-12-10T12:25:44.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/schedule-build-plugin",
-  "sha1": "0PChJYfjQxn2xYL2OH2BsTCP6Vk=",
-  "sha256": "VyfXdtVs7eKm96lrCRlxrATML0JCpipgA6dJ5X8Yjtg=",
-  "size": 25812,
+  "sha1": "JMaIdCCBvNSNgjfogRFxU4144IY=",
+  "sha256": "D1VlTyBQ1fLgSodHZ7G0x7KM4kPaiXlK96L5Ui9DNNg=",
+  "size": 25830,
   "title": "Schedule Build",
-  "url": "https://updates.jenkins.io/download/plugins/schedule-build/696.v0a_b_ec7334c89/schedule-build.hpi",
-  "version": "696.v0a_b_ec7334c89",
+  "url": "https://updates.jenkins.io/download/plugins/schedule-build/718.v2a_419473b_1a_7/schedule-build.hpi",
+  "version": "718.v2a_419473b_1a_7",
   "wiki": "https://plugins.jenkins.io/schedule-build"
 }

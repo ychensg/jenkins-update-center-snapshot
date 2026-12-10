@@ -49,7 +49,7 @@
   ],
   "excerpt": "This plugin uploads code and libraries to Fortify on Demand.",
   "gav": "org.jenkins-ci.plugins:fortify-on-demand-uploader:8.0.1",
-  "health": 87,
+  "health": 86,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/fortify-on-demand-uploader-plugin/issues/new/choose",

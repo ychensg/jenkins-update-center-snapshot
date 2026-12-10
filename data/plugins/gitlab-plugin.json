@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 09, 2026",
   "compatibleSinceVersion": "1.4.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -41,7 +41,7 @@
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "724.v538c2362b_dfb_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "apache-httpcomponents-client-4-api",
@@ -61,7 +61,7 @@
     {
       "name": "display-url-api",
       "optional": false,
-      "version": "2.217.va_6b_de84cc74b_"
+      "version": "2.226.vff1391f4a_9c4"
     },
     {
       "name": "git-client",
@@ -122,7 +122,7 @@
     }
   ],
   "excerpt": "This plugin allows <a href=\"http://gitlab.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitLab</a> to trigger Jenkins builds and display their results in the GitLab UI.",
-  "gav": "org.jenkins-ci.plugins:gitlab-plugin:1.2175.vf5310a_6ec862",
+  "gav": "org.jenkins-ci.plugins:gitlab-plugin:1.2182.v9eda_64d0244d",
   "health": 100,
   "issueTrackers": [
     {
@@ -136,16 +136,16 @@
   ],
   "name": "gitlab-plugin",
   "popularity": 44901,
-  "previousTimestamp": "2026-11-22T12:02:52.00Z",
-  "previousVersion": "1.2169.v80265e3a_2f4d",
-  "releaseTimestamp": "2026-12-01T13:02:15.00Z",
+  "previousTimestamp": "2026-12-01T13:02:15.00Z",
+  "previousVersion": "1.2175.vf5310a_6ec862",
+  "releaseTimestamp": "2026-12-09T15:29:40.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/gitlab-plugin",
-  "sha1": "TYqergEHZ99hTqreVxqW174K4Vg=",
-  "sha256": "T092soxvUy9TM0EGX+Ujaccas/SN6So2cJthS4S9tgY=",
-  "size": 1989803,
+  "sha1": "j68pxw7thPftvHFuqeE44mdxC14=",
+  "sha256": "OSk7dae+BfVl9tVwq1sXVA2ecZGWBygI5DeuzusjA78=",
+  "size": 1990575,
   "title": "GitLab",
-  "url": "https://updates.jenkins.io/download/plugins/gitlab-plugin/1.2175.vf5310a_6ec862/gitlab-plugin.hpi",
-  "version": "1.2175.vf5310a_6ec862",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-plugin/1.2182.v9eda_64d0244d/gitlab-plugin.hpi",
+  "version": "1.2182.v9eda_64d0244d",
   "wiki": "https://plugins.jenkins.io/gitlab-plugin"
 }

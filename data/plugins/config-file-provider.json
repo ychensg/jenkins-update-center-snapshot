@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 27, 2026",
+  "buildDate": "Dec 01, 2026",
   "compatibleSinceVersion": "2.15",
   "defaultBranch": "master",
   "dependencies": [
@@ -71,7 +71,7 @@
     }
   ],
   "excerpt": "Ability to provide configuration files (e.g. settings.xml for maven, XML, groovy, custom files,...) loaded through the UI which will be copied to the job workspace.",
-  "gav": "org.jenkins-ci.plugins:config-file-provider:1015.v4567853b_8df9",
+  "gav": "org.jenkins-ci.plugins:config-file-provider:1016.v45ec4d9795b_c",
   "health": 100,
   "issueTrackers": [
     {
@@ -87,16 +87,16 @@
   ],
   "name": "config-file-provider",
   "popularity": 91966,
-  "previousTimestamp": "2026-06-12T15:57:01.00Z",
-  "previousVersion": "1013.v73c323e52b_1f",
-  "releaseTimestamp": "2026-11-27T18:23:27.00Z",
+  "previousTimestamp": "2026-11-27T18:23:27.00Z",
+  "previousVersion": "1015.v4567853b_8df9",
+  "releaseTimestamp": "2026-12-01T11:43:43.00Z",
   "requiredCore": "2.555.1",
   "scm": "https://github.com/jenkinsci/config-file-provider-plugin",
-  "sha1": "TJsMrLjsiF8TeJoDpujzbldmkm0=",
-  "sha256": "AK0uoSLxGIrUMYwTaXHc3JcEqHI2HjrQiu9HnYULejg=",
-  "size": 208085,
+  "sha1": "JBKt+zdg/Nb5ckbfAK+EFN43dd0=",
+  "sha256": "T0S7nerQKzj/9PPLzQAgbgylKG8xdVTaQT9YDvzDdWU=",
+  "size": 214662,
   "title": "Config File Provider",
-  "url": "https://updates.jenkins.io/download/plugins/config-file-provider/1015.v4567853b_8df9/config-file-provider.hpi",
-  "version": "1015.v4567853b_8df9",
+  "url": "https://updates.jenkins.io/download/plugins/config-file-provider/1016.v45ec4d9795b_c/config-file-provider.hpi",
+  "version": "1016.v45ec4d9795b_c",
   "wiki": "https://plugins.jenkins.io/config-file-provider"
 }
