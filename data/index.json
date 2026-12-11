@@ -509,6 +509,7 @@
   "conjur-simple-integration": "conjur-simple-integration.json",
   "console-badge": "console-badge.json",
   "console-column-plugin": "console-column-plugin.json",
+  "console-log-text-replacer": "console-log-text-replacer.json",
   "console-navigation": "console-navigation.json",
   "console-tail": "console-tail.json",
   "consul": "consul.json",

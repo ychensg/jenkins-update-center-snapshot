@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 14, 2026",
+  "buildDate": "Dec 11, 2026",
   "compatibleSinceVersion": "4.1.0",
   "defaultBranch": "develop",
   "dependencies": [
@@ -117,7 +117,7 @@
     }
   ],
   "excerpt": "This plugin allows Jenkins to provision dynamic worker nodes on Google Compute Engine.",
-  "gav": "org.jenkins-ci.plugins:google-compute-engine:4.833.v2f71f6b_b_1809",
+  "gav": "org.jenkins-ci.plugins:google-compute-engine:4.842.ve53fcb_b_1fa_1e",
   "health": 97,
   "issueTrackers": [
     {
@@ -136,16 +136,16 @@
   ],
   "name": "google-compute-engine",
   "popularity": 1305,
-  "previousTimestamp": "2026-10-12T18:15:44.00Z",
-  "previousVersion": "4.829.v42a_59a_59831b_",
-  "releaseTimestamp": "2026-11-14T19:29:08.00Z",
+  "previousTimestamp": "2026-11-14T19:29:08.00Z",
+  "previousVersion": "4.833.v2f71f6b_b_1809",
+  "releaseTimestamp": "2026-12-11T05:32:52.00Z",
   "requiredCore": "2.516.3",
   "scm": "https://github.com/jenkinsci/google-compute-engine-plugin",
-  "sha1": "Jy2fK4M54xeXx3vZb9HvwZd4BXc=",
-  "sha256": "5yrJwGTdeMKnsEcqk/rsWAnsu+U9BNh0GkmwzdU0qzE=",
-  "size": 4504725,
+  "sha1": "LaWhKiC3uG1nsTG+i6jQ4/wd3mM=",
+  "sha256": "AQT0vcY0mg6HsN4ur8gZ9Cv4MYmdI8dAnJ7KYxl6sU0=",
+  "size": 4505023,
   "title": "Google Compute Engine",
-  "url": "https://updates.jenkins.io/download/plugins/google-compute-engine/4.833.v2f71f6b_b_1809/google-compute-engine.hpi",
-  "version": "4.833.v2f71f6b_b_1809",
+  "url": "https://updates.jenkins.io/download/plugins/google-compute-engine/4.842.ve53fcb_b_1fa_1e/google-compute-engine.hpi",
+  "version": "4.842.ve53fcb_b_1fa_1e",
   "wiki": "https://plugins.jenkins.io/google-compute-engine"
 }

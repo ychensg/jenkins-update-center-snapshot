@@ -23,6 +23,17 @@
     },
     {
       "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "vidhumahajan",
+      "name": "Vidhu"
+    },
+    {
+      "developerId": "ambarox",
+      "name": "Lasitha"
+    },
+    {
+      "developerId": "ayyYoSam"
     }
   ],
   "excerpt": "This plugin makes it possible to deploy artifacts from workspace to output directories.",

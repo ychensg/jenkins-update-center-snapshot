@@ -42,7 +42,7 @@
   ],
   "excerpt": "Allows Jenkins to act as a Git server.",
   "gav": "org.jenkins-ci.plugins:git-server:137.ve0060b_432302",
-  "health": 94,
+  "health": 93,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17613/git-server",

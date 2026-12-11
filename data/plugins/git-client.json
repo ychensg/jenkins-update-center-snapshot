@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 02, 2026",
+  "buildDate": "Dec 11, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -68,7 +68,7 @@
     }
   ],
   "excerpt": "Utility plugin for Git support in Jenkins",
-  "gav": "org.jenkins-ci.plugins:git-client:6.7.2",
+  "gav": "org.jenkins-ci.plugins:git-client:6.7.3",
   "health": 100,
   "issueTrackers": [
     {
@@ -83,16 +83,16 @@
   ],
   "name": "git-client",
   "popularity": 226361,
-  "previousTimestamp": "2026-11-12T16:54:00.00Z",
-  "previousVersion": "6.7.1",
-  "releaseTimestamp": "2026-12-02T10:22:21.00Z",
+  "previousTimestamp": "2026-12-02T10:22:21.00Z",
+  "previousVersion": "6.7.2",
+  "releaseTimestamp": "2026-12-11T03:34:29.00Z",
   "requiredCore": "2.516.3",
   "scm": "https://github.com/jenkinsci/git-client-plugin",
-  "sha1": "Y6GG2uwKymqpTD25UwtXSlgPuQA=",
-  "sha256": "SS+f7VHl5inweh1b/UZSJN23U3XAztqf5EzaSLrpCB0=",
-  "size": 4065452,
+  "sha1": "jaV9RdNNu5qCgOuEpAisRGeeI3E=",
+  "sha256": "FWWFu51aZjw1iPttB06eJrhdmT3tZ5SxbQPlEOghxiI=",
+  "size": 4065625,
   "title": "Git client",
-  "url": "https://updates.jenkins.io/download/plugins/git-client/6.7.2/git-client.hpi",
-  "version": "6.7.2",
+  "url": "https://updates.jenkins.io/download/plugins/git-client/6.7.3/git-client.hpi",
+  "version": "6.7.3",
   "wiki": "https://plugins.jenkins.io/git-client"
 }

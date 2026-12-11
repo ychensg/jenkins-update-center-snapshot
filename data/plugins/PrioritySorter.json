@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jun 10, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -20,7 +20,7 @@
     {
       "name": "cloudbees-folder",
       "optional": true,
-      "version": "6.1053.vd62fb_b_f7367b_"
+      "version": "6.1073.va_7888eb_dd514"
     },
     {
       "name": "matrix-project",
@@ -57,8 +57,8 @@
     }
   ],
   "excerpt": "This plugin allows for the build queue to be sorted based on pre-assigned priorities for each job.",
-  "gav": "org.jenkins-ci.plugins:PrioritySorter:936.937.v5581d0b_2ccb_a_",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:PrioritySorter:965.ve5ee01b_a_a_2b_7",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/priority-sorter-plugin/issues/new/choose",
@@ -75,16 +75,16 @@
   ],
   "name": "PrioritySorter",
   "popularity": 4041,
-  "previousTimestamp": "2026-01-29T17:53:15.00Z",
-  "previousVersion": "936.v2c01c6b_84449",
-  "releaseTimestamp": "2026-06-10T02:00:35.00Z",
-  "requiredCore": "2.504.3",
+  "previousTimestamp": "2026-06-10T02:00:35.00Z",
+  "previousVersion": "936.937.v5581d0b_2ccb_a_",
+  "releaseTimestamp": "2026-12-10T16:53:17.00Z",
+  "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/priority-sorter-plugin",
-  "sha1": "Ye1WBCeLNps7qurN65BtQDU3RVU=",
-  "sha256": "jP/X3Ug+rCPibP6KlIVDa3LBayoaU+tTiGhs89NJb4c=",
-  "size": 117800,
+  "sha1": "x4LDJ75HKYbh2J5ajXUpqcos6cQ=",
+  "sha256": "1udU/CkyrTeldjNsZw0LCHcNKdpb9pkXdCiUK3JmSCs=",
+  "size": 117822,
   "title": "Priority Sorter",
-  "url": "https://updates.jenkins.io/download/plugins/PrioritySorter/936.937.v5581d0b_2ccb_a_/PrioritySorter.hpi",
-  "version": "936.937.v5581d0b_2ccb_a_",
+  "url": "https://updates.jenkins.io/download/plugins/PrioritySorter/965.ve5ee01b_a_a_2b_7/PrioritySorter.hpi",
+  "version": "965.ve5ee01b_a_a_2b_7",
   "wiki": "https://plugins.jenkins.io/PrioritySorter"
 }

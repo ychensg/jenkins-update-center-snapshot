@@ -1,11 +1,11 @@
 {
-  "buildDate": "Jun 08, 2026",
+  "buildDate": "Dec 11, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.19.0-104.v12125f33a_255"
+      "version": "3.20.0-109.ve43756e2d2b_4"
     },
     {
       "name": "apache-httpcomponents-client-4-api",
@@ -15,7 +15,7 @@
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.18.3-402.v74c4eb_f122b_2"
+      "version": "2.21.1-428.vf8dd988fa_d8d"
     }
   ],
   "developers": [
@@ -24,9 +24,9 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://github.com/jfrog/artifactory-client-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Artifactory Client</a> (v2.21.2) for other plugins.",
-  "gav": "io.jenkins.plugins:artifactory-client-api:2.21.2-166.v56e395cd41e0",
-  "health": 97,
+  "excerpt": "This plugin provides the <a href=\"https://github.com/jfrog/artifactory-client-java\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Artifactory Client</a> (v2.22.0) for other plugins.",
+  "gav": "io.jenkins.plugins:artifactory-client-api:2.22.0-179.v0363c7a_b_b_108",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/artifactory-client-api-plugin/issues/new/choose",
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "artifactory-client-api",
   "popularity": 456,
-  "previousTimestamp": "2026-06-08T13:24:43.00Z",
-  "previousVersion": "2.19.0-164.v8fb_60fde97da_",
-  "releaseTimestamp": "2026-06-08T14:01:06.00Z",
-  "requiredCore": "2.492.3",
+  "previousTimestamp": "2026-06-08T14:01:06.00Z",
+  "previousVersion": "2.21.2-166.v56e395cd41e0",
+  "releaseTimestamp": "2026-12-11T07:59:35.00Z",
+  "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/artifactory-client-api-plugin",
-  "sha1": "KBC9E1d2wr6nQs2+112W3lvXUIg=",
-  "sha256": "BvAxHvNxZ9lC0SWqtmYwmdqsUBy99/APLqdKaDgp0CE=",
-  "size": 7090333,
+  "sha1": "j69kS0b4zAq7YRxEASmj2h22Sv0=",
+  "sha256": "ewpsqdlikEJmj9JJmiBdcgB/X+fM+SEC/3tunLnUx9E=",
+  "size": 7090227,
   "title": "Artifactory Client API",
-  "url": "https://updates.jenkins.io/download/plugins/artifactory-client-api/2.21.2-166.v56e395cd41e0/artifactory-client-api.hpi",
-  "version": "2.21.2-166.v56e395cd41e0",
+  "url": "https://updates.jenkins.io/download/plugins/artifactory-client-api/2.22.0-179.v0363c7a_b_b_108/artifactory-client-api.hpi",
+  "version": "2.22.0-179.v0363c7a_b_b_108",
   "wiki": "https://plugins.jenkins.io/artifactory-client-api"
 }

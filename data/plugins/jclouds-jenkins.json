@@ -1,67 +1,67 @@
 {
-  "buildDate": "Apr 18, 2026",
+  "buildDate": "Dec 11, 2026",
   "compatibleSinceVersion": "2.9",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "eddsa-api",
       "optional": false,
-      "version": "0.3.0.1-19.vc432d923e5ee"
+      "version": "0.3.0.1-29.v67e9a_1c969b_b_"
     },
     {
       "name": "gson-api",
       "optional": false,
-      "version": "2.13.2-173.va_a_092315913c"
+      "version": "2.15.0-212.v085f60a_8093b_"
     },
     {
       "name": "jakarta-activation-api",
       "optional": false,
-      "version": "2.1.3-2"
+      "version": "2.1.4-1"
     },
     {
       "name": "jakarta-mail-api",
       "optional": false,
-      "version": "2.1.3-3"
+      "version": "2.1.5-1"
     },
     {
       "name": "snakeyaml-api",
       "optional": false,
-      "version": "2.5-149.v72471e9c6371"
+      "version": "2.7-152.vc672728cf536"
     },
     {
       "name": "bouncycastle-api",
       "optional": false,
-      "version": "2.30.1.81-264.v95c79c0e772c"
+      "version": "2.30.1.87-312.v7904f076cdfd"
     },
     {
       "name": "cloud-stats",
       "optional": false,
-      "version": "377.vd8a_6c953e98e"
+      "version": "423.v63f017a_f582c"
     },
     {
       "name": "config-file-provider",
       "optional": false,
-      "version": "988.v0461fcc2b_9d1"
+      "version": "1015.v4567853b_8df9"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1447.v4cb_b_539b_5321"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "ssh-credentials",
       "optional": false,
-      "version": "361.vb_f6760818e8c"
+      "version": "372.va_250881b_08cd"
     },
     {
       "name": "ssh-slaves",
       "optional": false,
-      "version": "3.1071.v0d059c7b_c555"
+      "version": "3.1097.v868116049892"
     },
     {
       "name": "trilead-api",
       "optional": false,
-      "version": "2.209.v0e69b_c43c245"
+      "version": "2.284.v1974ea_324382"
     }
   ],
   "developers": [
@@ -75,8 +75,8 @@
     }
   ],
   "excerpt": "Allows Jenkins to build using Cloud Servers via JClouds.",
-  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.45",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.46",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16529/jclouds-jenkins",
@@ -91,16 +91,16 @@
   ],
   "name": "jclouds-jenkins",
   "popularity": 398,
-  "previousTimestamp": "2026-03-05T22:58:23.00Z",
-  "previousVersion": "2.44",
-  "releaseTimestamp": "2026-04-18T08:10:21.00Z",
-  "requiredCore": "2.492.3",
+  "previousTimestamp": "2026-04-18T08:10:21.00Z",
+  "previousVersion": "2.45",
+  "releaseTimestamp": "2026-12-11T13:06:53.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/jclouds-plugin",
-  "sha1": "KDbH7G3kkIFYcbsOMA2524Wn4fs=",
-  "sha256": "3h2Po2/PrxG/jcND1o7c2/JT2FszjNhY10R+pQe7rnI=",
-  "size": 13320527,
+  "sha1": "hGgNRAK8KOxWCejyfW4X+zDY1LM=",
+  "sha256": "jSX3Rm4eGh66mbBbnwS4UVmsAcJs1kfR8F0OBUd5kEA=",
+  "size": 13387416,
   "title": "JClouds",
-  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.45/jclouds-jenkins.hpi",
-  "version": "2.45",
+  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.46/jclouds-jenkins.hpi",
+  "version": "2.46",
   "wiki": "https://plugins.jenkins.io/jclouds-jenkins"
 }

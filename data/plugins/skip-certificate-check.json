@@ -6,11 +6,15 @@
     {
       "developerId": "markewaite",
       "name": "Mark Waite"
+    },
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
     }
   ],
   "excerpt": "This is a plugin that makes JVM bypass all HTTPS certificate checks. Convenient if you deal with self-signed certificates and so on. Use with caution.",
   "gav": "org.jenkins-ci.plugins:skip-certificate-check:50.vcfa_cdb_b_27312",
-  "health": 80,
+  "health": 93,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/skip-certificate-check-plugin/issues/new/choose",
@@ -19,7 +23,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "misc"
   ],
   "name": "skip-certificate-check",

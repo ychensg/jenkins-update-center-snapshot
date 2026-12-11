@@ -1,0 +1,35 @@
+{
+  "buildDate": "Dec 11, 2026",
+  "defaultBranch": "master",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1322.v857eeeea_9902"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "tzach_solomon",
+      "name": "Tzach Solomon"
+    }
+  ],
+  "excerpt": "Replaces or removes configured text from Jenkins build console output.",
+  "gav": "com.tzachsolomon.jenkins.plugins:console-log-text-replacer:22.v7959e4c5a_51b_",
+  "health": 96,
+  "labels": [],
+  "name": "console-log-text-replacer",
+  "popularity": 0,
+  "previousTimestamp": "2026-12-10T21:24:54.00Z",
+  "previousVersion": "16.v54ef6329b_488",
+  "releaseTimestamp": "2026-12-11T12:41:00.00Z",
+  "requiredCore": "2.426.3",
+  "scm": "https://github.com/jenkinsci/console-log-text-replacer-plugin",
+  "sha1": "64ZyVTM/OYu5gmxOQAFa/neilB4=",
+  "sha256": "3ZWvnI2Uaii78gBVLcP5PaNrpVoyng4wdX7qBs0WmSs=",
+  "size": 248753,
+  "title": "ConsoleLogTextReplacer",
+  "url": "https://updates.jenkins.io/download/plugins/console-log-text-replacer/22.v7959e4c5a_51b_/console-log-text-replacer.hpi",
+  "version": "22.v7959e4c5a_51b_",
+  "wiki": "https://plugins.jenkins.io/console-log-text-replacer"
+}

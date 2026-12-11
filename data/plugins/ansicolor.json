@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 09, 2026",
+  "buildDate": "Dec 11, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -53,8 +53,8 @@
     }
   ],
   "excerpt": "Adds ANSI coloring to the Console Output",
-  "gav": "org.jenkins-ci.plugins:ansicolor:542.v03d235fee02d",
-  "health": 97,
+  "gav": "org.jenkins-ci.plugins:ansicolor:550.vea_b_2a_a_7859b_4",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/ansicolor-plugin/issues/new/choose",
@@ -72,16 +72,16 @@
   ],
   "name": "ansicolor",
   "popularity": 44544,
-  "previousTimestamp": "2026-01-02T21:06:31.00Z",
-  "previousVersion": "536.v13fa_b_860c267",
-  "releaseTimestamp": "2026-08-09T21:14:28.00Z",
+  "previousTimestamp": "2026-12-11T14:21:32.00Z",
+  "previousVersion": "547.v8d6a_42764f13",
+  "releaseTimestamp": "2026-12-11T15:18:42.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/ansicolor-plugin",
-  "sha1": "35qcIj2s6ynrlCQPxw+ojEFaFe4=",
-  "sha256": "+fsAMicipJKwFFjbDhj/0vxby0H/mGCr144/9aW+feg=",
-  "size": 68317,
+  "sha1": "2h8mAxE9Voc71ul119OrYenzqlQ=",
+  "sha256": "4rx3YRM+K8/0lt5RpCEp7RK8l53jiTtF0Jgwcy0DU9Q=",
+  "size": 69890,
   "title": "AnsiColor",
-  "url": "https://updates.jenkins.io/download/plugins/ansicolor/542.v03d235fee02d/ansicolor.hpi",
-  "version": "542.v03d235fee02d",
+  "url": "https://updates.jenkins.io/download/plugins/ansicolor/550.vea_b_2a_a_7859b_4/ansicolor.hpi",
+  "version": "550.vea_b_2a_a_7859b_4",
   "wiki": "https://plugins.jenkins.io/ansicolor"
 }

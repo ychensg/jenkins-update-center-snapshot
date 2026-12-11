@@ -1,13 +1,13 @@
 {
   "connection_check_url": "https://www.google.com/",
-  "content_changed_at": "2026-12-10T14:54:29Z",
-  "content_sha256": "49bfebb0b56ef2c4254074dd4f7b9587752ddee17013829bd51cddd5af7ded89",
+  "content_changed_at": "2026-12-11T15:54:51Z",
+  "content_sha256": "8bdf40d08ed4e7d4e76fa95b047fdc339b60aae087771c3df21528a15a14195e",
   "core_build_date": "Dec 08, 2026",
   "core_version": "2.594",
   "deprecation_count": 268,
-  "etag": "\"7f23908632093200464f72a8e2a0b675\"",
-  "last_modified": "Thu, 10 Dec 2026 14:51:29 GMT",
-  "plugin_count": 2139,
+  "etag": "\"91748feb2a1bb94b60ef3b7ed0a964c2\"",
+  "last_modified": "Fri, 11 Dec 2026 15:49:59 GMT",
+  "plugin_count": 2140,
   "source": "https://updates.jenkins.io/update-center.json",
   "warning_count": 1597
 }

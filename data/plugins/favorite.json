@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 16, 2026",
+  "buildDate": "Dec 10, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -65,7 +65,7 @@
     }
   ],
   "excerpt": "This plugin allows users to favorite a job.",
-  "gav": "org.jvnet.hudson.plugins:favorite:2.275.v84e8229f6164",
+  "gav": "org.jvnet.hudson.plugins:favorite:2.281.vb_6ff730d4fb_3",
   "health": 100,
   "issueTrackers": [
     {
@@ -82,16 +82,16 @@
   ],
   "name": "favorite",
   "popularity": 61546,
-  "previousTimestamp": "2026-04-30T21:50:04.00Z",
-  "previousVersion": "2.267.vb_90d08408081",
-  "releaseTimestamp": "2026-11-16T12:56:18.00Z",
-  "requiredCore": "2.562",
+  "previousTimestamp": "2026-11-16T12:56:18.00Z",
+  "previousVersion": "2.275.v84e8229f6164",
+  "releaseTimestamp": "2026-12-10T21:13:03.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/favorite-plugin",
-  "sha1": "d4QpJy5N1r5JlZ2R6wcO11Wfczg=",
-  "sha256": "fekLlSH7MRcpsK1376VnPmAgQ8XbrsjBmiEOEpWjY0w=",
-  "size": 33118,
+  "sha1": "/Ic25BNulkDXJZypTDOEvXZ1Vk8=",
+  "sha256": "8Rv9IgWLQniaN417tMBm3XboLlnz+1zjBkOnbbE6MPA=",
+  "size": 33068,
   "title": "Favorite",
-  "url": "https://updates.jenkins.io/download/plugins/favorite/2.275.v84e8229f6164/favorite.hpi",
-  "version": "2.275.v84e8229f6164",
+  "url": "https://updates.jenkins.io/download/plugins/favorite/2.281.vb_6ff730d4fb_3/favorite.hpi",
+  "version": "2.281.vb_6ff730d4fb_3",
   "wiki": "https://plugins.jenkins.io/favorite"
 }
