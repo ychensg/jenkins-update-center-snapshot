@@ -2,7 +2,12 @@
   "buildDate": "Aug 11, 2023",
   "defaultBranch": "main",
   "dependencies": [],
-  "developers": [],
+  "developers": [
+    {
+      "developerId": "redersoft",
+      "name": "Caleb"
+    }
+  ],
   "excerpt": "Provides editable choice parameter feature",
   "gav": "io.jenkins.plugins:editable-choice:71.v02a291ebbe45",
   "health": 80,

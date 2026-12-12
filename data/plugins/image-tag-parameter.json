@@ -20,7 +20,7 @@
   ],
   "excerpt": "Lets you specify a set of (container) image tag that can be picked from as a build parameter.<br /> Use Docker Registry HTTP API V2 to retrieve tags.",
   "gav": "org.jenkins-ci.plugins:image-tag-parameter:3.1",
-  "health": 94,
+  "health": 93,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26531/image-tag-parameter",

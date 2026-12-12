@@ -1,11 +1,11 @@
 {
-  "buildDate": "Nov 09, 2026",
+  "buildDate": "Dec 11, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "apache-httpcomponents-client-5-api",
       "optional": false,
-      "version": "5.6.4-207.vd5b_a_c15e4de5"
+      "version": "5.6.5-209.vd1010d57ee17"
     },
     {
       "name": "asm-api",
@@ -25,12 +25,12 @@
     {
       "name": "gson-api",
       "optional": false,
-      "version": "2.14.0-201.v8eefe5515533"
+      "version": "2.15.0-212.v085f60a_8093b_"
     },
     {
       "name": "jackson3-api",
       "optional": false,
-      "version": "3.2.4-103.vf5a_b_3f4ea_cec"
+      "version": "3.3.0-106.v7fce5d2b_e547"
     },
     {
       "name": "json-api",
@@ -40,7 +40,7 @@
     {
       "name": "json-path-api",
       "optional": false,
-      "version": "3.0.0-218.vcd4dd1355de2"
+      "version": "3.0.0-236.v4298487c9d01"
     },
     {
       "name": "plugin-util-api",
@@ -50,7 +50,7 @@
     {
       "name": "jsoup",
       "optional": false,
-      "version": "1.23.2-106.v1161f282b_eb_f"
+      "version": "1.24.1-112.va_e71e68b_60f9"
     }
   ],
   "developers": [
@@ -60,7 +60,7 @@
     }
   ],
   "excerpt": "A library wrapped into a Jenkins plugin to read static analysis reports into a Java object model. It is used by Jenkins&#39; warnings plugin to visualize the warnings of individual builds.",
-  "gav": "io.jenkins.plugins:analysis-model-api:14.21.0-1046.vb_feb_1256ee9f",
+  "gav": "io.jenkins.plugins:analysis-model-api:14.22.0-1066.vb_4c7092d0579",
   "health": 96,
   "issueTrackers": [
     {
@@ -74,16 +74,16 @@
   ],
   "name": "analysis-model-api",
   "popularity": 19408,
-  "previousTimestamp": "2026-11-08T16:08:01.00Z",
-  "previousVersion": "14.21.0-1044.v62c6b_f41fb_91",
-  "releaseTimestamp": "2026-11-09T14:23:51.00Z",
+  "previousTimestamp": "2026-11-09T14:23:51.00Z",
+  "previousVersion": "14.21.0-1046.vb_feb_1256ee9f",
+  "releaseTimestamp": "2026-12-11T17:08:41.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/analysis-model-api-plugin",
-  "sha1": "JFrpd8f+mmiv8ibzMOqPRwwRI68=",
-  "sha256": "/2/LGAIUTM0jhbvb1Vs3/jTerb4tr0ZehAi6uF+UvAU=",
-  "size": 18332583,
+  "sha1": "7G9D5spsod6cFA1eGKOeaWUeW6k=",
+  "sha256": "oS4Mpg4iqpHOQVlviZNWweCJxln2hVpFh+HUoycFBmY=",
+  "size": 18345350,
   "title": "Analysis Model API",
-  "url": "https://updates.jenkins.io/download/plugins/analysis-model-api/14.21.0-1046.vb_feb_1256ee9f/analysis-model-api.hpi",
-  "version": "14.21.0-1046.vb_feb_1256ee9f",
+  "url": "https://updates.jenkins.io/download/plugins/analysis-model-api/14.22.0-1066.vb_4c7092d0579/analysis-model-api.hpi",
+  "version": "14.22.0-1066.vb_4c7092d0579",
   "wiki": "https://plugins.jenkins.io/analysis-model-api"
 }

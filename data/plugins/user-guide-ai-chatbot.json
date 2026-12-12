@@ -49,7 +49,7 @@
   ],
   "excerpt": "TODO",
   "gav": "io.jenkins.plugins:user-guide-ai-chatbot:125.v99dc70ec72a_f",
-  "health": 94,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues/new/choose",

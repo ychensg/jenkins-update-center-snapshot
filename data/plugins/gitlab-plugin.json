@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 09, 2026",
+  "buildDate": "Dec 12, 2026",
   "compatibleSinceVersion": "1.4.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -122,7 +122,7 @@
     }
   ],
   "excerpt": "This plugin allows <a href=\"http://gitlab.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitLab</a> to trigger Jenkins builds and display their results in the GitLab UI.",
-  "gav": "org.jenkins-ci.plugins:gitlab-plugin:1.2182.v9eda_64d0244d",
+  "gav": "org.jenkins-ci.plugins:gitlab-plugin:1.2183.vd2f9ec892b_0a_",
   "health": 100,
   "issueTrackers": [
     {
@@ -136,16 +136,16 @@
   ],
   "name": "gitlab-plugin",
   "popularity": 44901,
-  "previousTimestamp": "2026-12-01T13:02:15.00Z",
-  "previousVersion": "1.2175.vf5310a_6ec862",
-  "releaseTimestamp": "2026-12-09T15:29:40.00Z",
+  "previousTimestamp": "2026-12-09T15:29:40.00Z",
+  "previousVersion": "1.2182.v9eda_64d0244d",
+  "releaseTimestamp": "2026-12-12T12:58:33.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/gitlab-plugin",
-  "sha1": "j68pxw7thPftvHFuqeE44mdxC14=",
-  "sha256": "OSk7dae+BfVl9tVwq1sXVA2ecZGWBygI5DeuzusjA78=",
-  "size": 1990575,
+  "sha1": "wnG51PJW2atUzLbca8Il7y16jfw=",
+  "sha256": "kJXY/9bD9ytV+O9aafyGpnx9KYwbj1mk5PuZvJ+g0zg=",
+  "size": 1990592,
   "title": "GitLab",
-  "url": "https://updates.jenkins.io/download/plugins/gitlab-plugin/1.2182.v9eda_64d0244d/gitlab-plugin.hpi",
-  "version": "1.2182.v9eda_64d0244d",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-plugin/1.2183.vd2f9ec892b_0a_/gitlab-plugin.hpi",
+  "version": "1.2183.vd2f9ec892b_0a_",
   "wiki": "https://plugins.jenkins.io/gitlab-plugin"
 }

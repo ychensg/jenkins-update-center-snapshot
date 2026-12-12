@@ -30,7 +30,7 @@
   ],
   "excerpt": "Integrates Sec1 Security scanning into your CI/CD pipeline, enabling teams to identify vulnerabilities and security issues early in the development lifecycle.",
   "gav": "io.jenkins.plugins:secone-sca-sast-security-scanner:70.va_6031538a_9a_6",
-  "health": 100,
+  "health": 98,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29523/secone-sca-sast-security-scanner",

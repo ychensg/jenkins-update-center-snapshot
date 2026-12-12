@@ -34,7 +34,7 @@
   ],
   "excerpt": "Add the ability to test your code dependencies for vulnerabilities against Snyk database",
   "gav": "io.snyk.plugins:snyk-security-scanner:5.0.1",
-  "health": 93,
+  "health": 92,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23045/snyk-security-scanner",

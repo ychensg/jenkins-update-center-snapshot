@@ -12,6 +12,10 @@
     {
       "developerId": "surenpi",
       "name": "Rick"
+    },
+    {
+      "developerId": "xianpeng",
+      "name": "Xinapeng Shen"
     }
   ],
   "excerpt": "Jenkins Core 及其插件的简体中文语言包&#xff0c;由 <a href=\"https://jenkins-zh.cn/about\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins 中文社区</a>维护。",

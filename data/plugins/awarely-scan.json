@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 16, 2026",
+  "buildDate": "Dec 11, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -40,7 +40,7 @@
     }
   ],
   "excerpt": "Collect private SBOMs on Linux agents, check package versions with Awarely Monitor, and explicitly synchronize a configured inventory source. Supports npm, Python, Java, other Syft ecosystems, Linux hosts and existing CycloneDX inventories. Verified tools, Jenkins credentials, assessment coverage and build policies are managed without interactive prompts.",
-  "gav": "io.jenkins.plugins:awarely-scan:18.v7f17b_86cf4b_8",
+  "gav": "io.jenkins.plugins:awarely-scan:21.v712606b_cd236",
   "health": 100,
   "issueTrackers": [
     {
@@ -55,14 +55,16 @@
   ],
   "name": "awarely-scan",
   "popularity": 0,
-  "releaseTimestamp": "2026-10-16T22:48:34.00Z",
+  "previousTimestamp": "2026-10-16T22:48:34.00Z",
+  "previousVersion": "18.v7f17b_86cf4b_8",
+  "releaseTimestamp": "2026-12-11T18:44:04.00Z",
   "requiredCore": "2.580.1",
   "scm": "https://github.com/jenkinsci/awarely-scan-plugin",
-  "sha1": "Fhw0vQQXfljPVaJ+y7kxwJcfy1M=",
-  "sha256": "pzLGB5VhHWHUHR7EkbmkqwfMW4Y4zCEbtnHFe3LSA44=",
-  "size": 94356,
+  "sha1": "Yk4iEAY9FK5OAJ5QHzu+P8PmEjA=",
+  "sha256": "FSkJczRIHN537RV7zkJI2EJY288KVAdHXN0ApE3sOMg=",
+  "size": 94355,
   "title": "Awarely Scan",
-  "url": "https://updates.jenkins.io/download/plugins/awarely-scan/18.v7f17b_86cf4b_8/awarely-scan.hpi",
-  "version": "18.v7f17b_86cf4b_8",
+  "url": "https://updates.jenkins.io/download/plugins/awarely-scan/21.v712606b_cd236/awarely-scan.hpi",
+  "version": "21.v712606b_cd236",
   "wiki": "https://plugins.jenkins.io/awarely-scan"
 }

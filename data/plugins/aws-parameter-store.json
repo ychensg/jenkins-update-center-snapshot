@@ -1,16 +1,37 @@
 {
-  "buildDate": "Jan 05, 2020",
+  "buildDate": "Dec 12, 2026",
+  "compatibleSinceVersion": "2.0.0",
   "defaultBranch": "master",
   "dependencies": [
     {
-      "name": "aws-credentials",
+      "name": "aws-java-sdk2-core",
       "optional": false,
-      "version": "1.23"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
-      "name": "aws-java-sdk",
+      "name": "aws-java-sdk2-ssm",
       "optional": false,
-      "version": "1.11.264"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
+    },
+    {
+      "name": "aws-credentials",
+      "optional": false,
+      "version": "265.v8422a_f384cd9"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "728.v902a_273b_8947"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1521.v1e4763284417"
+    },
+    {
+      "name": "structs",
+      "optional": false,
+      "version": "362.va_b_695ef4fdf9"
     }
   ],
   "developers": [
@@ -20,8 +41,8 @@
     }
   ],
   "excerpt": "Add AWS Parameter Store values to the environment",
-  "gav": "org.jenkins-ci.plugins:aws-parameter-store:1.2.2",
-  "health": 79,
+  "gav": "org.jenkins-ci.plugins:aws-parameter-store:2.0.0",
+  "health": 65,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23534/aws-parameter-store",
@@ -32,16 +53,16 @@
   "labels": [],
   "name": "aws-parameter-store",
   "popularity": 1324,
-  "previousTimestamp": "2018-11-04T15:44:03.00Z",
-  "previousVersion": "1.2.1",
-  "releaseTimestamp": "2020-01-05T17:33:09.00Z",
-  "requiredCore": "1.625.3",
+  "previousTimestamp": "2020-01-05T17:33:09.00Z",
+  "previousVersion": "1.2.2",
+  "releaseTimestamp": "2026-12-12T13:28:03.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/aws-parameter-store-plugin",
-  "sha1": "gji1IMZ5hS8A5+YXywl6jB0BOtA=",
-  "sha256": "bUDzx5vvdyQ4QYkW3C2UtO46UVR5v0yCWWUNrWFh71w=",
-  "size": 45286,
+  "sha1": "vnVdGB43JX7t1HrXa9+079W83SI=",
+  "sha256": "tWilSelCo+5iLtei2292oVCuQMPuGias12QVP9Q/+kc=",
+  "size": 25823,
   "title": "AWS Parameter Store Build Wrapper",
-  "url": "https://updates.jenkins.io/download/plugins/aws-parameter-store/1.2.2/aws-parameter-store.hpi",
-  "version": "1.2.2",
+  "url": "https://updates.jenkins.io/download/plugins/aws-parameter-store/2.0.0/aws-parameter-store.hpi",
+  "version": "2.0.0",
   "wiki": "https://plugins.jenkins.io/aws-parameter-store"
 }

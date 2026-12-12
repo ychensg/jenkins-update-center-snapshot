@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 07, 2026",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,12 +25,12 @@
     {
       "name": "coverage-model-api",
       "optional": false,
-      "version": "0.86.0-13.v16ea_05ef2429"
+      "version": "0.88.0-17.v8a_fa_c27e804c"
     },
     {
       "name": "data-tables-api",
       "optional": false,
-      "version": "2.3.8-1647.vb_492e141cc87"
+      "version": "2.3.8-1673.vf661a_d2c895c"
     },
     {
       "name": "echarts-api",
@@ -61,6 +61,11 @@
       "name": "jquery3-api",
       "optional": false,
       "version": "3.7.1-687.v68d468e40b_30"
+    },
+    {
+      "name": "metrics-aggregation",
+      "optional": true,
+      "version": "2.247.vb_cc7a_3174fb_e"
     },
     {
       "name": "plugin-util-api",
@@ -110,7 +115,7 @@
     }
   ],
   "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
-  "gav": "io.jenkins.plugins:coverage:4.3658.v99c44c55d30c",
+  "gav": "io.jenkins.plugins:coverage:4.3664.v9284a_2f2f93a_",
   "health": 96,
   "issueTrackers": [
     {
@@ -122,16 +127,16 @@
   "labels": [],
   "name": "coverage",
   "popularity": 16940,
-  "previousTimestamp": "2026-12-03T15:15:10.00Z",
-  "previousVersion": "4.3656.v4dcd9f3b_9d61",
-  "releaseTimestamp": "2026-12-07T08:21:04.00Z",
+  "previousTimestamp": "2026-12-11T19:25:52.00Z",
+  "previousVersion": "4.3660.v0cdb_924a_e6ea_",
+  "releaseTimestamp": "2026-12-12T09:46:34.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-plugin",
-  "sha1": "UkRUmBlj6RJ7VBlQ/YR2u9naeHk=",
-  "sha256": "GZ8cNfy4FakjH8VY1P/11IwNDmxiZ4jOpVA0wqXTmrI=",
-  "size": 441455,
+  "sha1": "6fRNko71R6yKpjpZRox38r3E1p4=",
+  "sha256": "9aLBAClBloNPlBHe1qMgEkaWN9Dt82t5aFae633eZQY=",
+  "size": 452363,
   "title": "Coverage",
-  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3658.v99c44c55d30c/coverage.hpi",
-  "version": "4.3658.v99c44c55d30c",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3664.v9284a_2f2f93a_/coverage.hpi",
+  "version": "4.3664.v9284a_2f2f93a_",
   "wiki": "https://plugins.jenkins.io/coverage"
 }

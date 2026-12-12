@@ -20,7 +20,7 @@
   ],
   "excerpt": "This plugin displays an icon representing the cause of a build.",
   "gav": "org.jenkins-ci.plugins:buildtriggerbadge:343.vb_693d3ceda_44",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/buildtriggerbadge-plugin/issues/new/choose",

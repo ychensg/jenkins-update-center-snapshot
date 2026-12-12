@@ -1,8 +1,13 @@
 {
-  "buildDate": "Dec 10, 2026",
+  "buildDate": "Dec 11, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
+    {
+      "name": "snakeyaml-api",
+      "optional": false,
+      "version": "2.7-152.vc672728cf536"
+    },
     {
       "name": "jackson2-api",
       "optional": false,
@@ -26,7 +31,7 @@
     }
   ],
   "excerpt": "Extend build and project page with extended results in XML format",
-  "gav": "org.jenkins-ci.plugins:summary_report:135.va_c88cb_7c0da_5",
+  "gav": "org.jenkins-ci.plugins:summary_report:137.vb_6e9d2db_1a_a_a_",
   "health": 75,
   "issueTrackers": [
     {
@@ -45,16 +50,16 @@
   ],
   "name": "summary_report",
   "popularity": 1248,
-  "previousTimestamp": "2026-12-10T14:37:45.00Z",
-  "previousVersion": "134.v0578f2a_a_c112",
-  "releaseTimestamp": "2026-12-10T18:43:52.00Z",
+  "previousTimestamp": "2026-12-10T18:43:52.00Z",
+  "previousVersion": "135.va_c88cb_7c0da_5",
+  "releaseTimestamp": "2026-12-11T15:48:56.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/summary_report-plugin",
-  "sha1": "dWnZts8sqNy3Bb8a3i/mf4VKmHw=",
-  "sha256": "eEKJd7/DKTj6+fKNfcILvaAojyMlydm5v+criQofsFU=",
-  "size": 61293,
+  "sha1": "KWNUPfEgMfxX3f6GkhUKvxSwaUY=",
+  "sha256": "ETS3RCe6ND5NKKjDmTW+ckrXpYdR30qPJcoM9voU6yM=",
+  "size": 65807,
   "title": "Summary Display",
-  "url": "https://updates.jenkins.io/download/plugins/summary_report/135.va_c88cb_7c0da_5/summary_report.hpi",
-  "version": "135.va_c88cb_7c0da_5",
+  "url": "https://updates.jenkins.io/download/plugins/summary_report/137.vb_6e9d2db_1a_a_a_/summary_report.hpi",
+  "version": "137.vb_6e9d2db_1a_a_a_",
   "wiki": "https://plugins.jenkins.io/summary_report"
 }

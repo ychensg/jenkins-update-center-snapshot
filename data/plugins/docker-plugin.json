@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 09, 2026",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -89,7 +89,7 @@
     }
   ],
   "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docker</a> containers. Runs builds in isolated, disposable environments.",
-  "gav": "io.jenkins.docker:docker-plugin:1342.vc8ff127c2759",
+  "gav": "io.jenkins.docker:docker-plugin:1344.vf22651fa_1d8b_",
   "health": 100,
   "issueTrackers": [
     {
@@ -105,16 +105,16 @@
   ],
   "name": "docker-plugin",
   "popularity": 35353,
-  "previousTimestamp": "2026-12-09T14:40:31.00Z",
-  "previousVersion": "1341.vec85b_688e83b_",
-  "releaseTimestamp": "2026-12-09T16:35:27.00Z",
+  "previousTimestamp": "2026-12-09T16:35:27.00Z",
+  "previousVersion": "1342.vc8ff127c2759",
+  "releaseTimestamp": "2026-12-12T05:52:21.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/docker-plugin",
-  "sha1": "KLkvTS2jfENWqX3zAZqkoC6iZNg=",
-  "sha256": "feSR/TAXMX7Xmdgi12IXtSLAXwHyNPqqWpRiLJCUNjg=",
-  "size": 3339437,
+  "sha1": "t5LmeZF84iRUz486gUeFrzJEtvM=",
+  "sha256": "vFS66hTNR44CL+jhwpbpnQ5xRS4vPyvkFsD9CfUwdno=",
+  "size": 3340762,
   "title": "Docker",
-  "url": "https://updates.jenkins.io/download/plugins/docker-plugin/1342.vc8ff127c2759/docker-plugin.hpi",
-  "version": "1342.vc8ff127c2759",
+  "url": "https://updates.jenkins.io/download/plugins/docker-plugin/1344.vf22651fa_1d8b_/docker-plugin.hpi",
+  "version": "1344.vf22651fa_1d8b_",
   "wiki": "https://plugins.jenkins.io/docker-plugin"
 }

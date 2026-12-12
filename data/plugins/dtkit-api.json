@@ -16,7 +16,7 @@
   ],
   "excerpt": "This plugin exposes the DTKit 2 APIs to other Jenkins plugins.",
   "gav": "org.jenkins-ci.plugins:dtkit-api:3.0.3",
-  "health": 85,
+  "health": 84,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16031/dtkit-api",
