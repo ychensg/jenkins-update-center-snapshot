@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 11, 2023",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -9,8 +9,8 @@
     }
   ],
   "excerpt": "Provides editable choice parameter feature",
-  "gav": "io.jenkins.plugins:editable-choice:71.v02a291ebbe45",
-  "health": 80,
+  "gav": "io.jenkins.plugins:editable-choice:78.v6e8311af39fb",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28633/editable-choice",
@@ -19,21 +19,22 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
-    "parameter"
+    "parameter",
+    "pipeline",
+    "ui"
   ],
   "name": "editable-choice",
   "popularity": 961,
-  "previousTimestamp": "2023-05-04T05:57:06.00Z",
-  "previousVersion": "67.vdbb90decdfea",
-  "releaseTimestamp": "2023-08-11T07:15:54.00Z",
-  "requiredCore": "2.361.4",
+  "previousTimestamp": "2023-08-11T07:15:54.00Z",
+  "previousVersion": "71.v02a291ebbe45",
+  "releaseTimestamp": "2026-12-12T22:42:16.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/editable-choice-plugin",
-  "sha1": "UR6gQPK8eDhKCGWrWWW1yl5jWbU=",
-  "sha256": "ZEiBAN3Ei80QWGofyIiWlb/XRbVMJ1r88uuDWkcZlXo=",
-  "size": 23357,
+  "sha1": "gtMk04ydiFwWGfT67TsCpO04a2U=",
+  "sha256": "O3cX7XB3rdNO9lN2XCH7J+Gsdi4fekp94v2jjBa5dVI=",
+  "size": 23558,
   "title": "Editable Choice",
-  "url": "https://updates.jenkins.io/download/plugins/editable-choice/71.v02a291ebbe45/editable-choice.hpi",
-  "version": "71.v02a291ebbe45",
+  "url": "https://updates.jenkins.io/download/plugins/editable-choice/78.v6e8311af39fb/editable-choice.hpi",
+  "version": "78.v6e8311af39fb",
   "wiki": "https://plugins.jenkins.io/editable-choice"
 }

@@ -33,6 +33,7 @@
   "labels": [
     "api-plugin",
     "library",
+    "page-decorator",
     "ui"
   ],
   "name": "jquery",

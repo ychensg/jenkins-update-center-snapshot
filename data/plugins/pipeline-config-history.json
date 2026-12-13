@@ -33,7 +33,7 @@
   ],
   "excerpt": "Saves a copy of a pipeline's configuration on each pipeline config change.",
   "gav": "org.jenkins-ci.plugins:pipeline-config-history:146.v7284d664f15c",
-  "health": 70,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/pipeline-config-history-plugin/issues/new/choose",

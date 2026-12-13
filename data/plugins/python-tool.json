@@ -25,14 +25,11 @@
     }
   ],
   "labels": [
-    "agent",
     "builder",
     "buildwrapper",
-    "cli",
     "configuration-as-code",
     "pipeline",
-    "python",
-    "windows"
+    "python"
   ],
   "name": "python-tool",
   "popularity": 0,

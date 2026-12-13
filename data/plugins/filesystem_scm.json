@@ -1,5 +1,5 @@
 {
-  "buildDate": "Apr 09, 2026",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -29,8 +29,8 @@
     }
   ],
   "excerpt": "File System SCM",
-  "gav": "hudson.plugins.filesystem_scm:filesystem_scm:140.v4b_9cf7539443",
-  "health": 72,
+  "gav": "hudson.plugins.filesystem_scm:filesystem_scm:147.v7b_0cc6df422c",
+  "health": 75,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15698/filesystem_scm",
@@ -44,16 +44,16 @@
   ],
   "name": "filesystem_scm",
   "popularity": 1154,
-  "previousTimestamp": "2025-12-02T12:20:06.00Z",
-  "previousVersion": "136.v5d460f6eb_d86",
-  "releaseTimestamp": "2026-04-09T22:02:45.00Z",
+  "previousTimestamp": "2026-04-09T22:02:45.00Z",
+  "previousVersion": "140.v4b_9cf7539443",
+  "releaseTimestamp": "2026-12-12T22:51:47.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/filesystem_scm-plugin",
-  "sha1": "Fb/bT4l//BhfCjhWW4574PaP8oY=",
-  "sha256": "7KVLbyWr1ZPQ1YmJIB+4DNsyxg0qwWo6BUi2MwYksv4=",
-  "size": 59972,
+  "sha1": "v8KDNF6gJ8kpT/+ltub+VqQUpz8=",
+  "sha256": "Vj8KQZ/lvI1tcnzO+XekHi1jlm9qfD2RjstMa7h2ZL8=",
+  "size": 59966,
   "title": "File System SCM",
-  "url": "https://updates.jenkins.io/download/plugins/filesystem_scm/140.v4b_9cf7539443/filesystem_scm.hpi",
-  "version": "140.v4b_9cf7539443",
+  "url": "https://updates.jenkins.io/download/plugins/filesystem_scm/147.v7b_0cc6df422c/filesystem_scm.hpi",
+  "version": "147.v7b_0cc6df422c",
   "wiki": "https://plugins.jenkins.io/filesystem_scm"
 }

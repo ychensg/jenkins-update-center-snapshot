@@ -24,7 +24,7 @@
   ],
   "excerpt": "This plugin improves the formatting of the Pipeline Steps view for better readability.",
   "gav": "io.jenkins.plugins:better-pipeline-flowgraph-table:1.8.v7718fd869731",
-  "health": 75,
+  "health": 74,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/better-pipeline-flowgraph-table-plugin/issues/new/choose",

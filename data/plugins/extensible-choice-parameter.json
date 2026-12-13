@@ -26,7 +26,9 @@
     }
   ],
   "labels": [
-    "parameter"
+    "groovy-related",
+    "parameter",
+    "ui"
   ],
   "name": "extensible-choice-parameter",
   "popularity": 12336,

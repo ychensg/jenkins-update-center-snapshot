@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 22, 2023",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -18,9 +18,9 @@
       "name": "Xinapeng Shen"
     }
   ],
-  "excerpt": "Jenkins Core 及其插件的简体中文语言包&#xff0c;由 <a href=\"https://jenkins-zh.cn/about\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jenkins 中文社区</a>维护。",
-  "gav": "org.jenkins-ci.plugins:localization-zh-cn:371.v23851f835d6b_",
-  "health": 82,
+  "excerpt": "Jenkins Core 及其插件的简体中文语言包&#xff0c;由社区维护。",
+  "gav": "org.jenkins-ci.plugins:localization-zh-cn:390.v5108421663e8",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/localization-zh-cn-plugin/issues/new/choose",
@@ -38,16 +38,16 @@
   ],
   "name": "localization-zh-cn",
   "popularity": 53996,
-  "previousTimestamp": "2023-08-22T08:15:37.00Z",
-  "previousVersion": "368.veb_f31a_a_a_8eda_",
-  "releaseTimestamp": "2023-08-22T08:23:23.00Z",
+  "previousTimestamp": "2023-08-22T08:23:23.00Z",
+  "previousVersion": "371.v23851f835d6b_",
+  "releaseTimestamp": "2026-12-12T22:08:17.00Z",
   "requiredCore": "2.387.3",
   "scm": "https://github.com/jenkinsci/localization-zh-cn-plugin",
-  "sha1": "bwju2gcCQvD5VCB4DU5MkLNieWE=",
-  "sha256": "NOL90jYYnX7Q1/g/tX9PBzLZOSfPjUcdbg4nB8kjb6E=",
-  "size": 569475,
+  "sha1": "IOqam52J3C+HObZ1Lf+IuAgfe+g=",
+  "sha256": "ghIKWwzWffWZ7TjyMLbDcEWIsLYQHc7i5ZH4l9uEI2U=",
+  "size": 591316,
   "title": "Localization: Chinese (Simplified)",
-  "url": "https://updates.jenkins.io/download/plugins/localization-zh-cn/371.v23851f835d6b_/localization-zh-cn.hpi",
-  "version": "371.v23851f835d6b_",
+  "url": "https://updates.jenkins.io/download/plugins/localization-zh-cn/390.v5108421663e8/localization-zh-cn.hpi",
+  "version": "390.v5108421663e8",
   "wiki": "https://plugins.jenkins.io/localization-zh-cn"
 }

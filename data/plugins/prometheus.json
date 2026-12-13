@@ -18,6 +18,11 @@
       "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
+      "name": "workflow-durable-task-step",
+      "optional": false,
+      "version": "1479.v56e587f413a_7"
+    },
+    {
       "name": "workflow-job",
       "optional": false,
       "version": "1571.1580.v18e46842c125"
@@ -54,7 +59,7 @@
     }
   ],
   "excerpt": "Jenkins Prometheus Plugin expose an endpoint (default /prometheus) with metrics where a Prometheus Server can scrape.",
-  "gav": "org.jenkins-ci.plugins:prometheus:882.v12b_99068a_529",
+  "gav": "org.jenkins-ci.plugins:prometheus:886.v7c990f6321f3",
   "health": 96,
   "issueTrackers": [
     {
@@ -69,16 +74,16 @@
   ],
   "name": "prometheus",
   "popularity": 17263,
-  "previousTimestamp": "2026-11-12T11:47:20.00Z",
-  "previousVersion": "873.v054598e6e84d",
-  "releaseTimestamp": "2026-12-12T09:32:55.00Z",
+  "previousTimestamp": "2026-12-12T09:32:55.00Z",
+  "previousVersion": "882.v12b_99068a_529",
+  "releaseTimestamp": "2026-12-12T16:07:06.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/prometheus-plugin",
-  "sha1": "ocZxeDpiQBUhIi4GiXa8dnufJjM=",
-  "sha256": "3lX/n0y5ZF4MkZObGRre/GXwt/A/H53CDidLc/t3BaE=",
-  "size": 303926,
+  "sha1": "3xFVtbe8hkw7hiYEGdeQ6UKNF88=",
+  "sha256": "YfeCQCH3mN+HauZh5JeZTkMa6srjfIoLZ8pK7Etpdzc=",
+  "size": 307518,
   "title": "Prometheus metrics",
-  "url": "https://updates.jenkins.io/download/plugins/prometheus/882.v12b_99068a_529/prometheus.hpi",
-  "version": "882.v12b_99068a_529",
+  "url": "https://updates.jenkins.io/download/plugins/prometheus/886.v7c990f6321f3/prometheus.hpi",
+  "version": "886.v7c990f6321f3",
   "wiki": "https://plugins.jenkins.io/prometheus"
 }

@@ -23,7 +23,8 @@
     }
   ],
   "labels": [
-    "misc"
+    "misc",
+    "security"
   ],
   "name": "skip-certificate-check",
   "popularity": 5218,

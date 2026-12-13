@@ -20,7 +20,7 @@
   ],
   "excerpt": "This plugin provides handling for <a href=\"https://dotnet.microsoft.com/download/dotnet-core\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">.NET SDKs</a> (Core and 5.0&#43;) as global tools in Jenkins. Includes a build wrapper and several convenience builders.",
   "gav": "io.jenkins.plugins:dotnet-sdk:1.4.0",
-  "health": 83,
+  "health": 82,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27245/dotnet-sdk",

@@ -42,7 +42,7 @@
   ],
   "excerpt": "Add AWS Parameter Store values to the environment",
   "gav": "org.jenkins-ci.plugins:aws-parameter-store:2.0.0",
-  "health": 65,
+  "health": 85,
   "issueTrackers": [
     {
       "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23534/aws-parameter-store",

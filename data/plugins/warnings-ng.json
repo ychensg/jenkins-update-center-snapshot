@@ -170,7 +170,7 @@
     }
   ],
   "excerpt": "Collects compiler warnings or issues reported by static analysis tools and visualizes the results. It has built-in support for many compilers (cpp, clang, java, ...) and tools (spotbugs, pmd, checkstyle, eslint, phpstan, ...), see the list of <a href=\"https://github.com/jenkinsci/warnings-ng-plugin/blob/main/SUPPORTED-FORMATS.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">supported report formats</a>.",
-  "gav": "io.jenkins.plugins:warnings-ng:13.10506.v47fc1561d54f",
+  "gav": "io.jenkins.plugins:warnings-ng:13.10509.v9c4b_7cb_7cf88",
   "health": 96,
   "issueTrackers": [
     {
@@ -182,16 +182,16 @@
   "labels": [],
   "name": "warnings-ng",
   "popularity": 18389,
-  "previousTimestamp": "2026-12-04T13:58:56.00Z",
-  "previousVersion": "13.10497.v65d1b_8b_eee1c",
-  "releaseTimestamp": "2026-12-12T09:56:04.00Z",
+  "previousTimestamp": "2026-12-12T09:56:04.00Z",
+  "previousVersion": "13.10506.v47fc1561d54f",
+  "releaseTimestamp": "2026-12-12T19:11:46.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/warnings-ng-plugin",
-  "sha1": "+Hq/BYUjnUf38Q6HNdYnJypyvOc=",
-  "sha256": "ALTDPFxj1O7utB6IA+5YJ1nJznO+icrTkESwGGpYK6w=",
-  "size": 10995474,
+  "sha1": "+4NL6A/e+KE98cxM0CB4xOBWASI=",
+  "sha256": "GMSAvfv6UhvM6o3gfKEuFwoUrs8xLriO1onOke1V/c8=",
+  "size": 10996138,
   "title": "Warnings",
-  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10506.v47fc1561d54f/warnings-ng.hpi",
-  "version": "13.10506.v47fc1561d54f",
+  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10509.v9c4b_7cb_7cf88/warnings-ng.hpi",
+  "version": "13.10509.v9c4b_7cb_7cf88",
   "wiki": "https://plugins.jenkins.io/warnings-ng"
 }

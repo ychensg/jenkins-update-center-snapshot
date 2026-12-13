@@ -35,9 +35,7 @@
   ],
   "labels": [
     "listview-column",
-    "pipeline",
-    "ui",
-    "view"
+    "ui"
   ],
   "name": "built-on-column",
   "popularity": 14299,

@@ -29,7 +29,9 @@
     }
   ],
   "labels": [
-    "buildwrapper"
+    "builder",
+    "buildwrapper",
+    "configuration-as-code"
   ],
   "name": "golang",
   "popularity": 4109,

@@ -1,16 +1,16 @@
 {
-  "buildDate": "Jun 13, 2024",
+  "buildDate": "Dec 12, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "2.4"
+      "version": "724.v538c2362b_dfb_"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "2.6.1.1"
+      "version": "1511.v2e3cb_0008ef0"
     }
   ],
   "developers": [
@@ -20,8 +20,8 @@
     }
   ],
   "excerpt": "This plugin allows Jenkins to run SQLPlus (or SQL*Plus) scripts on Jenkins.",
-  "gav": "org.jenkins-ci.plugins:sqlplus-script-runner:3.0.1",
-  "health": 80,
+  "gav": "org.jenkins-ci.plugins:sqlplus-script-runner:4.0.1",
+  "health": 91,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/sqlplus-script-runner-plugin/issues/new/choose",
@@ -39,16 +39,16 @@
   ],
   "name": "sqlplus-script-runner",
   "popularity": 1343,
-  "previousTimestamp": "2023-10-08T03:48:32.00Z",
-  "previousVersion": "3.0.0",
-  "releaseTimestamp": "2024-06-13T13:39:28.00Z",
-  "requiredCore": "2.414.2",
+  "previousTimestamp": "2026-12-12T18:04:46.00Z",
+  "previousVersion": "4.0.0",
+  "releaseTimestamp": "2026-12-12T19:11:46.00Z",
+  "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/sqlplus-script-runner-plugin",
-  "sha1": "8V/4+qo5Zz3Azrp8YUQA08dv3sQ=",
-  "sha256": "2u6YAGuLbjyrvNljzJ28Id6FGNqXmt5p1yj/ZQDldXI=",
-  "size": 42224,
+  "sha1": "vzI0dDe+dIfsNsJnt9OqGssbOzU=",
+  "sha256": "z6ZEdUafeqV/gYANP4870K94BdZKiKcntPkoeZYdfNY=",
+  "size": 46010,
   "title": "SQLPlus Script Runner",
-  "url": "https://updates.jenkins.io/download/plugins/sqlplus-script-runner/3.0.1/sqlplus-script-runner.hpi",
-  "version": "3.0.1",
+  "url": "https://updates.jenkins.io/download/plugins/sqlplus-script-runner/4.0.1/sqlplus-script-runner.hpi",
+  "version": "4.0.1",
   "wiki": "https://plugins.jenkins.io/sqlplus-script-runner"
 }

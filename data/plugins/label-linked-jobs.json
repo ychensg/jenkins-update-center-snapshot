@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 04, 2026",
+  "buildDate": "Dec 13, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "matrix-project",
       "optional": true,
-      "version": "917.v22eda_817646e"
+      "version": "954.v656d2cf610c4"
     },
     {
       "name": "nodelabelparameter",
@@ -32,7 +32,7 @@
     }
   ],
   "excerpt": "A plugin to facilitate maintenance when using numerous/complex labels.",
-  "gav": "org.jenkins-ci.plugins:label-linked-jobs:124.v288a_e860a_7fa_",
+  "gav": "org.jenkins-ci.plugins:label-linked-jobs:126.vc876563a_3612",
   "health": 94,
   "issueTrackers": [
     {
@@ -47,16 +47,16 @@
   ],
   "name": "label-linked-jobs",
   "popularity": 1085,
-  "previousTimestamp": "2020-12-18T06:33:37.00Z",
-  "previousVersion": "6.0.1",
-  "releaseTimestamp": "2026-12-04T15:57:34.00Z",
-  "requiredCore": "2.555.3",
+  "previousTimestamp": "2026-12-04T15:57:34.00Z",
+  "previousVersion": "124.v288a_e860a_7fa_",
+  "releaseTimestamp": "2026-12-13T13:13:39.00Z",
+  "requiredCore": "2.580.1",
   "scm": "https://github.com/jenkinsci/label-linked-jobs-plugin",
-  "sha1": "JkFAaWyc9pTQumw7P3fqDmRkkG0=",
-  "sha256": "9dAKxFji/yhWQFVoaWqnCGBgJVipLBALAOheuc3YSIE=",
-  "size": 53600,
+  "sha1": "K1G4dzW+Wr3peX/7o4RLk4BTgH4=",
+  "sha256": "NMJWUM0vk0ZGKkaY01r5UZ1sAbLyaTemdVlv58XIyLQ=",
+  "size": 53689,
   "title": "Label Linked Jobs",
-  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/124.v288a_e860a_7fa_/label-linked-jobs.hpi",
-  "version": "124.v288a_e860a_7fa_",
+  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/126.vc876563a_3612/label-linked-jobs.hpi",
+  "version": "126.vc876563a_3612",
   "wiki": "https://plugins.jenkins.io/label-linked-jobs"
 }

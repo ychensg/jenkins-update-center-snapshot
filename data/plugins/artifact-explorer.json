@@ -25,11 +25,10 @@
     }
   ],
   "labels": [
-    "fingerprint",
-    "post-build",
+    "configuration-as-code",
+    "page-decorator",
     "report",
-    "ui",
-    "view"
+    "ui"
   ],
   "name": "artifact-explorer",
   "popularity": 0,

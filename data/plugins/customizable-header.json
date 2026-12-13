@@ -1,12 +1,12 @@
 {
-  "buildDate": "Aug 24, 2026",
+  "buildDate": "Dec 13, 2026",
   "compatibleSinceVersion": "54",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "caffeine-api",
       "optional": false,
-      "version": "3.2.4-208.v7e2da_a_7db_82b_"
+      "version": "3.3.1-214.v18eb_56b_34920"
     },
     {
       "name": "custom-folder-icon",
@@ -31,12 +31,12 @@
     {
       "name": "cloudbees-folder",
       "optional": false,
-      "version": "6.1106.v3a_d9a_6d2465e"
+      "version": "6.1107.v31f8955765c8"
     },
     {
       "name": "favorite",
       "optional": true,
-      "version": "2.263.v941d21defef7"
+      "version": "2.275.v84e8229f6164"
     }
   ],
   "developers": [
@@ -46,8 +46,8 @@
     }
   ],
   "excerpt": "This plugin allows to customize the appearance of the header of Jenkins.<br />",
-  "gav": "io.jenkins.plugins:customizable-header:330.v8a_8d87511ea_1",
-  "health": 97,
+  "gav": "io.jenkins.plugins:customizable-header:375.vf605ee420c9f",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/customizable-header-plugin/issues/new/choose",
@@ -61,16 +61,16 @@
   ],
   "name": "customizable-header",
   "popularity": 5192,
-  "previousTimestamp": "2026-03-25T20:36:20.00Z",
-  "previousVersion": "295.v2544b_ca_19b_97",
-  "releaseTimestamp": "2026-08-24T09:20:30.00Z",
-  "requiredCore": "2.555.3",
+  "previousTimestamp": "2026-08-24T09:20:30.00Z",
+  "previousVersion": "330.v8a_8d87511ea_1",
+  "releaseTimestamp": "2026-12-13T00:41:14.00Z",
+  "requiredCore": "2.585",
   "scm": "https://github.com/jenkinsci/customizable-header-plugin",
-  "sha1": "2tBPWkjo27SRmP9n7GLoDJ4FD4I=",
-  "sha256": "0IOdMGWnKH1qyN/8zwL2PjH1fYmXHfs2zH72NzaMh4M=",
-  "size": 182066,
+  "sha1": "nl1B8/BsRuqQlI8OCYZRjlqVVWs=",
+  "sha256": "78mM/Dhxbzo3/tvYpU7Y9MsEP5AoNOcQyL3yLS5bers=",
+  "size": 187939,
   "title": "Customizable Header",
-  "url": "https://updates.jenkins.io/download/plugins/customizable-header/330.v8a_8d87511ea_1/customizable-header.hpi",
-  "version": "330.v8a_8d87511ea_1",
+  "url": "https://updates.jenkins.io/download/plugins/customizable-header/375.vf605ee420c9f/customizable-header.hpi",
+  "version": "375.vf605ee420c9f",
   "wiki": "https://plugins.jenkins.io/customizable-header"
 }

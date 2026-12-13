@@ -46,6 +46,7 @@
   ],
   "labels": [
     "builder",
+    "configuration-as-code",
     "pipeline",
     "test"
   ],
