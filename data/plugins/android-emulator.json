@@ -40,9 +40,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15725/android-emulator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15725"
+      "reportUrl": "https://github.com/jenkinsci/android-emulator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/android-emulator-plugin/issues"
     }
   ],
   "labels": [

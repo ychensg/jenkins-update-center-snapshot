@@ -13,9 +13,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21689/ibm-security-appscanstandard-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21689"
+      "reportUrl": "https://github.com/jenkinsci/ibm-security-appscanstandard-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ibm-security-appscanstandard-scanner-plugin/issues"
     }
   ],
   "labels": [

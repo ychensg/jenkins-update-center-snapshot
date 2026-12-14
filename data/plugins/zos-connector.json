@@ -20,9 +20,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20638/zos-connector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20638"
+      "reportUrl": "https://github.com/jenkinsci/zos-connector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zos-connector-plugin/issues"
     }
   ],
   "labels": [

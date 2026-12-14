@@ -43,9 +43,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20844/publish-over-dropbox",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20844"
+      "reportUrl": "https://github.com/jenkinsci/publish-over-dropbox-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/publish-over-dropbox-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16107/escaped-markup-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16107"
+      "reportUrl": "https://github.com/jenkinsci/escaped-markup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/escaped-markup-plugin/issues"
     }
   ],
   "labels": [

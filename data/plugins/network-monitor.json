@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16125/network-monitor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16125"
+      "reportUrl": "https://github.com/jenkinsci/network-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/network-monitor-plugin/issues"
     }
   ],
   "labels": [

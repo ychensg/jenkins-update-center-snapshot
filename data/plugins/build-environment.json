@@ -13,9 +13,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17667/build-environment",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17667"
+      "reportUrl": "https://github.com/jenkinsci/build-environment-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-environment-plugin/issues"
     }
   ],
   "labels": [

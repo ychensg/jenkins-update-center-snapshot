@@ -28,9 +28,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15831/maven-info",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15831"
+      "reportUrl": "https://github.com/jenkinsci/maven-info-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-info-plugin/issues"
     }
   ],
   "labels": [

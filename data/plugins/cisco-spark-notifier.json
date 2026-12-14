@@ -47,11 +47,6 @@
       "reportUrl": "https://github.com/jenkinsci/cisco-spark-notifier-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/cisco-spark-notifier-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21826/cisco-spark-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21826"
     }
   ],
   "labels": [

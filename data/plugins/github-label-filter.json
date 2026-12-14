@@ -24,11 +24,6 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27244/github-label-filter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27244"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/github-label-filter-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/github-label-filter-plugin/issues"

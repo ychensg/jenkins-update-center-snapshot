@@ -19,9 +19,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27253/wattspeed",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27253"
+      "reportUrl": "https://github.com/jenkinsci/wattspeed-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wattspeed-plugin/issues"
     }
   ],
   "labels": [],

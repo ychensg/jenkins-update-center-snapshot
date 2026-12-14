@@ -23,9 +23,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23549/log-file-filter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23549"
+      "reportUrl": "https://github.com/jenkinsci/log-file-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/log-file-filter-plugin/issues"
     }
   ],
   "labels": [

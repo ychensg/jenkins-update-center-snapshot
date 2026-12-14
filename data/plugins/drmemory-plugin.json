@@ -23,9 +23,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16540/drmemory-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16540"
+      "reportUrl": "https://github.com/jenkinsci/drmemory-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/drmemory-plugin/issues"
     }
   ],
   "labels": [

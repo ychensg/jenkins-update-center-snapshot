@@ -39,9 +39,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19721/google-play-android-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19721"
+      "reportUrl": "https://github.com/jenkinsci/google-play-android-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-play-android-publisher-plugin/issues"
     }
   ],
   "labels": [

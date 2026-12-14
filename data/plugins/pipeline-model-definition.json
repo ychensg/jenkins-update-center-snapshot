@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 12, 2026",
+  "buildDate": "Dec 14, 2026",
   "compatibleSinceVersion": "1.6.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -91,17 +91,17 @@
     {
       "name": "pipeline-model-api",
       "optional": false,
-      "version": "2.2293.v6e7193cec599"
+      "version": "2.2296.vdf475b_647b_d8"
     },
     {
       "name": "pipeline-model-extensions",
       "optional": false,
-      "version": "2.2293.v6e7193cec599"
+      "version": "2.2296.vdf475b_647b_d8"
     },
     {
       "name": "pipeline-stage-tags-metadata",
       "optional": false,
-      "version": "2.2293.v6e7193cec599"
+      "version": "2.2296.vdf475b_647b_d8"
     }
   ],
   "developers": [
@@ -147,7 +147,7 @@
     }
   ],
   "excerpt": "An opinionated, declarative Pipeline.",
-  "gav": "org.jenkinsci.plugins:pipeline-model-definition:2.2293.v6e7193cec599",
+  "gav": "org.jenkinsci.plugins:pipeline-model-definition:2.2296.vdf475b_647b_d8",
   "health": 96,
   "issueTrackers": [
     {
@@ -162,16 +162,16 @@
   ],
   "name": "pipeline-model-definition",
   "popularity": 217301,
-  "previousTimestamp": "2026-06-06T23:25:07.00Z",
-  "previousVersion": "2.2291.v2934911987b_6",
-  "releaseTimestamp": "2026-08-12T20:37:54.00Z",
+  "previousTimestamp": "2026-08-12T20:37:54.00Z",
+  "previousVersion": "2.2293.v6e7193cec599",
+  "releaseTimestamp": "2026-12-14T13:10:07.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
-  "sha1": "0qBLsRBiToL4CNPvUlmuA0RsOkw=",
-  "sha256": "n09i4KE/78nFc2ogrVEkryoyQ1cpT9jqjY+Ei3xJf5I=",
-  "size": 985672,
+  "sha1": "m8H8ujpNTRWoYc58ezAjvLTyCBA=",
+  "sha256": "FB6amzufZgFwOZchKggPu8xCVhL2aMpc0/4e+loQ/W4=",
+  "size": 985864,
   "title": "Pipeline: Declarative",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-definition/2.2293.v6e7193cec599/pipeline-model-definition.hpi",
-  "version": "2.2293.v6e7193cec599",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-definition/2.2296.vdf475b_647b_d8/pipeline-model-definition.hpi",
+  "version": "2.2296.vdf475b_647b_d8",
   "wiki": "https://plugins.jenkins.io/pipeline-model-definition"
 }

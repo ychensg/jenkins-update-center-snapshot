@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16112/flashlog-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16112"
+      "reportUrl": "https://github.com/jenkinsci/flashlog-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flashlog-plugin/issues"
     }
   ],
   "labels": [

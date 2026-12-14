@@ -137,9 +137,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23724/alauda-devops-sync",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23724"
+      "reportUrl": "https://github.com/jenkinsci/alauda-devops-sync-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/alauda-devops-sync-plugin/issues"
     }
   ],
   "labels": [],

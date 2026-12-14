@@ -107,11 +107,7 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21428/cloudbees-bitbucket-branch-source",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21428"
-    },
-    {
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-branch-source-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/bitbucket-branch-source-plugin/issues"
     }

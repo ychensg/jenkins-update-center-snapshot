@@ -35,9 +35,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21974/jira-steps",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21974"
+      "reportUrl": "https://github.com/jenkinsci/jira-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jira-steps-plugin/issues"
     }
   ],
   "labels": [

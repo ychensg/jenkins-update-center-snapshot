@@ -33,9 +33,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15623/template-project",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15623"
+      "reportUrl": "https://github.com/jenkinsci/template-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/template-project-plugin/issues"
     }
   ],
   "labels": [

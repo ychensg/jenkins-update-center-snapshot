@@ -84,9 +84,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23741/netsparker-cloud-scan",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23741"
+      "reportUrl": "https://github.com/jenkinsci/netsparker-cloud-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/netsparker-cloud-scan-plugin/issues"
     }
   ],
   "labels": [],

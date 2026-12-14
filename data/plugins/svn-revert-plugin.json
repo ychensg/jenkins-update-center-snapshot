@@ -34,9 +34,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16921/svn-revert-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16921"
+      "reportUrl": "https://github.com/jenkinsci/svn-revert-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/svn-revert-plugin/issues"
     }
   ],
   "labels": [

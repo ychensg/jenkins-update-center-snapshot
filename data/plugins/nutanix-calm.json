@@ -29,9 +29,9 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24534/nutanix-calm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24534"
+      "reportUrl": "https://github.com/jenkinsci/nutanix-calm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nutanix-calm-plugin/issues"
     }
   ],
   "labels": [],

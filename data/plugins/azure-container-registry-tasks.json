@@ -34,9 +34,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24651/azure-container-registry-tasks",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24651"
+      "reportUrl": "https://github.com/jenkinsci/azure-container-registry-tasks-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-container-registry-tasks-plugin/issues"
     }
   ],
   "labels": [

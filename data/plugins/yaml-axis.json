@@ -29,9 +29,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21129/yaml-axis",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21129"
+      "reportUrl": "https://github.com/jenkinsci/yaml-axis-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/yaml-axis-plugin/issues"
     }
   ],
   "labels": [

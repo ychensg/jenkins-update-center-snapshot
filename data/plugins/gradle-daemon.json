@@ -13,9 +13,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27227/gradle-daemon",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27227"
+      "reportUrl": "https://github.com/jenkinsci/gradle-daemon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gradle-daemon-plugin/issues"
     }
   ],
   "labels": [],

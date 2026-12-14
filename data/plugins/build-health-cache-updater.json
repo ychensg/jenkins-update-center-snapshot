@@ -17,9 +17,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26523/build-health-cache-updater",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26523"
+      "reportUrl": "https://github.com/jenkinsci/build-health-cache-updater-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-health-cache-updater-plugin/issues"
     }
   ],
   "labels": [],

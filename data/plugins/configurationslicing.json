@@ -176,11 +176,6 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15597/configurationslicing",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15597"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/configurationslicing-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/configurationslicing-plugin/issues"

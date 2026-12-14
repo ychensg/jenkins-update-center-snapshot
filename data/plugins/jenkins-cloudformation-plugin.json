@@ -27,14 +27,9 @@
   "health": 92,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16015/jenkins-cloudformation-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16015"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15898/jenkins-cloudformation-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15898"
+      "reportUrl": "https://github.com/jenkinsci/jenkins-cloudformation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jenkins-cloudformation-plugin/issues"
     }
   ],
   "labels": [

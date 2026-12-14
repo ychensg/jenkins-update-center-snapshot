@@ -95,9 +95,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21671/influxdb",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21671"
+      "reportUrl": "https://github.com/jenkinsci/influxdb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/influxdb-plugin/issues"
     }
   ],
   "labels": [

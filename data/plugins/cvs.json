@@ -28,9 +28,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15486/cvs",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15486"
+      "reportUrl": "https://github.com/jenkinsci/cvs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cvs-plugin/issues"
     }
   ],
   "labels": [

@@ -19,9 +19,9 @@
   "health": 6,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15702/promoted-builds-simple",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15702"
+      "reportUrl": "https://github.com/jenkinsci/promoted-builds-simple-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/promoted-builds-simple-plugin/issues"
     }
   ],
   "labels": [

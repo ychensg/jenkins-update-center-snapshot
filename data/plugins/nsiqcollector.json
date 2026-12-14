@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15946/nsiqcollector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15946"
+      "reportUrl": "https://github.com/jenkinsci/nsiqcollector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nsiqcollector-plugin/issues"
     }
   ],
   "labels": [

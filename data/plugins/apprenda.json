@@ -19,9 +19,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23451/apprenda",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23451"
+      "reportUrl": "https://github.com/jenkinsci/apprenda-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/apprenda-plugin/issues"
     }
   ],
   "labels": [],

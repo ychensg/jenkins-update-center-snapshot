@@ -45,9 +45,9 @@
   "health": 87,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28631/oak9",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28631"
+      "reportUrl": "https://github.com/jenkinsci/oak9-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oak9-plugin/issues"
     }
   ],
   "labels": [],

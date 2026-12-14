@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21028/terraform",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21028"
+      "reportUrl": "https://github.com/jenkinsci/terraform-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/terraform-plugin/issues"
     }
   ],
   "labels": [

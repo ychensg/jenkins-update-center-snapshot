@@ -40,9 +40,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24652/lambdatest-automation",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24652"
+      "reportUrl": "https://github.com/jenkinsci/lambdatest-automation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lambdatest-automation-plugin/issues"
     }
   ],
   "labels": [],

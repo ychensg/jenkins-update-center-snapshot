@@ -19,9 +19,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21141/quayio-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21141"
+      "reportUrl": "https://github.com/jenkinsci/quayio-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/quayio-trigger-plugin/issues"
     }
   ],
   "labels": [

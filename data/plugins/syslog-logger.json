@@ -17,9 +17,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18766/syslog-logger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18766"
+      "reportUrl": "https://github.com/jenkinsci/syslog-logger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/syslog-logger-plugin/issues"
     }
   ],
   "labels": [

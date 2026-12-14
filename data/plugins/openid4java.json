@@ -13,9 +13,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18824/openid4java",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18824"
+      "reportUrl": "https://github.com/jenkinsci/openid4java-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openid4java-plugin/issues"
     }
   ],
   "labels": [

@@ -23,9 +23,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15701/nested-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15701"
+      "reportUrl": "https://github.com/jenkinsci/nested-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nested-view-plugin/issues"
     }
   ],
   "labels": [

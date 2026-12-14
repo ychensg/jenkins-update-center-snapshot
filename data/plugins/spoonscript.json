@@ -24,9 +24,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20621/spoonscript",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20621"
+      "reportUrl": "https://github.com/jenkinsci/spoonscript-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/spoonscript-plugin/issues"
     }
   ],
   "labels": [

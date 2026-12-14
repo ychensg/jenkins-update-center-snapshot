@@ -19,9 +19,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15535/dependencyanalyzer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15535"
+      "reportUrl": "https://github.com/jenkinsci/dependency-analyzer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dependency-analyzer-plugin/issues"
     }
   ],
   "labels": [

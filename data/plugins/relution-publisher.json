@@ -13,9 +13,9 @@
   "health": 13,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18126/relution-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18126"
+      "reportUrl": "https://github.com/jenkinsci/relution-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/relution-publisher-plugin/issues"
     }
   ],
   "labels": [

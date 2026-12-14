@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -8,8 +8,8 @@
       "name": "Valentin Delaye"
     }
   ],
-  "excerpt": "This plugin provides the <a href=\"https://bitbucket.org/connect2id/nimbus-jose-jwt/src/master/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Nimbus JOSE JWT </a> APIs (v10.11) for other plugins.",
-  "gav": "io.jenkins.plugins:nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d",
+  "excerpt": "This plugin provides the <a href=\"https://bitbucket.org/connect2id/nimbus-jose-jwt/src/master/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Nimbus JOSE JWT </a> APIs (v10.11.1) for other plugins.",
+  "gav": "io.jenkins.plugins:nimbus-jose-jwt-api:10.11.1-19.v408a_c5066329",
   "health": 100,
   "issueTrackers": [
     {
@@ -23,16 +23,16 @@
   ],
   "name": "nimbus-jose-jwt-api",
   "popularity": 0,
-  "previousTimestamp": "2026-09-19T14:17:50.00Z",
-  "previousVersion": "10.10-12.vd4e6d651b_7f7",
-  "releaseTimestamp": "2026-11-30T05:42:57.00Z",
+  "previousTimestamp": "2026-11-30T05:42:57.00Z",
+  "previousVersion": "10.11-15.v24b_c5b_fddeb_d",
+  "releaseTimestamp": "2026-12-14T07:14:13.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/nimbus-jose-jwt-api-plugin",
-  "sha1": "hzOyQXWu0ZfQ6XAmVMdUPQQyrTQ=",
-  "sha256": "+dY1AXkmBXvw0HfV2bVdIOcPVvoDXGVk4Ndg5KxbYu4=",
-  "size": 752281,
+  "sha1": "Ld5NuTzYXAK4E6pGuVlqg453c9Q=",
+  "sha256": "uKz86XOFb6HvA2OD+NxBpaO4umq0j7/Q4cwZ6DWXnuM=",
+  "size": 752668,
   "title": "Nimbus JOSE JWT API",
-  "url": "https://updates.jenkins.io/download/plugins/nimbus-jose-jwt-api/10.11-15.v24b_c5b_fddeb_d/nimbus-jose-jwt-api.hpi",
-  "version": "10.11-15.v24b_c5b_fddeb_d",
+  "url": "https://updates.jenkins.io/download/plugins/nimbus-jose-jwt-api/10.11.1-19.v408a_c5066329/nimbus-jose-jwt-api.hpi",
+  "version": "10.11.1-19.v408a_c5066329",
   "wiki": "https://plugins.jenkins.io/nimbus-jose-jwt-api"
 }

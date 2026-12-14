@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16820/read-only-configurations",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16820"
+      "reportUrl": "https://github.com/jenkinsci/read-only-configurations-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/read-only-configurations-plugin/issues"
     }
   ],
   "labels": [],

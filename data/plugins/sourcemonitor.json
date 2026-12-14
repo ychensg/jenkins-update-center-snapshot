@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17648/sourcemonitor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17648"
+      "reportUrl": "https://github.com/jenkinsci/sourcemonitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sourcemonitor-plugin/issues"
     }
   ],
   "labels": [

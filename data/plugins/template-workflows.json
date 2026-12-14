@@ -14,9 +14,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17584/template-workflows",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17584"
+      "reportUrl": "https://github.com/jenkinsci/template-workflows-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/template-workflows-plugin/issues"
     }
   ],
   "labels": [

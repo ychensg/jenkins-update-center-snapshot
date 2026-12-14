@@ -20,11 +20,6 @@
       "reportUrl": "https://github.com/jenkinsci/groovy-events-listener-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/groovy-events-listener-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20836/groovy-events-listener-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20836"
     }
   ],
   "labels": [],

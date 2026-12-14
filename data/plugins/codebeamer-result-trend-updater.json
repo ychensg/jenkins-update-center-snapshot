@@ -54,9 +54,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20843/codebeamer-result-trend-updater",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20843"
+      "reportUrl": "https://github.com/jenkinsci/codebeamer-result-trend-updater-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebeamer-result-trend-updater-plugin/issues"
     }
   ],
   "labels": [

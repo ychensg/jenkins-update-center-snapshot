@@ -24,9 +24,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24020/labelled-steps",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24020"
+      "reportUrl": "https://github.com/jenkinsci/labelled-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/labelled-steps-plugin/issues"
     }
   ],
   "labels": [

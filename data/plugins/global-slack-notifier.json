@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23138/global-slack-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23138"
+      "reportUrl": "https://github.com/jenkinsci/global-slack-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/global-slack-notifier-plugin/issues"
     }
   ],
   "labels": [

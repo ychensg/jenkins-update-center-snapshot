@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17820/concurrent-login-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17820"
+      "reportUrl": "https://github.com/jenkinsci/concurrent-login-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/concurrent-login-plugin/issues"
     }
   ],
   "labels": [

@@ -79,9 +79,9 @@
   "health": 48,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21427/github-organization-folder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21427"
+      "reportUrl": "https://github.com/jenkinsci/github-organization-folder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-organization-folder-plugin/issues"
     }
   ],
   "labels": [

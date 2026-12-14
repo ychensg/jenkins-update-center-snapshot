@@ -17,9 +17,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21702/hyper-commons",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21702"
+      "reportUrl": "https://github.com/jenkinsci/hyper-commons-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hyper-commons-plugin/issues"
     }
   ],
   "labels": [

@@ -57,9 +57,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24628/tuleap-git-branch-source",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24628"
+      "reportUrl": "https://github.com/jenkinsci/tuleap-git-branch-source-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tuleap-git-branch-source-plugin/issues"
     }
   ],
   "labels": [],

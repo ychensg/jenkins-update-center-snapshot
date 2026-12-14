@@ -13,9 +13,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21733/slack-uploader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21733"
+      "reportUrl": "https://github.com/jenkinsci/slack-uploader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/slack-uploader-plugin/issues"
     }
   ],
   "labels": [

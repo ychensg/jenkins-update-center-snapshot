@@ -13,9 +13,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20420/block-queued-job",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20420"
+      "reportUrl": "https://github.com/jenkinsci/block-queued-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/block-queued-job-plugin/issues"
     }
   ],
   "labels": [

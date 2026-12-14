@@ -43,9 +43,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21473/external-workspace-manager",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21473"
+      "reportUrl": "https://github.com/jenkinsci/external-workspace-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/external-workspace-manager-plugin/issues"
     }
   ],
   "labels": [

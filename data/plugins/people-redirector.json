@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16105/people-redirector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16105"
+      "reportUrl": "https://github.com/jenkinsci/people-redirector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/people-redirector-plugin/issues"
     }
   ],
   "labels": [

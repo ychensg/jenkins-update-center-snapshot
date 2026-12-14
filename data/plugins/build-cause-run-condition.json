@@ -19,9 +19,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17490/build-cause-run-condition",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17490"
+      "reportUrl": "https://github.com/jenkinsci/build-cause-run-condition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-cause-run-condition-plugin/issues"
     }
   ],
   "labels": [

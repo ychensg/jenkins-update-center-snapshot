@@ -54,9 +54,9 @@
   "health": 83,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27248/adobe-cloud-manager",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27248"
+      "reportUrl": "https://github.com/jenkinsci/adobe-cloud-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/adobe-cloud-manager-plugin/issues"
     }
   ],
   "labels": [

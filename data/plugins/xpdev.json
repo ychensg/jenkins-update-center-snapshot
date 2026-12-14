@@ -24,9 +24,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17492/xpdev",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17492"
+      "reportUrl": "https://github.com/jenkinsci/xpdev-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xpdev-plugin/issues"
     }
   ],
   "labels": [

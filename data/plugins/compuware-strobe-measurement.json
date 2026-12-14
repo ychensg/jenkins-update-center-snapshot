@@ -34,9 +34,9 @@
   "health": 78,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27126/compuware-strobe-measurement",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27126"
+      "reportUrl": "https://github.com/jenkinsci/compuware-strobe-measurement-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-strobe-measurement-plugin/issues"
     }
   ],
   "labels": [],

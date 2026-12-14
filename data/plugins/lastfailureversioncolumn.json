@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15976/lastfailureversioncolumn",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15976"
+      "reportUrl": "https://github.com/jenkinsci/lastfailureversioncolumn-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lastfailureversioncolumn-plugin/issues"
     }
   ],
   "labels": [

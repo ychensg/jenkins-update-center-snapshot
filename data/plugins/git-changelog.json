@@ -1,5 +1,5 @@
 {
-  "buildDate": "Mar 17, 2025",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -55,18 +55,13 @@
     }
   ],
   "excerpt": "Creates a highly configurable changelog, or relasenotes, from Git. Supports conventional commits and semantic versioning.",
-  "gav": "de.wellnerbou.jenkins:git-changelog:3.45",
-  "health": 90,
+  "gav": "de.wellnerbou.jenkins:git-changelog:3.45.1",
+  "health": 91,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/git-changelog-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/git-changelog-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20855/git-changelog",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20855"
     }
   ],
   "labels": [
@@ -76,16 +71,16 @@
   ],
   "name": "git-changelog",
   "popularity": 5985,
-  "previousTimestamp": "2025-03-16T15:12:12.00Z",
-  "previousVersion": "3.44",
-  "releaseTimestamp": "2025-03-17T17:25:58.00Z",
+  "previousTimestamp": "2025-03-17T17:25:58.00Z",
+  "previousVersion": "3.45",
+  "releaseTimestamp": "2026-12-14T08:54:31.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/git-changelog-plugin",
-  "sha1": "EzU0Nd49juMEuIXG6CXYluqwX5k=",
-  "sha256": "MLBlYvY4pj/yFceMtpZ+ydQ6D3inf/ndI47x2OQlg18=",
-  "size": 4564355,
+  "sha1": "JDJXBWkxKkSSOMYk43V9tVJNNlc=",
+  "sha256": "mH3yecXQcfslpvjzV9nnkjocfF3Bk36ysg8VmmfpRJQ=",
+  "size": 4564433,
   "title": "Git Changelog",
-  "url": "https://updates.jenkins.io/download/plugins/git-changelog/3.45/git-changelog.hpi",
-  "version": "3.45",
+  "url": "https://updates.jenkins.io/download/plugins/git-changelog/3.45.1/git-changelog.hpi",
+  "version": "3.45.1",
   "wiki": "https://plugins.jenkins.io/git-changelog"
 }

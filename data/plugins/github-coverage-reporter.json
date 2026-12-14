@@ -29,9 +29,9 @@
   "health": 51,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24021/github-coverage-reporter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24021"
+      "reportUrl": "https://github.com/jenkinsci/github-coverage-reporter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-coverage-reporter-plugin/issues"
     }
   ],
   "labels": [

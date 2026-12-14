@@ -8,9 +8,9 @@
   "health": 30,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17473/associated-files",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17473"
+      "reportUrl": "https://github.com/jenkinsci/associated-files-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/associated-files-plugin/issues"
     }
   ],
   "labels": [

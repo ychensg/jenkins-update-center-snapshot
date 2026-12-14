@@ -13,9 +13,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24421/tm4j-automation",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24421"
+      "reportUrl": "https://github.com/jenkinsci/tm4j-automation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tm4j-automation-plugin/issues"
     }
   ],
   "labels": [

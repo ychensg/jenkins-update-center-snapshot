@@ -65,9 +65,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23936/urbancode-velocity",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23936"
+      "reportUrl": "https://github.com/jenkinsci/urbancode-velocity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/urbancode-velocity-plugin/issues"
     }
   ],
   "labels": [],

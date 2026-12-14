@@ -12,11 +12,6 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15781/seleniumhtmlreport",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15781"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/seleniumhtmlreport-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/seleniumhtmlreport-plugin/issues"

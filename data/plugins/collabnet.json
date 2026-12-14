@@ -51,9 +51,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15723/collabnet",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15723"
+      "reportUrl": "https://github.com/jenkinsci/collabnet-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/collabnet-plugin/issues"
     }
   ],
   "labels": [

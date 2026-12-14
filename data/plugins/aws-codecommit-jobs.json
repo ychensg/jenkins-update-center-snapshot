@@ -39,9 +39,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23172/aws-codecommit-jobs",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23172"
+      "reportUrl": "https://github.com/jenkinsci/aws-codecommit-jobs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-codecommit-jobs-plugin/issues"
     }
   ],
   "labels": [],

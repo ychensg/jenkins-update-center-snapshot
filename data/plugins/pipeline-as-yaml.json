@@ -106,11 +106,6 @@
       "reportUrl": "https://github.com/jenkinsci/pipeline-as-yaml-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/pipeline-as-yaml-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27230/pipeline-as-yaml",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27230"
     }
   ],
   "labels": [

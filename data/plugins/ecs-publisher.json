@@ -17,9 +17,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23058/ecs-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23058"
+      "reportUrl": "https://github.com/jenkinsci/ecs-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ecs-publisher-plugin/issues"
     }
   ],
   "labels": [],

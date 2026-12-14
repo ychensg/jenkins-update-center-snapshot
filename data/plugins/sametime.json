@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15574/sametime",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15574"
+      "reportUrl": "https://github.com/jenkinsci/sametime-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sametime-plugin/issues"
     }
   ],
   "labels": [

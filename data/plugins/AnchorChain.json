@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17520/AnchorChain",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17520"
+      "reportUrl": "https://github.com/jenkinsci/anchor-chain-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/anchor-chain-plugin/issues"
     }
   ],
   "labels": [

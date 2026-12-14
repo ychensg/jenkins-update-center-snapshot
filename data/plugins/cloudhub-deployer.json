@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27424/cloudhub-deployer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27424"
+      "reportUrl": "https://github.com/jenkinsci/cloudhub-deployer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudhub-deployer-plugin/issues"
     }
   ],
   "labels": [],

@@ -52,9 +52,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21936/vectorcast-coverage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21936"
+      "reportUrl": "https://github.com/jenkinsci/vectorcast-coverage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vectorcast-coverage-plugin/issues"
     }
   ],
   "labels": [

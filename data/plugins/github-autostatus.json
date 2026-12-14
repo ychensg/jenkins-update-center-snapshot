@@ -112,11 +112,6 @@
       "reportUrl": "https://github.com/jenkinsci/github-autostatus-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/github-autostatus-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23163/github-autostatus",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23163"
     }
   ],
   "labels": [

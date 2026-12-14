@@ -25,9 +25,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16130/flexible-publish",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16130"
+      "reportUrl": "https://github.com/jenkinsci/flexible-publish-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flexible-publish-plugin/issues"
     }
   ],
   "labels": [

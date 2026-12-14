@@ -19,9 +19,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20827/drupal-developer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20827"
+      "reportUrl": "https://github.com/jenkinsci/drupal-developer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/drupal-developer-plugin/issues"
     }
   ],
   "labels": [

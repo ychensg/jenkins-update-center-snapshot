@@ -29,9 +29,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18220/pom2config",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18220"
+      "reportUrl": "https://github.com/jenkinsci/pom2config-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pom2config-plugin/issues"
     }
   ],
   "labels": [

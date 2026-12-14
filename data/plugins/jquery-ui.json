@@ -14,9 +14,9 @@
   "health": 40,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16093/jquery-ui",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16093"
+      "reportUrl": "https://github.com/jenkinsci/jquery-ui-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jquery-ui-plugin/issues"
     }
   ],
   "labels": [

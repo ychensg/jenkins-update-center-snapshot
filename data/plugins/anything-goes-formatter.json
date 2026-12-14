@@ -9,12 +9,12 @@
   ],
   "excerpt": "This plugin adds a markup formatter that is unsafe but allows more powerful HTML manipulation.",
   "gav": "org.jenkins-ci.plugins:anything-goes-formatter:39.v625a_b_b_d4d1a_a_",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17568/anything-goes-formatter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17568"
+      "reportUrl": "https://github.com/jenkinsci/anything-goes-formatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/anything-goes-formatter-plugin/issues"
     }
   ],
   "labels": [

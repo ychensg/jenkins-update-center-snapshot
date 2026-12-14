@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20642/parameter-pool",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20642"
+      "reportUrl": "https://github.com/jenkinsci/parameter-pool-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parameter-pool-plugin/issues"
     }
   ],
   "labels": [

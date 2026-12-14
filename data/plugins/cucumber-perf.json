@@ -17,9 +17,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17720/cucumber-perf",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17720"
+      "reportUrl": "https://github.com/jenkinsci/cucumber-performance-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cucumber-performance-plugin/issues"
     }
   ],
   "labels": [

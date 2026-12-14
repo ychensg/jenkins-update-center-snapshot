@@ -39,9 +39,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16538/valgrind",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16538"
+      "reportUrl": "https://github.com/jenkinsci/valgrind-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/valgrind-plugin/issues"
     }
   ],
   "labels": [

@@ -29,9 +29,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23143/cloudshell-sandbox",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23143"
+      "reportUrl": "https://github.com/jenkinsci/cloudshell-sandbox-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudshell-sandbox-plugin/issues"
     }
   ],
   "labels": [],

@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17494/delete-log-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17494"
+      "reportUrl": "https://github.com/jenkinsci/delete-log-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/delete-log-plugin/issues"
     }
   ],
   "labels": [

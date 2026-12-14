@@ -49,9 +49,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19722/teamconcert-git",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19722"
+      "reportUrl": "https://github.com/jenkinsci/teamconcert-git-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/teamconcert-git-plugin/issues"
     }
   ],
   "labels": [

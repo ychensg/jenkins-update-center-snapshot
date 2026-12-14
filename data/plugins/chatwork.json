@@ -24,9 +24,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18161/chatwork",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18161"
+      "reportUrl": "https://github.com/jenkinsci/chatwork-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chatwork-plugin/issues"
     }
   ],
   "labels": [

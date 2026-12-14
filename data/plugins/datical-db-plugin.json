@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17659/datical-db-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17659"
+      "reportUrl": "https://github.com/jenkinsci/datical-db-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/datical-db-plugin/issues"
     }
   ],
   "labels": [

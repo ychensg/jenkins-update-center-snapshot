@@ -28,9 +28,9 @@
   "health": 51,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24640/ws-execution-manager",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24640"
+      "reportUrl": "https://github.com/jenkinsci/ws-execution-manager-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ws-execution-manager-plugin/issues"
     }
   ],
   "labels": [],

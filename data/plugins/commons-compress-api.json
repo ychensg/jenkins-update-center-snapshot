@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -19,7 +19,7 @@
     }
   ],
   "excerpt": "This plugin provides the <a href=\"https://commons.apache.org/proper/commons-compress/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Commons Compress</a> API for other plugins.",
-  "gav": "io.jenkins.plugins:commons-compress-api:1.28.0-100.v784338f94806",
+  "gav": "io.jenkins.plugins:commons-compress-api:1.28.0-102.v104d2c701f9a_",
   "health": 100,
   "issueTrackers": [
     {
@@ -31,16 +31,16 @@
   "labels": [],
   "name": "commons-compress-api",
   "popularity": 58004,
-  "previousTimestamp": "2026-11-16T11:11:44.00Z",
-  "previousVersion": "1.28.0-99.v1d5fc7f025cd",
-  "releaseTimestamp": "2026-11-30T12:05:01.00Z",
+  "previousTimestamp": "2026-11-30T12:05:01.00Z",
+  "previousVersion": "1.28.0-100.v784338f94806",
+  "releaseTimestamp": "2026-12-14T12:16:53.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/commons-compress-api-plugin",
-  "sha1": "gBXINFYgiwETWAJmDP3lZXU0dGU=",
-  "sha256": "EAlEf+yAOPnMH3W4mcGCySms16PQOT7q2ewwz2FmDxc=",
-  "size": 7793153,
+  "sha1": "2Ti8DAcB5svtWUR3LvsUTaJjeTE=",
+  "sha256": "hhj59kLlJzSUVIcRUplKs4hvFWUAMspGai1T1Ipz81Y=",
+  "size": 7803014,
   "title": "Commons Compress API",
-  "url": "https://updates.jenkins.io/download/plugins/commons-compress-api/1.28.0-100.v784338f94806/commons-compress-api.hpi",
-  "version": "1.28.0-100.v784338f94806",
+  "url": "https://updates.jenkins.io/download/plugins/commons-compress-api/1.28.0-102.v104d2c701f9a_/commons-compress-api.hpi",
+  "version": "1.28.0-102.v104d2c701f9a_",
   "wiki": "https://plugins.jenkins.io/commons-compress-api"
 }

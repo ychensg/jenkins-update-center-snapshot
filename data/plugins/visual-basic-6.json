@@ -13,9 +13,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21722/visual-basic-6",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21722"
+      "reportUrl": "https://github.com/jenkinsci/visual-basic-6-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/visual-basic-6-plugin/issues"
     }
   ],
   "labels": [

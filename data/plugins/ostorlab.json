@@ -19,9 +19,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28222/ostorlab",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28222"
+      "reportUrl": "https://github.com/jenkinsci/ostorlab-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ostorlab-plugin/issues"
     }
   ],
   "labels": [],

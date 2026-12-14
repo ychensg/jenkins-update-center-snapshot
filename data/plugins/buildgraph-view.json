@@ -34,11 +34,6 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18031/buildgraph-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18031"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/buildgraph-view-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/buildgraph-view-plugin/issues"

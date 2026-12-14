@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/persistent-parameter-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/persistent-parameter-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23026/persistent-parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23026"
     }
   ],
   "labels": [

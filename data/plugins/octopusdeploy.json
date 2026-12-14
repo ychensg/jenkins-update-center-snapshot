@@ -20,9 +20,9 @@
   "health": 81,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20646/octopusdeploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20646"
+      "reportUrl": "https://github.com/jenkinsci/octopusdeploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/octopusdeploy-plugin/issues"
     }
   ],
   "labels": [

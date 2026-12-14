@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 17, 2026",
+  "buildDate": "Dec 13, 2026",
   "compatibleSinceVersion": "2.18",
   "defaultBranch": "master",
   "dependencies": [
@@ -100,7 +100,7 @@
     }
   ],
   "excerpt": "Pipeline execution engine based on continuation passing style transformation of Groovy scripts.",
-  "gav": "org.jenkins-ci.plugins.workflow:workflow-cps:4403.4405.va_b_cdb_b_d0b_89f",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-cps:4407.v05c0cb_8fb_827",
   "health": 100,
   "issueTrackers": [
     {
@@ -115,16 +115,16 @@
   ],
   "name": "workflow-cps",
   "popularity": 224024,
-  "previousTimestamp": "2026-11-02T18:44:23.00Z",
-  "previousVersion": "4403.v471713a_cea_19",
-  "releaseTimestamp": "2026-11-17T20:13:09.00Z",
-  "requiredCore": "2.568.1",
+  "previousTimestamp": "2026-11-17T20:13:09.00Z",
+  "previousVersion": "4403.4405.va_b_cdb_b_d0b_89f",
+  "releaseTimestamp": "2026-12-13T22:42:47.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/workflow-cps-plugin",
-  "sha1": "uW5L7GmCI51auUijcaHsNiT32gA=",
-  "sha256": "hErA4DVvSPMWesDdCNW+f95r6fFJACfYz+Z1V8de9mE=",
-  "size": 845538,
+  "sha1": "x23FLjotOYR0LY0VdPLWeZFHhRw=",
+  "sha256": "otPuMsi2Pd6ZuxLjqSmLwRz+dAuiylJPdeUORPh2cKw=",
+  "size": 849822,
   "title": "Pipeline: Groovy",
-  "url": "https://updates.jenkins.io/download/plugins/workflow-cps/4403.4405.va_b_cdb_b_d0b_89f/workflow-cps.hpi",
-  "version": "4403.4405.va_b_cdb_b_d0b_89f",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-cps/4407.v05c0cb_8fb_827/workflow-cps.hpi",
+  "version": "4407.v05c0cb_8fb_827",
   "wiki": "https://plugins.jenkins.io/workflow-cps"
 }

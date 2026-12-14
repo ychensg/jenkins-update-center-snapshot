@@ -24,9 +24,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29734/bitbucket-webhooks",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29734"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-webhooks-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-webhooks-plugin/issues"
     }
   ],
   "labels": [],

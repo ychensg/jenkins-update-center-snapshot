@@ -33,9 +33,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20821/chatter-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20821"
+      "reportUrl": "https://github.com/jenkinsci/chatter-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chatter-notifier-plugin/issues"
     }
   ],
   "labels": [

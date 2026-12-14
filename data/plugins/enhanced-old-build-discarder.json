@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/enhanced-old-build-discarder-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/enhanced-old-build-discarder-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17656/enhanced-old-build-discarder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17656"
     }
   ],
   "labels": [],

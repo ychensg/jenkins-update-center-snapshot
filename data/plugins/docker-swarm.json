@@ -39,11 +39,6 @@
       "reportUrl": "https://github.com/jenkinsci/docker-swarm-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/docker-swarm-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23450/docker-swarm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23450"
     }
   ],
   "labels": [

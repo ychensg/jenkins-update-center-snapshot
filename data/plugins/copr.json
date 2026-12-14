@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18759/copr",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18759"
+      "reportUrl": "https://github.com/jenkinsci/copr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/copr-plugin/issues"
     }
   ],
   "labels": [

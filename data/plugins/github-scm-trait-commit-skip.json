@@ -24,9 +24,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23142/github-scm-trait-commit-skip",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23142"
+      "reportUrl": "https://github.com/jenkinsci/scm-trait-commit-skip-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-trait-commit-skip-plugin/issues"
     }
   ],
   "labels": [

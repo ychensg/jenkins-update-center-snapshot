@@ -29,9 +29,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29131/digicert-software-trust-gpg-sign",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29131"
+      "reportUrl": "https://github.com/jenkinsci/digicert-software-trust-gpg-sign-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/digicert-software-trust-gpg-sign-plugin/issues"
     }
   ],
   "labels": [],

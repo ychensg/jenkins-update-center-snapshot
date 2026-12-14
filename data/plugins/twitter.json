@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15584/twitter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15584"
+      "reportUrl": "https://github.com/jenkinsci/twitter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/twitter-plugin/issues"
     }
   ],
   "labels": [

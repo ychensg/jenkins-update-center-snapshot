@@ -108,9 +108,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23427/gerrit-code-review",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23427"
+      "reportUrl": "https://github.com/jenkinsci/gerrit-code-review-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gerrit-code-review-plugin/issues"
     }
   ],
   "labels": [],

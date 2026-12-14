@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17537/terminate-ssh-processes-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17537"
+      "reportUrl": "https://github.com/jenkinsci/sshProcess-check-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sshProcess-check-plugin/issues"
     }
   ],
   "labels": [

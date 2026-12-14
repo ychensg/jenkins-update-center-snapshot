@@ -13,9 +13,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26724/stackrox-container-image-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26724"
+      "reportUrl": "https://github.com/jenkinsci/stackrox-container-image-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stackrox-container-image-scanner-plugin/issues"
     }
   ],
   "labels": [],

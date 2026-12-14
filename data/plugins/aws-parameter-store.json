@@ -45,9 +45,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23534/aws-parameter-store",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23534"
+      "reportUrl": "https://github.com/jenkinsci/aws-parameter-store-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-parameter-store-plugin/issues"
     }
   ],
   "labels": [],

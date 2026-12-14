@@ -14,11 +14,6 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18148/ec2-cloud-axis",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18148"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/ec2-cloud-axis-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ec2-cloud-axis-plugin/issues"

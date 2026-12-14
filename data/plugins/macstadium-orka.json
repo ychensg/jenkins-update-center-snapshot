@@ -34,9 +34,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25726/macstadium-orka",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25726"
+      "reportUrl": "https://github.com/jenkinsci/macstadium-orka-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/macstadium-orka-plugin/issues"
     }
   ],
   "labels": [

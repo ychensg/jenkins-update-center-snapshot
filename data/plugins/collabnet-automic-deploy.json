@@ -29,9 +29,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18025/collabnet-automic-deploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18025"
+      "reportUrl": "https://github.com/jenkinsci/collabnet-automic-deploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/collabnet-automic-deploy-plugin/issues"
     }
   ],
   "labels": [

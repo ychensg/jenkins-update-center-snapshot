@@ -89,9 +89,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27251/okhttp-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27251"
+      "reportUrl": "https://github.com/jenkinsci/okhttp-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/okhttp-api-plugin/issues"
     }
   ],
   "labels": [],

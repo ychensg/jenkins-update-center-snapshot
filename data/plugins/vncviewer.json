@@ -13,11 +13,6 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20325/vncviewer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20325"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/vncviewer-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/vncviewer-plugin/issues"

@@ -106,9 +106,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20627/dockerhub-notification",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20627"
+      "reportUrl": "https://github.com/jenkinsci/dockerhub-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dockerhub-notification-plugin/issues"
     }
   ],
   "labels": [

@@ -23,9 +23,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18023/rapiddeploy-jenkins",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18023"
+      "reportUrl": "https://github.com/jenkinsci/rapiddeploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rapiddeploy-plugin/issues"
     }
   ],
   "labels": [

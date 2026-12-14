@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 08, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -185,7 +185,7 @@
     }
   ],
   "excerpt": "This plugin integrates Jenkins with <a href=\"https://github.com/GoogleCloudPlatform/kubernetes/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Kubernetes</a>",
-  "gav": "org.csanchez.jenkins.plugins:kubernetes:4560.vc25b_83890c34",
+  "gav": "org.csanchez.jenkins.plugins:kubernetes:4565.v6759d0070e3d",
   "health": 97,
   "issueTrackers": [
     {
@@ -202,16 +202,16 @@
   ],
   "name": "kubernetes",
   "popularity": 32830,
-  "previousTimestamp": "2026-09-16T21:35:15.00Z",
-  "previousVersion": "4557.ve746270f672f",
-  "releaseTimestamp": "2026-10-08T18:21:16.00Z",
+  "previousTimestamp": "2026-10-08T18:21:16.00Z",
+  "previousVersion": "4560.vc25b_83890c34",
+  "releaseTimestamp": "2026-12-14T11:24:34.00Z",
   "requiredCore": "2.516.3",
   "scm": "https://github.com/jenkinsci/kubernetes-plugin",
-  "sha1": "FSwvu/Nrqej/vNJaDeK4kS7nEjE=",
-  "sha256": "zN2RowYtjSJZo48gM7xJ2d9racOtE5nELi92T3iIcZ8=",
-  "size": 506695,
+  "sha1": "wMRuX+jqSq4i4Eu5TsKy9RLGLHQ=",
+  "sha256": "epfUZlmCeGzchhQyhsz73bs3gpMudNsTKXWtmqPblNo=",
+  "size": 501120,
   "title": "Kubernetes",
-  "url": "https://updates.jenkins.io/download/plugins/kubernetes/4560.vc25b_83890c34/kubernetes.hpi",
-  "version": "4560.vc25b_83890c34",
+  "url": "https://updates.jenkins.io/download/plugins/kubernetes/4565.v6759d0070e3d/kubernetes.hpi",
+  "version": "4565.v6759d0070e3d",
   "wiki": "https://plugins.jenkins.io/kubernetes"
 }

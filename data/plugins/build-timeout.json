@@ -33,11 +33,6 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15530/build-timeout",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15530"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/build-timeout-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/build-timeout-plugin/issues"

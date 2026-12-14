@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/ibm-security-appscansource-scanner-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ibm-security-appscansource-scanner-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21460/ibm-security-appscansource-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21460"
     }
   ],
   "labels": [],

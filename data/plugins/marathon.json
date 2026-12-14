@@ -33,9 +33,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21625/marathon",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21625"
+      "reportUrl": "https://github.com/jenkinsci/marathon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/marathon-plugin/issues"
     }
   ],
   "labels": [

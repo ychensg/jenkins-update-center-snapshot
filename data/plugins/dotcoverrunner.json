@@ -28,9 +28,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26121/dotcoverrunner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26121"
+      "reportUrl": "https://github.com/jenkinsci/dotcoverrunner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dotcoverrunner-plugin/issues"
     }
   ],
   "labels": [],

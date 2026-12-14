@@ -43,9 +43,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27120/declarative-pipeline-migration-assistant-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27120"
+      "reportUrl": "https://github.com/jenkinsci/declarative-pipeline-migration-assistant-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/declarative-pipeline-migration-assistant-plugin/issues"
     }
   ],
   "labels": [

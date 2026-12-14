@@ -29,9 +29,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25723/thycotic-vault",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25723"
+      "reportUrl": "https://github.com/jenkinsci/thycotic-vault-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/thycotic-vault-plugin/issues"
     }
   ],
   "labels": [

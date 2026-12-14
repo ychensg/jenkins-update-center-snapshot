@@ -60,11 +60,6 @@
       "reportUrl": "https://github.com/jenkinsci/ansicolor-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ansicolor-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15995/ansicolor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15995"
     }
   ],
   "labels": [

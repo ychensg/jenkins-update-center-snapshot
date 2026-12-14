@@ -29,9 +29,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21985/winrm-client",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21985"
+      "reportUrl": "https://github.com/jenkinsci/winrm-client-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/winrm-client-plugin/issues"
     }
   ],
   "labels": [],

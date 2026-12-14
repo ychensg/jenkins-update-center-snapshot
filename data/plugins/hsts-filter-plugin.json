@@ -8,9 +8,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15944/hsts-filter-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15944"
+      "reportUrl": "https://github.com/jenkinsci/hsts-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hsts-filter-plugin/issues"
     }
   ],
   "labels": [

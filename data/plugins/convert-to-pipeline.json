@@ -42,9 +42,9 @@
   "health": 55,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23167/convert-to-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23167"
+      "reportUrl": "https://github.com/jenkinsci/convert-to-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/convert-to-pipeline-plugin/issues"
     }
   ],
   "labels": [

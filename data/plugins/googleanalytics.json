@@ -8,9 +8,9 @@
   "health": 55,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15545/googleanalytics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15545"
+      "reportUrl": "https://github.com/jenkinsci/googleanalytics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/googleanalytics-plugin/issues"
     }
   ],
   "labels": [

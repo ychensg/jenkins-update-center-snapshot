@@ -23,9 +23,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27526/zerobug",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27526"
+      "reportUrl": "https://github.com/jenkinsci/zerobug-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zerobug-plugin/issues"
     }
   ],
   "labels": [],

@@ -24,9 +24,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29520/shared-library-version-override",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29520"
+      "reportUrl": "https://github.com/jenkinsci/shared-library-version-override-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shared-library-version-override-plugin/issues"
     }
   ],
   "labels": [],

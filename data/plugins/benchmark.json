@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/benchmark-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/benchmark-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23227/benchmark",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23227"
     }
   ],
   "labels": [

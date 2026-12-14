@@ -13,9 +13,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23165/testein",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23165"
+      "reportUrl": "https://github.com/jenkinsci/testein-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testein-plugin/issues"
     }
   ],
   "labels": [],

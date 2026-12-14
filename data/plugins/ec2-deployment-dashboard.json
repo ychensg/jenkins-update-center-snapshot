@@ -24,9 +24,9 @@
   "health": 13,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20020/ec2-deployment-dashboard",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20020"
+      "reportUrl": "https://github.com/jenkinsci/ec2-deployment-dashboard/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ec2-deployment-dashboard/issues"
     }
   ],
   "labels": [

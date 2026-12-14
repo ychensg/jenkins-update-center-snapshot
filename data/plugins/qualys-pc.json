@@ -24,9 +24,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28023/qualys-pc",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28023"
+      "reportUrl": "https://github.com/jenkinsci/qualys-pc-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qualys-pc-plugin/issues"
     }
   ],
   "labels": [],

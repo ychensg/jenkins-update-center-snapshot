@@ -81,11 +81,6 @@
       "reportUrl": "https://github.com/jenkinsci/hashicorp-vault-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/hashicorp-vault-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21682/hashicorp-vault-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21682"
     }
   ],
   "labels": [

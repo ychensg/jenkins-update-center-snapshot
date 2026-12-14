@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 12, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -35,13 +35,13 @@
     }
   ],
   "excerpt": "Library plugin for Pipeline stage tag metadata.",
-  "gav": "org.jenkinsci.plugins:pipeline-stage-tags-metadata:2.2293.v6e7193cec599",
+  "gav": "org.jenkinsci.plugins:pipeline-stage-tags-metadata:2.2296.vdf475b_647b_d8",
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21706/pipeline-stage-tags-metadata",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21706"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-model-definition-plugin/issues"
     }
   ],
   "labels": [
@@ -50,16 +50,16 @@
   ],
   "name": "pipeline-stage-tags-metadata",
   "popularity": 220264,
-  "previousTimestamp": "2026-06-06T23:25:06.00Z",
-  "previousVersion": "2.2291.v2934911987b_6",
-  "releaseTimestamp": "2026-08-12T20:37:53.00Z",
+  "previousTimestamp": "2026-08-12T20:37:53.00Z",
+  "previousVersion": "2.2293.v6e7193cec599",
+  "releaseTimestamp": "2026-12-14T13:10:06.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
-  "sha1": "4y1S3Aua/dv2esUPl3TeGfRPAfs=",
-  "sha256": "Ay8BH8UMsnOzANRPtsKADj298NeFSLFeDxkrp8yV0Xg=",
-  "size": 10451,
+  "sha1": "AdEEUlq49SHx3JGdS7aYBTq9knE=",
+  "sha256": "leTkNaVVaSBJXiaQe8rnU/MBNtezGsjOHWsMW0DjpVk=",
+  "size": 10490,
   "title": "Pipeline: Stage Tags Metadata",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-stage-tags-metadata/2.2293.v6e7193cec599/pipeline-stage-tags-metadata.hpi",
-  "version": "2.2293.v6e7193cec599",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-stage-tags-metadata/2.2296.vdf475b_647b_d8/pipeline-stage-tags-metadata.hpi",
+  "version": "2.2296.vdf475b_647b_d8",
   "wiki": "https://plugins.jenkins.io/pipeline-stage-tags-metadata"
 }

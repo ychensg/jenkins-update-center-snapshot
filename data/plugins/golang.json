@@ -23,9 +23,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18768/golang",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18768"
+      "reportUrl": "https://github.com/jenkinsci/golang-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/golang-plugin/issues"
     }
   ],
   "labels": [

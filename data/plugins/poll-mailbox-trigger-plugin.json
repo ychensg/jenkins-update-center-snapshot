@@ -26,11 +26,6 @@
       "reportUrl": "https://github.com/jenkinsci/poll-mailbox-trigger-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/poll-mailbox-trigger-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18760/poll-mailbox-trigger-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18760"
     }
   ],
   "labels": [

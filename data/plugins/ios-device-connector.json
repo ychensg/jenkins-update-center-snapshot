@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17020/ios-device-connector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17020"
+      "reportUrl": "https://github.com/jenkinsci/ios-device-connector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ios-device-connector-plugin/issues"
     }
   ],
   "labels": [

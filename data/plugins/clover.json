@@ -28,9 +28,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15532/clover",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15532"
+      "reportUrl": "https://github.com/jenkinsci/clover-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/clover-plugin/issues"
     }
   ],
   "labels": [

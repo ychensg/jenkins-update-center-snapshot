@@ -13,9 +13,9 @@
   "health": 66,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16062/signal-killer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16062"
+      "reportUrl": "https://github.com/jenkinsci/signal-killer/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/signal-killer/issues"
     }
   ],
   "labels": [

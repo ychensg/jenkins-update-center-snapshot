@@ -17,9 +17,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23743/inodes-monitor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23743"
+      "reportUrl": "https://github.com/jenkinsci/inodes-monitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/inodes-monitor-plugin/issues"
     }
   ],
   "labels": [

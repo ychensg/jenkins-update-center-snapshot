@@ -66,11 +66,6 @@
       "reportUrl": "https://github.com/jenkinsci/office-365-connector-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/office-365-connector-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21483/Office-365-Connector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21483"
     }
   ],
   "labels": [

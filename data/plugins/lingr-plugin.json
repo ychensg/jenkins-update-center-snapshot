@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16036/lingr-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16036"
+      "reportUrl": "https://github.com/jenkinsci/lingr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lingr-plugin/issues"
     }
   ],
   "labels": [

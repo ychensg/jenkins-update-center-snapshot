@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17513/sms",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17513"
+      "reportUrl": "https://github.com/jenkinsci/sms-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sms-plugin/issues"
     }
   ],
   "labels": [

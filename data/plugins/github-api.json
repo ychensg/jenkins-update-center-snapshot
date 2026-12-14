@@ -130,9 +130,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17496/github-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17496"
+      "reportUrl": "https://github.com/jenkinsci/github-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/github-api-plugin/issues"
     }
   ],
   "labels": [

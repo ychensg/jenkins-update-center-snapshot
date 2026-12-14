@@ -39,9 +39,9 @@
   "health": 53,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15734/fitnesse",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15734"
+      "reportUrl": "https://github.com/jenkinsci/fitnesse-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fitnesse-plugin/issues"
     }
   ],
   "labels": [

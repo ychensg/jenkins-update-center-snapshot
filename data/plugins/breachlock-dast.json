@@ -13,9 +13,9 @@
   "health": 60,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27255/breachlock-dast",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27255"
+      "reportUrl": "https://github.com/jenkinsci/breachlock-dast-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/breachlock-dast-plugin/issues"
     }
   ],
   "labels": [],

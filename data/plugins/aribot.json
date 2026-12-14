@@ -23,9 +23,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29129/aribot",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29129"
+      "reportUrl": "https://github.com/jenkinsci/aribot-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aribot-plugin/issues"
     }
   ],
   "labels": [],

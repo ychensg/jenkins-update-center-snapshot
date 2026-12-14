@@ -39,9 +39,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23752/additional-metrics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23752"
+      "reportUrl": "https://github.com/jenkinsci/additional-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/additional-metrics-plugin/issues"
     }
   ],
   "labels": [],

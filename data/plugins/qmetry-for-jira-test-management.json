@@ -34,9 +34,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23032/qmetry-for-jira-test-management",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23032"
+      "reportUrl": "https://github.com/jenkinsci/qmetry-for-jira-test-management-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qmetry-for-jira-test-management-plugin/issues"
     }
   ],
   "labels": [],

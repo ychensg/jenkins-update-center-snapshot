@@ -19,9 +19,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24026/loadcomplete",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24026"
+      "reportUrl": "https://github.com/jenkinsci/loadcomplete-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/loadcomplete-plugin/issues"
     }
   ],
   "labels": [],

@@ -39,11 +39,6 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25920/multibranch-action-triggers",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25920"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/multibranch-action-triggers-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/multibranch-action-triggers-plugin/issues"

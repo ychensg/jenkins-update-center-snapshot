@@ -63,11 +63,6 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15772/depgraph-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15772"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/depgraph-view-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/depgraph-view-plugin/issues"

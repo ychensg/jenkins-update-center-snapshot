@@ -21,9 +21,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25631/strict-crumb-issuer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25631"
+      "reportUrl": "https://github.com/jenkinsci/strict-crumb-issuer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/strict-crumb-issuer-plugin/issues"
     }
   ],
   "labels": [],

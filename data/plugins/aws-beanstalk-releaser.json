@@ -29,9 +29,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26223/aws-beanstalk-releaser",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26223"
+      "reportUrl": "https://github.com/jenkinsci/aws-beanstalk-releaser-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-beanstalk-releaser-plugin/issues"
     }
   ],
   "labels": [],

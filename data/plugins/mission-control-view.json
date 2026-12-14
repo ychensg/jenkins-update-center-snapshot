@@ -13,9 +13,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21123/mission-control-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21123"
+      "reportUrl": "https://github.com/jenkinsci/mission-control-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mission-control-view-plugin/issues"
     }
   ],
   "labels": [

@@ -43,9 +43,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25134/multibranch-scan-webhook-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25134"
+      "reportUrl": "https://github.com/jenkinsci/multibranch-scan-webhook-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multibranch-scan-webhook-trigger-plugin/issues"
     }
   ],
   "labels": [],

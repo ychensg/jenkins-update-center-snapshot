@@ -83,9 +83,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21139/pipeline-rest-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21139"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-stage-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-stage-view-plugin/issues"
     }
   ],
   "labels": [

@@ -52,9 +52,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21943/jsch",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21943"
+      "reportUrl": "https://github.com/jenkinsci/jsch-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jsch-plugin/issues"
     }
   ],
   "labels": [

@@ -24,9 +24,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18732/dynamic_extended_choice_parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18732"
+      "reportUrl": "https://github.com/jenkinsci/dynamic-extended-choice-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dynamic-extended-choice-parameter-plugin/issues"
     }
   ],
   "labels": [],

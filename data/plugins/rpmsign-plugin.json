@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/rpmsign-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/rpmsign-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17549/rpmsign-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17549"
     }
   ],
   "labels": [

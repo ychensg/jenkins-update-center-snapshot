@@ -26,11 +26,6 @@
       "reportUrl": "https://github.com/jenkinsci/rally-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/rally-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18734/rally-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18734"
     }
   ],
   "labels": [

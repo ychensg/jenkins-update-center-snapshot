@@ -25,12 +25,12 @@
   ],
   "excerpt": "This plugin can notify some endpoints about events that occur in Jenkins",
   "gav": "org.jenkins-ci.plugins:extreme-notification:1.6",
-  "health": 70,
+  "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18428/extreme-notification",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18428"
+      "reportUrl": "https://github.com/jenkinsci/extreme-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extreme-notification-plugin/issues"
     }
   ],
   "labels": [

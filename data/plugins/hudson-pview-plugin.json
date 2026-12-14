@@ -7,9 +7,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16079/hudson-pview-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16079"
+      "reportUrl": "https://github.com/jenkinsci/pview-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pview-plugin/issues"
     }
   ],
   "labels": [

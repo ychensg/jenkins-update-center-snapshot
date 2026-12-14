@@ -14,9 +14,9 @@
   "health": 49,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25526/graphql-server",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25526"
+      "reportUrl": "https://github.com/jenkinsci/graphql-server-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/graphql-server-plugin/issues"
     }
   ],
   "labels": [

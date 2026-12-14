@@ -36,9 +36,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19824/cloudfoundry",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19824"
+      "reportUrl": "https://github.com/jenkinsci/cloudfoundry-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudfoundry-plugin/issues"
     }
   ],
   "labels": [

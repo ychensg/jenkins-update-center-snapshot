@@ -46,11 +46,6 @@
       "reportUrl": "https://github.com/jenkinsci/pipeline-github-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/pipeline-github-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22522/pipeline-github",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22522"
     }
   ],
   "labels": [

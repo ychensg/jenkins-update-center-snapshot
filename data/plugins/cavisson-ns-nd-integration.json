@@ -23,9 +23,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26621/cavisson-ns-nd-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26621"
+      "reportUrl": "https://github.com/jenkinsci/cavisson-ns-nd-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cavisson-ns-nd-integration-plugin/issues"
     }
   ],
   "labels": [],

@@ -44,9 +44,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23127/fedora-module-build-system",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23127"
+      "reportUrl": "https://github.com/jenkinsci/fedora-module-build-system-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fedora-module-build-system-plugin/issues"
     }
   ],
   "labels": [],

@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23454/kotlin-v1-stdlib-jdk8",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23454"
+      "reportUrl": "https://github.com/jenkinsci/kotlin-v1-stdlib-jdk8-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kotlin-v1-stdlib-jdk8-plugin/issues"
     }
   ],
   "labels": [],

@@ -13,9 +13,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23226/karaf-build-step",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23226"
+      "reportUrl": "https://github.com/jenkinsci/karaf-build-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/karaf-build-step-plugin/issues"
     }
   ],
   "labels": [],

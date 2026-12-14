@@ -108,11 +108,6 @@
       "reportUrl": "https://github.com/jenkinsci/uipath-automation-package-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/uipath-automation-package-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25125/uipath-automation-package",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25125"
     }
   ],
   "labels": [],

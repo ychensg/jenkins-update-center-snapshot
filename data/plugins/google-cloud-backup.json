@@ -13,9 +13,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20831/google-cloud-backup",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20831"
+      "reportUrl": "https://github.com/jenkinsci/google-cloud-backup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-cloud-backup-plugin/issues"
     }
   ],
   "labels": [

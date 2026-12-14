@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16076/slave-squatter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16076"
+      "reportUrl": "https://github.com/jenkinsci/slave-squatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/slave-squatter-plugin/issues"
     }
   ],
   "labels": [

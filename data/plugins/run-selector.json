@@ -33,9 +33,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21658/run-selector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21658"
+      "reportUrl": "https://github.com/jenkinsci/run-selector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/run-selector-plugin/issues"
     }
   ],
   "labels": [

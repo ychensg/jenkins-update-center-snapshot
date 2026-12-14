@@ -13,9 +13,9 @@
   "health": 64,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18761/export-params",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18761"
+      "reportUrl": "https://github.com/jenkinsci/export-params-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/export-params-plugin/issues"
     }
   ],
   "labels": [

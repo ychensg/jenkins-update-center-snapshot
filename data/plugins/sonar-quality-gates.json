@@ -38,9 +38,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22523/sonar-quality-gates",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22523"
+      "reportUrl": "https://github.com/jenkinsci/sonar-quality-gates-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sonar-quality-gates-plugin/issues"
     }
   ],
   "labels": [

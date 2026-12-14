@@ -34,9 +34,9 @@
   "health": 74,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27225/compuware-zadviser-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27225"
+      "reportUrl": "https://github.com/jenkinsci/compuware-zadviser-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-zadviser-api-plugin/issues"
     }
   ],
   "labels": [],

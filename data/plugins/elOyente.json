@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17504/elOyente",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17504"
+      "reportUrl": "https://github.com/jenkinsci/eloyente-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eloyente-plugin/issues"
     }
   ],
   "labels": [

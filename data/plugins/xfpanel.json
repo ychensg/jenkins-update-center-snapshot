@@ -23,9 +23,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15638/xfpanel",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15638"
+      "reportUrl": "https://github.com/jenkinsci/xfpanel-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xfpanel-plugin/issues"
     }
   ],
   "labels": [

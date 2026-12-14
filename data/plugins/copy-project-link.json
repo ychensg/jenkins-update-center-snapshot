@@ -23,9 +23,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16095/copy-project-link",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16095"
+      "reportUrl": "https://github.com/jenkinsci/copy-project-link-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/copy-project-link-plugin/issues"
     }
   ],
   "labels": [

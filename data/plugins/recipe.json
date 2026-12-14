@@ -19,9 +19,9 @@
   "health": 20,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17474/recipe",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17474"
+      "reportUrl": "https://github.com/jenkinsci/recipe-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/recipe-plugin/issues"
     }
   ],
   "labels": [],

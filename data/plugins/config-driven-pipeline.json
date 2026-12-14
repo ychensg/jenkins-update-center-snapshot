@@ -92,11 +92,6 @@
       "reportUrl": "https://github.com/jenkinsci/config-driven-pipeline-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/config-driven-pipeline-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25129/config-driven-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25129"
     }
   ],
   "labels": [

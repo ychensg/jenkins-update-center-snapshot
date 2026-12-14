@@ -19,9 +19,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20822/NegotiateSSO",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20822"
+      "reportUrl": "https://github.com/jenkinsci/negotiatesso-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/negotiatesso-plugin/issues"
     }
   ],
   "labels": [],

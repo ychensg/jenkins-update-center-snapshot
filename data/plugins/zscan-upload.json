@@ -33,9 +33,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29726/zscan-upload",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29726"
+      "reportUrl": "https://github.com/jenkinsci/zscan-upload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zscan-upload-plugin/issues"
     }
   ],
   "labels": [],

@@ -33,9 +33,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23921/ssh-steps",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23921"
+      "reportUrl": "https://github.com/jenkinsci/ssh-steps-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ssh-steps-plugin/issues"
     }
   ],
   "labels": [

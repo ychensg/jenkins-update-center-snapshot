@@ -19,9 +19,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20320/gitlab-logo",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20320"
+      "reportUrl": "https://github.com/jenkinsci/gitlab-logo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-logo-plugin/issues"
     }
   ],
   "labels": [],

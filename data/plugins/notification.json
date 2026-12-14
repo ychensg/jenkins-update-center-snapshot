@@ -56,9 +56,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16106/notification",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16106"
+      "reportUrl": "https://github.com/jenkinsci/notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/notification-plugin/issues"
     }
   ],
   "labels": [

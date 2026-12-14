@@ -67,9 +67,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21477/sse-gateway",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21477"
+      "reportUrl": "https://github.com/jenkinsci/sse-gateway-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sse-gateway-plugin/issues"
     }
   ],
   "labels": [],

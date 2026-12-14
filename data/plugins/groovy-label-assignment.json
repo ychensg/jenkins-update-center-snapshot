@@ -29,9 +29,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17655/groovy-label-assignment",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17655"
+      "reportUrl": "https://github.com/jenkinsci/groovy-label-assignment-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/groovy-label-assignment-plugin/issues"
     }
   ],
   "labels": [

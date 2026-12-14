@@ -47,11 +47,6 @@
       "reportUrl": "https://github.com/jenkinsci/artifact-promotion-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/artifact-promotion-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18826/artifact-promotion",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18826"
     }
   ],
   "labels": [

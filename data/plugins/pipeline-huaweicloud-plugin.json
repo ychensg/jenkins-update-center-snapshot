@@ -39,9 +39,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26327/pipeline-huaweicloud-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26327"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-huaweicloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-huaweicloud-plugin/issues"
     }
   ],
   "labels": [],

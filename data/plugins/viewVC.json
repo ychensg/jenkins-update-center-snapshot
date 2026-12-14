@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15586/viewVC",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15586"
+      "reportUrl": "https://github.com/jenkinsci/viewVC-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/viewVC-plugin/issues"
     }
   ],
   "labels": [

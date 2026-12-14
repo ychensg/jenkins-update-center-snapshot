@@ -23,11 +23,6 @@
   "health": 74,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15525/accurev",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15525"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/accurev-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/accurev-plugin/issues"

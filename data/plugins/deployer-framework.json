@@ -85,9 +85,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19821/deployer-framework",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19821"
+      "reportUrl": "https://github.com/jenkinsci/deployer-framework-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/deployer-framework-plugin/issues"
     }
   ],
   "labels": [],

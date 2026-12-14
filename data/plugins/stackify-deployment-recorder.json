@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23447/stackify-deployment-recorder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23447"
+      "reportUrl": "https://github.com/jenkinsci/stackify-deployment-recorder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stackify-deployment-recorder-plugin/issues"
     }
   ],
   "labels": [],

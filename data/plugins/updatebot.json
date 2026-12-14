@@ -77,9 +77,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23161/updatebot",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23161"
+      "reportUrl": "https://github.com/jenkinsci/updatebot-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/updatebot-plugin/issues"
     }
   ],
   "labels": [],

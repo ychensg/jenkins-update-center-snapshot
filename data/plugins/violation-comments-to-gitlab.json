@@ -1,21 +1,21 @@
 {
-  "buildDate": "Mar 24, 2024",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "credentials",
       "optional": false,
-      "version": "2.6.1"
+      "version": "1415.v831096eb_5534"
     },
     {
       "name": "plain-credentials",
       "optional": false,
-      "version": "1.8"
+      "version": "199.v9f8e1f741799"
     },
     {
       "name": "structs",
       "optional": false,
-      "version": "1.24"
+      "version": "350.v3b_30f09f2363"
     }
   ],
   "developers": [
@@ -25,18 +25,13 @@
     }
   ],
   "excerpt": "Finds violations reported by code analyzers and comments GitLab merge requests with them.",
-  "gav": "org.jenkins-ci.plugins:violation-comments-to-gitlab:2.62.0",
-  "health": 55,
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-gitlab:2.62.2",
+  "health": 66,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21984/violation-comments-to-gitlab",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21984"
     }
   ],
   "labels": [
@@ -49,16 +44,16 @@
   ],
   "name": "violation-comments-to-gitlab",
   "popularity": 1597,
-  "previousTimestamp": "2024-03-02T07:55:45.00Z",
-  "previousVersion": "2.61.1",
-  "releaseTimestamp": "2024-03-24T17:43:30.00Z",
-  "requiredCore": "2.361.4",
+  "previousTimestamp": "2026-12-14T09:32:05.00Z",
+  "previousVersion": "2.62.1",
+  "releaseTimestamp": "2026-12-14T09:59:21.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/violation-comments-to-gitlab-plugin",
-  "sha1": "TPadUbowvrOm3RpW56FodrbAggI=",
-  "sha256": "RPl6lq9jh/KytQqivS9Druwo2L33bd9E+Pl0KPDbEIg=",
-  "size": 9030404,
+  "sha1": "zQnaGMSXEp413GecYY3VEhPAQD0=",
+  "sha256": "c+Ei6jTkDZZQnc2cBv+EEo1F98qtrytMfJARJIO4koY=",
+  "size": 6502091,
   "title": "Violation Comments to GitLab",
-  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-gitlab/2.62.0/violation-comments-to-gitlab.hpi",
-  "version": "2.62.0",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-gitlab/2.62.2/violation-comments-to-gitlab.hpi",
+  "version": "2.62.2",
   "wiki": "https://plugins.jenkins.io/violation-comments-to-gitlab"
 }

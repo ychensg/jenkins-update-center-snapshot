@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21823/msginject",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21823"
+      "reportUrl": "https://github.com/jenkinsci/msginject-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/msginject-plugin/issues"
     }
   ],
   "labels": [

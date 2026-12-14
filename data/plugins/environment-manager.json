@@ -27,9 +27,9 @@
   "health": 78,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21463/environment-manager",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21463"
+      "reportUrl": "https://github.com/jenkinsci/environment-manager-tools-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/environment-manager-tools-plugin/issues"
     }
   ],
   "labels": [

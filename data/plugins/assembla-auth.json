@@ -17,9 +17,9 @@
   "health": 0,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17538/assembla-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17538"
+      "reportUrl": "https://github.com/jenkinsci/assembla-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/assembla-plugin/issues"
     }
   ],
   "labels": [

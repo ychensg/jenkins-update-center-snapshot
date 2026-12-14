@@ -50,10 +50,6 @@
       "reportUrl": "https://github.com/jenkinsci/digitalocean-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/digitalocean-plugin/issues"
-    },
-    {
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18831"
     }
   ],
   "labels": [

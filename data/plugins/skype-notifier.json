@@ -14,9 +14,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15963/skype-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15963"
+      "reportUrl": "https://github.com/jenkinsci/skype-im-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skype-im-plugin/issues"
     }
   ],
   "labels": [

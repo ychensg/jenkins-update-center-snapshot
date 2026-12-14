@@ -107,9 +107,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21627/parasoft-findings",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21627"
+      "reportUrl": "https://github.com/jenkinsci/parasoft-findings-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parasoft-findings-plugin/issues"
     }
   ],
   "labels": [

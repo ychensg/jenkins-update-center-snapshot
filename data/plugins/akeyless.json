@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 04, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -65,28 +65,28 @@
     }
   ],
   "excerpt": "Fetch secrets and certificates from <a href=\"https://www.akeyless.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Akeyless</a>. Supports classic job binding (<code>withAkeyless</code> / Build Wrapper) and optional Credentials Provider sync for native <code>credentials(&#39;id&#39;)</code> usage.",
-  "gav": "io.jenkins.plugins:akeyless:78.v75f529a_30b_de",
+  "gav": "io.jenkins.plugins:akeyless:80.v11d20d714ec4",
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29727/akeyless",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29727"
+      "reportUrl": "https://github.com/jenkinsci/akeyless-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/akeyless-plugin/issues"
     }
   ],
   "labels": [],
   "name": "akeyless",
   "popularity": 14,
-  "previousTimestamp": "2026-08-11T08:14:46.00Z",
-  "previousVersion": "76.vfb_c2e8a_114a_c",
-  "releaseTimestamp": "2026-10-04T11:54:07.00Z",
+  "previousTimestamp": "2026-10-04T11:54:07.00Z",
+  "previousVersion": "78.v75f529a_30b_de",
+  "releaseTimestamp": "2026-12-14T09:56:15.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/akeyless-plugin",
-  "sha1": "oy+TeEPOrbhi6qXYgPx2WJcz6tI=",
-  "sha256": "Sw7jLRHzc47x1R7grt6XaTuxXU+7KfWNxXLZyrNU3KM=",
-  "size": 9552159,
+  "sha1": "AXyOq4mAKfMZpp5L7Kgo2oSiS5I=",
+  "sha256": "WozoAkhjPFv7e1TV5ih8SYpbtafziTSREl/veklkpGk=",
+  "size": 9553128,
   "title": "Akeyless",
-  "url": "https://updates.jenkins.io/download/plugins/akeyless/78.v75f529a_30b_de/akeyless.hpi",
-  "version": "78.v75f529a_30b_de",
+  "url": "https://updates.jenkins.io/download/plugins/akeyless/80.v11d20d714ec4/akeyless.hpi",
+  "version": "80.v11d20d714ec4",
   "wiki": "https://plugins.jenkins.io/akeyless"
 }

@@ -49,9 +49,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21626/codebeamer-xunit-importer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21626"
+      "reportUrl": "https://github.com/jenkinsci/codebeamer-xunit-importer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebeamer-xunit-importer-plugin/issues"
     }
   ],
   "labels": [

@@ -33,9 +33,9 @@
   "health": 42,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23176/cloudcoreo-deploytime",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23176"
+      "reportUrl": "https://github.com/jenkinsci/cloudcoreo-deploytime-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudcoreo-deploytime-plugin/issues"
     }
   ],
   "labels": [],

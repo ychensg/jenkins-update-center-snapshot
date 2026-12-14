@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17663/call-remote-job-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17663"
+      "reportUrl": "https://github.com/jenkinsci/call-remote-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/call-remote-job-plugin/issues"
     }
   ],
   "labels": [

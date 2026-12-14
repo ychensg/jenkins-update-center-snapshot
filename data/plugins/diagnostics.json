@@ -23,9 +23,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23220/diagnostics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23220"
+      "reportUrl": "https://github.com/jenkinsci/diagnostics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/diagnostics-plugin/issues"
     }
   ],
   "labels": [],

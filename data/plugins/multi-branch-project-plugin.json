@@ -35,9 +35,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21127/multi-branch-project-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21127"
+      "reportUrl": "https://github.com/jenkinsci/multi-branch-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multi-branch-project-plugin/issues"
     }
   ],
   "labels": [

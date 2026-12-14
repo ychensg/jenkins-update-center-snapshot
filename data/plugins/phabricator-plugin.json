@@ -42,9 +42,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20921/phabricator-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20921"
+      "reportUrl": "https://github.com/jenkinsci/phabricator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/phabricator-plugin/issues"
     }
   ],
   "labels": [

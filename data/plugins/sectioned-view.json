@@ -26,9 +26,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15680/sectioned-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15680"
+      "reportUrl": "https://github.com/jenkinsci/sectioned-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sectioned-view-plugin/issues"
     }
   ],
   "labels": [

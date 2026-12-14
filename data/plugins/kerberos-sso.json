@@ -31,9 +31,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21725/kerberos-sso",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21725"
+      "reportUrl": "https://github.com/jenkinsci/kerberos-sso-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kerberos-sso-plugin/issues"
     }
   ],
   "labels": [

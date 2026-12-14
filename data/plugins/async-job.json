@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17577/async-job",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17577"
+      "reportUrl": "https://github.com/jenkinsci/async-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/async-job-plugin/issues"
     }
   ],
   "labels": [

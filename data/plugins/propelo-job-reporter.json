@@ -70,9 +70,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29121/propelo-job-reporter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29121"
+      "reportUrl": "https://github.com/jenkinsci/propelo-job-reporter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/propelo-job-reporter-plugin/issues"
     }
   ],
   "labels": [],

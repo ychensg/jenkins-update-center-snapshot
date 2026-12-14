@@ -41,9 +41,9 @@
   "health": 78,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18833/ease-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18833"
+      "reportUrl": "https://github.com/jenkinsci/ease-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ease-plugin/issues"
     }
   ],
   "labels": [

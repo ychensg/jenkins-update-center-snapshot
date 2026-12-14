@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21957/block-build-final-project",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21957"
+      "reportUrl": "https://github.com/jenkinsci/block-build-final-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/block-build-final-project-plugin/issues"
     }
   ],
   "labels": [

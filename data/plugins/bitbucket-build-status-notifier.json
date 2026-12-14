@@ -59,9 +59,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21138/bitbucket-build-status-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21138"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-build-status-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-build-status-notifier-plugin/issues"
     }
   ],
   "labels": [

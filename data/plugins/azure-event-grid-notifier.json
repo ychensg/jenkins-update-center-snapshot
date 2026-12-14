@@ -13,9 +13,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23057/azure-event-grid-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23057"
+      "reportUrl": "https://github.com/jenkinsci/azure-event-grid-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-event-grid-notifier-plugin/issues"
     }
   ],
   "labels": [

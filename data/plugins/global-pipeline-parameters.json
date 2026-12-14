@@ -24,9 +24,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29723/global-pipeline-parameters",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29723"
+      "reportUrl": "https://github.com/jenkinsci/global-pipeline-parameters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/global-pipeline-parameters-plugin/issues"
     }
   ],
   "labels": [],

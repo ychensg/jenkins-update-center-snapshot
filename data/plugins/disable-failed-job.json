@@ -13,9 +13,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18135/disable-failed-job",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18135"
+      "reportUrl": "https://github.com/jenkinsci/disable-failed-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/disable-failed-job-plugin/issues"
     }
   ],
   "labels": [],

@@ -85,9 +85,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29724/netty-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29724"
+      "reportUrl": "https://github.com/jenkinsci/netty-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/netty-api-plugin/issues"
     }
   ],
   "labels": [],

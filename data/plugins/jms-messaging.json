@@ -115,11 +115,6 @@
       "reportUrl": "https://github.com/jenkinsci/jms-messaging-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/jms-messaging-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21951/jms-messaging",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21951"
     }
   ],
   "labels": [

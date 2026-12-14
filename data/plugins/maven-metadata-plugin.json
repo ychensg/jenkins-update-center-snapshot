@@ -33,9 +33,9 @@
   "health": 52,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17226/maven-metadata-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17226"
+      "reportUrl": "https://github.com/jenkinsci/maven-metadata-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-metadata-plugin/issues"
     }
   ],
   "labels": [

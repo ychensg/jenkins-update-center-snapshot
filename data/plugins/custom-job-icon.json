@@ -24,9 +24,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17323/custom-job-icon",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17323"
+      "reportUrl": "https://github.com/jenkinsci/custom-job-icon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-job-icon-plugin/issues"
     }
   ],
   "labels": [

@@ -25,7 +25,7 @@
   ],
   "excerpt": "Column showing the cron trigger expressions that can be configured on a job (Subversion, Scheduled Builds etc).",
   "gav": "org.jenkins-ci.plugins:cron_column:109.v389a_6f44731b_",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/cron_column-plugin/issues/new/choose",

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15747/rad-builder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15747"
+      "reportUrl": "https://github.com/jenkinsci/rad-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rad-builder-plugin/issues"
     }
   ],
   "labels": [

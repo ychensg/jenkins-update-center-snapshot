@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17437/TwilioNotifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17437"
+      "reportUrl": "https://github.com/jenkinsci/twilio-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/twilio-notifier-plugin/issues"
     }
   ],
   "labels": [

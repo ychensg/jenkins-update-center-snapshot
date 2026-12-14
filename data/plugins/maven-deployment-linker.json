@@ -19,9 +19,9 @@
   "health": 74,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15755/maven-deployment-linker",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15755"
+      "reportUrl": "https://github.com/jenkinsci/maven-deployment-linker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-deployment-linker-plugin/issues"
     }
   ],
   "labels": [

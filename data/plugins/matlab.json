@@ -35,9 +35,9 @@
   "health": 98,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25032/matlab",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25032"
+      "reportUrl": "https://github.com/jenkinsci/matlab-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matlab-plugin/issues"
     }
   ],
   "labels": [],

@@ -53,9 +53,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18029/dependency-check-jenkins-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18029"
+      "reportUrl": "https://github.com/jenkinsci/dependency-check-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dependency-check-plugin/issues"
     }
   ],
   "labels": [

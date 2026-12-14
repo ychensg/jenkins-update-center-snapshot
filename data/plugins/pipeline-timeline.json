@@ -28,9 +28,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24637/pipeline-timeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24637"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-timeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-timeline-plugin/issues"
     }
   ],
   "labels": [],

@@ -29,9 +29,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18142/weibo",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18142"
+      "reportUrl": "https://github.com/jenkinsci/weibo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/weibo-plugin/issues"
     }
   ],
   "labels": [

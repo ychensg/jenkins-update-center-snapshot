@@ -24,9 +24,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24655/rb",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24655"
+      "reportUrl": "https://github.com/jenkinsci/rb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rb-plugin/issues"
     }
   ],
   "labels": [],

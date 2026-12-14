@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17448/blink1",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17448"
+      "reportUrl": "https://github.com/jenkinsci/blink1-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blink1-plugin/issues"
     }
   ],
   "labels": [

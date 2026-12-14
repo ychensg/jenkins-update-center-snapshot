@@ -13,9 +13,9 @@
   "health": 87,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17651/nuget",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17651"
+      "reportUrl": "https://github.com/jenkinsci/nuget-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nuget-plugin/issues"
     }
   ],
   "labels": [],

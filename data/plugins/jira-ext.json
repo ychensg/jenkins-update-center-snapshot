@@ -34,9 +34,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21131/jira-ext",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21131"
+      "reportUrl": "https://github.com/jenkinsci/jira-ext-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jira-ext-plugin/issues"
     }
   ],
   "labels": [

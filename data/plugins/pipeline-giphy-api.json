@@ -34,9 +34,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24125/pipeline-giphy-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24125"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-giphy-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-giphy-api-plugin/issues"
     }
   ],
   "labels": [],

@@ -17,9 +17,9 @@
   "health": 39,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19221/threadfix",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19221"
+      "reportUrl": "https://github.com/jenkinsci/threadfix-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/threadfix-plugin/issues"
     }
   ],
   "labels": [

@@ -62,9 +62,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21961/openshift-client",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21961"
+      "reportUrl": "https://github.com/jenkinsci/openshift-client-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openshift-client-plugin/issues"
     }
   ],
   "labels": [

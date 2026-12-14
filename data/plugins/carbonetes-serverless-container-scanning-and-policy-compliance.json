@@ -19,9 +19,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28424/carbonetes-serverless-container-scanning-and-policy-compliance",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28424"
+      "reportUrl": "https://github.com/jenkinsci/carbonetes-serverless-container-scanning-and-policy-compliance-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/carbonetes-serverless-container-scanning-and-policy-compliance-plugin/issues"
     }
   ],
   "labels": [],

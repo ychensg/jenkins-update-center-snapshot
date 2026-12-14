@@ -32,9 +32,9 @@
   "health": 74,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21035/cucumber-slack-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21035"
+      "reportUrl": "https://github.com/jenkinsci/cucumber-slack-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cucumber-slack-notifier-plugin/issues"
     }
   ],
   "labels": [

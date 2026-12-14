@@ -21,9 +21,9 @@
   "health": 60,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15810/multiple-scms",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15810"
+      "reportUrl": "https://github.com/jenkinsci/multiple-scms-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multiple-scms-plugin/issues"
     }
   ],
   "labels": [

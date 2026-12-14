@@ -51,9 +51,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29125/cdevents",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29125"
+      "reportUrl": "https://github.com/jenkinsci/cdevents-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cdevents-plugin/issues"
     }
   ],
   "labels": [],

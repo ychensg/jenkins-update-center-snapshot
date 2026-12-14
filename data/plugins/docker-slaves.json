@@ -39,9 +39,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20839/docker-slaves",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20839"
+      "reportUrl": "https://github.com/jenkinsci/docker-slaves-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-slaves-plugin/issues"
     }
   ],
   "labels": [

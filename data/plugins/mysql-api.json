@@ -13,9 +13,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25425/mysql-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25425"
+      "reportUrl": "https://github.com/jenkinsci/mysql-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mysql-api-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17562/crittercism-dsym",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17562"
+      "reportUrl": "https://github.com/jenkinsci/crittercism-dsym-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/crittercism-dsym-plugin/issues"
     }
   ],
   "labels": [

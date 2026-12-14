@@ -24,9 +24,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17580/antexec",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17580"
+      "reportUrl": "https://github.com/jenkinsci/antexec-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/antexec-plugin/issues"
     }
   ],
   "labels": [],

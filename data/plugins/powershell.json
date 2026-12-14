@@ -23,9 +23,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16044/powershell",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16044"
+      "reportUrl": "https://github.com/jenkinsci/powershell-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/powershell-plugin/issues"
     }
   ],
   "labels": [

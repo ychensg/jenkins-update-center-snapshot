@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21461/htmlresource",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21461"
+      "reportUrl": "https://github.com/jenkinsci/htmlresource-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/htmlresource-plugin/issues"
     }
   ],
   "labels": [

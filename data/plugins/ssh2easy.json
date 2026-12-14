@@ -32,11 +32,6 @@
       "reportUrl": "https://github.com/jenkinsci/ssh2easy-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ssh2easy-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20647/ssh2easy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20647"
     }
   ],
   "labels": [

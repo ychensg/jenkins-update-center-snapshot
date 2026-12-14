@@ -29,9 +29,9 @@
   "health": 93,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23034/compuware-topaz-for-total-test",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23034"
+      "reportUrl": "https://github.com/jenkinsci/compuware-topaz-for-total-test-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-topaz-for-total-test-plugin/issues"
     }
   ],
   "labels": [],

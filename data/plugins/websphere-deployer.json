@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18153/websphere-deployer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18153"
+      "reportUrl": "https://github.com/jenkinsci/websphere-deployer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/websphere-deployer-plugin/issues"
     }
   ],
   "labels": [

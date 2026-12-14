@@ -13,9 +13,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23229/environment-variable-page-decoration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23229"
+      "reportUrl": "https://github.com/jenkinsci/environment-variable-page-decoration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/environment-variable-page-decoration-plugin/issues"
     }
   ],
   "labels": [],

@@ -41,9 +41,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20028/stash-pullrequest-builder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20028"
+      "reportUrl": "https://github.com/jenkinsci/stash-pullrequest-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stash-pullrequest-builder-plugin/issues"
     }
   ],
   "labels": [

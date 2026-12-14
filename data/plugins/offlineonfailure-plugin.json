@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16088/offlineonfailure-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16088"
+      "reportUrl": "https://github.com/jenkinsci/offlineonfailure-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/offlineonfailure-plugin/issues"
     }
   ],
   "labels": [

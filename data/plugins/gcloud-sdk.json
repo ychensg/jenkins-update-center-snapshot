@@ -28,9 +28,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21933/gcloud-sdk",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21933"
+      "reportUrl": "https://github.com/jenkinsci/gcloud-sdk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gcloud-sdk-plugin/issues"
     }
   ],
   "labels": [

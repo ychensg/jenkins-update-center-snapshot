@@ -14,9 +14,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23820/r7insight-log-forwarder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23820"
+      "reportUrl": "https://github.com/jenkinsci/r7insight-log-forwarder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/r7insight-log-forwarder-plugin/issues"
     }
   ],
   "labels": [],

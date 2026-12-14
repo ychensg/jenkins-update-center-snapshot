@@ -24,9 +24,9 @@
   "health": 73,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26525/redeploy-rancher2-workload",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26525"
+      "reportUrl": "https://github.com/jenkinsci/redeploy-rancher2-workload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redeploy-rancher2-workload-plugin/issues"
     }
   ],
   "labels": [],

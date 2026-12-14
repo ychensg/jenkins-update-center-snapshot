@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18742/project-build-times",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18742"
+      "reportUrl": "https://github.com/jenkinsci/project-build-times-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/project-build-times-plugin/issues"
     }
   ],
   "labels": [],

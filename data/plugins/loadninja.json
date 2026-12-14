@@ -27,9 +27,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25026/loadninja",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25026"
+      "reportUrl": "https://github.com/jenkinsci/loadninja-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/loadninja-plugin/issues"
     }
   ],
   "labels": [],

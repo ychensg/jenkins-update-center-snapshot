@@ -24,9 +24,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26228/qualys-was",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26228"
+      "reportUrl": "https://github.com/jenkinsci/qualys-was-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qualys-was-plugin/issues"
     }
   ],
   "labels": [],

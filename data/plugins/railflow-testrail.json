@@ -24,9 +24,9 @@
   "health": 99,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29524/railflow-testrail",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29524"
+      "reportUrl": "https://github.com/jenkinsci/railflow-testrail-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/railflow-testrail-plugin/issues"
     }
   ],
   "labels": [],

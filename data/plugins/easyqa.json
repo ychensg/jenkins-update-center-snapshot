@@ -19,9 +19,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22925/easyqa",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22925"
+      "reportUrl": "https://github.com/jenkinsci/easyqa-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/easyqa-plugin/issues"
     }
   ],
   "labels": [],

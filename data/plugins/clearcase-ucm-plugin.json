@@ -37,9 +37,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16041/clearcase-ucm-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16041"
+      "reportUrl": "https://github.com/jenkinsci/clearcase-ucm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/clearcase-ucm-plugin/issues"
     }
   ],
   "labels": [

@@ -19,9 +19,9 @@
   "health": 40,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15953/matrix-reloaded",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15953"
+      "reportUrl": "https://github.com/jenkinsci/matrix-reloaded-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-reloaded-plugin/issues"
     }
   ],
   "labels": [

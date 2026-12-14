@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21624/ws-ws-replacement",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21624"
+      "reportUrl": "https://github.com/jenkinsci/ws-ws-replacement-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ws-ws-replacement-plugin/issues"
     }
   ],
   "labels": [

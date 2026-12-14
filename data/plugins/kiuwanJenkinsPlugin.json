@@ -31,9 +31,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18030/kiuwanJenkinsPlugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18030"
+      "reportUrl": "https://github.com/jenkinsci/kiuwan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kiuwan-plugin/issues"
     }
   ],
   "labels": [

@@ -19,9 +19,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23126/testcomplete11-xunit",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23126"
+      "reportUrl": "https://github.com/jenkinsci/testcomplete11-xunit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testcomplete11-xunit-plugin/issues"
     }
   ],
   "labels": [],

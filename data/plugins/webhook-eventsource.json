@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24723/webhook-eventsource",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24723"
+      "reportUrl": "https://github.com/jenkinsci/webhook-eventsource-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/webhook-eventsource-plugin/issues"
     }
   ],
   "labels": [],

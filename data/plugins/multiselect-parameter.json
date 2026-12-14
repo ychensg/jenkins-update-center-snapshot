@@ -13,9 +13,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28126/multiselect-parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28126"
+      "reportUrl": "https://github.com/jenkinsci/multiselect-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multiselect-parameter-plugin/issues"
     }
   ],
   "labels": [

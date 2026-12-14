@@ -19,9 +19,9 @@
   "health": 87,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24622/bitbucket-filter-project-trait",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24622"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-filter-project-trait-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-filter-project-trait-plugin/issues"
     }
   ],
   "labels": [],

@@ -13,9 +13,9 @@
   "health": 39,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21137/vmware-vrealize-orchestrator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21137"
+      "reportUrl": "https://github.com/jenkinsci/vmware-vrealize-orchestrator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vmware-vrealize-orchestrator-plugin/issues"
     }
   ],
   "labels": [],

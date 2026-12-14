@@ -18,9 +18,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21424/ca-apm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21424"
+      "reportUrl": "https://github.com/jenkinsci/ca-apm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ca-apm-plugin/issues"
     }
   ],
   "labels": [],

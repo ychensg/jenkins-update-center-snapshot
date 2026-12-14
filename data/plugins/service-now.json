@@ -46,11 +46,6 @@
       "reportUrl": "https://github.com/jenkinsci/service-now-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/service-now-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23437/service-now",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23437"
     }
   ],
   "labels": [],

@@ -24,9 +24,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15537/disk-usage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15537"
+      "reportUrl": "https://github.com/jenkinsci/disk-usage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/disk-usage-plugin/issues"
     }
   ],
   "labels": [

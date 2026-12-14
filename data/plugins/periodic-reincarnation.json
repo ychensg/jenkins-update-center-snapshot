@@ -37,11 +37,6 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17598/periodic-reincarnation",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17598"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/periodic-reincarnation-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/periodic-reincarnation-plugin/issues"

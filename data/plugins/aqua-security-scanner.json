@@ -75,9 +75,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21631/aqua-security-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21631"
+      "reportUrl": "https://github.com/jenkinsci/aqua-security-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aqua-security-scanner-plugin/issues"
     }
   ],
   "labels": [

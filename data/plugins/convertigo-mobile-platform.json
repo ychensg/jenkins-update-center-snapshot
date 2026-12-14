@@ -13,9 +13,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20837/convertigo-mobile-platform",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20837"
+      "reportUrl": "https://github.com/jenkinsci/convertigo-mobile-platform-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/convertigo-mobile-platform-plugin/issues"
     }
   ],
   "labels": [

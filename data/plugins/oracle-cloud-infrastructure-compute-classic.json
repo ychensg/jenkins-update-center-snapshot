@@ -35,9 +35,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23430/oracle-cloud-infrastructure-compute-classic",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23430"
+      "reportUrl": "https://github.com/jenkinsci/oracle-cloud-infrastructure-compute-classic-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oracle-cloud-infrastructure-compute-classic-plugin/issues"
     }
   ],
   "labels": [],

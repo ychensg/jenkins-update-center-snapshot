@@ -13,9 +13,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23550/logback-nats-appender",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23550"
+      "reportUrl": "https://github.com/jenkinsci/logback-nats-appender-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/logback-nats-appender-plugin/issues"
     }
   ],
   "labels": [],

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15762/script-realm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15762"
+      "reportUrl": "https://github.com/jenkinsci/script-realm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/script-realm-plugin/issues"
     }
   ],
   "labels": [

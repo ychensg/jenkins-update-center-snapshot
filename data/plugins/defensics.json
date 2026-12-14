@@ -38,9 +38,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27252/defensics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27252"
+      "reportUrl": "https://github.com/jenkinsci/defensics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/defensics-plugin/issues"
     }
   ],
   "labels": [

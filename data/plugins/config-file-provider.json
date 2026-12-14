@@ -75,9 +75,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16140/config-file-provider",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16140"
+      "reportUrl": "https://github.com/jenkinsci/config-file-provider-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/config-file-provider-plugin/issues"
     }
   ],
   "labels": [

@@ -133,11 +133,6 @@
       "reportUrl": "https://github.com/jenkinsci/oic-auth-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/oic-auth-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21661/oic-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21661"
     }
   ],
   "labels": [

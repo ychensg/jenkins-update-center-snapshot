@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16094/concordionpresenter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16094"
+      "reportUrl": "https://github.com/jenkinsci/concordionpresenter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/concordionpresenter-plugin/issues"
     }
   ],
   "labels": [

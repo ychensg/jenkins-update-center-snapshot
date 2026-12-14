@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19226/build-env-propagator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19226"
+      "reportUrl": "https://github.com/jenkinsci/build-env-propagator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-env-propagator-plugin/issues"
     }
   ],
   "labels": [],

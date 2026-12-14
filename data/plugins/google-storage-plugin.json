@@ -109,11 +109,6 @@
       "reportUrl": "https://github.com/jenkinsci/google-storage-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/google-storage-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18738/google-storage-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18738"
     }
   ],
   "labels": [

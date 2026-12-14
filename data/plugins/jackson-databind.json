@@ -27,9 +27,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23527/jackson-databind",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23527"
+      "reportUrl": "https://github.com/jenkinsci/jackson-databind-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jackson-databind-plugin/issues"
     }
   ],
   "labels": [

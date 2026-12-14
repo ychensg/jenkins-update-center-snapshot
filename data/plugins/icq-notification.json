@@ -25,9 +25,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25036/icq-notification",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25036"
+      "reportUrl": "https://github.com/jenkinsci/icq-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/icq-notification-plugin/issues"
     }
   ],
   "labels": [

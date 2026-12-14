@@ -34,9 +34,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27236/conjur-simple-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27236"
+      "reportUrl": "https://github.com/jenkinsci/conjur-simple-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/conjur-simple-integration-plugin/issues"
     }
   ],
   "labels": [],

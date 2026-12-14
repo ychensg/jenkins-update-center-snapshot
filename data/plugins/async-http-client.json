@@ -25,9 +25,9 @@
   "health": 43,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16535/async-http-client",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16535"
+      "reportUrl": "https://github.com/jenkinsci/async-http-client-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/async-http-client-plugin/issues"
     }
   ],
   "labels": [

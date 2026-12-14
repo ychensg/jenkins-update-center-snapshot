@@ -14,12 +14,12 @@
   ],
   "excerpt": "Integrates Jenkins with TestRail by automatically publishing test results from Jenkins to TestRail using Pangolin server (http://www.agiletestware.com)",
   "gav": "org.jenkins-ci.plugins:pangolin-testrail-connector:3.1",
-  "health": 76,
+  "health": 51,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23736/pangolin-testrail-connector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23736"
+      "reportUrl": "https://github.com/jenkinsci/pangolin-testrail-connector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pangolin-testrail-connector-plugin/issues"
     }
   ],
   "labels": [],

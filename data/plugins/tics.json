@@ -50,9 +50,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28121/tics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28121"
+      "reportUrl": "https://github.com/jenkinsci/tics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tics-plugin/issues"
     }
   ],
   "labels": [],

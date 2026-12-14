@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21978/icn-plugin-loader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21978"
+      "reportUrl": "https://github.com/jenkinsci/icn-plugin-loader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/icn-plugin-loader-plugin/issues"
     }
   ],
   "labels": [

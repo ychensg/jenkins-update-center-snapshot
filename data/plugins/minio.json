@@ -36,11 +36,6 @@
       "reportUrl": "https://github.com/jenkinsci/minio-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/minio-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27525/minio",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27525"
     }
   ],
   "labels": [

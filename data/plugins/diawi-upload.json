@@ -13,9 +13,9 @@
   "health": 33,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23035/diawi-upload",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23035"
+      "reportUrl": "https://github.com/jenkinsci/diawi-upload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/diawi-upload-plugin/issues"
     }
   ],
   "labels": [],

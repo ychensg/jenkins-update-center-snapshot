@@ -23,9 +23,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15763/collapsing-console-sections",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15763"
+      "reportUrl": "https://github.com/jenkinsci/collapsing-console-sections-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/collapsing-console-sections-plugin/issues"
     }
   ],
   "labels": [

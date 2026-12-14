@@ -28,9 +28,9 @@
   "health": 95,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29324/google-analyze-code-security",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29324"
+      "reportUrl": "https://github.com/jenkinsci/google-analyze-code-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-analyze-code-security-plugin/issues"
     }
   ],
   "labels": [],

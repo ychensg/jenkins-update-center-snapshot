@@ -19,9 +19,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23140/compuware-common-configuration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23140"
+      "reportUrl": "https://github.com/jenkinsci/compuware-common-configuration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-common-configuration-plugin/issues"
     }
   ],
   "labels": [],

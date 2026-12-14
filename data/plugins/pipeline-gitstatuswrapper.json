@@ -19,9 +19,9 @@
   "health": 69,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25031/pipeline-gitstatuswrapper",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25031"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-gitstatuswrapper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-gitstatuswrapper-plugin/issues"
     }
   ],
   "labels": [

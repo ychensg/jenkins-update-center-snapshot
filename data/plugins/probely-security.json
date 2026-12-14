@@ -34,9 +34,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24923/probely-security",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24923"
+      "reportUrl": "https://github.com/jenkinsci/probely-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/probely-security-plugin/issues"
     }
   ],
   "labels": [

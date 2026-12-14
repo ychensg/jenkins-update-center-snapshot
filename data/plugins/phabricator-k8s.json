@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24926/phabricator-k8s",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24926"
+      "reportUrl": "https://github.com/jenkinsci/phabricator-k8s-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/phabricator-k8s-plugin/issues"
     }
   ],
   "labels": [],

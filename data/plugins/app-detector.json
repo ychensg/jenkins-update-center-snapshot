@@ -31,9 +31,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22025/app-detector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22025"
+      "reportUrl": "https://github.com/jenkinsci/app-detector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/app-detector-plugin/issues"
     }
   ],
   "labels": [],

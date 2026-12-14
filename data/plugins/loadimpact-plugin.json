@@ -19,9 +19,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19225/loadimpact-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19225"
+      "reportUrl": "https://github.com/jenkinsci/loadimpact-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/loadimpact-plugin/issues"
     }
   ],
   "labels": [

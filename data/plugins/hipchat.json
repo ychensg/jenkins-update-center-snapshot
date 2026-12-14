@@ -56,11 +56,6 @@
       "reportUrl": "https://github.com/jenkinsci/hipchat-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/hipchat-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17524/hipchat",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17524"
     }
   ],
   "labels": [

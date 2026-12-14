@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24424/nowsecure-auto-security-test",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24424"
+      "reportUrl": "https://github.com/jenkinsci/nowsecure-auto-security-test-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/nowsecure-auto-security-test-plugin/issues"
     }
   ],
   "labels": [

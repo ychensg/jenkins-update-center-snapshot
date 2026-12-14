@@ -13,9 +13,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28024/mixing-security-realm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28024"
+      "reportUrl": "https://github.com/jenkinsci/mixing-security-realm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mixing-security-realm-plugin/issues"
     }
   ],
   "labels": [],

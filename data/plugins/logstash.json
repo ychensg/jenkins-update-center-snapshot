@@ -64,9 +64,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17517/logstash",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17517"
+      "reportUrl": "https://github.com/jenkinsci/logstash-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/logstash-plugin/issues"
     }
   ],
   "labels": [

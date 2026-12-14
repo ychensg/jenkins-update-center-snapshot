@@ -27,9 +27,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15999/reverse-proxy-auth-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15999"
+      "reportUrl": "https://github.com/jenkinsci/reverse-proxy-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/reverse-proxy-auth-plugin/issues"
     }
   ],
   "labels": [

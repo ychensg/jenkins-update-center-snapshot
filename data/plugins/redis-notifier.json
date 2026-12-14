@@ -39,9 +39,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27022/redis-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27022"
+      "reportUrl": "https://github.com/jenkinsci/redis-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redis-notifier-plugin/issues"
     }
   ],
   "labels": [

@@ -42,9 +42,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24124/alauda-devops-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24124"
+      "reportUrl": "https://github.com/jenkinsci/alauda-devops-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/alauda-devops-pipeline-plugin/issues"
     }
   ],
   "labels": [],

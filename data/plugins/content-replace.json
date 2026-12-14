@@ -19,9 +19,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24022/content-replace",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24022"
+      "reportUrl": "https://github.com/jenkinsci/content-replace-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/content-replace-plugin/issues"
     }
   ],
   "labels": [],

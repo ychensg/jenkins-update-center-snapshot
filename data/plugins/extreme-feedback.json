@@ -13,9 +13,9 @@
   "health": 6,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17623/extreme-feedback",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17623"
+      "reportUrl": "https://github.com/jenkinsci/extreme-feedback-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extreme-feedback-plugin/issues"
     }
   ],
   "labels": [],

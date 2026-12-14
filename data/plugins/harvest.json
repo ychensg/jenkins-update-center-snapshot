@@ -13,9 +13,9 @@
   "health": 11,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15605/harvest",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15605"
+      "reportUrl": "https://github.com/jenkinsci/harvest-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/harvest-plugin/issues"
     }
   ],
   "labels": [

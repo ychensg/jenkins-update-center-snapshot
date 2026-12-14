@@ -13,9 +13,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16030/klaros-testmanagement",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16030"
+      "reportUrl": "https://github.com/jenkinsci/klaros-testmanagement-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/klaros-testmanagement-plugin/issues"
     }
   ],
   "labels": [

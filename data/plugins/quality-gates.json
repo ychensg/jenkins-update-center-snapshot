@@ -13,9 +13,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21446/quality-gates",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21446"
+      "reportUrl": "https://github.com/jenkinsci/quality-gates-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/quality-gates-plugin/issues"
     }
   ],
   "labels": [],

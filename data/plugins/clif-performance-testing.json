@@ -13,9 +13,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21966/clif-performance-testing",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21966"
+      "reportUrl": "https://github.com/jenkinsci/clif-performance-testing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/clif-performance-testing-plugin/issues"
     }
   ],
   "labels": [

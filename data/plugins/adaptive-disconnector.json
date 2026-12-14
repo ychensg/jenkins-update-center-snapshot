@@ -16,9 +16,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18745/adaptive-disconnector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18745"
+      "reportUrl": "https://github.com/jenkinsci/adaptive-disconnector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/adaptive-disconnector-plugin/issues"
     }
   ],
   "labels": [],

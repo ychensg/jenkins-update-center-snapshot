@@ -8,9 +8,9 @@
   "health": 11,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15633/buckminster",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15633"
+      "reportUrl": "https://github.com/jenkinsci/buckminster-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buckminster-plugin/issues"
     }
   ],
   "labels": [

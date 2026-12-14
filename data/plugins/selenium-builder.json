@@ -24,9 +24,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17433/selenium-builder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17433"
+      "reportUrl": "https://github.com/jenkinsci/selenium-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/selenium-builder-plugin/issues"
     }
   ],
   "labels": [

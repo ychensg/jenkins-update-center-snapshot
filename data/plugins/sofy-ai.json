@@ -19,9 +19,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24649/sofy-ai",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24649"
+      "reportUrl": "https://github.com/jenkinsci/sofy-ai-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sofy-ai-plugin/issues"
     }
   ],
   "labels": [],

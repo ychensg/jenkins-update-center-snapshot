@@ -27,9 +27,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15588/xvnc",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15588"
+      "reportUrl": "https://github.com/jenkinsci/xvnc-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xvnc-plugin/issues"
     }
   ],
   "labels": [

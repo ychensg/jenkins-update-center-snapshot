@@ -81,9 +81,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29422/eddsa-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29422"
+      "reportUrl": "https://github.com/jenkinsci/eddsa-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eddsa-api-plugin/issues"
     }
   ],
   "labels": [

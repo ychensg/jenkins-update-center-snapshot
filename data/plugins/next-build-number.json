@@ -39,9 +39,9 @@
   "health": 93,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15651/next-build-number",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15651"
+      "reportUrl": "https://github.com/jenkinsci/next-build-number-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/next-build-number-plugin/issues"
     }
   ],
   "labels": [

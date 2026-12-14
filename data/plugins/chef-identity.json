@@ -20,9 +20,9 @@
   "health": 48,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19827/chef-identity",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19827"
+      "reportUrl": "https://github.com/jenkinsci/chef-identity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chef-identity-plugin/issues"
     }
   ],
   "labels": [

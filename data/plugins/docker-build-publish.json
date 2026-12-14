@@ -36,9 +36,9 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18624/docker-build-publish",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18624"
+      "reportUrl": "https://github.com/jenkinsci/docker-build-publish-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-build-publish-plugin/issues"
     }
   ],
   "labels": [

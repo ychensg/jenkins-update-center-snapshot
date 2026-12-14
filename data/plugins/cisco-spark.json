@@ -39,11 +39,6 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21475/cisco-spark",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21475"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/cisco-spark-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/cisco-spark-plugin/issues"

@@ -13,9 +13,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19229/lenientshutdown",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19229"
+      "reportUrl": "https://github.com/jenkinsci/lenient-shutdown-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lenient-shutdown-plugin/issues"
     }
   ],
   "labels": [

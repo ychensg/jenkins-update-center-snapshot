@@ -23,9 +23,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21703/hyper-build-step",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21703"
+      "reportUrl": "https://github.com/jenkinsci/hyper-build-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hyper-build-step-plugin/issues"
     }
   ],
   "labels": [

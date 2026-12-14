@@ -29,9 +29,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23180/continuum",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23180"
+      "reportUrl": "https://github.com/jenkinsci/continuum-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/continuum-plugin/issues"
     }
   ],
   "labels": [],

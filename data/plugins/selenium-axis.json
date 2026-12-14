@@ -13,11 +13,6 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18138/selenium-axis",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18138"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/selenium-axis-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/selenium-axis-plugin/issues"

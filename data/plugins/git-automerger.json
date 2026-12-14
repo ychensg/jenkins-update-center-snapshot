@@ -13,11 +13,6 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25431/git-automerger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25431"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/git-automerger-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/git-automerger-plugin/issues"

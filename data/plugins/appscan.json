@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 14, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "This plugin allows you to execute security scans with HCL AppScan",
-  "gav": "com.hcl.security:appscan:1.8.5",
+  "gav": "com.hcl.security:appscan:1.8.6",
   "health": 93,
   "labels": [
     "devsecops",
@@ -23,16 +23,16 @@
   ],
   "name": "appscan",
   "popularity": 334,
-  "previousTimestamp": "2026-07-09T11:55:36.00Z",
-  "previousVersion": "1.8.4",
-  "releaseTimestamp": "2026-10-14T14:23:50.00Z",
+  "previousTimestamp": "2026-10-14T14:23:50.00Z",
+  "previousVersion": "1.8.5",
+  "releaseTimestamp": "2026-12-14T12:54:17.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/appscan-plugin",
-  "sha1": "08m/URuKpif0xAaMhUi8j7lE58g=",
-  "sha256": "kriaFNIspFaWZZIJb8ttZV+1apG9w3Vf3JIgDyXuKKc=",
-  "size": 2616415,
+  "sha1": "8WE1wmgrTKqR6RO6w1qyHdrYYMA=",
+  "sha256": "ICwGXOwClRmLlVpRDApCL60aA6wBaHa3FQr9gKIF5Qw=",
+  "size": 2617311,
   "title": "HCL AppScan",
-  "url": "https://updates.jenkins.io/download/plugins/appscan/1.8.5/appscan.hpi",
-  "version": "1.8.5",
+  "url": "https://updates.jenkins.io/download/plugins/appscan/1.8.6/appscan.hpi",
+  "version": "1.8.6",
   "wiki": "https://plugins.jenkins.io/appscan"
 }

@@ -13,9 +13,9 @@
   "health": 62,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17544/hp-operations-orchestration-automation-execution-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17544"
+      "reportUrl": "https://github.com/jenkinsci/hp-operations-orchestration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hp-operations-orchestration-plugin/issues"
     }
   ],
   "labels": [

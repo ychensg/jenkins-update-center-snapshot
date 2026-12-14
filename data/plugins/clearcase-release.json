@@ -14,9 +14,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16042/clearcase-release",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16042"
+      "reportUrl": "https://github.com/jenkinsci/clearcase-release-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/clearcase-release-plugin/issues"
     }
   ],
   "labels": [

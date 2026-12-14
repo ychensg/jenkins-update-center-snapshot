@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17486/chromedriver",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17486"
+      "reportUrl": "https://github.com/jenkinsci/chromedriver-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chromedriver-plugin/issues"
     }
   ],
   "labels": [

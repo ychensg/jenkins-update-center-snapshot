@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19831/sahagin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19831"
+      "reportUrl": "https://github.com/jenkinsci/sahagin-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sahagin-plugin/issues"
     }
   ],
   "labels": [

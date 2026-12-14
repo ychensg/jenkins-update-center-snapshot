@@ -13,9 +13,9 @@
   "health": 34,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18021/beaker-builder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18021"
+      "reportUrl": "https://github.com/jenkinsci/beaker-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/beaker-builder-plugin/issues"
     }
   ],
   "labels": [

@@ -19,9 +19,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28225/ascentialtest-cmd-line",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28225"
+      "reportUrl": "https://github.com/jenkinsci/ascentialtest-cmd-line-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ascentialtest-cmd-line-plugin/issues"
     }
   ],
   "labels": [],

@@ -28,9 +28,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24126/tricentis-ci",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24126"
+      "reportUrl": "https://github.com/jenkinsci/tricentis-ci-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tricentis-ci-plugin/issues"
     }
   ],
   "labels": [],

@@ -12,9 +12,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17632/gitlab-merge-request-jenkins",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17632"
+      "reportUrl": "https://github.com/jenkinsci/gitlab-merge-request-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitlab-merge-request-builder-plugin/issues"
     }
   ],
   "labels": [

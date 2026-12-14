@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23232/testquality-updater",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23232"
+      "reportUrl": "https://github.com/jenkinsci/testquality-updater-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testquality-updater-plugin/issues"
     }
   ],
   "labels": [],

@@ -81,9 +81,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28228/cloudbees-enabler",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28228"
+      "reportUrl": "https://github.com/jenkinsci/cloudbees-enabler-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cloudbees-enabler-plugin/issues"
     }
   ],
   "labels": [],

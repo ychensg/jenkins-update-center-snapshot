@@ -29,9 +29,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23049/git-prebuildmerge-trait",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23049"
+      "reportUrl": "https://github.com/jenkinsci/git-prebuildmerge-trait-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/git-prebuildmerge-trait-plugin/issues"
     }
   ],
   "labels": [],

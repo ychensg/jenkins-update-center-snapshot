@@ -81,9 +81,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25523/atlassian-jira-software-cloud",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25523"
+      "reportUrl": "https://github.com/jenkinsci/atlassian-jira-software-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/atlassian-jira-software-cloud-plugin/issues"
     }
   ],
   "labels": [],

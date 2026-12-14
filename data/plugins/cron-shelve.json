@@ -29,9 +29,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21440/cron-shelve",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21440"
+      "reportUrl": "https://github.com/jenkinsci/cron-shelve-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cron-shelve-plugin/issues"
     }
   ],
   "labels": [

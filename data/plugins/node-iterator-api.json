@@ -29,9 +29,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18151/node-iterator-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18151"
+      "reportUrl": "https://github.com/jenkinsci/node-iterator-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/node-iterator-api-plugin/issues"
     }
   ],
   "labels": [

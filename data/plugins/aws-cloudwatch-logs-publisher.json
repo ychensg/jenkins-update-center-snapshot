@@ -27,11 +27,6 @@
       "reportUrl": "https://github.com/jenkinsci/aws-cloudwatch-logs-publisher-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/aws-cloudwatch-logs-publisher-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21964/aws-cloudwatch-logs-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21964"
     }
   ],
   "labels": [

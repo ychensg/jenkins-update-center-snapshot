@@ -19,9 +19,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16424/xvfb",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16424"
+      "reportUrl": "https://github.com/jenkinsci/xvfb-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xvfb-plugin/issues"
     }
   ],
   "labels": [

@@ -53,9 +53,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21721/display-url-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21721"
+      "reportUrl": "https://github.com/jenkinsci/display-url-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/display-url-api-plugin/issues"
     }
   ],
   "labels": [

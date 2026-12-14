@@ -60,9 +60,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15737/createjobadvanced",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15737"
+      "reportUrl": "https://github.com/jenkinsci/createjobadvanced-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/createjobadvanced-plugin/issues"
     }
   ],
   "labels": [

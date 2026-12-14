@@ -124,11 +124,6 @@
       "reportUrl": "https://github.com/jenkinsci/google-compute-engine-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/google-compute-engine-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23530/google-compute-engine",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23530"
     }
   ],
   "labels": [

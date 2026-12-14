@@ -19,9 +19,9 @@
   "health": 15,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21935/zap",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21935"
+      "reportUrl": "https://github.com/jenkinsci/zap-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zap-plugin/issues"
     }
   ],
   "labels": [],

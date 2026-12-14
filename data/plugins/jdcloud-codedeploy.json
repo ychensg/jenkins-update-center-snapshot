@@ -19,9 +19,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25131/jdcloud-codedeploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25131"
+      "reportUrl": "https://github.com/jenkinsci/jdcloud-codedeploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jdcloud-codedeploy-plugin/issues"
     }
   ],
   "labels": [],

@@ -33,9 +33,9 @@
   "health": 34,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15693/cppcheck",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15693"
+      "reportUrl": "https://github.com/jenkinsci/cppcheck-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cppcheck-plugin/issues"
     }
   ],
   "labels": [

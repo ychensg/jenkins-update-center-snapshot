@@ -24,9 +24,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21691/release-helper",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21691"
+      "reportUrl": "https://github.com/jenkinsci/release-helper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/release-helper-plugin/issues"
     }
   ],
   "labels": [

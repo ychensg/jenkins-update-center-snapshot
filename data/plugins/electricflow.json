@@ -94,9 +94,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22420/electricflow",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22420"
+      "reportUrl": "https://github.com/jenkinsci/electricflow-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/electricflow-plugin/issues"
     }
   ],
   "labels": [],

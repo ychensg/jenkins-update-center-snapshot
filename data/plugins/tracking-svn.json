@@ -14,9 +14,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16111/tracking-svn",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16111"
+      "reportUrl": "https://github.com/jenkinsci/tracking-svn-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tracking-svn-plugin/issues"
     }
   ],
   "labels": [

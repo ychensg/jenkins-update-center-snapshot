@@ -43,9 +43,9 @@
   "health": 17,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19022/elasticbox",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19022"
+      "reportUrl": "https://github.com/jenkinsci/elasticbox-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/elasticbox-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17565/mttr",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17565"
+      "reportUrl": "https://github.com/jenkinsci/mttr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mttr-plugin/issues"
     }
   ],
   "labels": [

@@ -34,9 +34,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23420/pipeline-deploymon",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23420"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-deploymon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-deploymon-plugin/issues"
     }
   ],
   "labels": [],

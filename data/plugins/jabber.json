@@ -38,9 +38,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15507/jabber",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15507"
+      "reportUrl": "https://github.com/jenkinsci/jabber-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jabber-plugin/issues"
     }
   ],
   "labels": [

@@ -51,9 +51,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25724/instana",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25724"
+      "reportUrl": "https://github.com/jenkinsci/instana-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/instana-plugin/issues"
     }
   ],
   "labels": [],

@@ -34,9 +34,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27242/machine-learning",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27242"
+      "reportUrl": "https://github.com/jenkinsci/machine-learning-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/machine-learning-plugin/issues"
     }
   ],
   "labels": [],

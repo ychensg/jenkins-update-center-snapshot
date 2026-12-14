@@ -29,11 +29,6 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21923/github-issues",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21923"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/github-issues-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/github-issues-plugin/issues"

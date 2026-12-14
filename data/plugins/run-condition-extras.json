@@ -34,9 +34,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18740/run-condition-extras",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18740"
+      "reportUrl": "https://github.com/jenkinsci/run-condition-extras-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/run-condition-extras-plugin/issues"
     }
   ],
   "labels": [

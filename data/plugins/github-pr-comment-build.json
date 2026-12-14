@@ -27,11 +27,6 @@
       "reportUrl": "https://github.com/jenkinsci/github-pr-comment-build-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/github-pr-comment-build-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21958/github-pr-comment-build",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21958"
     }
   ],
   "labels": [

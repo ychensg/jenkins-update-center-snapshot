@@ -98,11 +98,6 @@
       "reportUrl": "https://github.com/jenkinsci/datadog-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/datadog-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20826/datadog",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20826"
     }
   ],
   "labels": [

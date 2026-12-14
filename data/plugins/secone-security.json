@@ -33,9 +33,9 @@
   "health": 95,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29323/secone-security",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29323"
+      "reportUrl": "https://github.com/jenkinsci/secone-security-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/secone-security-plugin/issues"
     }
   ],
   "labels": [

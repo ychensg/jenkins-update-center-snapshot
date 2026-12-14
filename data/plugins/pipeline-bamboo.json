@@ -39,9 +39,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23171/pipeline-bamboo",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23171"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-bamboo-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-bamboo-plugin/issues"
     }
   ],
   "labels": [],

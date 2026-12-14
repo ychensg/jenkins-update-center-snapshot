@@ -48,11 +48,6 @@
       "reportUrl": "https://github.com/jenkinsci/plasticscm-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/plasticscm-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16103/plasticscm-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16103"
     }
   ],
   "labels": [

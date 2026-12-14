@@ -13,9 +13,9 @@
   "health": 92,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25820/websocketin-notification",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25820"
+      "reportUrl": "https://github.com/jenkinsci/websocketin-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/websocketin-notification-plugin/issues"
     }
   ],
   "labels": [],

@@ -13,9 +13,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15505/batch-task",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15505"
+      "reportUrl": "https://github.com/jenkinsci/batch-task-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/batch-task-plugin/issues"
     }
   ],
   "labels": [

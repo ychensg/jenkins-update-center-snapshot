@@ -24,9 +24,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23030/dingding-json-pusher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23030"
+      "reportUrl": "https://github.com/jenkinsci/dingding-json-pusher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dingding-json-pusher-plugin/issues"
     }
   ],
   "labels": [],

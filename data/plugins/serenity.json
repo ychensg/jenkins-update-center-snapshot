@@ -13,9 +13,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16078/serenity",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16078"
+      "reportUrl": "https://github.com/jenkinsci/serenity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/serenity-plugin/issues"
     }
   ],
   "labels": [

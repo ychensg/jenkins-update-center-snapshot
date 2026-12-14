@@ -59,9 +59,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21829/splunk-devops",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21829"
+      "reportUrl": "https://github.com/jenkinsci/splunk-devops-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/splunk-devops-plugin/issues"
     }
   ],
   "labels": [

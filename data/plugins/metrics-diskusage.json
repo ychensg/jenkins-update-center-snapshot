@@ -19,9 +19,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18736/metrics-diskusage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18736"
+      "reportUrl": "https://github.com/jenkinsci/metrics-diskusage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/metrics-diskusage-plugin/issues"
     }
   ],
   "labels": [

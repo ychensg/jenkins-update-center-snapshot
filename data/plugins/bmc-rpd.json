@@ -13,9 +13,9 @@
   "health": 18,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21457/bmc-rpd",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21457"
+      "reportUrl": "https://github.com/jenkinsci/bmc-rpd-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bmc-rpd-plugin/issues"
     }
   ],
   "labels": [

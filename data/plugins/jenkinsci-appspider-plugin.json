@@ -17,9 +17,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20850/jenkinsci-appspider-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20850"
+      "reportUrl": "https://github.com/jenkinsci/appspider-build-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/appspider-build-scanner-plugin/issues"
     }
   ],
   "labels": [

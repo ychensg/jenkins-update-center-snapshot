@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18727/puppet",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18727"
+      "reportUrl": "https://github.com/jenkinsci/puppet-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/puppet-plugin/issues"
     }
   ],
   "labels": [],

@@ -35,9 +35,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16520/custom-tools-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16520"
+      "reportUrl": "https://github.com/jenkinsci/custom-tools-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-tools-plugin/issues"
     }
   ],
   "labels": [

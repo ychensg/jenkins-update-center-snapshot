@@ -117,11 +117,6 @@
       "reportUrl": "https://github.com/jenkinsci/google-kubernetes-engine-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/google-kubernetes-engine-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24658/google-kubernetes-engine",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24658"
     }
   ],
   "labels": [

@@ -22,11 +22,6 @@
       "reportUrl": "https://github.com/jenkinsci/rubymetrics-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/rubymetrics-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15573/rubyMetrics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15573"
     }
   ],
   "labels": [

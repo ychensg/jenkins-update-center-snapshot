@@ -7,9 +7,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17441/url-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17441"
+      "reportUrl": "https://github.com/jenkinsci/url-auth-sso-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/url-auth-sso-plugin/issues"
     }
   ],
   "labels": [

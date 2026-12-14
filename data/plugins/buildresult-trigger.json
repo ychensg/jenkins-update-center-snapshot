@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15969/buildresult-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15969"
+      "reportUrl": "https://github.com/jenkinsci/buildresult-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/buildresult-trigger-plugin/issues"
     }
   ],
   "labels": [

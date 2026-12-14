@@ -14,9 +14,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15894/build-keeper-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15894"
+      "reportUrl": "https://github.com/jenkinsci/build-keeper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-keeper-plugin/issues"
     }
   ],
   "labels": [

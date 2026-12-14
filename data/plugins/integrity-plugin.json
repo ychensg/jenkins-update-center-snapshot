@@ -44,9 +44,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15920/integrity-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15920"
+      "reportUrl": "https://github.com/jenkinsci/integrity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/integrity-plugin/issues"
     }
   ],
   "labels": [

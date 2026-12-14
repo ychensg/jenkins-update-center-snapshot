@@ -111,9 +111,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19224/p4",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19224"
+      "reportUrl": "https://github.com/jenkinsci/p4-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/p4-plugin/issues"
     }
   ],
   "labels": [

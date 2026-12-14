@@ -19,9 +19,9 @@
   "health": 69,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23433/non-dynamic-hello-world",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23433"
+      "reportUrl": "https://github.com/jenkinsci/non-dynamic-hello-world-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/non-dynamic-hello-world-plugin/issues"
     }
   ],
   "labels": [],

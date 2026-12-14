@@ -62,9 +62,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29221/redhat-dependency-analytics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29221"
+      "reportUrl": "https://github.com/jenkinsci/redhat-dependency-analytics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redhat-dependency-analytics-plugin/issues"
     }
   ],
   "labels": [],

@@ -57,9 +57,9 @@
   "health": 20,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21023/openshift-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21023"
+      "reportUrl": "https://github.com/jenkinsci/openshift-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openshift-pipeline-plugin/issues"
     }
   ],
   "labels": [

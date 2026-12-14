@@ -53,9 +53,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23520/ibm-continuous-release",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23520"
+      "reportUrl": "https://github.com/jenkinsci/ibm-continuous-release-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ibm-continuous-release-plugin/issues"
     }
   ],
   "labels": [],

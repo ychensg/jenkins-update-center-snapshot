@@ -17,9 +17,9 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28826/shutdown-queue",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28826"
+      "reportUrl": "https://github.com/jenkinsci/shutdown-queue-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shutdown-queue-plugin/issues"
     }
   ],
   "labels": [],

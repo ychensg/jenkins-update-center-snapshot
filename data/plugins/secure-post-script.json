@@ -19,9 +19,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28221/secure-post-script",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28221"
+      "reportUrl": "https://github.com/jenkinsci/secure-post-script-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/secure-post-script-plugin/issues"
     }
   ],
   "labels": [],

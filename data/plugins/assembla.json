@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16091/assembla",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16091"
+      "reportUrl": "https://github.com/jenkinsci/assembla-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/assembla-plugin/issues"
     }
   ],
   "labels": [

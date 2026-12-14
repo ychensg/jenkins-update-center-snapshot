@@ -24,9 +24,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17608/stepcounter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17608"
+      "reportUrl": "https://github.com/jenkinsci/stepcounter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/stepcounter-plugin/issues"
     }
   ],
   "labels": [

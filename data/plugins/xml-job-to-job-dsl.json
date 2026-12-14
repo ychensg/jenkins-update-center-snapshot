@@ -18,9 +18,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23400/xml-job-to-job-dsl",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23400"
+      "reportUrl": "https://github.com/jenkinsci/xml-job-to-job-dsl-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/xml-job-to-job-dsl-plugin/issues"
     }
   ],
   "labels": [],

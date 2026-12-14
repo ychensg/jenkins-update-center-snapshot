@@ -29,9 +29,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21125/compuware-scm-downloader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21125"
+      "reportUrl": "https://github.com/jenkinsci/compuware-scm-downloader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-scm-downloader-plugin/issues"
     }
   ],
   "labels": [

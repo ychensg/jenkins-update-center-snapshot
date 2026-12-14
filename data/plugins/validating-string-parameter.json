@@ -17,9 +17,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15707/validating-string-parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15707"
+      "reportUrl": "https://github.com/jenkinsci/validating-string-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/validating-string-parameter-plugin/issues"
     }
   ],
   "labels": [

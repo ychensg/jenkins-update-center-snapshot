@@ -28,9 +28,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24535/downstream-build-cache",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24535"
+      "reportUrl": "https://github.com/jenkinsci/downstream-build-cache-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/downstream-build-cache-plugin/issues"
     }
   ],
   "labels": [],

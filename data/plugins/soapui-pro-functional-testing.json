@@ -35,9 +35,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23734/soapui-pro-functional-testing",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23734"
+      "reportUrl": "https://github.com/jenkinsci/soapui-pro-functional-testing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/soapui-pro-functional-testing-plugin/issues"
     }
   ],
   "labels": [],

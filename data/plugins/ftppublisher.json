@@ -9,9 +9,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15522/ftppublisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15522"
+      "reportUrl": "https://github.com/jenkinsci/ftppublisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ftppublisher-plugin/issues"
     }
   ],
   "labels": [

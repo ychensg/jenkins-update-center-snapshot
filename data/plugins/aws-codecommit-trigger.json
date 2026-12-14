@@ -52,11 +52,6 @@
       "reportUrl": "https://github.com/jenkinsci/aws-codecommit-trigger-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/aws-codecommit-trigger-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23031/aws-codecommit-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23031"
     }
   ],
   "labels": [

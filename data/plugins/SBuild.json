@@ -13,9 +13,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18162/SBuild",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18162"
+      "reportUrl": "https://github.com/jenkinsci/sbuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sbuild-plugin/issues"
     }
   ],
   "labels": [

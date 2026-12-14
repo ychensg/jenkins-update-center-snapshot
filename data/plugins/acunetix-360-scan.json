@@ -84,9 +84,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25621/acunetix-360-scan",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25621"
+      "reportUrl": "https://github.com/jenkinsci/acunetix-360-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/acunetix-360-scan-plugin/issues"
     }
   ],
   "labels": [],

@@ -26,11 +26,6 @@
       "reportUrl": "https://github.com/jenkinsci/git-bisect-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/git-bisect-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23135/git-bisect",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23135"
     }
   ],
   "labels": [],

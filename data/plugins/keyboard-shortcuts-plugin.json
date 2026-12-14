@@ -13,9 +13,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16423/keyboard-shortcuts-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16423"
+      "reportUrl": "https://github.com/jenkinsci/keyboard-shortcuts-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/keyboard-shortcuts-plugin/issues"
     }
   ],
   "labels": [

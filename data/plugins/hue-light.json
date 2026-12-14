@@ -13,9 +13,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18143/hue-light",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18143"
+      "reportUrl": "https://github.com/jenkinsci/hue-light-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hue-light-plugin/issues"
     }
   ],
   "labels": [

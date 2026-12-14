@@ -34,9 +34,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17618/youtrack-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17618"
+      "reportUrl": "https://github.com/jenkinsci/youtrack-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/youtrack-plugin/issues"
     }
   ],
   "labels": [

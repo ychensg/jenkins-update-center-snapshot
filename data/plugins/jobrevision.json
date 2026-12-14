@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16067/jobrevision",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16067"
+      "reportUrl": "https://github.com/jenkinsci/jobrevision-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jobrevision-plugin/issues"
     }
   ],
   "labels": [

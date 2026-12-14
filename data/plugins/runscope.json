@@ -17,9 +17,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20720/runscope",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20720"
+      "reportUrl": "https://github.com/jenkinsci/runscope-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/runscope-plugin/issues"
     }
   ],
   "labels": [

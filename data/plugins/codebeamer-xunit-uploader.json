@@ -25,9 +25,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23224/codebeamer-xunit-uploader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23224"
+      "reportUrl": "https://github.com/jenkinsci/codebeamer-xunit-uploader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebeamer-xunit-uploader-plugin/issues"
     }
   ],
   "labels": [],

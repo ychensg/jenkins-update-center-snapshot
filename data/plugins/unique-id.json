@@ -100,9 +100,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19822/unique-id",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19822"
+      "reportUrl": "https://github.com/jenkinsci/unique-id-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/unique-id-plugin/issues"
     }
   ],
   "labels": [],

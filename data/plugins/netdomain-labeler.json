@@ -14,9 +14,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27249/netdomain-labeler",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27249"
+      "reportUrl": "https://github.com/jenkinsci/netdomain-labeler-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/netdomain-labeler-plugin/issues"
     }
   ],
   "labels": [],

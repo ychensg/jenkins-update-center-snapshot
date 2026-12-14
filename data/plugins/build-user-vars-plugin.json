@@ -59,10 +59,6 @@
       "reportUrl": "https://github.com/jenkinsci/build-user-vars-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/build-user-vars-plugin/issues"
-    },
-    {
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17477"
     }
   ],
   "labels": [

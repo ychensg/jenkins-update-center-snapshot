@@ -20,9 +20,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15607/hudson-wsclean-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15607"
+      "reportUrl": "https://github.com/jenkinsci/wsclean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wsclean-plugin/issues"
     }
   ],
   "labels": [

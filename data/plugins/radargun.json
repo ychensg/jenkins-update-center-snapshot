@@ -21,9 +21,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19420/radargun",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19420"
+      "reportUrl": "https://github.com/jenkinsci/radargun-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/radargun-plugin/issues"
     }
   ],
   "labels": [

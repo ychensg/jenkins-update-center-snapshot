@@ -94,11 +94,6 @@
       "reportUrl": "https://github.com/jenkinsci/ghprb-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ghprb-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17227/ghprb",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17227"
     }
   ],
   "labels": [

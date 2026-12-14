@@ -73,9 +73,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23121/gitea",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23121"
+      "reportUrl": "https://github.com/jenkinsci/gitea-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitea-plugin/issues"
     }
   ],
   "labels": [

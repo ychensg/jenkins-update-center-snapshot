@@ -43,9 +43,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20920/codedeploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20920"
+      "reportUrl": "https://github.com/jenkinsci/aws-codedeploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-codedeploy-plugin/issues"
     }
   ],
   "labels": [

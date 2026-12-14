@@ -23,9 +23,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21732/database-sqlite",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21732"
+      "reportUrl": "https://github.com/jenkinsci/database-sqlite-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/database-sqlite-plugin/issues"
     }
   ],
   "labels": [

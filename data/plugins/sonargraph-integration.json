@@ -25,9 +25,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21430/sonargraph-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21430"
+      "reportUrl": "https://github.com/jenkinsci/sonargraph-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sonargraph-integration-plugin/issues"
     }
   ],
   "labels": [

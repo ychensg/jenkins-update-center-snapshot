@@ -17,9 +17,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27233/preflight-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27233"
+      "reportUrl": "https://github.com/jenkinsci/preflight-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/preflight-integration-plugin/issues"
     }
   ],
   "labels": [],

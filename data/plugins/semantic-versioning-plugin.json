@@ -21,9 +21,9 @@
   "health": 92,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18834/semantic-versioning-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18834"
+      "reportUrl": "https://github.com/jenkinsci/semantic-versioning-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/semantic-versioning-plugin/issues"
     }
   ],
   "labels": [

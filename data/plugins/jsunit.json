@@ -19,9 +19,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15677/jsunit",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15677"
+      "reportUrl": "https://github.com/jenkinsci/jsunit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jsunit-plugin/issues"
     }
   ],
   "labels": [

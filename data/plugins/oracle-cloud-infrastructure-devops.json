@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28630/oracle-cloud-infrastructure-devops",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28630"
+      "reportUrl": "https://github.com/jenkinsci/oracle-cloud-infrastructure-devops-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/oracle-cloud-infrastructure-devops-plugin/issues"
     }
   ],
   "labels": [

@@ -40,11 +40,6 @@
       "reportUrl": "https://github.com/jenkinsci/open-stf-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/open-stf-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21672/open-stf",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21672"
     }
   ],
   "labels": [

@@ -28,9 +28,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22426/flexdeploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22426"
+      "reportUrl": "https://github.com/jenkinsci/flexdeploy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/flexdeploy-plugin/issues"
     }
   ],
   "labels": [],

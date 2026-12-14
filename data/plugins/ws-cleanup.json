@@ -37,9 +37,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15930/ws-cleanup",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15930"
+      "reportUrl": "https://github.com/jenkinsci/ws-cleanup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ws-cleanup-plugin/issues"
     }
   ],
   "labels": [

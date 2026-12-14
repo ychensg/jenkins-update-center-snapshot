@@ -34,9 +34,9 @@
   "health": 73,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21421/simple-build-for-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21421"
+      "reportUrl": "https://github.com/jenkinsci/simple-build-for-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/simple-build-for-pipeline-plugin/issues"
     }
   ],
   "labels": [],

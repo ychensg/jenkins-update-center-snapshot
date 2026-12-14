@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 28, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -35,18 +35,13 @@
     }
   ],
   "excerpt": "Can receive any HTTP request, extract any values from JSON or XML and trigger a job with those values available as variables. Works with GitHub, GitLab, Bitbucket, Jira and many more.",
-  "gav": "org.jenkins-ci.plugins:generic-webhook-trigger:2.5.0",
+  "gav": "org.jenkins-ci.plugins:generic-webhook-trigger:2.5.2",
   "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/generic-webhook-trigger-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/generic-webhook-trigger-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22021/generic-webhook-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22021"
     }
   ],
   "labels": [
@@ -62,16 +57,16 @@
   ],
   "name": "generic-webhook-trigger",
   "popularity": 33769,
-  "previousTimestamp": "2026-08-31T13:59:19.00Z",
-  "previousVersion": "2.4.3",
-  "releaseTimestamp": "2026-11-28T17:42:07.00Z",
+  "previousTimestamp": "2026-12-14T09:25:04.00Z",
+  "previousVersion": "2.5.1",
+  "releaseTimestamp": "2026-12-14T11:03:52.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/generic-webhook-trigger-plugin",
-  "sha1": "vccjyQmhQFDcJucWBN5noZXCfjM=",
-  "sha256": "hGsryE1lrQOgsqfuj0tXQDGCm+Rk9xTTOR78qTQEZzg=",
-  "size": 780599,
+  "sha1": "ZSEtfJgyq4X0DYdMYbE71lc1svU=",
+  "sha256": "Oo18a55lmO7cDstyVJZ6CtTACrXEDgMFR3YWzNHeq5o=",
+  "size": 781009,
   "title": "Generic Webhook Trigger",
-  "url": "https://updates.jenkins.io/download/plugins/generic-webhook-trigger/2.5.0/generic-webhook-trigger.hpi",
-  "version": "2.5.0",
+  "url": "https://updates.jenkins.io/download/plugins/generic-webhook-trigger/2.5.2/generic-webhook-trigger.hpi",
+  "version": "2.5.2",
   "wiki": "https://plugins.jenkins.io/generic-webhook-trigger"
 }

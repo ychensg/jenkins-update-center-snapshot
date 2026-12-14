@@ -16,12 +16,12 @@
   ],
   "excerpt": "This plugin allows custom labels and colours on view tabs to show job status information.",
   "gav": "org.jenkins-ci.plugins:custom-view-tabs:1.3",
-  "health": 65,
+  "health": 40,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18140/custom-view-tabs",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18140"
+      "reportUrl": "https://github.com/jenkinsci/custom-view-tabs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-view-tabs-plugin/issues"
     }
   ],
   "labels": [

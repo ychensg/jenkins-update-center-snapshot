@@ -34,9 +34,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23131/gitflow",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23131"
+      "reportUrl": "https://github.com/jenkinsci/gitflow-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gitflow-plugin/issues"
     }
   ],
   "labels": [],

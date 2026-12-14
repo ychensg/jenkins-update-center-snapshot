@@ -38,9 +38,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23933/calendar-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23933"
+      "reportUrl": "https://github.com/jenkinsci/calendar-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/calendar-view-plugin/issues"
     }
   ],
   "labels": [

@@ -32,11 +32,6 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17530/fogbugz",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17530"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/fogbugz-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/fogbugz-plugin/issues"

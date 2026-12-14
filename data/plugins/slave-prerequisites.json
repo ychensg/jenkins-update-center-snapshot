@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16521/slave-prerequisites",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16521"
+      "reportUrl": "https://github.com/jenkinsci/slave-prerequisites-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/slave-prerequisites-plugin/issues"
     }
   ],
   "labels": [

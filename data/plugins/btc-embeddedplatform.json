@@ -44,9 +44,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24430/btc-embeddedplatform",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24430"
+      "reportUrl": "https://github.com/jenkinsci/btc-embeddedplatform-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/btc-embeddedplatform-plugin/issues"
     }
   ],
   "labels": [],

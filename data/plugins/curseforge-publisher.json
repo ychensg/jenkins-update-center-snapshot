@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19220/curseforge-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19220"
+      "reportUrl": "https://github.com/jenkinsci/curseforge-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/curseforge-publisher-plugin/issues"
     }
   ],
   "labels": [],

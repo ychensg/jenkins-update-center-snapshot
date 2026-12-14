@@ -24,9 +24,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22124/webhook-step",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22124"
+      "reportUrl": "https://github.com/jenkinsci/webhook-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/webhook-step-plugin/issues"
     }
   ],
   "labels": [],

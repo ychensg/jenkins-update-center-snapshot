@@ -13,9 +13,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23748/inflectra-spira-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23748"
+      "reportUrl": "https://github.com/jenkinsci/inflectra-spira-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/inflectra-spira-integration-plugin/issues"
     }
   ],
   "labels": [],

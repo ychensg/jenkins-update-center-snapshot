@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17636/mongodb-document-upload",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17636"
+      "reportUrl": "https://github.com/jenkinsci/mongodb-document-upload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mongodb-document-upload-plugin/issues"
     }
   ],
   "labels": [

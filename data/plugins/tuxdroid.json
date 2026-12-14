@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16069/tuxdroid",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16069"
+      "reportUrl": "https://github.com/jenkinsci/tuxdroid-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tuxdroid-plugin/issues"
     }
   ],
   "labels": [

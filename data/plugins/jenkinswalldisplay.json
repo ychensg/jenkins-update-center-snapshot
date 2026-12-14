@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16045/jenkinswalldisplay",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16045"
+      "reportUrl": "https://github.com/jenkinsci/walldisplay-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/walldisplay-plugin/issues"
     }
   ],
   "labels": [

@@ -24,11 +24,6 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25435/multi-branch-priority-sorter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25435"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/multi-branch-priority-sorter-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/multi-branch-priority-sorter-plugin/issues"

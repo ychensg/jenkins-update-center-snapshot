@@ -8,9 +8,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15699/downstream-buildview",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15699"
+      "reportUrl": "https://github.com/jenkinsci/downstream-buildview-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/downstream-buildview-plugin/issues"
     }
   ],
   "labels": [

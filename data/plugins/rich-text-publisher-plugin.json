@@ -38,9 +38,9 @@
   "health": 60,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17662/rich-text-publisher-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17662"
+      "reportUrl": "https://github.com/jenkinsci/rich-text-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rich-text-publisher-plugin/issues"
     }
   ],
   "labels": [

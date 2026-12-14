@@ -24,9 +24,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23173/azure-vmss",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23173"
+      "reportUrl": "https://github.com/jenkinsci/azure-vmss-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-vmss-plugin/issues"
     }
   ],
   "labels": [

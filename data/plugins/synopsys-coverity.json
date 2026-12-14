@@ -61,9 +61,9 @@
   "health": 55,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24024/synopsys-coverity",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24024"
+      "reportUrl": "https://github.com/jenkinsci/synopsys-coverity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/synopsys-coverity-plugin/issues"
     }
   ],
   "labels": [

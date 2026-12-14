@@ -23,9 +23,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21040/silk-performer-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21040"
+      "reportUrl": "https://github.com/jenkinsci/silk-performer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/silk-performer-plugin/issues"
     }
   ],
   "labels": [

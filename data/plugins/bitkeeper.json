@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15527/bitkeeper",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15527"
+      "reportUrl": "https://github.com/jenkinsci/bitkeeper-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitkeeper-plugin/issues"
     }
   ],
   "labels": [

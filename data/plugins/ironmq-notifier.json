@@ -13,9 +13,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18130/ironmq-notifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18130"
+      "reportUrl": "https://github.com/jenkinsci/ironmq-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ironmq-notifier-plugin/issues"
     }
   ],
   "labels": [

@@ -12,9 +12,9 @@
   "health": 87,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28428/forticwp-cicd",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28428"
+      "reportUrl": "https://github.com/jenkinsci/forticwp-cicd-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/forticwp-cicd-plugin/issues"
     }
   ],
   "labels": [],

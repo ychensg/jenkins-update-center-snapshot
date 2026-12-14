@@ -37,11 +37,6 @@
       "reportUrl": "https://github.com/jenkinsci/saltstack-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/saltstack-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20022/saltstack",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20022"
     }
   ],
   "labels": [

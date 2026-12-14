@@ -20,11 +20,6 @@
       "reportUrl": "https://github.com/jenkinsci/flowdock-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/flowdock-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17564/jenkins-flowdock-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17564"
     }
   ],
   "labels": [],

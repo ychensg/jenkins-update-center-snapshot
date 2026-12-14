@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21824/anchore-container-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21824"
+      "reportUrl": "https://github.com/jenkinsci/anchore-container-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/anchore-container-scanner-plugin/issues"
     }
   ],
   "labels": [

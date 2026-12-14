@@ -33,9 +33,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21520/spotinst",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21520"
+      "reportUrl": "https://github.com/jenkinsci/spotinst-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/spotinst-plugin/issues"
     }
   ],
   "labels": [

@@ -28,9 +28,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23722/remoting-kafka",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23722"
+      "reportUrl": "https://github.com/jenkinsci/remoting-kafka-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remoting-kafka-plugin/issues"
     }
   ],
   "labels": [

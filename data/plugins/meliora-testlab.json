@@ -54,9 +54,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18128/meliora-testlab",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18128"
+      "reportUrl": "https://github.com/jenkinsci/meliora-testlab-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/meliora-testlab-plugin/issues"
     }
   ],
   "labels": [

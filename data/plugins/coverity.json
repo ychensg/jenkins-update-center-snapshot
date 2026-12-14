@@ -43,9 +43,9 @@
   "health": 13,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16005/coverity",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16005"
+      "reportUrl": "https://github.com/jenkinsci/coverity-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/coverity-plugin/issues"
     }
   ],
   "labels": [

@@ -27,9 +27,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27238/redis-fingerprint-storage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27238"
+      "reportUrl": "https://github.com/jenkinsci/redis-fingerprint-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/redis-fingerprint-storage-plugin/issues"
     }
   ],
   "labels": [

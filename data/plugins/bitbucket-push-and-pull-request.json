@@ -82,11 +82,6 @@
       "reportUrl": "https://github.com/jenkinsci/bitbucket-push-and-pull-request-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/bitbucket-push-and-pull-request-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24647/bitbucket-push-and-pull-request",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24647"
     }
   ],
   "labels": [

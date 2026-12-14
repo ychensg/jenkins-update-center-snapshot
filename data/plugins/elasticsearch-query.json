@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21036/elasticsearch-query",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21036"
+      "reportUrl": "https://github.com/jenkinsci/elasticsearch-query-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/elasticsearch-query-plugin/issues"
     }
   ],
   "labels": [

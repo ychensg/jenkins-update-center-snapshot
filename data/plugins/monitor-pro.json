@@ -17,9 +17,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21956/monitor-pro",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21956"
+      "reportUrl": "https://github.com/jenkinsci/monitor-pro-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/monitor-pro-plugin/issues"
     }
   ],
   "labels": [],

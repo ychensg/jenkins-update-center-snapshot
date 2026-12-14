@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15994/piwikanalytics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15994"
+      "reportUrl": "https://github.com/jenkinsci/piwikanalytics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/piwikanalytics-plugin/issues"
     }
   ],
   "labels": [

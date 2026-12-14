@@ -30,10 +30,6 @@
   "health": 98,
   "issueTrackers": [
     {
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24428"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/dependency-track-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/dependency-track-plugin/issues"

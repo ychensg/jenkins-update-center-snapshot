@@ -24,9 +24,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15928/multi-slave-config-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15928"
+      "reportUrl": "https://github.com/jenkinsci/multi-slave-config-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multi-slave-config-plugin/issues"
     }
   ],
   "labels": [

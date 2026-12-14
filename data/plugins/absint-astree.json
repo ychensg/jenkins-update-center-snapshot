@@ -53,9 +53,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21723/absint-astree",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21723"
+      "reportUrl": "https://github.com/jenkinsci/absint-astree-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/absint-astree-plugin/issues"
     }
   ],
   "labels": [

@@ -92,9 +92,9 @@
   "health": 95,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29222/gcp-java-sdk-storage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29222"
+      "reportUrl": "https://github.com/jenkinsci/gcp-java-sdk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gcp-java-sdk-plugin/issues"
     }
   ],
   "labels": [],

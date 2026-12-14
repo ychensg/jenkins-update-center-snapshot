@@ -25,9 +25,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26820/veracode-scan",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26820"
+      "reportUrl": "https://github.com/jenkinsci/veracode-scan-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/veracode-scan-plugin/issues"
     }
   ],
   "labels": [],

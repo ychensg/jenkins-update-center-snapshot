@@ -13,9 +13,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19024/mdtool",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19024"
+      "reportUrl": "https://github.com/jenkinsci/mdtool-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mdtool-plugin/issues"
     }
   ],
   "labels": [

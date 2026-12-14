@@ -23,11 +23,6 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15740/doclinks",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15740"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/doclinks-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/doclinks-plugin/issues"

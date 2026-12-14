@@ -14,9 +14,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18723/metrics-graphite",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18723"
+      "reportUrl": "https://github.com/jenkinsci/metrics-graphite-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/metrics-graphite-plugin/issues"
     }
   ],
   "labels": [

@@ -13,9 +13,9 @@
   "health": 64,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21038/telerik-appbuilder-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21038"
+      "reportUrl": "https://github.com/jenkinsci/telerik-appbuilder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/telerik-appbuilder-plugin/issues"
     }
   ],
   "labels": [],

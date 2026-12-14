@@ -34,9 +34,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22125/publish-to-bitbucket",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22125"
+      "reportUrl": "https://github.com/jenkinsci/publish-to-bitbucket-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/publish-to-bitbucket-plugin/issues"
     }
   ],
   "labels": [],

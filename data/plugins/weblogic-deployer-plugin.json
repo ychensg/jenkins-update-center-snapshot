@@ -19,9 +19,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16542/weblogic-deployer-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16542"
+      "reportUrl": "https://github.com/jenkinsci/weblogic-deployer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/weblogic-deployer-plugin/issues"
     }
   ],
   "labels": [

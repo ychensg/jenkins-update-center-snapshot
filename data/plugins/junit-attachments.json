@@ -23,11 +23,6 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15688/junit-attachments",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15688"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/junit-attachments-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/junit-attachments-plugin/issues"

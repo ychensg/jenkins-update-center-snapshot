@@ -149,9 +149,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15689/artifactory",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15689"
+      "reportUrl": "https://github.com/jenkinsci/artifactory-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/artifactory-plugin/issues"
     }
   ],
   "labels": [

@@ -14,9 +14,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15581/svncompat14",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15581"
+      "reportUrl": "https://github.com/jenkinsci/svncompat14-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/svncompat14-plugin/issues"
     }
   ],
   "labels": [

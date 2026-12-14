@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23174/warrior",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23174"
+      "reportUrl": "https://github.com/jenkinsci/warrior-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/warrior-plugin/issues"
     }
   ],
   "labels": [],

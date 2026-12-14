@@ -1,21 +1,21 @@
 {
-  "buildDate": "Mar 27, 2022",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "credentials",
       "optional": false,
-      "version": "2.1.4"
+      "version": "1415.v831096eb_5534"
     },
     {
       "name": "plain-credentials",
       "optional": false,
-      "version": "1.2"
+      "version": "199.v9f8e1f741799"
     },
     {
       "name": "structs",
       "optional": false,
-      "version": "1.10"
+      "version": "350.v3b_30f09f2363"
     }
   ],
   "developers": [
@@ -25,18 +25,13 @@
     }
   ],
   "excerpt": "Finds violations reported by code analyzers and comments GitHub pull requests with them.",
-  "gav": "org.jenkins-ci.plugins:violation-comments-to-github:1.96",
-  "health": 74,
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-github:1.97",
+  "health": 91,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/violation-comments-to-github-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/violation-comments-to-github-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21426/violation-comments-to-github",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21426"
     }
   ],
   "labels": [
@@ -48,16 +43,16 @@
   ],
   "name": "violation-comments-to-github",
   "popularity": 639,
-  "previousTimestamp": "2021-06-16T17:33:40.00Z",
-  "previousVersion": "1.95",
-  "releaseTimestamp": "2022-03-27T07:15:50.00Z",
-  "requiredCore": "2.7.4",
+  "previousTimestamp": "2022-03-27T07:15:50.00Z",
+  "previousVersion": "1.96",
+  "releaseTimestamp": "2026-12-14T10:39:32.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/violation-comments-to-github-plugin",
-  "sha1": "HEYVzPmXJpU7rLihvC/l2sV5XBU=",
-  "sha256": "Ki83X/hCZm+wgP8EM6wK4kR76Lel6DCQ9DPj8Pq/PPo=",
-  "size": 1259898,
+  "sha1": "/dn64EUt61bYxY3WRmX3jKFaxas=",
+  "sha256": "eN1WVez8N0TFeyzKsFbUL4uAFsljQbUMhrFuSFkI+eE=",
+  "size": 6447519,
   "title": "Violation Comments to GitHub",
-  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-github/1.96/violation-comments-to-github.hpi",
-  "version": "1.96",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-github/1.97/violation-comments-to-github.hpi",
+  "version": "1.97",
   "wiki": "https://plugins.jenkins.io/violation-comments-to-github"
 }

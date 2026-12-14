@@ -24,9 +24,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25221/assertthat-bdd-jira",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25221"
+      "reportUrl": "https://github.com/jenkinsci/assertthat-bdd-jira-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/assertthat-bdd-jira-plugin/issues"
     }
   ],
   "labels": [],

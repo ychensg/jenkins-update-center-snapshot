@@ -8,11 +8,6 @@
   "health": 6,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15576/scp",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15576"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/scp-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/scp-plugin/issues"

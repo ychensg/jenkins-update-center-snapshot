@@ -13,9 +13,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18929/linenumbers",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18929"
+      "reportUrl": "https://github.com/jenkinsci/linenumbers-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/linenumbers-plugin/issues"
     }
   ],
   "labels": [],

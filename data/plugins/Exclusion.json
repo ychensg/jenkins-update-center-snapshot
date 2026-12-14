@@ -13,9 +13,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16022/Exclusion",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16022"
+      "reportUrl": "https://github.com/jenkinsci/exclusion-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/exclusion-plugin/issues"
     }
   ],
   "labels": [

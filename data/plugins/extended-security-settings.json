@@ -17,9 +17,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24621/extended-security-settings",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24621"
+      "reportUrl": "https://github.com/jenkinsci/extended-security-settings-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/extended-security-settings-plugin/issues"
     }
   ],
   "labels": [

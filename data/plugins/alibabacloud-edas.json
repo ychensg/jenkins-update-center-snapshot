@@ -29,9 +29,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28425/alibabacloud-edas",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28425"
+      "reportUrl": "https://github.com/jenkinsci/alibabacloud-edas-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/alibabacloud-edas-plugin/issues"
     }
   ],
   "labels": [],

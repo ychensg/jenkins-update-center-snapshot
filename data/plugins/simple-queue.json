@@ -23,9 +23,9 @@
   "health": 93,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27232/simple-queue",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27232"
+      "reportUrl": "https://github.com/jenkinsci/simple-queue-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/simple-queue-plugin/issues"
     }
   ],
   "labels": [],

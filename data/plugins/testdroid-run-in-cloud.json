@@ -44,9 +44,9 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21144/testdroid-run-in-cloud",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21144"
+      "reportUrl": "https://github.com/jenkinsci/testdroid-run-in-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testdroid-run-in-cloud-plugin/issues"
     }
   ],
   "labels": [

@@ -13,9 +13,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21451/boot-clj",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21451"
+      "reportUrl": "https://github.com/jenkinsci/boot-clj-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/boot-clj-plugin/issues"
     }
   ],
   "labels": [

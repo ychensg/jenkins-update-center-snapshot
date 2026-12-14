@@ -53,9 +53,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21726/hyper-slaves",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21726"
+      "reportUrl": "https://github.com/jenkinsci/hyper-slaves-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hyper-slaves-plugin/issues"
     }
   ],
   "labels": [

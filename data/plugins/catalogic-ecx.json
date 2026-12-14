@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21822/catalogic-ecx",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21822"
+      "reportUrl": "https://github.com/jenkinsci/catalogic-ecx-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/catalogic-ecx-plugin/issues"
     }
   ],
   "labels": [],

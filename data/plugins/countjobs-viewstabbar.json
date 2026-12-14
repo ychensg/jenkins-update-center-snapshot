@@ -13,9 +13,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17467/countjobs-viewstabbar",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17467"
+      "reportUrl": "https://github.com/jenkinsci/countjobs-viewstabbar-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/countjobs-viewstabbar-plugin/issues"
     }
   ],
   "labels": [

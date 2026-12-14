@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17485/job-strongauth-simple",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17485"
+      "reportUrl": "https://github.com/jenkinsci/job-strongauth-simple-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-strongauth-simple-plugin/issues"
     }
   ],
   "labels": [

@@ -23,9 +23,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21027/google-git-notes-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21027"
+      "reportUrl": "https://github.com/jenkinsci/google-git-notes-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-git-notes-publisher-plugin/issues"
     }
   ],
   "labels": [

@@ -13,9 +13,9 @@
   "health": 78,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17324/changes-since-last-success",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17324"
+      "reportUrl": "https://github.com/jenkinsci/changes-since-last-success-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/changes-since-last-success-plugin/issues"
     }
   ],
   "labels": [],

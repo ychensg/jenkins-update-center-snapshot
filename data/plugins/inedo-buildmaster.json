@@ -20,9 +20,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21830/inedo-buildmaster",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21830"
+      "reportUrl": "https://github.com/jenkinsci/inedo-buildmaster-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/inedo-buildmaster-plugin/issues"
     }
   ],
   "labels": [

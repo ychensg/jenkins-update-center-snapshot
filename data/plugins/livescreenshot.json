@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17567/livescreenshot",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17567"
+      "reportUrl": "https://github.com/jenkinsci/livescreenshot-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/livescreenshot-plugin/issues"
     }
   ],
   "labels": [

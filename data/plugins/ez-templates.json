@@ -24,9 +24,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20651/ez-templates",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20651"
+      "reportUrl": "https://github.com/jenkinsci/ez-templates-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ez-templates-plugin/issues"
     }
   ],
   "labels": [

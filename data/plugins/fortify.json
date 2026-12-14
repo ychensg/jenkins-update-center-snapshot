@@ -56,11 +56,6 @@
       "reportUrl": "https://github.com/jenkinsci/fortify-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/fortify-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24924/fortify",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24924"
     }
   ],
   "labels": [

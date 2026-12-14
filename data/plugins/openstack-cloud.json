@@ -100,11 +100,6 @@
       "reportUrl": "https://github.com/jenkinsci/openstack-cloud-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/openstack-cloud-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20631/openstack-cloud",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20631"
     }
   ],
   "labels": [

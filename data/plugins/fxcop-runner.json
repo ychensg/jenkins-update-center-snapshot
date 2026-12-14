@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17571/fxcop-runner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17571"
+      "reportUrl": "https://github.com/jenkinsci/fxcop-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/fxcop-runner-plugin/issues"
     }
   ],
   "labels": [

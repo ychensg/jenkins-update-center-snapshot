@@ -24,9 +24,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23535/build-token-trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23535"
+      "reportUrl": "https://github.com/jenkinsci/build-token-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-token-trigger-plugin/issues"
     }
   ],
   "labels": [],

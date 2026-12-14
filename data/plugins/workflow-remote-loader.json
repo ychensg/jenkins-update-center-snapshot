@@ -28,9 +28,9 @@
   "health": 49,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21727/workflow-remote-loader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21727"
+      "reportUrl": "https://github.com/jenkinsci/workflow-remote-loader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-remote-loader-plugin/issues"
     }
   ],
   "labels": [

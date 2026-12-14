@@ -13,9 +13,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17482/form-element-path",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17482"
+      "reportUrl": "https://github.com/jenkinsci/form-element-path-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/form-element-path-plugin/issues"
     }
   ],
   "labels": [],

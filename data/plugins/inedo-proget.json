@@ -13,9 +13,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21464/inedo-proget",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21464"
+      "reportUrl": "https://github.com/jenkinsci/inedo-proget-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/inedo-proget-plugin/issues"
     }
   ],
   "labels": [

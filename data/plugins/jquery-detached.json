@@ -25,9 +25,9 @@
   "health": 38,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21133/jquery-detached",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21133"
+      "reportUrl": "https://github.com/jenkinsci/js-modules/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/js-modules/issues"
     }
   ],
   "labels": [

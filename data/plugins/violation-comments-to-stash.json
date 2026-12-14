@@ -1,21 +1,21 @@
 {
-  "buildDate": "Apr 02, 2024",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "credentials",
       "optional": false,
-      "version": "1319.v7eb_51b_3a_c97b_"
+      "version": "1415.v831096eb_5534"
     },
     {
       "name": "plain-credentials",
       "optional": false,
-      "version": "179.vc5cb_98f6db_38"
+      "version": "199.v9f8e1f741799"
     },
     {
       "name": "structs",
       "optional": false,
-      "version": "337.v1b_04ea_4df7c8"
+      "version": "350.v3b_30f09f2363"
     }
   ],
   "developers": [
@@ -25,8 +25,8 @@
     }
   ],
   "excerpt": "Finds violations reported by code analyzers and comments Bitbucket Server (or Stash) pull requests (or commits) with them.",
-  "gav": "org.jenkins-ci.plugins:violation-comments-to-stash:1.134",
-  "health": 84,
+  "gav": "org.jenkins-ci.plugins:violation-comments-to-stash:1.136",
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/violation-comments-to-stash-plugin/issues/new/choose",
@@ -45,16 +45,16 @@
   ],
   "name": "violation-comments-to-stash",
   "popularity": 639,
-  "previousTimestamp": "2024-03-24T17:51:37.00Z",
-  "previousVersion": "1.133",
-  "releaseTimestamp": "2024-04-02T15:22:48.00Z",
-  "requiredCore": "2.414.3",
+  "previousTimestamp": "2026-12-14T10:38:52.00Z",
+  "previousVersion": "1.135",
+  "releaseTimestamp": "2026-12-14T11:57:37.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/violation-comments-to-stash-plugin",
-  "sha1": "SagTV2uRf2wmali104U1KcSkFco=",
-  "sha256": "iPPhj+uRpc/ATWow1qiyvOZmHsn1pfLsVYTto4KLp+A=",
-  "size": 6263821,
+  "sha1": "rvP1RdXFpjEhKB/yFACYjr41i0s=",
+  "sha256": "wygNs3gcukLbUbYXkGqlsmTp1m04Xv1REyxzlbNqLtI=",
+  "size": 6779244,
   "title": "Violation Comments to Bitbucket Server",
-  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-stash/1.134/violation-comments-to-stash.hpi",
-  "version": "1.134",
+  "url": "https://updates.jenkins.io/download/plugins/violation-comments-to-stash/1.136/violation-comments-to-stash.hpi",
+  "version": "1.136",
   "wiki": "https://plugins.jenkins.io/violation-comments-to-stash"
 }

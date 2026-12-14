@@ -13,9 +13,9 @@
   "health": 67,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17221/lotus-connections-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17221"
+      "reportUrl": "https://github.com/jenkinsci/lotus-connections-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/lotus-connections-plugin/issues"
     }
   ],
   "labels": [

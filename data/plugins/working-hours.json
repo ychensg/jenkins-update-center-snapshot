@@ -54,11 +54,6 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23434/working-hours",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23434"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/working-hours-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/working-hours-plugin/issues"

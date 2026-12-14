@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16023/cppncss",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16023"
+      "reportUrl": "https://github.com/jenkinsci/cppncss-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cppncss-plugin/issues"
     }
   ],
   "labels": [

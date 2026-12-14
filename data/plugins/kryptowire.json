@@ -32,9 +32,9 @@
   "health": 57,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23923/kryptowire",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23923"
+      "reportUrl": "https://github.com/jenkinsci/kryptowire-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kryptowire-plugin/issues"
     }
   ],
   "labels": [],

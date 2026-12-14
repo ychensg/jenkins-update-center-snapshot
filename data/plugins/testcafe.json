@@ -19,9 +19,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27421/testcafe",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27421"
+      "reportUrl": "https://github.com/jenkinsci/testcafe-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testcafe-plugin/issues"
     }
   ],
   "labels": [],

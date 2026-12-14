@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16083/sicci_for_xcode",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16083"
+      "reportUrl": "https://github.com/jenkinsci/sicci-for-xcode-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sicci-for-xcode-plugin/issues"
     }
   ],
   "labels": [

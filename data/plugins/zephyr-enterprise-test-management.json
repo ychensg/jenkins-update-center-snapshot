@@ -37,9 +37,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20648/zephyr-enterprise-test-management",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20648"
+      "reportUrl": "https://github.com/jenkinsci/zephyr-enterprise-test-management-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zephyr-enterprise-test-management-plugin/issues"
     }
   ],
   "labels": [

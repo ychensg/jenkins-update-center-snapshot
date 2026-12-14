@@ -19,9 +19,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17661/test-stability",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17661"
+      "reportUrl": "https://github.com/jenkinsci/test-stability-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/test-stability-plugin/issues"
     }
   ],
   "labels": [

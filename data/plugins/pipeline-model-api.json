@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 12, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -60,7 +60,7 @@
     }
   ],
   "excerpt": "Model API for Declarative Pipeline.",
-  "gav": "org.jenkinsci.plugins:pipeline-model-api:2.2293.v6e7193cec599",
+  "gav": "org.jenkinsci.plugins:pipeline-model-api:2.2296.vdf475b_647b_d8",
   "health": 96,
   "issueTrackers": [
     {
@@ -75,16 +75,16 @@
   ],
   "name": "pipeline-model-api",
   "popularity": 220046,
-  "previousTimestamp": "2026-06-06T23:25:06.00Z",
-  "previousVersion": "2.2291.v2934911987b_6",
-  "releaseTimestamp": "2026-08-12T20:37:54.00Z",
+  "previousTimestamp": "2026-08-12T20:37:54.00Z",
+  "previousVersion": "2.2293.v6e7193cec599",
+  "releaseTimestamp": "2026-12-14T13:10:06.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
-  "sha1": "tYM6Vvd/xAUfJULZzwScgl1WYwU=",
-  "sha256": "zdcqab8oY6FoOygv69AlbV0mYRETTDgDqMSgUba0wTM=",
-  "size": 2366724,
+  "sha1": "8WEIFKih5KSrgUoldFHGuC5n3s4=",
+  "sha256": "W4+UVghxhCSvQY6LIkiofQQPCflWnPGvdkAn14HC/Us=",
+  "size": 2366762,
   "title": "Pipeline: Model API",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-api/2.2293.v6e7193cec599/pipeline-model-api.hpi",
-  "version": "2.2293.v6e7193cec599",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-model-api/2.2296.vdf475b_647b_d8/pipeline-model-api.hpi",
+  "version": "2.2296.vdf475b_647b_d8",
   "wiki": "https://plugins.jenkins.io/pipeline-model-api"
 }

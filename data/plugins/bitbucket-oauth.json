@@ -20,9 +20,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17643/bitbucket-oauth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17643"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-oauth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-oauth-plugin/issues"
     }
   ],
   "labels": [

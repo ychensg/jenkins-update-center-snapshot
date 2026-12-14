@@ -13,9 +13,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23234/eagle-tester",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23234"
+      "reportUrl": "https://github.com/jenkinsci/eagle-tester-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/eagle-tester-plugin/issues"
     }
   ],
   "labels": [],

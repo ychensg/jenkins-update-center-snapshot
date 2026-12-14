@@ -17,9 +17,9 @@
   "health": 60,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15696/backup",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15696"
+      "reportUrl": "https://github.com/jenkinsci/backup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/backup-plugin/issues"
     }
   ],
   "labels": [

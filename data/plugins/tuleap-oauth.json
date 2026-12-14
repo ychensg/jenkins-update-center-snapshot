@@ -29,9 +29,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27256/tuleap-oauth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27256"
+      "reportUrl": "https://github.com/jenkinsci/tuleap-oauth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/tuleap-oauth-plugin/issues"
     }
   ],
   "labels": [],

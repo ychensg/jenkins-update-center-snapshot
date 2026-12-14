@@ -87,9 +87,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21827/blueocean-display-url",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21827"
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
     }
   ],
   "labels": [],

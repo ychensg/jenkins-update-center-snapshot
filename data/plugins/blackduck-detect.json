@@ -53,9 +53,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23145/blackduck-detect",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23145"
+      "reportUrl": "https://github.com/jenkinsci/blackduck-detect-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blackduck-detect-plugin/issues"
     }
   ],
   "labels": [],

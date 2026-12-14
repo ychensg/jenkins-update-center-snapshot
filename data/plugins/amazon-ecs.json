@@ -101,11 +101,6 @@
       "reportUrl": "https://github.com/jenkinsci/amazon-ecs-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/amazon-ecs-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20840/amazon-ecs",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20840"
     }
   ],
   "labels": [

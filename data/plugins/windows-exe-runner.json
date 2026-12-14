@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17518/windows-exe-runner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17518"
+      "reportUrl": "https://github.com/jenkinsci/windows-exe-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/windows-exe-runner-plugin/issues"
     }
   ],
   "labels": [

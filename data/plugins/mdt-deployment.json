@@ -13,9 +13,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21478/mdt-deployment",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21478"
+      "reportUrl": "https://github.com/jenkinsci/mdt-deployment-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mdt-deployment-plugin/issues"
     }
   ],
   "labels": [],

@@ -14,9 +14,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15694/clearcase-ucm-baseline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15694"
+      "reportUrl": "https://github.com/jenkinsci/clearcase-ucm-baseline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/clearcase-ucm-baseline-plugin/issues"
     }
   ],
   "labels": [

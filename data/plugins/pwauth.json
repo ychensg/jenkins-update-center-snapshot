@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16043/pwauth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16043"
+      "reportUrl": "https://github.com/jenkinsci/pwauth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pwauth-plugin/issues"
     }
   ],
   "labels": [

@@ -29,9 +29,9 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18136/failedJobDeactivator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18136"
+      "reportUrl": "https://github.com/jenkinsci/failedjobdeactivator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/failedjobdeactivator-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16006/heavy-job",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16006"
+      "reportUrl": "https://github.com/jenkinsci/heavy-job-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/heavy-job-plugin/issues"
     }
   ],
   "labels": [

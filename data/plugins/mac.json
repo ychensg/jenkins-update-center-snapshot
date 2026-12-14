@@ -34,9 +34,9 @@
   "health": 78,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26226/mac",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26226"
+      "reportUrl": "https://github.com/jenkinsci/mac-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mac-plugin/issues"
     }
   ],
   "labels": [

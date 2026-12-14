@@ -23,9 +23,9 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17545/build-metrics",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17545"
+      "reportUrl": "https://github.com/jenkinsci/build-metrics-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-metrics-plugin/issues"
     }
   ],
   "labels": [

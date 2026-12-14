@@ -27,11 +27,6 @@
       "reportUrl": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/aws-beanstalk-publisher-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19525/aws-beanstalk-publisher-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19525"
     }
   ],
   "labels": [

@@ -23,9 +23,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21704/codebeamer-coverage-publisher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21704"
+      "reportUrl": "https://github.com/jenkinsci/codebeamer-coverage-publisher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebeamer-coverage-publisher-plugin/issues"
     }
   ],
   "labels": [

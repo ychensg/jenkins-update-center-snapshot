@@ -19,11 +19,6 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21680/statistics-gatherer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21680"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/statistics-gatherer-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/statistics-gatherer-plugin/issues"

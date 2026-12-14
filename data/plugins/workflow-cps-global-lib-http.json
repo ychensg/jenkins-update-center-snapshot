@@ -49,9 +49,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25520/workflow-cps-global-lib-http",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25520"
+      "reportUrl": "https://github.com/jenkinsci/workflow-cps-global-lib-http-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/workflow-cps-global-lib-http-plugin/issues"
     }
   ],
   "labels": [

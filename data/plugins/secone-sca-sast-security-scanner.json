@@ -33,9 +33,9 @@
   "health": 98,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29523/secone-sca-sast-security-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29523"
+      "reportUrl": "https://github.com/jenkinsci/secone-sca-sast-security-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/secone-sca-sast-security-scanner-plugin/issues"
     }
   ],
   "labels": [

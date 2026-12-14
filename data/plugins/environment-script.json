@@ -19,9 +19,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16821/environment-script",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16821"
+      "reportUrl": "https://github.com/jenkinsci/environment-script-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/environment-script-plugin/issues"
     }
   ],
   "labels": [

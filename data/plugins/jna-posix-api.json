@@ -7,9 +7,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23821/jna-posix-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23821"
+      "reportUrl": "https://github.com/jenkinsci/jna-posix-api-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jna-posix-api-plugin/issues"
     }
   ],
   "labels": [

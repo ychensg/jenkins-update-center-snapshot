@@ -24,9 +24,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17478/build-alias-setter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17478"
+      "reportUrl": "https://github.com/jenkinsci/build-alias-setter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-alias-setter-plugin/issues"
     }
   ],
   "labels": [

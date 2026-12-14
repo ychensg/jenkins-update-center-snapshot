@@ -12,9 +12,9 @@
   "health": 13,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17540/cluster-stats",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17540"
+      "reportUrl": "https://github.com/jenkinsci/cluster-stats-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cluster-stats-plugin/issues"
     }
   ],
   "labels": [

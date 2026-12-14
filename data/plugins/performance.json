@@ -27,9 +27,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15803/performance",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15803"
+      "reportUrl": "https://github.com/jenkinsci/performance-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/performance-plugin/issues"
     }
   ],
   "labels": [

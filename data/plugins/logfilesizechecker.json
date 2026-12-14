@@ -17,9 +17,9 @@
   "health": 73,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16920/logfilesizechecker",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16920"
+      "reportUrl": "https://github.com/jenkinsci/logfilesizechecker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/logfilesizechecker-plugin/issues"
     }
   ],
   "labels": [

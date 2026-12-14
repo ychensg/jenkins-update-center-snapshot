@@ -8,9 +8,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15910/description-column-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15910"
+      "reportUrl": "https://github.com/jenkinsci/description-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/description-column-plugin/issues"
     }
   ],
   "labels": [

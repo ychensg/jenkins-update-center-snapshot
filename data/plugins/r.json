@@ -19,9 +19,9 @@
   "health": 93,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17443/r",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17443"
+      "reportUrl": "https://github.com/jenkinsci/r-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/r-plugin/issues"
     }
   ],
   "labels": [

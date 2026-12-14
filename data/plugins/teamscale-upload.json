@@ -24,9 +24,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26622/teamscale-upload",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26622"
+      "reportUrl": "https://github.com/jenkinsci/teamscale-upload-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/teamscale-upload-plugin/issues"
     }
   ],
   "labels": [],

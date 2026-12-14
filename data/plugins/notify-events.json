@@ -19,9 +19,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27234/notify-events",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27234"
+      "reportUrl": "https://github.com/jenkinsci/notify-events-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/notify-events-plugin/issues"
     }
   ],
   "labels": [

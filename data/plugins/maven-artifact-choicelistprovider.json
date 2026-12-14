@@ -45,11 +45,6 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21932/maven-artifact-choicelistprovider",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21932"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/maven-artifact-choicelistprovider-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/maven-artifact-choicelistprovider-plugin/issues"

@@ -19,9 +19,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24522/hashicorp-vault-pipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24522"
+      "reportUrl": "https://github.com/jenkinsci/hashicorp-vault-pipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hashicorp-vault-pipeline-plugin/issues"
     }
   ],
   "labels": [],

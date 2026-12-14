@@ -8,9 +8,9 @@
   "health": 0,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15899/pegdown-formatter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15899"
+      "reportUrl": "https://github.com/jenkinsci/pegdown-formatter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pegdown-formatter-plugin/issues"
     }
   ],
   "labels": [

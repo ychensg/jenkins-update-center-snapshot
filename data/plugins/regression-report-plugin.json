@@ -27,11 +27,6 @@
       "reportUrl": "https://github.com/jenkinsci/regression-report-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/regression-report-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16544/regression-report-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16544"
     }
   ],
   "labels": [

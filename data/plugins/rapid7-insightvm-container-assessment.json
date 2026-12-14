@@ -29,9 +29,9 @@
   "health": 47,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25023/rapid7-insightvm-container-assessment",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25023"
+      "reportUrl": "https://github.com/jenkinsci/rapid7-insightvm-container-assessment-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rapid7-insightvm-container-assessment-plugin/issues"
     }
   ],
   "labels": [

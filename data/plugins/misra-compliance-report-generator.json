@@ -19,9 +19,9 @@
   "health": 68,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24928/misra-compliance-report-generator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24928"
+      "reportUrl": "https://github.com/jenkinsci/misra-compliance-report-generator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/misra-compliance-report-generator-plugin/issues"
     }
   ],
   "labels": [],

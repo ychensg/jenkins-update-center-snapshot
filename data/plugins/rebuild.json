@@ -31,9 +31,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15744/rebuild",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15744"
+      "reportUrl": "https://github.com/jenkinsci/rebuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/rebuild-plugin/issues"
     }
   ],
   "labels": [

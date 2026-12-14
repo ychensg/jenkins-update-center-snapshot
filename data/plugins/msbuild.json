@@ -46,10 +46,6 @@
       "reportUrl": "https://github.com/jenkinsci/msbuild-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/msbuild-plugin/issues"
-    },
-    {
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15559"
     }
   ],
   "labels": [

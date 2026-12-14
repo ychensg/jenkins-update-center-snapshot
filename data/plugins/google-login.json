@@ -38,9 +38,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19828/google-login",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19828"
+      "reportUrl": "https://github.com/jenkinsci/google-login-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-login-plugin/issues"
     }
   ],
   "labels": [

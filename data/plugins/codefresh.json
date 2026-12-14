@@ -24,9 +24,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21678/codefresh",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21678"
+      "reportUrl": "https://github.com/jenkinsci/codefresh-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codefresh-plugin/issues"
     }
   ],
   "labels": [

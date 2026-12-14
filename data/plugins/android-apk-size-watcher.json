@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23120/android-apk-size-watcher",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23120"
+      "reportUrl": "https://github.com/jenkinsci/android-apk-size-watcher-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/android-apk-size-watcher-plugin/issues"
     }
   ],
   "labels": [],

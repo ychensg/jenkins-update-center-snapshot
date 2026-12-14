@@ -23,9 +23,9 @@
   "health": 20,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21432/assembla-merge-request-builder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21432"
+      "reportUrl": "https://github.com/jenkinsci/assembla-merge-request-builder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/assembla-merge-request-builder-plugin/issues"
     }
   ],
   "labels": [

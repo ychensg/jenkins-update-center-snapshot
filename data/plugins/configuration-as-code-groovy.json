@@ -27,9 +27,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24922/configuration-as-code-groovy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24922"
+      "reportUrl": "https://github.com/jenkinsci/configuration-as-code-groovy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/configuration-as-code-groovy-plugin/issues"
     }
   ],
   "labels": [

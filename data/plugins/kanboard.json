@@ -29,9 +29,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21948/kanboard",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21948"
+      "reportUrl": "https://github.com/jenkinsci/kanboard-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/kanboard-plugin/issues"
     }
   ],
   "labels": [

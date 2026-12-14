@@ -19,9 +19,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23744/google-admin-sdk",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23744"
+      "reportUrl": "https://github.com/jenkinsci/google-admin-sdk-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-admin-sdk-plugin/issues"
     }
   ],
   "labels": [],

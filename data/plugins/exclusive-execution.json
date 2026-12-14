@@ -13,9 +13,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15778/exclusive-execution",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15778"
+      "reportUrl": "https://github.com/jenkinsci/exclusive-execution-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/exclusive-execution-plugin/issues"
     }
   ],
   "labels": [

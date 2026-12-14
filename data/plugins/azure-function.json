@@ -34,9 +34,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23160/azure-function",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23160"
+      "reportUrl": "https://github.com/jenkinsci/azure-function-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/azure-function-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15551/japex",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15551"
+      "reportUrl": "https://github.com/jenkinsci/japex-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/japex-plugin/issues"
     }
   ],
   "labels": [

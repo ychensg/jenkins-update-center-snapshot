@@ -34,9 +34,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24627/usemango-runner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24627"
+      "reportUrl": "https://github.com/jenkinsci/usemango-runner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/usemango-runner-plugin/issues"
     }
   ],
   "labels": [],

@@ -24,9 +24,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25720/custom-build-properties",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25720"
+      "reportUrl": "https://github.com/jenkinsci/custom-build-properties-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/custom-build-properties-plugin/issues"
     }
   ],
   "labels": [],

@@ -13,9 +13,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23439/teststudio",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23439"
+      "reportUrl": "https://github.com/jenkinsci/teststudio-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/teststudio-plugin/issues"
     }
   ],
   "labels": [],

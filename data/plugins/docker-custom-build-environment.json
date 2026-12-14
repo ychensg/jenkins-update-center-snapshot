@@ -33,9 +33,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20634/docker-custom-build-environment",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20634"
+      "reportUrl": "https://github.com/jenkinsci/docker-custom-build-environment-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-custom-build-environment-plugin/issues"
     }
   ],
   "labels": [

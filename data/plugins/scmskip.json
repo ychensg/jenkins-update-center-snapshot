@@ -53,9 +53,9 @@
   "health": 95,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25120/scmskip",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25120"
+      "reportUrl": "https://github.com/jenkinsci/scmskip-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scmskip-plugin/issues"
     }
   ],
   "labels": [],

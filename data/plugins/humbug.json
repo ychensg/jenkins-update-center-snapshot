@@ -23,9 +23,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17615/humbug",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17615"
+      "reportUrl": "https://github.com/jenkinsci/humbug-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/humbug-plugin/issues"
     }
   ],
   "labels": [

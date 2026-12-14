@@ -14,12 +14,12 @@
   ],
   "excerpt": "Query your application performance in QRebel and manage your build status.",
   "gav": "org.jenkins-ci.plugins:qrebel:1.0.1",
-  "health": 79,
+  "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25033/qrebel",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25033"
+      "reportUrl": "https://github.com/jenkinsci/qrebel-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qrebel-plugin/issues"
     }
   ],
   "labels": [

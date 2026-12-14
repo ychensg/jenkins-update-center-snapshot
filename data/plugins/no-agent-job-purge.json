@@ -13,9 +13,9 @@
   "health": 98,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21972/no-agent-job-purge",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21972"
+      "reportUrl": "https://github.com/jenkinsci/no-agent-job-purge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/no-agent-job-purge-plugin/issues"
     }
   ],
   "labels": [

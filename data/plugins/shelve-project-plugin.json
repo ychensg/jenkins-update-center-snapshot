@@ -28,9 +28,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15678/shelve-project-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15678"
+      "reportUrl": "https://github.com/jenkinsci/shelve-project-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shelve-project-plugin/issues"
     }
   ],
   "labels": [

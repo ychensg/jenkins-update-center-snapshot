@@ -81,11 +81,6 @@
   "health": 69,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17721/ownership",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17721"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/ownership-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/ownership-plugin/issues"

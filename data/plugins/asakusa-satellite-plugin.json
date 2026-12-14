@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17442/asakusa-satellite-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17442"
+      "reportUrl": "https://github.com/jenkinsci/asakusa-satellite-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/asakusa-satellite-plugin/issues"
     }
   ],
   "labels": [

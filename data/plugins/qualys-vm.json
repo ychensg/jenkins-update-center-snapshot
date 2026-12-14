@@ -24,9 +24,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26420/qualys-vm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26420"
+      "reportUrl": "https://github.com/jenkinsci/qualys-vm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qualys-vm-plugin/issues"
     }
   ],
   "labels": [],

@@ -39,9 +39,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23040/pubsub-light",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23040"
+      "reportUrl": "https://github.com/jenkinsci/pubsub-light-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pubsub-light-plugin/issues"
     }
   ],
   "labels": [

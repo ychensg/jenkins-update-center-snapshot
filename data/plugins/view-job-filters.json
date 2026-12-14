@@ -131,9 +131,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15736/view-job-filters",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15736"
+      "reportUrl": "https://github.com/jenkinsci/view-job-filters-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/view-job-filters-plugin/issues"
     }
   ],
   "labels": [

@@ -12,9 +12,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23522/gprbuild",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23522"
+      "reportUrl": "https://github.com/jenkinsci/gprbuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gprbuild-plugin/issues"
     }
   ],
   "labels": [],

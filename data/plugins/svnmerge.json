@@ -33,9 +33,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15739/svnmerge",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15739"
+      "reportUrl": "https://github.com/jenkinsci/svnmerge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/svnmerge-plugin/issues"
     }
   ],
   "labels": [

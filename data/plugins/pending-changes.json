@@ -14,9 +14,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17510/pending-changes",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17510"
+      "reportUrl": "https://github.com/jenkinsci/pendingchanges-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pendingchanges-plugin/issues"
     }
   ],
   "labels": [

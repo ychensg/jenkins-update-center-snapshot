@@ -24,9 +24,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25021/console-navigation",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25021"
+      "reportUrl": "https://github.com/jenkinsci/console-navigation-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/console-navigation-plugin/issues"
     }
   ],
   "labels": [],

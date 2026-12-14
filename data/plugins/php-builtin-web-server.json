@@ -13,9 +13,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20721/php-builtin-web-server",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20721"
+      "reportUrl": "https://github.com/jenkinsci/php-builtin-web-server-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/php-builtin-web-server-plugin/issues"
     }
   ],
   "labels": [

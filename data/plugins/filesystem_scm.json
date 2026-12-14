@@ -33,9 +33,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15698/filesystem_scm",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15698"
+      "reportUrl": "https://github.com/jenkinsci/filesystem_scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/filesystem_scm-plugin/issues"
     }
   ],
   "labels": [

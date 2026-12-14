@@ -13,9 +13,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22121/ftp-rename",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22121"
+      "reportUrl": "https://github.com/jenkinsci/ftp-rename-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ftp-rename-plugin/issues"
     }
   ],
   "labels": [],

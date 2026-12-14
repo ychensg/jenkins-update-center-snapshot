@@ -29,9 +29,9 @@
   "health": 59,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18324/cucumber-testresult-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18324"
+      "reportUrl": "https://github.com/jenkinsci/cucumber-testresult-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/cucumber-testresult-plugin/issues"
     }
   ],
   "labels": [

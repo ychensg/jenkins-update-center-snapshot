@@ -101,9 +101,9 @@
   "health": 88,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17502/pam-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17502"
+      "reportUrl": "https://github.com/jenkinsci/pam-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pam-auth-plugin/issues"
     }
   ],
   "labels": [

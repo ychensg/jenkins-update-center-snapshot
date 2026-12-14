@@ -13,9 +13,9 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16081/jigomerge",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16081"
+      "reportUrl": "https://github.com/jenkinsci/jigomerge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jigomerge-plugin/issues"
     }
   ],
   "labels": [

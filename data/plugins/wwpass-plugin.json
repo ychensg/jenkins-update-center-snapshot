@@ -13,9 +13,9 @@
   "health": 64,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18722/wwpass-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18722"
+      "reportUrl": "https://github.com/jenkinsci/wwpass-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wwpass-plugin/issues"
     }
   ],
   "labels": [

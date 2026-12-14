@@ -13,9 +13,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21037/text-file-operations",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21037"
+      "reportUrl": "https://github.com/jenkinsci/text-file-operations-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/text-file-operations-plugin/issues"
     }
   ],
   "labels": [

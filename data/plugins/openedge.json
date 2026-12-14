@@ -13,9 +13,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25432/openedge",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25432"
+      "reportUrl": "https://github.com/jenkinsci/openedge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/openedge-plugin/issues"
     }
   ],
   "labels": [],

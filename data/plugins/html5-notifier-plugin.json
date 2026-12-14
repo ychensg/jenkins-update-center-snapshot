@@ -8,9 +8,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15951/html5-notifier-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15951"
+      "reportUrl": "https://github.com/jenkinsci/html5-notifier-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/html5-notifier-plugin/issues"
     }
   ],
   "labels": [

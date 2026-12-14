@@ -13,9 +13,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27237/validating-email-parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27237"
+      "reportUrl": "https://github.com/jenkinsci/validating-email-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/validating-email-parameter-plugin/issues"
     }
   ],
   "labels": [

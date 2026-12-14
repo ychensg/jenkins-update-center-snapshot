@@ -99,9 +99,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29720/pull-request-monitoring",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29720"
+      "reportUrl": "https://github.com/jenkinsci/pull-request-monitoring-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pull-request-monitoring-plugin/issues"
     }
   ],
   "labels": [

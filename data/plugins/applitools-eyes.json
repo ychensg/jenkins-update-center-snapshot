@@ -34,9 +34,9 @@
   "health": 99,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21728/applitools-eyes",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21728"
+      "reportUrl": "https://github.com/jenkinsci/applitools-eyes-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/applitools-eyes-plugin/issues"
     }
   ],
   "labels": [

@@ -19,9 +19,9 @@
   "health": 47,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21969/report-info",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21969"
+      "reportUrl": "https://github.com/jenkinsci/report-info-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/report-info-plugin/issues"
     }
   ],
   "labels": [],

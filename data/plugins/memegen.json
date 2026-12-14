@@ -12,9 +12,9 @@
   "health": 25,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16526/memegen",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16526"
+      "reportUrl": "https://github.com/jenkinsci/memegen-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/memegen-plugin/issues"
     }
   ],
   "labels": [

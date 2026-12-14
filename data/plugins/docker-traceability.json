@@ -23,9 +23,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20626/docker-traceability",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20626"
+      "reportUrl": "https://github.com/jenkinsci/docker-traceability-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-traceability-plugin/issues"
     }
   ],
   "labels": [

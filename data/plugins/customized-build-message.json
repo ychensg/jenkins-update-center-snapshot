@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22525/customized-build-message",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22525"
+      "reportUrl": "https://github.com/jenkinsci/customized-build-message-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/customized-build-message-plugin/issues"
     }
   ],
   "labels": [],

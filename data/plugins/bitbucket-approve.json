@@ -19,9 +19,9 @@
   "health": 42,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20024/bitbucket-approve",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20024"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-approve-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-approve-plugin/issues"
     }
   ],
   "labels": [

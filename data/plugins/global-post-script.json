@@ -17,9 +17,9 @@
   "health": 40,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20637/global-post-script",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20637"
+      "reportUrl": "https://github.com/jenkinsci/global-post-script-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/global-post-script-plugin/issues"
     }
   ],
   "labels": [

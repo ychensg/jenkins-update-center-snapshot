@@ -31,11 +31,6 @@
       "reportUrl": "https://github.com/jenkinsci/deepsecurity-smartcheck-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/deepsecurity-smartcheck-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25123/deepsecurity-smartcheck",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25123"
     }
   ],
   "labels": [],

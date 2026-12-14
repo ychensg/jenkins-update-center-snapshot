@@ -19,9 +19,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17528/backup-interrupt-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17528"
+      "reportUrl": "https://github.com/jenkinsci/backup-jobs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/backup-jobs-plugin/issues"
     }
   ],
   "labels": [

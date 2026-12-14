@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15697/locked-files-report",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15697"
+      "reportUrl": "https://github.com/jenkinsci/locked-files-report-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/locked-files-report-plugin/issues"
     }
   ],
   "labels": [

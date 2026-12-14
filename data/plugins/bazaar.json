@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15632/bazaar",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15632"
+      "reportUrl": "https://github.com/jenkinsci/bazaar-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bazaar-plugin/issues"
     }
   ],
   "labels": [

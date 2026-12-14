@@ -37,11 +37,6 @@
   "health": 92,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23045/snyk-security-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23045"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/snyk-security-scanner-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/snyk-security-scanner-plugin/issues"

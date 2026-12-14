@@ -27,11 +27,6 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17527/cloudtest",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17527"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/cloudtest-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/cloudtest-plugin/issues"

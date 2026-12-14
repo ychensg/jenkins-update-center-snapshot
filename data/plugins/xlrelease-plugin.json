@@ -77,11 +77,6 @@
       "reportUrl": "https://github.com/jenkinsci/xlrelease-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/xlrelease-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18733/xlrelease-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18733"
     }
   ],
   "labels": [

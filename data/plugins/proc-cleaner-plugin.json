@@ -29,9 +29,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19321/proc-cleaner-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19321"
+      "reportUrl": "https://github.com/jenkinsci/proc-cleaner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/proc-cleaner-plugin/issues"
     }
   ],
   "labels": [

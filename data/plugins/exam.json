@@ -33,9 +33,9 @@
   "health": 81,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23542/exam",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23542"
+      "reportUrl": "https://github.com/jenkinsci/exam-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/exam-plugin/issues"
     }
   ],
   "labels": [],

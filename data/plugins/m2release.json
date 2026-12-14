@@ -34,9 +34,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15621/m2release",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15621"
+      "reportUrl": "https://github.com/jenkinsci/m2release-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/m2release-plugin/issues"
     }
   ],
   "labels": [

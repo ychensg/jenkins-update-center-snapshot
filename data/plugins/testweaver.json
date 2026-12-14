@@ -19,9 +19,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23939/testweaver",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23939"
+      "reportUrl": "https://github.com/jenkinsci/testweaver-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testweaver-plugin/issues"
     }
   ],
   "labels": [],

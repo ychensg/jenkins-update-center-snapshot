@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15528/bugzilla",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15528"
+      "reportUrl": "https://github.com/jenkinsci/bugzilla-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bugzilla-plugin/issues"
     }
   ],
   "labels": [

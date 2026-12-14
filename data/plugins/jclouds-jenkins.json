@@ -79,9 +79,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16529/jclouds-jenkins",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16529"
+      "reportUrl": "https://github.com/jenkinsci/jclouds-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jclouds-plugin/issues"
     }
   ],
   "labels": [

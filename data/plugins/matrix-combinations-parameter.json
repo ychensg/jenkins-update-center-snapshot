@@ -25,9 +25,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18156/matrix-combinations-parameter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18156"
+      "reportUrl": "https://github.com/jenkinsci/matrix-combinations-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-combinations-plugin/issues"
     }
   ],
   "labels": [

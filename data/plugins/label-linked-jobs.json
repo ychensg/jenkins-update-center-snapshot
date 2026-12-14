@@ -36,9 +36,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#19522/label-linked-jobs",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=19522"
+      "reportUrl": "https://github.com/jenkinsci/label-linked-jobs-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/label-linked-jobs-plugin/issues"
     }
   ],
   "labels": [

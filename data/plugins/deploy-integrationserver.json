@@ -19,9 +19,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29123/deploy-integrationserver",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29123"
+      "reportUrl": "https://github.com/jenkinsci/deploy-integrationserver-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/deploy-integrationserver-plugin/issues"
     }
   ],
   "labels": [],

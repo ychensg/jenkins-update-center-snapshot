@@ -25,9 +25,9 @@
   "health": 77,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23029/ci-with-toad-edge",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23029"
+      "reportUrl": "https://github.com/jenkinsci/ci-with-toad-edge-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ci-with-toad-edge-plugin/issues"
     }
   ],
   "labels": [],

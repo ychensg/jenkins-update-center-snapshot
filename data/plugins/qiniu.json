@@ -13,9 +13,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26723/qiniu",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26723"
+      "reportUrl": "https://github.com/jenkinsci/qiniu-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/qiniu-plugin/issues"
     }
   ],
   "labels": [

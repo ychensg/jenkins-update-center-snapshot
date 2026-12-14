@@ -13,9 +13,9 @@
   "health": 37,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15777/sitemonitor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15777"
+      "reportUrl": "https://github.com/jenkinsci/sitemonitor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/sitemonitor-plugin/issues"
     }
   ],
   "labels": [

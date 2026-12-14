@@ -32,9 +32,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15661/startup-trigger-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15661"
+      "reportUrl": "https://github.com/jenkinsci/startup-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/startup-trigger-plugin/issues"
     }
   ],
   "labels": [

@@ -38,9 +38,9 @@
   "health": 0,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15802/repository",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15802"
+      "reportUrl": "https://github.com/jenkinsci/maven-repository-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/maven-repository-plugin/issues"
     }
   ],
   "labels": [

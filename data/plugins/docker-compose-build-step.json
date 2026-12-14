@@ -12,9 +12,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23935/docker-compose-build-step",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23935"
+      "reportUrl": "https://github.com/jenkinsci/docker-compose-build-step-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/docker-compose-build-step-plugin/issues"
     }
   ],
   "labels": [],

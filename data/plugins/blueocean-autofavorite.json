@@ -83,9 +83,9 @@
   "health": 80,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21924/blueocean-autofavorite",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21924"
+      "reportUrl": "https://github.com/jenkinsci/blueocean-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/blueocean-plugin/issues"
     }
   ],
   "labels": [],

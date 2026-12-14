@@ -23,9 +23,9 @@
   "health": 40,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15754/testlink",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15754"
+      "reportUrl": "https://github.com/jenkinsci/testlink-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testlink-plugin/issues"
     }
   ],
   "labels": [

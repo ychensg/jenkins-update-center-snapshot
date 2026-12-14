@@ -61,11 +61,6 @@
       "reportUrl": "https://github.com/jenkinsci/templating-engine-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/templating-engine-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24929/templating-engine",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24929"
     }
   ],
   "labels": [

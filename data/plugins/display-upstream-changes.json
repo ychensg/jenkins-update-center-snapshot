@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16531/display-upstream-changes",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16531"
+      "reportUrl": "https://github.com/jenkinsci/display-upstream-changes-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/display-upstream-changes-plugin/issues"
     }
   ],
   "labels": [],

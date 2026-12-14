@@ -29,9 +29,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27235/42crunch-security-audit",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27235"
+      "reportUrl": "https://github.com/jenkinsci/42crunch-security-audit-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/42crunch-security-audit-plugin/issues"
     }
   ],
   "labels": [

@@ -24,9 +24,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21681/unleash",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21681"
+      "reportUrl": "https://github.com/jenkinsci/unleash-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/unleash-plugin/issues"
     }
   ],
   "labels": [

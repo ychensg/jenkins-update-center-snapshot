@@ -8,9 +8,9 @@
   "health": 55,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17487/jbpm-embedded-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17487"
+      "reportUrl": "https://github.com/jenkinsci/jbpm-workflow-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jbpm-workflow-plugin/issues"
     }
   ],
   "labels": [

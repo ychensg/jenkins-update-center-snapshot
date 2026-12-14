@@ -13,9 +13,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17321/remote-terminal-access",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17321"
+      "reportUrl": "https://github.com/jenkinsci/remote-terminal-access-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/remote-terminal-access-plugin/issues"
     }
   ],
   "labels": [

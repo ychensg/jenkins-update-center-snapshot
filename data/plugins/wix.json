@@ -16,11 +16,6 @@
       "reportUrl": "https://github.com/jenkinsci/wix-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/wix-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17462/wix",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17462"
     }
   ],
   "labels": [

@@ -39,9 +39,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25436/aliyun-oss-uploader",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25436"
+      "reportUrl": "https://github.com/jenkinsci/aliyun-oss-uploader-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aliyun-oss-uploader-plugin/issues"
     }
   ],
   "labels": [],

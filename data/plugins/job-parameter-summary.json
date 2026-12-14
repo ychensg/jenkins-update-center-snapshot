@@ -13,9 +13,9 @@
   "health": 64,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17626/job-parameter-summary",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17626"
+      "reportUrl": "https://github.com/jenkinsci/job-parameter-summary-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-parameter-summary-plugin/issues"
     }
   ],
   "labels": [

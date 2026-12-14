@@ -24,9 +24,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20632/google-container-registry-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20632"
+      "reportUrl": "https://github.com/jenkinsci/google-container-registry-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/google-container-registry-auth-plugin/issues"
     }
   ],
   "labels": [],

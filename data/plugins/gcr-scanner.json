@@ -19,9 +19,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27246/gcr-scanner",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27246"
+      "reportUrl": "https://github.com/jenkinsci/gcr-scanner-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/gcr-scanner-plugin/issues"
     }
   ],
   "labels": [],

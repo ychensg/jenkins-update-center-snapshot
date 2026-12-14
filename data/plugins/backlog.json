@@ -54,9 +54,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15812/backlog",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15812"
+      "reportUrl": "https://github.com/jenkinsci/backlog-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/backlog-plugin/issues"
     }
   ],
   "labels": [

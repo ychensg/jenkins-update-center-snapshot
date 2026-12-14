@@ -85,9 +85,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27247/worktile",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27247"
+      "reportUrl": "https://github.com/jenkinsci/pingcode-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pingcode-plugin/issues"
     }
   ],
   "labels": [],

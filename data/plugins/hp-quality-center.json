@@ -19,9 +19,9 @@
   "health": 46,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21444/hp-quality-center",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21444"
+      "reportUrl": "https://github.com/jenkinsci/hp-quality-center-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/hp-quality-center-plugin/issues"
     }
   ],
   "labels": [

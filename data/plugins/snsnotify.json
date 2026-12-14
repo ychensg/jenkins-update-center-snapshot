@@ -19,9 +19,9 @@
   "health": 99,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15978/snsnotify",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15978"
+      "reportUrl": "https://github.com/jenkinsci/snsnotify-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/snsnotify-plugin/issues"
     }
   ],
   "labels": [

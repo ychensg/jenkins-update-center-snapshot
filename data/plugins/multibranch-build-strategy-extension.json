@@ -38,9 +38,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25130/multibranch-build-strategy-extension",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25130"
+      "reportUrl": "https://github.com/jenkinsci/multibranch-build-strategy-extension-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/multibranch-build-strategy-extension-plugin/issues"
     }
   ],
   "labels": [],

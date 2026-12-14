@@ -13,9 +13,9 @@
   "health": 24,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21698/absint-a3",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21698"
+      "reportUrl": "https://github.com/jenkinsci/absint-a3-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/absint-a3-plugin/issues"
     }
   ],
   "labels": [

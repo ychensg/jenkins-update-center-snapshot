@@ -23,9 +23,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24634/link-column",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24634"
+      "reportUrl": "https://github.com/jenkinsci/link-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/link-column-plugin/issues"
     }
   ],
   "labels": [],

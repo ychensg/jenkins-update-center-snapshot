@@ -19,9 +19,9 @@
   "health": 52,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15967/jdepend",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15967"
+      "reportUrl": "https://github.com/jenkinsci/jdepend-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jdepend-plugin/issues"
     }
   ],
   "labels": [

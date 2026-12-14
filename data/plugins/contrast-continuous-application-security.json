@@ -40,11 +40,6 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21664/contrast-continuous-application-security",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21664"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/contrast-continuous-application-security-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/contrast-continuous-application-security-plugin/issues"

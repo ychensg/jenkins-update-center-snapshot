@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20633/jianliao",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20633"
+      "reportUrl": "https://github.com/jenkinsci/jianliao-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/jianliao-plugin/issues"
     }
   ],
   "labels": [

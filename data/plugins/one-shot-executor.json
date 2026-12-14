@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21690/one-shot-executor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21690"
+      "reportUrl": "https://github.com/jenkinsci/one-shot-executor-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/one-shot-executor-plugin/issues"
     }
   ],
   "labels": [

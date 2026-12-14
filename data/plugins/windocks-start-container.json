@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21934/windocks-start-container",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21934"
+      "reportUrl": "https://github.com/jenkinsci/windocks-start-container-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/windocks-start-container-plugin/issues"
     }
   ],
   "labels": [

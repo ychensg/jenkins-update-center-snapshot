@@ -23,9 +23,9 @@
   "health": 51,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25525/frugal-testing",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25525"
+      "reportUrl": "https://github.com/jenkinsci/frugal-testing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/frugal-testing-plugin/issues"
     }
   ],
   "labels": [],

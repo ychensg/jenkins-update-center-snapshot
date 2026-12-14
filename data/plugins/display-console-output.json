@@ -8,9 +8,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22220/display-console-output",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22220"
+      "reportUrl": "https://github.com/jenkinsci/display-console-output-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/display-console-output-plugin/issues"
     }
   ],
   "labels": [

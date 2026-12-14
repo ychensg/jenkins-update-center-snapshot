@@ -13,9 +13,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17628/job-node-stalker",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17628"
+      "reportUrl": "https://github.com/jenkinsci/job-node-stalker-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/job-node-stalker-plugin/issues"
     }
   ],
   "labels": [

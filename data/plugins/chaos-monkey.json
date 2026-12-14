@@ -13,9 +13,9 @@
   "health": 90,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26221/chaos-monkey",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26221"
+      "reportUrl": "https://github.com/jenkinsci/chaos-monkey-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/chaos-monkey-plugin/issues"
     }
   ],
   "labels": [],

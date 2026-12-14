@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15602/doxygen",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15602"
+      "reportUrl": "https://github.com/jenkinsci/doxygen-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/doxygen-plugin/issues"
     }
   ],
   "labels": [

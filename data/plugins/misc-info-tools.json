@@ -19,9 +19,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29731/misc-info-tools",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29731"
+      "reportUrl": "https://github.com/jenkinsci/misc-info-tools-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/misc-info-tools-plugin/issues"
     }
   ],
   "labels": [

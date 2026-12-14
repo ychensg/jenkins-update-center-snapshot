@@ -72,11 +72,6 @@
       "reportUrl": "https://github.com/jenkinsci/pipeline-restful-api-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/pipeline-restful-api-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25822/pipeline-restful-api",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25822"
     }
   ],
   "labels": [

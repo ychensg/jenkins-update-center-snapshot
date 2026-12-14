@@ -8,9 +8,9 @@
   "health": 36,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17641/writable-filesystem-monitor",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17641"
+      "reportUrl": "https://github.com/jenkinsci/writable-filesystem-monitor/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/writable-filesystem-monitor/issues"
     }
   ],
   "labels": [

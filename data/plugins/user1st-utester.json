@@ -29,9 +29,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24930/user1st-utester",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24930"
+      "reportUrl": "https://github.com/jenkinsci/user1st-utester-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/user1st-utester-plugin/issues"
     }
   ],
   "labels": [],

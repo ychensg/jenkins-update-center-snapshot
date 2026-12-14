@@ -24,9 +24,9 @@
   "health": 69,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23157/github-scm-filter-jira-validator",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23157"
+      "reportUrl": "https://github.com/jenkinsci/scm-filter-jira-validator-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scm-filter-jira-validator-plugin/issues"
     }
   ],
   "labels": [

@@ -19,11 +19,6 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15618/sidebar-link",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15618"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/sidebar-link-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/sidebar-link-plugin/issues"

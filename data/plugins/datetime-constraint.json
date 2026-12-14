@@ -19,9 +19,9 @@
   "health": 65,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26227/datetime-constraint",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26227"
+      "reportUrl": "https://github.com/jenkinsci/datetime-constraint-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/datetime-constraint-plugin/issues"
     }
   ],
   "labels": [],

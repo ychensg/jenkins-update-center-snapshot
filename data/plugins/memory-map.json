@@ -39,9 +39,9 @@
   "health": 63,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17326/memory-map",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17326"
+      "reportUrl": "https://github.com/jenkinsci/memory-map-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/memory-map-plugin/issues"
     }
   ],
   "labels": [

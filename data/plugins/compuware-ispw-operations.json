@@ -100,9 +100,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23423/compuware-ispw-operations",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23423"
+      "reportUrl": "https://github.com/jenkinsci/compuware-ispw-operations-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-ispw-operations-plugin/issues"
     }
   ],
   "labels": [

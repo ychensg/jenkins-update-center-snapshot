@@ -32,9 +32,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24650/katalon",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24650"
+      "reportUrl": "https://github.com/jenkinsci/katalon-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/katalon-plugin/issues"
     }
   ],
   "labels": [],

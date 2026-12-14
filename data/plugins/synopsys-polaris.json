@@ -57,9 +57,9 @@
   "health": 52,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#27229/synopsys-polaris",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=27229"
+      "reportUrl": "https://github.com/jenkinsci/synopsys-polaris-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/synopsys-polaris-plugin/issues"
     }
   ],
   "labels": [

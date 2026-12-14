@@ -13,9 +13,9 @@
   "health": 42,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21942/minio-storage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21942"
+      "reportUrl": "https://github.com/jenkinsci/minio-storage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/minio-storage-plugin/issues"
     }
   ],
   "labels": [

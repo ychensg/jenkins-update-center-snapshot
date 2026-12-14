@@ -29,9 +29,9 @@
   "health": 95,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20842/pagerduty",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20842"
+      "reportUrl": "https://github.com/jenkinsci/pagerduty-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pagerduty-plugin/issues"
     }
   ],
   "labels": [

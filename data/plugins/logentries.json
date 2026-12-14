@@ -8,9 +8,9 @@
   "health": 50,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18032/logentries",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18032"
+      "reportUrl": "https://github.com/jenkinsci/logentries-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/logentries-plugin/issues"
     }
   ],
   "labels": [

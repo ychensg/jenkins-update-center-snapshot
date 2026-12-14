@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 05, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -43,7 +43,7 @@
     }
   ],
   "excerpt": "Allows users to publish GitHub checks.",
-  "gav": "io.jenkins.plugins:github-checks:720.v0db_ec94b_9e9a_",
+  "gav": "io.jenkins.plugins:github-checks:722.v7a_d15b_1d0db_f",
   "health": 100,
   "issueTrackers": [
     {
@@ -60,16 +60,16 @@
   ],
   "name": "github-checks",
   "popularity": 3534,
-  "previousTimestamp": "2026-11-21T08:49:35.00Z",
-  "previousVersion": "717.v107022b_fe5fb_",
-  "releaseTimestamp": "2026-12-05T12:58:44.00Z",
+  "previousTimestamp": "2026-12-05T12:58:44.00Z",
+  "previousVersion": "720.v0db_ec94b_9e9a_",
+  "releaseTimestamp": "2026-12-14T10:50:50.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/github-checks-plugin",
-  "sha1": "Bl+yOezmA+HkAx0qiFumiZxBTas=",
-  "sha256": "SAmafCplQdvaNmaLagqQmZdcKfYQxHAvr3JC1ssAAss=",
-  "size": 51929,
+  "sha1": "SYN4sFwbVfGPOr53Usxw38gwmO0=",
+  "sha256": "qZ7U+GJScb2q//284y7qKFb/BpwOa7K6rB6FlsUnmYc=",
+  "size": 52009,
   "title": "GitHub Checks",
-  "url": "https://updates.jenkins.io/download/plugins/github-checks/720.v0db_ec94b_9e9a_/github-checks.hpi",
-  "version": "720.v0db_ec94b_9e9a_",
+  "url": "https://updates.jenkins.io/download/plugins/github-checks/722.v7a_d15b_1d0db_f/github-checks.hpi",
+  "version": "722.v7a_d15b_1d0db_f",
   "wiki": "https://plugins.jenkins.io/github-checks"
 }

@@ -81,9 +81,9 @@
   "health": 96,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16620/s3",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16620"
+      "reportUrl": "https://github.com/jenkinsci/s3-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/s3-plugin/issues"
     }
   ],
   "labels": [

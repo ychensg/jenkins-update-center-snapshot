@@ -19,9 +19,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28721/upload-build-to-sofy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28721"
+      "reportUrl": "https://github.com/jenkinsci/upload-build-to-sofy-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/upload-build-to-sofy-plugin/issues"
     }
   ],
   "labels": [],

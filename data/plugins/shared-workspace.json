@@ -19,9 +19,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18033/shared-workspace",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18033"
+      "reportUrl": "https://github.com/jenkinsci/shared-workspace-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shared-workspace-plugin/issues"
     }
   ],
   "labels": [

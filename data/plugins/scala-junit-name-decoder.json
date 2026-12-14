@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17637/scala-junit-name-decoder",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17637"
+      "reportUrl": "https://github.com/jenkinsci/scala-junit-name-decoder-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/scala-junit-name-decoder-plugin/issues"
     }
   ],
   "labels": [

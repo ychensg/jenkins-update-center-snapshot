@@ -26,11 +26,6 @@
       "reportUrl": "https://github.com/jenkinsci/localization-zh-cn-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/localization-zh-cn-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#24122/localization-zh-cn",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=24122"
     }
   ],
   "labels": [

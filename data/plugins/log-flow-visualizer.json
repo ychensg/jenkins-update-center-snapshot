@@ -23,9 +23,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#29522/log-flow-visualizer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=29522"
+      "reportUrl": "https://github.com/jenkinsci/log-flow-visualizer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/log-flow-visualizer-plugin/issues"
     }
   ],
   "labels": [],

@@ -66,11 +66,6 @@
       "reportUrl": "https://github.com/jenkinsci/stashnotifier-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/stashnotifier-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17535/stashNotifier",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17535"
     }
   ],
   "labels": [

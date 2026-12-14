@@ -13,11 +13,6 @@
   "health": 39,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17634/sra-deploy",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17634"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/sra-deploy-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/sra-deploy-plugin/issues"

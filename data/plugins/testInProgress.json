@@ -17,9 +17,9 @@
   "health": 68,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17325/testInProgress",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17325"
+      "reportUrl": "https://github.com/jenkinsci/testInProgress-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/testInProgress-plugin/issues"
     }
   ],
   "labels": [

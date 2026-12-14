@@ -24,9 +24,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15903/project-description-setter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15903"
+      "reportUrl": "https://github.com/jenkinsci/project-description-setter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/project-description-setter-plugin/issues"
     }
   ],
   "labels": [

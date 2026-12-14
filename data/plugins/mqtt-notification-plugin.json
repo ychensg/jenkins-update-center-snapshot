@@ -34,9 +34,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18034/mqtt-notification-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18034"
+      "reportUrl": "https://github.com/jenkinsci/mqtt-notification-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mqtt-notification-plugin/issues"
     }
   ],
   "labels": [

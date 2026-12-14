@@ -24,9 +24,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22024/acunetix",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22024"
+      "reportUrl": "https://github.com/jenkinsci/acunetix-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/acunetix-plugin/issues"
     }
   ],
   "labels": [],

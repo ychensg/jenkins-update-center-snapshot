@@ -30,11 +30,6 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17638/categorized-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17638"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/categorized-view-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/categorized-view-plugin/issues"

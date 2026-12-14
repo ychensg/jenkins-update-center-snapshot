@@ -49,9 +49,9 @@
   "health": 66,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18159/Parameterized-Remote-Trigger",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18159"
+      "reportUrl": "https://github.com/jenkinsci/parameterized-remote-trigger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/parameterized-remote-trigger-plugin/issues"
     }
   ],
   "labels": [

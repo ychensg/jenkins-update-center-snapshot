@@ -24,9 +24,9 @@
   "health": 72,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23050/opsgenie",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23050"
+      "reportUrl": "https://github.com/jenkinsci/opsgenie-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/opsgenie-plugin/issues"
     }
   ],
   "labels": [],

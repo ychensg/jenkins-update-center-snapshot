@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15706/dbCharts",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15706"
+      "reportUrl": "https://github.com/jenkinsci/dbCharts-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/dbCharts-plugin/issues"
     }
   ],
   "labels": [

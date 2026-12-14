@@ -97,9 +97,9 @@
   "health": 97,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18221/secure-requester-whitelist",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18221"
+      "reportUrl": "https://github.com/jenkinsci/secure-requester-whitelist-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/secure-requester-whitelist-plugin/issues"
     }
   ],
   "labels": [

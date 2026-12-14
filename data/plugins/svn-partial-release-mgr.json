@@ -19,9 +19,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#22130/svn-partial-release-mgr",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=22130"
+      "reportUrl": "https://github.com/jenkinsci/svn-partial-release-mgr-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/svn-partial-release-mgr-plugin/issues"
     }
   ],
   "labels": [],

@@ -14,9 +14,9 @@
   "health": 56,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17587/ipmessenger-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17587"
+      "reportUrl": "https://github.com/jenkinsci/ipmessenger-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ipmessenger-plugin/issues"
     }
   ],
   "labels": [

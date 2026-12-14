@@ -8,9 +8,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15905/progress-bar-column-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15905"
+      "reportUrl": "https://github.com/jenkinsci/progress-bar-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/progress-bar-column-plugin/issues"
     }
   ],
   "labels": [

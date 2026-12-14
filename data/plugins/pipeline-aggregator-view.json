@@ -24,9 +24,9 @@
   "health": 76,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21821/pipeline-aggregator-view",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21821"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-aggregator-view-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-aggregator-view-plugin/issues"
     }
   ],
   "labels": [

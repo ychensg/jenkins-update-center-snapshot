@@ -24,9 +24,9 @@
   "health": 73,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#25022/codebuilder-cloud",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=25022"
+      "reportUrl": "https://github.com/jenkinsci/codebuilder-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/codebuilder-cloud-plugin/issues"
     }
   ],
   "labels": [

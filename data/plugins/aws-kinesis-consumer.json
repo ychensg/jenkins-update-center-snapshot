@@ -21,9 +21,9 @@
   "health": 85,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28634/aws-kinesis-consumer",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28634"
+      "reportUrl": "https://github.com/jenkinsci/aws-kinesis-consumer-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-kinesis-consumer-plugin/issues"
     }
   ],
   "labels": [],

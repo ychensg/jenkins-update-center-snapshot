@@ -58,9 +58,9 @@
   "health": 58,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28920/pipeline-reporter-by-redpen",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28920"
+      "reportUrl": "https://github.com/jenkinsci/pipeline-reporter-by-redpen-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-reporter-by-redpen-plugin/issues"
     }
   ],
   "labels": [

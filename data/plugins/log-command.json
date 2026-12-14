@@ -19,9 +19,9 @@
   "health": 60,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17548/log-command",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17548"
+      "reportUrl": "https://github.com/jenkinsci/log-command-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/log-command-plugin/issues"
     }
   ],
   "labels": [

@@ -25,9 +25,9 @@
   "health": 91,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23548/mabl-integration",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23548"
+      "reportUrl": "https://github.com/jenkinsci/mabl-integration-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mabl-integration-plugin/issues"
     }
   ],
   "labels": [],

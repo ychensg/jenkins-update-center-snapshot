@@ -13,9 +13,9 @@
   "health": 70,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20722/mktmpio",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20722"
+      "reportUrl": "https://github.com/jenkinsci/mktmpio-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/mktmpio-plugin/issues"
     }
   ],
   "labels": [

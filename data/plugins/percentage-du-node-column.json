@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#20841/percentage-du-node-column",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=20841"
+      "reportUrl": "https://github.com/jenkinsci/percentage-du-node-column-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/percentage-du-node-column-plugin/issues"
     }
   ],
   "labels": [

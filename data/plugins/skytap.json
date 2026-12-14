@@ -17,9 +17,9 @@
   "health": 54,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18132/skytap",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18132"
+      "reportUrl": "https://github.com/jenkinsci/skytap-cloud-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/skytap-cloud-plugin/issues"
     }
   ],
   "labels": [

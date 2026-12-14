@@ -70,9 +70,9 @@
   "health": 86,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21955/aws-codebuild",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21955"
+      "reportUrl": "https://github.com/jenkinsci/aws-codebuild-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-codebuild-plugin/issues"
     }
   ],
   "labels": [

@@ -19,11 +19,6 @@
   "health": 12,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15497/violations",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15497"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/violations-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/violations-plugin/issues"

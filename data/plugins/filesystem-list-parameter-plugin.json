@@ -24,9 +24,9 @@
   "health": 94,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18823/filesystem-list-parameter-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18823"
+      "reportUrl": "https://github.com/jenkinsci/filesystem-list-parameter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/filesystem-list-parameter-plugin/issues"
     }
   ],
   "labels": [

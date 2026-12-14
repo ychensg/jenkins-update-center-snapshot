@@ -24,9 +24,9 @@
   "health": 89,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26725/zohosprints",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26725"
+      "reportUrl": "https://github.com/jenkinsci/zohosprints-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/zohosprints-plugin/issues"
     }
   ],
   "labels": [],

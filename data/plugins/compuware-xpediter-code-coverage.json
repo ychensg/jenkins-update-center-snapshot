@@ -29,9 +29,9 @@
   "health": 82,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23141/compuware-xpediter-code-coverage",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23141"
+      "reportUrl": "https://github.com/jenkinsci/compuware-xpediter-code-coverage-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/compuware-xpediter-code-coverage-plugin/issues"
     }
   ],
   "labels": [],

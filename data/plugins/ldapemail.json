@@ -8,9 +8,9 @@
   "health": 31,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15556/ldapemail",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15556"
+      "reportUrl": "https://github.com/jenkinsci/ldapemail-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/ldapemail-plugin/issues"
     }
   ],
   "labels": [

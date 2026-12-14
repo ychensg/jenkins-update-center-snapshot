@@ -34,9 +34,9 @@
   "health": 79,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#26623/wavefront",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=26623"
+      "reportUrl": "https://github.com/jenkinsci/wavefront-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/wavefront-plugin/issues"
     }
   ],
   "labels": [],

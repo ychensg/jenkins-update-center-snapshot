@@ -49,9 +49,9 @@
   "health": 83,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21020/aws-codepipeline",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21020"
+      "reportUrl": "https://github.com/jenkinsci/aws-codepipeline-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/aws-codepipeline-plugin/issues"
     }
   ],
   "labels": [

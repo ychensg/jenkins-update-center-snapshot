@@ -33,9 +33,9 @@
   "health": 73,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16092/periodicbackup",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16092"
+      "reportUrl": "https://github.com/jenkinsci/periodicbackup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/periodicbackup-plugin/issues"
     }
   ],
   "labels": [],

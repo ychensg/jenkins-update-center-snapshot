@@ -44,9 +44,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28426/miniorange-saml-sp",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28426"
+      "reportUrl": "https://github.com/jenkinsci/miniorange-saml-sp-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/miniorange-saml-sp-plugin/issues"
     }
   ],
   "labels": [

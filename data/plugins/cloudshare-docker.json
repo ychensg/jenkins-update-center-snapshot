@@ -24,11 +24,6 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21973/cloudshare-docker",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21973"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/cloudshare-docker-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/cloudshare-docker-plugin/issues"

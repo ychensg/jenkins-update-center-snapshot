@@ -35,11 +35,6 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17534/summary_report",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17534"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/summary_report-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/summary_report-plugin/issues"

@@ -19,9 +19,9 @@
   "health": 71,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23536/bitbucket-approval-filter",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23536"
+      "reportUrl": "https://github.com/jenkinsci/bitbucket-approval-filter-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bitbucket-approval-filter-plugin/issues"
     }
   ],
   "labels": [],

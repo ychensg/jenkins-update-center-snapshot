@@ -28,9 +28,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15780/thinBackup",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15780"
+      "reportUrl": "https://github.com/jenkinsci/thin-backup-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/thin-backup-plugin/issues"
     }
   ],
   "labels": [

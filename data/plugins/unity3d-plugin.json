@@ -13,11 +13,6 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16422/unity3d-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16422"
-    },
-    {
       "reportUrl": "https://github.com/jenkinsci/unity3d-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/unity3d-plugin/issues"

@@ -13,9 +13,9 @@
   "health": 45,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21976/packageversion",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21976"
+      "reportUrl": "https://github.com/jenkinsci/packageversion-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/packageversion-plugin/issues"
     }
   ],
   "labels": [

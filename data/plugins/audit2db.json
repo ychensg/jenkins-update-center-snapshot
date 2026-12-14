@@ -11,11 +11,6 @@
       "reportUrl": "https://github.com/jenkinsci/audit2db-plugin/issues/new/choose",
       "type": "github",
       "viewUrl": "https://github.com/jenkinsci/audit2db-plugin/issues"
-    },
-    {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#17533/audit2db",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=17533"
     }
   ],
   "labels": [

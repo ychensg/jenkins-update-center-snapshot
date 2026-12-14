@@ -13,9 +13,9 @@
   "health": 84,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#23442/teststudioapitesting",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=23442"
+      "reportUrl": "https://github.com/jenkinsci/teststudioapitesting-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/teststudioapitesting-plugin/issues"
     }
   ],
   "labels": [],

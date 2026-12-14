@@ -36,9 +36,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#21938/security-inspector",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=21938"
+      "reportUrl": "https://github.com/jenkinsci/security-inspector-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/security-inspector-plugin/issues"
     }
   ],
   "labels": [

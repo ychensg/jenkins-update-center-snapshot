@@ -13,9 +13,9 @@
   "health": 75,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15563/phing",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15563"
+      "reportUrl": "https://github.com/jenkinsci/phing-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/phing-plugin/issues"
     }
   ],
   "labels": [

@@ -8,9 +8,9 @@
   "health": 61,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#16063/SSSCM",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=16063"
+      "reportUrl": "https://github.com/jenkinsci/shell-script-scm-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/shell-script-scm-plugin/issues"
     }
   ],
   "labels": [

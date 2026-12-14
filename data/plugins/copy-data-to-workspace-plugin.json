@@ -13,9 +13,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#15957/copy-data-to-workspace-plugin",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=15957"
+      "reportUrl": "https://github.com/jenkinsci/copy-data-to-workspace-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/copy-data-to-workspace-plugin/issues"
     }
   ],
   "labels": [

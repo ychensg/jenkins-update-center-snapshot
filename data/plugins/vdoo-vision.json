@@ -23,9 +23,9 @@
   "health": 81,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#28524/vdoo-vision",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=28524"
+      "reportUrl": "https://github.com/jenkinsci/vdoo-vision-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/vdoo-vision-plugin/issues"
     }
   ],
   "labels": [
