@@ -29,7 +29,7 @@
   ],
   "excerpt": "This plugin is used to generate the Deploy Dashboards",
   "gav": "io.jenkins.plugins:deploy-dashboard:0.2.1",
-  "health": 91,
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/deploy-dashboard-plugin/issues/new/choose",

@@ -1,9 +1,9 @@
 {
-  "buildDate": "Dec 08, 2026",
+  "buildDate": "Dec 15, 2026",
   "name": "core",
-  "sha1": "gqoxvdmyvP2GIs50SCo4m3C6zlM=",
-  "sha256": "BbAntZCsC1qYK/nhTZVEuymFDDqzzwJ8GZPQaNQS/Cs=",
-  "size": 53126377,
-  "url": "https://updates.jenkins.io/download/war/2.594/jenkins.war",
-  "version": "2.594"
+  "sha1": "QgMlHde3Sx6D/cWMflQ+y52gf0w=",
+  "sha256": "hi0n3ZDVmZjIYBnDPbNr4ZfeTZl5YjhZQG3lVX+ohuQ=",
+  "size": 53200479,
+  "url": "https://updates.jenkins.io/download/war/2.595/jenkins.war",
+  "version": "2.595"
 }

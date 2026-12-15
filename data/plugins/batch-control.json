@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 22, 2026",
+  "buildDate": "Dec 14, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -55,7 +55,7 @@
     }
   ],
   "excerpt": "Adds run approval, time-boxed change permissions and an append-only audit history to Jenkins instances used as a batch execution manager.",
-  "gav": "io.jenkins.plugins:batch-control:1569.v06cfe2f15d49",
+  "gav": "io.jenkins.plugins:batch-control:1637.vd39753e128a_9",
   "health": 100,
   "issueTrackers": [
     {
@@ -72,16 +72,16 @@
   ],
   "name": "batch-control",
   "popularity": 0,
-  "previousTimestamp": "2026-11-08T12:08:53.00Z",
-  "previousVersion": "1545.v013d127dfcf5",
-  "releaseTimestamp": "2026-11-22T18:46:57.00Z",
+  "previousTimestamp": "2026-11-22T18:46:57.00Z",
+  "previousVersion": "1569.v06cfe2f15d49",
+  "releaseTimestamp": "2026-12-14T15:42:19.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/batch-control-plugin",
-  "sha1": "YU1DTGyTmZ3yYR6JeutRR3GW5A4=",
-  "sha256": "5zuPqYvevM8RBHLVb8Avo/MLx5scIiM+Yjurtn/9AvM=",
-  "size": 777703,
+  "sha1": "nscGnwrlpz2hUxxNRNYNM3FzUOQ=",
+  "sha256": "s5A9O1w+nKuVcMCA++4mGHzjSS0CzCY0gLc3R+rM6bY=",
+  "size": 780212,
   "title": "Batch Control",
-  "url": "https://updates.jenkins.io/download/plugins/batch-control/1569.v06cfe2f15d49/batch-control.hpi",
-  "version": "1569.v06cfe2f15d49",
+  "url": "https://updates.jenkins.io/download/plugins/batch-control/1637.vd39753e128a_9/batch-control.hpi",
+  "version": "1637.vd39753e128a_9",
   "wiki": "https://plugins.jenkins.io/batch-control"
 }

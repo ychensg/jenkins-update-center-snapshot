@@ -46,7 +46,7 @@
   ],
   "excerpt": "Steps to determine next or current version from conventional commits messages or configuration files.",
   "gav": "io.jenkins.plugins:conventional-commits:0.11.2",
-  "health": 83,
+  "health": 82,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/conventional-commits-plugin/issues/new/choose",

@@ -1,91 +1,91 @@
 {
-  "buildDate": "Oct 13, 2026",
+  "buildDate": "Dec 15, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "aws-java-sdk2-apigateway",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-cloudformation",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-cloudfront",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-codedeploy",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-core",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-ec2",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-ecr",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-elasticbeanstalk",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-elasticloadbalancingv2",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-iam",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-lambda",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-netty-nio-client",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-organizations",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-s3",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "aws-java-sdk2-sns",
       "optional": false,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "snakeyaml-api",
       "optional": false,
-      "version": "2.5-149.v72471e9c6371"
+      "version": "2.7-152.vc672728cf536"
     },
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "724.v538c2362b_dfb_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "aws-credentials",
@@ -95,7 +95,7 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1511.v2e3cb_0008ef0"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "plain-credentials",
@@ -105,7 +105,7 @@
     {
       "name": "script-security",
       "optional": false,
-      "version": "1412.v7737b_3405f86"
+      "version": "1436.1438.v3dc5ef7d16f2"
     },
     {
       "name": "structs",
@@ -124,7 +124,7 @@
     }
   ],
   "excerpt": "This plugins adds Jenkins pipeline steps to interact with the AWS API.",
-  "gav": "de.taimos:pipeline-aws:767.v48d5c10b_1899",
+  "gav": "de.taimos:pipeline-aws:779.v9ca_09b_01e5f3",
   "health": 96,
   "issueTrackers": [
     {
@@ -139,16 +139,16 @@
   ],
   "name": "pipeline-aws",
   "popularity": 13251,
-  "previousTimestamp": "2026-09-30T06:24:10.00Z",
-  "previousVersion": "764.vb_7a_9655f7390",
-  "releaseTimestamp": "2026-10-13T13:32:55.00Z",
-  "requiredCore": "2.541.1",
+  "previousTimestamp": "2026-10-13T13:32:55.00Z",
+  "previousVersion": "767.v48d5c10b_1899",
+  "releaseTimestamp": "2026-12-15T06:39:39.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/pipeline-aws-plugin",
-  "sha1": "AyyIUYZRZcDlcbE6IOlMThLtS2I=",
-  "sha256": "8YBp6S3P6Z3ZyP32DZmRruXikeK0+DAcG2i9CvUnDhI=",
-  "size": 1776119,
+  "sha1": "QVN2kAZFHjoSwRKB2cd+dnxJ4EY=",
+  "sha256": "RwBf5iGGcSami5dF5UCm5jL4oH0Cl5x8YqYyILpx7Rk=",
+  "size": 1777062,
   "title": "Pipeline: AWS Steps",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-aws/767.v48d5c10b_1899/pipeline-aws.hpi",
-  "version": "767.v48d5c10b_1899",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-aws/779.v9ca_09b_01e5f3/pipeline-aws.hpi",
+  "version": "779.v9ca_09b_01e5f3",
   "wiki": "https://plugins.jenkins.io/pipeline-aws"
 }

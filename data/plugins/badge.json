@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 07, 2026",
+  "buildDate": "Dec 15, 2026",
   "compatibleSinceVersion": "3.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -42,7 +42,7 @@
     }
   ],
   "excerpt": "Add Badges for a build and extend the build summary",
-  "gav": "org.jenkins-ci.plugins:badge:3.621.vfc40d38538e9",
+  "gav": "org.jenkins-ci.plugins:badge:3.625.va_619c2435896",
   "health": 100,
   "issueTrackers": [
     {
@@ -57,16 +57,16 @@
   ],
   "name": "badge",
   "popularity": 17242,
-  "previousTimestamp": "2026-09-24T11:52:43.00Z",
-  "previousVersion": "3.615.vb_ed967ca_b_e93",
-  "releaseTimestamp": "2026-12-07T21:26:31.00Z",
+  "previousTimestamp": "2026-12-14T21:07:29.00Z",
+  "previousVersion": "3.624.vd331f3df8f97",
+  "releaseTimestamp": "2026-12-15T14:44:53.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/badge-plugin",
-  "sha1": "MC5NW2bVRtWRbkFunzT3eQgBS60=",
-  "sha256": "YUbmPK0g0KRZ/6oMZOBPl0oNRYvxWHK2vIwRshBUuYg=",
-  "size": 57766,
+  "sha1": "TNorjJ0fagIbdc73smv5Qyd4mwI=",
+  "sha256": "jiIPXMAfJ5lcBlUtEuByO8rvjcO2tJ+2rqhy5rPr8Lw=",
+  "size": 57762,
   "title": "Badge",
-  "url": "https://updates.jenkins.io/download/plugins/badge/3.621.vfc40d38538e9/badge.hpi",
-  "version": "3.621.vfc40d38538e9",
+  "url": "https://updates.jenkins.io/download/plugins/badge/3.625.va_619c2435896/badge.hpi",
+  "version": "3.625.va_619c2435896",
   "wiki": "https://plugins.jenkins.io/badge"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 28, 2026",
+  "buildDate": "Dec 15, 2026",
   "compatibleSinceVersion": "1.45",
   "defaultBranch": "master",
   "dependencies": [
@@ -155,7 +155,7 @@
     }
   ],
   "excerpt": "This plugin integrates Jenkins with <a href=\"http://aws.amazon.com/ec2/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Amazon EC2</a> or anything else implementing the EC2 APIs.",
-  "gav": "org.jenkins-ci.plugins:ec2:2068.vd80935072db_b_",
+  "gav": "org.jenkins-ci.plugins:ec2:2071.v09e1d178b_f3d",
   "health": 96,
   "issueTrackers": [
     {
@@ -173,16 +173,16 @@
   ],
   "name": "ec2",
   "popularity": 9324,
-  "previousTimestamp": "2026-09-16T01:13:46.00Z",
-  "previousVersion": "2064.v79de4fd2d03b_",
-  "releaseTimestamp": "2026-10-28T09:38:35.00Z",
+  "previousTimestamp": "2026-10-28T09:38:35.00Z",
+  "previousVersion": "2068.vd80935072db_b_",
+  "releaseTimestamp": "2026-12-15T15:58:11.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/ec2-plugin",
-  "sha1": "pbOc9mKP+Wi3wzkWPvm9qXcBBxw=",
-  "sha256": "a/3vTpvoW0eY2xdxcX64tdaUV29IL9kZniEUAMrEjJk=",
-  "size": 1251726,
+  "sha1": "kO6leWQbxAhVRYJb5l1IxPLxEMQ=",
+  "sha256": "/86euz2KFIRnW7kum1cRaAZh/Cz+HgTZCERL1y3I4AM=",
+  "size": 1251930,
   "title": "Amazon EC2",
-  "url": "https://updates.jenkins.io/download/plugins/ec2/2068.vd80935072db_b_/ec2.hpi",
-  "version": "2068.vd80935072db_b_",
+  "url": "https://updates.jenkins.io/download/plugins/ec2/2071.v09e1d178b_f3d/ec2.hpi",
+  "version": "2071.v09e1d178b_f3d",
   "wiki": "https://plugins.jenkins.io/ec2"
 }

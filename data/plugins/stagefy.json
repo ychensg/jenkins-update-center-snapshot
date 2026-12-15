@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 30, 2026",
+  "buildDate": "Dec 15, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -40,7 +40,7 @@
     }
   ],
   "excerpt": "YAML-based Jenkins stage loader plugin — eliminates Script Security approval overhead",
-  "gav": "io.jenkins.plugins:stagefy:43.v478f70417fd7",
+  "gav": "io.jenkins.plugins:stagefy:46.v986f19e16d60",
   "health": 100,
   "issueTrackers": [
     {
@@ -54,16 +54,16 @@
   ],
   "name": "stagefy",
   "popularity": 0,
-  "previousTimestamp": "2026-11-03T02:25:04.00Z",
-  "previousVersion": "40.v85c5e46a_5a_a_b_",
-  "releaseTimestamp": "2026-11-30T00:04:15.00Z",
+  "previousTimestamp": "2026-11-30T00:04:15.00Z",
+  "previousVersion": "43.v478f70417fd7",
+  "releaseTimestamp": "2026-12-15T00:43:26.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/stagefy-plugin",
-  "sha1": "fZhVI++R3H/5K48/Jvzb0oO9yys=",
-  "sha256": "+BCcGBalkwTM7YIvYEVZWmgZcjXVpabbM6QcosUPA6E=",
-  "size": 21261,
+  "sha1": "VTtvkazF8iwL4WphuWQQBPV1yyU=",
+  "sha256": "V/0ydROFAhM8X5juiZj/u+loR1xmJ68F9KUryg4C1+E=",
+  "size": 24397,
   "title": "Stagefy",
-  "url": "https://updates.jenkins.io/download/plugins/stagefy/43.v478f70417fd7/stagefy.hpi",
-  "version": "43.v478f70417fd7",
+  "url": "https://updates.jenkins.io/download/plugins/stagefy/46.v986f19e16d60/stagefy.hpi",
+  "version": "46.v986f19e16d60",
   "wiki": "https://plugins.jenkins.io/stagefy"
 }
