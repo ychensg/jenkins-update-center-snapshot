@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 16, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "Dark and light themes for Jenkins based on the <a href=\"https://draculatheme.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dracula</a> color palette.",
-  "gav": "io.jenkins.plugins:dracula-theme:34.v8b_a_636c7e134",
+  "gav": "io.jenkins.plugins:dracula-theme:37.v43ea_178a_a_0d9",
   "health": 100,
   "issueTrackers": [
     {
@@ -30,16 +30,16 @@
   ],
   "name": "dracula-theme",
   "popularity": 0,
-  "previousTimestamp": "2026-10-05T08:00:22.00Z",
-  "previousVersion": "23.v924e6443067c",
-  "releaseTimestamp": "2026-12-01T13:24:12.00Z",
+  "previousTimestamp": "2026-12-01T13:24:12.00Z",
+  "previousVersion": "34.v8b_a_636c7e134",
+  "releaseTimestamp": "2026-12-16T07:58:51.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/dracula-theme-plugin",
-  "sha1": "6l3AHojNYp0xOwd9D+Fzi85BlwI=",
-  "sha256": "ExWbBYMSXK5D6y124hCnQlLI9nlaD7XNm8U/83+PuQk=",
-  "size": 15580,
+  "sha1": "793AyzpCGaPyo2nYm8UnjzBWQy8=",
+  "sha256": "fFL4RXgsB1jXWVj5sSnt7/zwUT9m9gvKOhdAZEG0RhY=",
+  "size": 15670,
   "title": "Dracula Theme",
-  "url": "https://updates.jenkins.io/download/plugins/dracula-theme/34.v8b_a_636c7e134/dracula-theme.hpi",
-  "version": "34.v8b_a_636c7e134",
+  "url": "https://updates.jenkins.io/download/plugins/dracula-theme/37.v43ea_178a_a_0d9/dracula-theme.hpi",
+  "version": "37.v43ea_178a_a_0d9",
   "wiki": "https://plugins.jenkins.io/dracula-theme"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 13, 2026",
+  "buildDate": "Dec 16, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "The <a href=\"https://modelcontextprotocol.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MCP (Model Context Protocol)</a> Server Plugin for Jenkins implements the server-side component of the Model Context Protocol. This plugin enables Jenkins to act as an MCP server, providing context, tools, and capabilities to MCP clients, such as LLM-powered applications or IDEs.",
-  "gav": "io.jenkins.plugins:mcp-server:0.239.v76e7a_5993f38",
+  "gav": "io.jenkins.plugins:mcp-server:0.245.v64e23a_245de3",
   "health": 100,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "mcp-server",
   "popularity": 1500,
-  "previousTimestamp": "2026-12-10T05:25:21.00Z",
-  "previousVersion": "0.237.v3fb_f0eb_81a_94",
-  "releaseTimestamp": "2026-12-13T10:50:57.00Z",
+  "previousTimestamp": "2026-12-13T10:50:57.00Z",
+  "previousVersion": "0.239.v76e7a_5993f38",
+  "releaseTimestamp": "2026-12-16T09:42:02.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/mcp-server-plugin",
-  "sha1": "ZgQNWyvNX0Zd+pTNsElwOTxvWTo=",
-  "sha256": "Zb+ar9H9lf6dr+zn1TNR3bfe8ip0oenwvEadZoT+HR8=",
-  "size": 3455044,
+  "sha1": "H3wf+0K5dbfV4T2nqv2bpqWS92U=",
+  "sha256": "+9xd6UJ3skIYmijWloDoax9L5exa4wHP39UaJYHmIV0=",
+  "size": 4019316,
   "title": "MCP Server",
-  "url": "https://updates.jenkins.io/download/plugins/mcp-server/0.239.v76e7a_5993f38/mcp-server.hpi",
-  "version": "0.239.v76e7a_5993f38",
+  "url": "https://updates.jenkins.io/download/plugins/mcp-server/0.245.v64e23a_245de3/mcp-server.hpi",
+  "version": "0.245.v64e23a_245de3",
   "wiki": "https://plugins.jenkins.io/mcp-server"
 }

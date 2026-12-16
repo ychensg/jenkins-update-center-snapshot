@@ -58,6 +58,10 @@
     {
       "developerId": "ralnoc",
       "name": "James"
+    },
+    {
+      "developerId": "simon_kundrik",
+      "name": "Simon"
     }
   ],
   "excerpt": "This plugin sends a http request to an url with some parameters",

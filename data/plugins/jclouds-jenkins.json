@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 11, 2026",
+  "buildDate": "Dec 16, 2026",
   "compatibleSinceVersion": "2.9",
   "defaultBranch": "master",
   "dependencies": [
@@ -22,6 +22,11 @@
       "name": "jakarta-mail-api",
       "optional": false,
       "version": "2.1.5-1"
+    },
+    {
+      "name": "okhttp-api",
+      "optional": false,
+      "version": "5.5.0-242.v1482d48d3ea_3"
     },
     {
       "name": "snakeyaml-api",
@@ -75,7 +80,7 @@
     }
   ],
   "excerpt": "Allows Jenkins to build using Cloud Servers via JClouds.",
-  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.46",
+  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.47",
   "health": 100,
   "issueTrackers": [
     {
@@ -91,16 +96,16 @@
   ],
   "name": "jclouds-jenkins",
   "popularity": 398,
-  "previousTimestamp": "2026-04-18T08:10:21.00Z",
-  "previousVersion": "2.45",
-  "releaseTimestamp": "2026-12-11T13:06:53.00Z",
+  "previousTimestamp": "2026-12-11T13:06:53.00Z",
+  "previousVersion": "2.46",
+  "releaseTimestamp": "2026-12-16T11:00:39.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/jclouds-plugin",
-  "sha1": "hGgNRAK8KOxWCejyfW4X+zDY1LM=",
-  "sha256": "jSX3Rm4eGh66mbBbnwS4UVmsAcJs1kfR8F0OBUd5kEA=",
-  "size": 13387416,
+  "sha1": "3TRWh70XwkGlXmie6+QWunC+41I=",
+  "sha256": "eIf0Nojl1Ljv9Ol8WQw7/9Pt/EBGdOzSA7Yd4c/eZN8=",
+  "size": 10683163,
   "title": "JClouds",
-  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.46/jclouds-jenkins.hpi",
-  "version": "2.46",
+  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.47/jclouds-jenkins.hpi",
+  "version": "2.47",
   "wiki": "https://plugins.jenkins.io/jclouds-jenkins"
 }

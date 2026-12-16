@@ -16,7 +16,7 @@
   ],
   "excerpt": "This Plugin is used to execute Zoho QEngine Test Plans.",
   "gav": "io.jenkins.plugins:zohoqengine:1.0.31.v4a_b_1db_6d6a_f2",
-  "health": 93,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/zohoqengine-plugin/issues/new/choose",

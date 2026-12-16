@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 09, 2026",
+  "buildDate": "Dec 16, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "AuditFlow - Lightweight audit log dashboard for Jenkins. Captures authentication, builds, job lifecycle, and configuration changes with filtering, search, and export. Logs stored in $JENKINS_HOME/auditflow-logs/.",
-  "gav": "io.jenkins.plugins:auditflow:98.vf0a_9b_e7d1b_9b_",
+  "gav": "io.jenkins.plugins:auditflow:107.v9a_b_04dcdd504",
   "health": 100,
   "issueTrackers": [
     {
@@ -61,16 +61,16 @@
   "labels": [],
   "name": "auditflow",
   "popularity": 0,
-  "previousTimestamp": "2026-12-06T06:25:15.00Z",
-  "previousVersion": "93.va_67d517b_e863",
-  "releaseTimestamp": "2026-12-09T04:16:15.00Z",
+  "previousTimestamp": "2026-12-09T04:16:15.00Z",
+  "previousVersion": "98.vf0a_9b_e7d1b_9b_",
+  "releaseTimestamp": "2026-12-16T06:26:21.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/auditflow-plugin",
-  "sha1": "Ow2OcrxWrP1hG0evzOrpbYvlgn4=",
-  "sha256": "BnWGKeNLVWahZ9LSK3ChPn12uxru3G3dsugU5Rp7I18=",
-  "size": 294607,
+  "sha1": "fKUe+ajsiztJQIYGMEqrO8s7ubI=",
+  "sha256": "3FEP6PbUePzB/J/AxNyOZYiHpGzqJHgWcEaWyZzOAAM=",
+  "size": 285376,
   "title": "AuditFlow",
-  "url": "https://updates.jenkins.io/download/plugins/auditflow/98.vf0a_9b_e7d1b_9b_/auditflow.hpi",
-  "version": "98.vf0a_9b_e7d1b_9b_",
+  "url": "https://updates.jenkins.io/download/plugins/auditflow/107.v9a_b_04dcdd504/auditflow.hpi",
+  "version": "107.v9a_b_04dcdd504",
   "wiki": "https://plugins.jenkins.io/auditflow"
 }

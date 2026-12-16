@@ -10,7 +10,7 @@
   ],
   "excerpt": "Supporting infrastructure for standalone localization plugins. On its own, this plugin doesn&#39;t do a lot, it requires other plugins to work.",
   "gav": "io.jenkins.plugins:localization-support:1.41.v186a_c1569458",
-  "health": 100,
+  "health": 99,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/localization-support-plugin/issues/new/choose",

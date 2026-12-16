@@ -16,7 +16,7 @@
   ],
   "excerpt": "Add the &#34;Disable Project&#34; button to job main pages (removed from Jenkins 2.460&#43;).",
   "gav": "io.jenkins.plugins:disable-job-button:1.3.vf55949267366",
-  "health": 100,
+  "health": 99,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/disable-job-button-plugin/issues/new/choose",
