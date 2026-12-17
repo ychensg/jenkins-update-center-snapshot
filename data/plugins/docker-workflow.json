@@ -74,7 +74,7 @@
   ],
   "excerpt": "Build and use Docker containers from pipelines.",
   "gav": "org.jenkins-ci.plugins:docker-workflow:653.v2f2c08eff0ec",
-  "health": 74,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/docker-workflow-plugin/issues/new/choose",
@@ -83,7 +83,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "deployment",
     "devops",
     "docker",

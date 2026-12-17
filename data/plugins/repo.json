@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 22, 2026",
+  "buildDate": "Dec 16, 2026",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -17,7 +17,7 @@
     }
   ],
   "excerpt": "This plugin allows use of <a href=\"https://gerrit.googlesource.com/git-repo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Repo</a> as an SCM tool. A repo binary is required.",
-  "gav": "org.jenkins-ci.plugins:repo:255.v4efa_31f18c81",
+  "gav": "org.jenkins-ci.plugins:repo:258.v51e988582b_7c",
   "health": 100,
   "issueTrackers": [
     {
@@ -31,16 +31,16 @@
   ],
   "name": "repo",
   "popularity": 2780,
-  "previousTimestamp": "2025-12-29T00:54:20.00Z",
-  "previousVersion": "1.17.0",
-  "releaseTimestamp": "2026-10-22T18:58:51.00Z",
+  "previousTimestamp": "2026-10-22T18:58:51.00Z",
+  "previousVersion": "255.v4efa_31f18c81",
+  "releaseTimestamp": "2026-12-16T13:55:10.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/repo-plugin",
-  "sha1": "jZvxceTRSHw/vaoiJGNDBvo1S18=",
-  "sha256": "wtLUGdcnNMhFkK38Y7tO0EHANU3kgzEINYWAfgsskiY=",
-  "size": 46489,
+  "sha1": "2TNryGuzXFxSlVQ6giawPBgLFhU=",
+  "sha256": "Y7j9uCKKPzr3EE47kyd2QILHm7e0Yf2jIcjjlJltLdk=",
+  "size": 46954,
   "title": "REPO",
-  "url": "https://updates.jenkins.io/download/plugins/repo/255.v4efa_31f18c81/repo.hpi",
-  "version": "255.v4efa_31f18c81",
+  "url": "https://updates.jenkins.io/download/plugins/repo/258.v51e988582b_7c/repo.hpi",
+  "version": "258.v51e988582b_7c",
   "wiki": "https://plugins.jenkins.io/repo"
 }

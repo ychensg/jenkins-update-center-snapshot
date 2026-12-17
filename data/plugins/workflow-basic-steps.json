@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 26, 2026",
+  "buildDate": "Dec 16, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "724.v538c2362b_dfb_"
+      "version": "741.v5263d8b_93a_2b_"
     },
     {
       "name": "apache-httpcomponents-client-4-api",
@@ -86,7 +86,7 @@
     }
   ],
   "excerpt": "Commonly used steps for Pipelines.",
-  "gav": "org.jenkins-ci.plugins.workflow:workflow-basic-steps:1129.v60e3c7e6654d",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-basic-steps:1135.va_71e373564a_3",
   "health": 100,
   "issueTrackers": [
     {
@@ -101,16 +101,16 @@
   ],
   "name": "workflow-basic-steps",
   "popularity": 221512,
-  "previousTimestamp": "2025-09-23T12:13:41.00Z",
-  "previousVersion": "1098.v808b_fd7f8cf4",
-  "releaseTimestamp": "2026-10-26T16:43:11.00Z",
+  "previousTimestamp": "2026-10-26T16:43:11.00Z",
+  "previousVersion": "1129.v60e3c7e6654d",
+  "releaseTimestamp": "2026-12-16T23:33:47.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/workflow-basic-steps-plugin",
-  "sha1": "CqElezPeUNiYNkpKXUwAaCxxAv8=",
-  "sha256": "K/Ad6Ftlnv44JWAjfjxJdgy25TkHTmrzGvzV58J4dSc=",
-  "size": 157753,
+  "sha1": "tpgPV1v86EUay7zifAyJnQc1OQ8=",
+  "sha256": "tREAF3K25JPva+EQHPjymuQbXkufuP9Pnb7PqX/3CyY=",
+  "size": 157751,
   "title": "Pipeline: Basic Steps",
-  "url": "https://updates.jenkins.io/download/plugins/workflow-basic-steps/1129.v60e3c7e6654d/workflow-basic-steps.hpi",
-  "version": "1129.v60e3c7e6654d",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-basic-steps/1135.va_71e373564a_3/workflow-basic-steps.hpi",
+  "version": "1135.va_71e373564a_3",
   "wiki": "https://plugins.jenkins.io/workflow-basic-steps"
 }

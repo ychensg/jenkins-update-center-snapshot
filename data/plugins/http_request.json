@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 14, 2026",
+  "buildDate": "Dec 16, 2026",
   "compatibleSinceVersion": "1.16",
   "defaultBranch": "master",
   "dependencies": [
@@ -65,8 +65,8 @@
     }
   ],
   "excerpt": "This plugin sends a http request to an url with some parameters",
-  "gav": "org.jenkins-ci.plugins:http_request:1.659.v1b_9d9e942a_e6",
-  "health": 80,
+  "gav": "org.jenkins-ci.plugins:http_request:1.667.v6b_3a_98606c9c",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/http-request-plugin/issues/new/choose",
@@ -75,21 +75,20 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "builder"
   ],
   "name": "http_request",
   "popularity": 28791,
-  "previousTimestamp": "2026-09-14T00:22:35.00Z",
-  "previousVersion": "1.658.v2de13a_3d3f7a_",
-  "releaseTimestamp": "2026-09-14T03:00:57.00Z",
+  "previousTimestamp": "2026-12-16T12:06:25.00Z",
+  "previousVersion": "1.663.v41314d3b_b_d3c",
+  "releaseTimestamp": "2026-12-16T22:20:11.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/http-request-plugin",
-  "sha1": "2LWMxWVatQYu7lR8LKMNZYVqqSk=",
-  "sha256": "R9TPQfavyEHNb8JqtbUPH/bpqY61+4JqwCYyHO/LdMI=",
-  "size": 86601,
+  "sha1": "EzYp0dqOFMpAktNuuRU/seItf88=",
+  "sha256": "deZ9QN7a7APziN9AHK7KFrdWhtBSqncZg5GP6lTSEWA=",
+  "size": 88499,
   "title": "HTTP Request",
-  "url": "https://updates.jenkins.io/download/plugins/http_request/1.659.v1b_9d9e942a_e6/http_request.hpi",
-  "version": "1.659.v1b_9d9e942a_e6",
+  "url": "https://updates.jenkins.io/download/plugins/http_request/1.667.v6b_3a_98606c9c/http_request.hpi",
+  "version": "1.667.v6b_3a_98606c9c",
   "wiki": "https://plugins.jenkins.io/http_request"
 }

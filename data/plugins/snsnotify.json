@@ -16,7 +16,7 @@
   ],
   "excerpt": "Send build notifications to an Amazon SNS Topic",
   "gav": "org.jenkins-ci.plugins:snsnotify:2.1",
-  "health": 99,
+  "health": 98,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/snsnotify-plugin/issues/new/choose",

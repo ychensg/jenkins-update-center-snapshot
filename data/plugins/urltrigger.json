@@ -41,7 +41,7 @@
   ],
   "excerpt": "This plugin makes it possible to poll changes of URLs.",
   "gav": "org.jenkins-ci.plugins:urltrigger:1.06",
-  "health": 95,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/urltrigger-plugin/issues/new/choose",
