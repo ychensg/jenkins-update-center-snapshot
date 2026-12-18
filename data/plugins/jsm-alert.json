@@ -31,7 +31,7 @@
   ],
   "excerpt": "Integrate Jira Service Management with Jenkins.",
   "gav": "io.jenkins.plugins:jsm-alert:22.vd3455f1f86a_3",
-  "health": 91,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/jsm-alert-plugin/issues/new/choose",

@@ -45,7 +45,7 @@
   ],
   "excerpt": "This is the MQ notifier plugin. This plugin sends MQ messages for the various parts of the builds&#39; lifecycles. Some examples include: When the build is put on and removed from the queue. When builds start and stop executing.",
   "gav": "com.sonymobile.jenkins.plugins.mq:mq-notifier:1.4.2",
-  "health": 90,
+  "health": 89,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/mq-notifier-plugin/issues/new/choose",

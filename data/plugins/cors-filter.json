@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 01, 2026",
+  "buildDate": "Dec 17, 2026",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -13,7 +13,7 @@
     }
   ],
   "excerpt": "This plugin allows Jenkins to serve Cross-site HTTP requests",
-  "gav": "org.jenkins-ci.plugins:cors-filter:24.vf9e9b_fcfced7",
+  "gav": "org.jenkins-ci.plugins:cors-filter:26.v0fd2f2d49d1f",
   "health": 100,
   "issueTrackers": [
     {
@@ -25,16 +25,16 @@
   "labels": [],
   "name": "cors-filter",
   "popularity": 2373,
-  "previousTimestamp": "2026-11-01T18:29:04.00Z",
-  "previousVersion": "22.ve5516a_1d9862",
-  "releaseTimestamp": "2026-11-01T18:58:02.00Z",
+  "previousTimestamp": "2026-12-17T21:28:08.00Z",
+  "previousVersion": "25.va_3205d8b_2e3f",
+  "releaseTimestamp": "2026-12-17T21:57:25.00Z",
   "requiredCore": "2.580.2",
   "scm": "https://github.com/jenkinsci/cors-filter-plugin",
-  "sha1": "WaWeLbQV/HIiTqLYYB1QbLzYKRk=",
-  "sha256": "2+gMXVEvODJOu7kXJIL+L9APyZ6/sZhlWfgejdupeI8=",
-  "size": 10974,
+  "sha1": "A+ndeYvnxwd4Ftqhle316y7X59Y=",
+  "sha256": "29oozFv5QFYqeewBb0Sj0hsfesVrfg5JzURtKAZMbbs=",
+  "size": 12160,
   "title": "CORS support",
-  "url": "https://updates.jenkins.io/download/plugins/cors-filter/24.vf9e9b_fcfced7/cors-filter.hpi",
-  "version": "24.vf9e9b_fcfced7",
+  "url": "https://updates.jenkins.io/download/plugins/cors-filter/26.v0fd2f2d49d1f/cors-filter.hpi",
+  "version": "26.v0fd2f2d49d1f",
   "wiki": "https://plugins.jenkins.io/cors-filter"
 }

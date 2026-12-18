@@ -21,7 +21,7 @@
   ],
   "excerpt": "The Finite State &#96;third-party-upload&#96; Plugin allows you to easily integrate the Finite State Platform into Jenkins.",
   "gav": "io.jenkins.plugins:finite-state-third-party-upload:34.va_f4cd11d49e9",
-  "health": 94,
+  "health": 93,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/finite-state-third-party-upload-plugin/issues/new/choose",

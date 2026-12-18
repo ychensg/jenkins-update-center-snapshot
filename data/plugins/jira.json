@@ -90,7 +90,7 @@
   ],
   "excerpt": "This plugin integrates Jenkins to <a href=\"http://www.atlassian.com/software/jira/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Atlassian Jira</a>.",
   "gav": "org.jenkins-ci.plugins:jira:3.23-e6d2843d355d",
-  "health": 97,
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/jira-plugin/issues/new/choose",

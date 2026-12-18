@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 16, 2026",
+  "buildDate": "Dec 17, 2026",
   "compatibleSinceVersion": "3.0",
   "defaultBranch": "main",
   "dependencies": [
@@ -62,7 +62,7 @@
     }
   ],
   "excerpt": "This plugin provides container image scanning using Sysdig Secure Engine",
-  "gav": "org.jenkins-ci.plugins:sysdig-secure:3.8.0",
+  "gav": "org.jenkins-ci.plugins:sysdig-secure:3.8.2",
   "health": 98,
   "issueTrackers": [
     {
@@ -74,16 +74,16 @@
   "labels": [],
   "name": "sysdig-secure",
   "popularity": 128,
-  "previousTimestamp": "2026-11-18T12:08:15.00Z",
-  "previousVersion": "3.7.1",
-  "releaseTimestamp": "2026-12-16T12:47:52.00Z",
+  "previousTimestamp": "2026-12-17T08:47:29.00Z",
+  "previousVersion": "3.8.1",
+  "releaseTimestamp": "2026-12-17T12:10:12.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/sysdig-secure-plugin",
-  "sha1": "shOHYqTk9VSXxx0k0gm1wbBcI54=",
-  "sha256": "t+CO5jXHpbx6zKdITa+hB4anfscLglkQqOCiJW1fVtg=",
-  "size": 393606,
+  "sha1": "wae0ry9MlubwjvyqvsWnz6t7yPk=",
+  "sha256": "9Ad3fayhvbeGCCBoxeadUNxBEYd0U03IINn+6dZJ9+Q=",
+  "size": 393301,
   "title": "Sysdig Secure Container Image Scanner",
-  "url": "https://updates.jenkins.io/download/plugins/sysdig-secure/3.8.0/sysdig-secure.hpi",
-  "version": "3.8.0",
+  "url": "https://updates.jenkins.io/download/plugins/sysdig-secure/3.8.2/sysdig-secure.hpi",
+  "version": "3.8.2",
   "wiki": "https://plugins.jenkins.io/sysdig-secure"
 }

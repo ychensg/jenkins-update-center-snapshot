@@ -45,7 +45,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "aws"
   ],
   "name": "amazon-ecr",
