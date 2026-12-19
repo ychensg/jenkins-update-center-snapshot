@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 02, 2026",
+  "buildDate": "Dec 18, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -59,7 +59,7 @@
     }
   ],
   "excerpt": "Generate and publish Allure reports from Jenkins builds.",
-  "gav": "org.allurereport.jenkins:allure-jenkins-plugin:3.1.0",
+  "gav": "org.allurereport.jenkins:allure-jenkins-plugin:3.1.1",
   "health": 91,
   "issueTrackers": [
     {
@@ -73,16 +73,16 @@
   ],
   "name": "allure-jenkins-plugin",
   "popularity": 15040,
-  "previousTimestamp": "2026-09-07T16:11:14.00Z",
-  "previousVersion": "3.0.0",
-  "releaseTimestamp": "2026-12-02T11:39:03.00Z",
+  "previousTimestamp": "2026-12-02T11:39:03.00Z",
+  "previousVersion": "3.1.0",
+  "releaseTimestamp": "2026-12-18T16:54:05.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/allure-plugin",
-  "sha1": "PxALjspah9d8OgD9IC/e3YggHyc=",
-  "sha256": "AlWJWqTRx4ZiyVkdhA8Id+NhY43tfYA4X34oQF8/aaI=",
-  "size": 17529707,
+  "sha1": "a0jsrl1OMMOz65hPbMIM7xi8EYw=",
+  "sha256": "1SD+3vRRNyHFwnqFuIUxRFkKaxcUOKpQG6MPz5KQ4V8=",
+  "size": 17529804,
   "title": "Allure",
-  "url": "https://updates.jenkins.io/download/plugins/allure-jenkins-plugin/3.1.0/allure-jenkins-plugin.hpi",
-  "version": "3.1.0",
+  "url": "https://updates.jenkins.io/download/plugins/allure-jenkins-plugin/3.1.1/allure-jenkins-plugin.hpi",
+  "version": "3.1.1",
   "wiki": "https://plugins.jenkins.io/allure-jenkins-plugin"
 }

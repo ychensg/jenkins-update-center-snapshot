@@ -16,7 +16,7 @@
   ],
   "excerpt": "Plugin to provide the base trigger functionality required by FSTrigger, URLTrigger and others.",
   "gav": "org.jenkins-ci.plugins:xtrigger-api:1.2",
-  "health": 92,
+  "health": 91,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/xtrigger-api-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 16, 2026",
+  "buildDate": "Dec 18, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -60,7 +60,7 @@
     }
   ],
   "excerpt": "This Plugin scans container images built in Jenkins.",
-  "gav": "io.jenkins.plugins:amazon-inspector-image-scanner:663.v6a_8281f2c57e",
+  "gav": "io.jenkins.plugins:amazon-inspector-image-scanner:665.vf5215db_6077f",
   "health": 96,
   "issueTrackers": [
     {
@@ -72,16 +72,16 @@
   "labels": [],
   "name": "amazon-inspector-image-scanner",
   "popularity": 111,
-  "previousTimestamp": "2026-10-08T15:53:25.00Z",
-  "previousVersion": "659.v2a_3582369fe5",
-  "releaseTimestamp": "2026-11-16T17:57:39.00Z",
+  "previousTimestamp": "2026-11-16T17:57:39.00Z",
+  "previousVersion": "663.v6a_8281f2c57e",
+  "releaseTimestamp": "2026-12-18T16:40:19.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/amazon-inspector-image-scanner-plugin",
-  "sha1": "jgH8OkQvvIaLMXLKCuNuYozku6g=",
-  "sha256": "f/x2u9UfazGwNHqgHCLhK3ACKEJruCxIg5grlBuHCvg=",
-  "size": 6600104,
+  "sha1": "RkUcsyZb3Vc2NrMIXFAIm7xHXnM=",
+  "sha256": "nwrS/3RvhfYjoPVYG0fq965UK1zB3NHBxeEnggPfK24=",
+  "size": 6600112,
   "title": "Amazon Inspector Scanner",
-  "url": "https://updates.jenkins.io/download/plugins/amazon-inspector-image-scanner/663.v6a_8281f2c57e/amazon-inspector-image-scanner.hpi",
-  "version": "663.v6a_8281f2c57e",
+  "url": "https://updates.jenkins.io/download/plugins/amazon-inspector-image-scanner/665.vf5215db_6077f/amazon-inspector-image-scanner.hpi",
+  "version": "665.vf5215db_6077f",
   "wiki": "https://plugins.jenkins.io/amazon-inspector-image-scanner"
 }

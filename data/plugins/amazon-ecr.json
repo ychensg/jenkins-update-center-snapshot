@@ -36,7 +36,7 @@
   ],
   "excerpt": "This plugin generates Docker authentication token from Amazon Credentials to access Amazon ECR.",
   "gav": "com.cloudbees.jenkins.plugins:amazon-ecr:1.175.ve233e80e56fd",
-  "health": 80,
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/amazon-ecr-plugin/issues/new/choose",
