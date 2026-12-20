@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 12, 2026",
+  "buildDate": "Dec 19, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "excerpt": "Saves a copy of a pipeline's configuration on each pipeline config change.",
-  "gav": "org.jenkins-ci.plugins:pipeline-config-history:146.v7284d664f15c",
+  "gav": "org.jenkins-ci.plugins:pipeline-config-history:154.v2d3157782368",
   "health": 90,
   "issueTrackers": [
     {
@@ -44,16 +44,16 @@
   "labels": [],
   "name": "pipeline-config-history",
   "popularity": 1402,
-  "previousTimestamp": "2020-03-22T14:57:17.00Z",
-  "previousVersion": "1.6",
-  "releaseTimestamp": "2026-12-12T13:01:36.00Z",
+  "previousTimestamp": "2026-12-19T18:24:56.00Z",
+  "previousVersion": "150.v724dea_b_441cf",
+  "releaseTimestamp": "2026-12-19T20:13:57.00Z",
   "requiredCore": "2.138.4",
   "scm": "https://github.com/jenkinsci/pipeline-config-history-plugin",
-  "sha1": "Ok8SPNRHld1DnUd7J8cBGa7AhGc=",
-  "sha256": "/VR1o4LnffvwhTATC8XF/tkj8zumIsKpz6DB8ZWB7T4=",
-  "size": 412258,
+  "sha1": "0+kiQBcqhTTgw9h2AhErWRtnPns=",
+  "sha256": "l9gl+WyJ5439TPFiAyD0hP++s7K36bN8Fl5Z8kp0Eds=",
+  "size": 412585,
   "title": "Pipeline Configuration History",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-config-history/146.v7284d664f15c/pipeline-config-history.hpi",
-  "version": "146.v7284d664f15c",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-config-history/154.v2d3157782368/pipeline-config-history.hpi",
+  "version": "154.v2d3157782368",
   "wiki": "https://plugins.jenkins.io/pipeline-config-history"
 }

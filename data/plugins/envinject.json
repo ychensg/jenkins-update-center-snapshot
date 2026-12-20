@@ -32,11 +32,15 @@
     {
       "developerId": "notmyfault",
       "name": "Alexander Brandes"
+    },
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas Chippagiri"
     }
   ],
   "excerpt": "This plugin makes it possible to set an environment for the builds.",
   "gav": "org.jenkins-ci.plugins:envinject:2.941.v351a_20c0a_3ca_",
-  "health": 77,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/envinject-plugin/issues/new/choose",
@@ -45,7 +49,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "builder",
     "buildwrapper"
   ],

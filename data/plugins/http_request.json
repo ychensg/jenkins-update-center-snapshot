@@ -75,7 +75,7 @@
     }
   ],
   "excerpt": "This plugin sends a http request to an url with some parameters",
-  "gav": "org.jenkins-ci.plugins:http_request:1.683.va_f4d7a_98ed41",
+  "gav": "org.jenkins-ci.plugins:http_request:1.704.v93d1488670d3",
   "health": 100,
   "issueTrackers": [
     {
@@ -89,16 +89,16 @@
   ],
   "name": "http_request",
   "popularity": 28791,
-  "previousTimestamp": "2026-12-18T19:02:50.00Z",
-  "previousVersion": "1.679.v586d656426e4",
-  "releaseTimestamp": "2026-12-19T00:27:47.00Z",
+  "previousTimestamp": "2026-12-19T19:01:34.00Z",
+  "previousVersion": "1.702.vcb_7e105c02a_5",
+  "releaseTimestamp": "2026-12-19T21:39:34.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/http-request-plugin",
-  "sha1": "qvEtF89f9/wDGVMwmmLz4AZcIMg=",
-  "sha256": "p6ZkSsLu08w3BzYmyXVyjO0Ar5AxcpUrMKof7d0bt44=",
-  "size": 111070,
+  "sha1": "g2Oy/K4OPNkADE9v116YvWsDB/4=",
+  "sha256": "8r84cCYvrLZEVDCtzomRuCNAfD3wIdEyKCyQobrFEEs=",
+  "size": 120161,
   "title": "HTTP Request",
-  "url": "https://updates.jenkins.io/download/plugins/http_request/1.683.va_f4d7a_98ed41/http_request.hpi",
-  "version": "1.683.va_f4d7a_98ed41",
+  "url": "https://updates.jenkins.io/download/plugins/http_request/1.704.v93d1488670d3/http_request.hpi",
+  "version": "1.704.v93d1488670d3",
   "wiki": "https://plugins.jenkins.io/http_request"
 }

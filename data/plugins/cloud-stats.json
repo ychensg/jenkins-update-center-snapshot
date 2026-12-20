@@ -10,11 +10,15 @@
     {
       "developerId": "pnag90",
       "name": "Pedro"
+    },
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas Chippagiri"
     }
   ],
   "excerpt": "Report Jenkins dynamic provisioning activities and statistics",
   "gav": "org.jenkins-ci.plugins:cloud-stats:423.v63f017a_f582c",
-  "health": 80,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/cloud-stats-plugin/issues/new/choose",
@@ -23,7 +27,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "cloud",
     "cluster",
     "slaves"

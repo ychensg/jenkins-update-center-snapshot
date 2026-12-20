@@ -31,7 +31,7 @@
   "developers": [
     {
       "developerId": "cvas22",
-      "name": "Srinivas"
+      "name": "Srinivas Chippagiri"
     }
   ],
   "excerpt": "This plugin generates Docker authentication token from Amazon Credentials to access Amazon ECR.",

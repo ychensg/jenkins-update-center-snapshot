@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 18, 2026",
+  "buildDate": "Dec 19, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -31,7 +31,7 @@
     }
   ],
   "excerpt": "Extend build and project page with extended results in XML format",
-  "gav": "org.jenkins-ci.plugins:summary_report:150.v881fe57d4244",
+  "gav": "org.jenkins-ci.plugins:summary_report:152.v005f1fe797e1",
   "health": 75,
   "issueTrackers": [
     {
@@ -45,16 +45,16 @@
   ],
   "name": "summary_report",
   "popularity": 1248,
-  "previousTimestamp": "2026-12-18T00:28:59.00Z",
-  "previousVersion": "145.v49b_c3090ff54",
-  "releaseTimestamp": "2026-12-18T02:56:44.00Z",
+  "previousTimestamp": "2026-12-19T15:19:30.00Z",
+  "previousVersion": "151.v896731c5fb_b_4",
+  "releaseTimestamp": "2026-12-19T21:31:24.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/summary_report-plugin",
-  "sha1": "VFvQmryHODZ4hhoLMuCxSAkPxpI=",
-  "sha256": "fatCw6rRD/yJ+1LSmsTev8kz8gGe+0ufFfD7gv23gec=",
-  "size": 70269,
+  "sha1": "I1UKs8GP3f+7mpY1tScTk6j5+xk=",
+  "sha256": "pDekfLheqvIVDUvxE8vVBdRm2jinold8X4HE8mc5E9U=",
+  "size": 70567,
   "title": "Summary Display",
-  "url": "https://updates.jenkins.io/download/plugins/summary_report/150.v881fe57d4244/summary_report.hpi",
-  "version": "150.v881fe57d4244",
+  "url": "https://updates.jenkins.io/download/plugins/summary_report/152.v005f1fe797e1/summary_report.hpi",
+  "version": "152.v005f1fe797e1",
   "wiki": "https://plugins.jenkins.io/summary_report"
 }

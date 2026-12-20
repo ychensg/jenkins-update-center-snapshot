@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 07, 2026",
+  "buildDate": "Dec 19, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -8,8 +8,8 @@
       "name": "Daniel Krämer"
     }
   ],
-  "excerpt": "Bundles <a href=\"https://hc.apache.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache HttpComponents Client 5.6.5</a> and allows it to be used by Jenkins plugins.",
-  "gav": "io.jenkins.plugins:apache-httpcomponents-client-5-api:5.6.5-212.v736928cef226",
+  "excerpt": "Bundles <a href=\"https://hc.apache.org\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache HttpComponents Client 5.7</a> and allows it to be used by Jenkins plugins.",
+  "gav": "io.jenkins.plugins:apache-httpcomponents-client-5-api:5.7-214.v2c6ecd1b_09e1",
   "health": 100,
   "issueTrackers": [
     {
@@ -23,16 +23,16 @@
   ],
   "name": "apache-httpcomponents-client-5-api",
   "popularity": 77592,
-  "previousTimestamp": "2026-11-30T06:58:36.00Z",
-  "previousVersion": "5.6.5-210.vb_95c2c3fa_6c7",
-  "releaseTimestamp": "2026-12-07T21:31:32.00Z",
+  "previousTimestamp": "2026-12-19T22:38:26.00Z",
+  "previousVersion": "5.6.5-213.v1ccb_35d487e6",
+  "releaseTimestamp": "2026-12-19T22:52:11.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/apache-httpcomponents-client-5-api-plugin",
-  "sha1": "lPxIDvGIIP2RZUMkTfEttYDpU2Q=",
-  "sha256": "KBzK0rNb2bJXJoX+/jUm20lpoYR80Z6sWCjB983F8xk=",
-  "size": 2433429,
+  "sha1": "OqFG9O78CwwEm8UKGc69djYtUxI=",
+  "sha256": "OjRnZDLFdIWqY+NnI6/LGgz1n/ZkMuI1D38g7VItWqs=",
+  "size": 2536613,
   "title": "Apache HttpComponents Client 5.x API",
-  "url": "https://updates.jenkins.io/download/plugins/apache-httpcomponents-client-5-api/5.6.5-212.v736928cef226/apache-httpcomponents-client-5-api.hpi",
-  "version": "5.6.5-212.v736928cef226",
+  "url": "https://updates.jenkins.io/download/plugins/apache-httpcomponents-client-5-api/5.7-214.v2c6ecd1b_09e1/apache-httpcomponents-client-5-api.hpi",
+  "version": "5.7-214.v2c6ecd1b_09e1",
   "wiki": "https://plugins.jenkins.io/apache-httpcomponents-client-5-api"
 }

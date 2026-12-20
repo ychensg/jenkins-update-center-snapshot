@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 14, 2026",
+  "buildDate": "Dec 19, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -33,6 +33,11 @@
       "version": "6.1106.v3a_d9a_6d2465e"
     },
     {
+      "name": "credentials",
+      "optional": false,
+      "version": "1511.v2e3cb_0008ef0"
+    },
+    {
       "name": "mailer",
       "optional": true,
       "version": "534.v1b_36f5864073"
@@ -41,6 +46,11 @@
       "name": "matrix-auth",
       "optional": true,
       "version": "3.3"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
     },
     {
       "name": "role-strategy",
@@ -55,7 +65,7 @@
     }
   ],
   "excerpt": "Adds run approval, time-boxed change permissions and an append-only audit history to Jenkins instances used as a batch execution manager.",
-  "gav": "io.jenkins.plugins:batch-control:1637.vd39753e128a_9",
+  "gav": "io.jenkins.plugins:batch-control:1768.v78c88e6691fc",
   "health": 100,
   "issueTrackers": [
     {
@@ -72,16 +82,16 @@
   ],
   "name": "batch-control",
   "popularity": 0,
-  "previousTimestamp": "2026-11-22T18:46:57.00Z",
-  "previousVersion": "1569.v06cfe2f15d49",
-  "releaseTimestamp": "2026-12-14T15:42:19.00Z",
+  "previousTimestamp": "2026-12-14T15:42:19.00Z",
+  "previousVersion": "1637.vd39753e128a_9",
+  "releaseTimestamp": "2026-12-19T12:28:28.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/batch-control-plugin",
-  "sha1": "nscGnwrlpz2hUxxNRNYNM3FzUOQ=",
-  "sha256": "s5A9O1w+nKuVcMCA++4mGHzjSS0CzCY0gLc3R+rM6bY=",
-  "size": 780212,
+  "sha1": "sCSO17agtlZJ+SG/DeDkd92klgU=",
+  "sha256": "hTK8ZCqEk24xDdy9/MbDJyGwBOgvGx+KBwWeUNpdNaI=",
+  "size": 876359,
   "title": "Batch Control",
-  "url": "https://updates.jenkins.io/download/plugins/batch-control/1637.vd39753e128a_9/batch-control.hpi",
-  "version": "1637.vd39753e128a_9",
+  "url": "https://updates.jenkins.io/download/plugins/batch-control/1768.v78c88e6691fc/batch-control.hpi",
+  "version": "1768.v78c88e6691fc",
   "wiki": "https://plugins.jenkins.io/batch-control"
 }

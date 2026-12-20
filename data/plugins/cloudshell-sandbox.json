@@ -26,7 +26,7 @@
   ],
   "excerpt": "Manage CloudShell Sandboxes using build steps",
   "gav": "org.jenkins-ci.plugins:cloudshell-sandbox:1.8.6",
-  "health": 80,
+  "health": 79,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/cloudshell-sandbox-plugin/issues/new/choose",

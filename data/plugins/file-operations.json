@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 17, 2026",
+  "buildDate": "Dec 19, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -29,7 +29,7 @@
     }
   ],
   "excerpt": "This plugin&#39;s main goal is to provide File Operations as Build Step.",
-  "gav": "sp.sd:file-operations:465.ve367da_8fa_b_d0",
+  "gav": "sp.sd:file-operations:468.v83e9fe233231",
   "health": 100,
   "issueTrackers": [
     {
@@ -43,16 +43,16 @@
   ],
   "name": "file-operations",
   "popularity": 7429,
-  "previousTimestamp": "2026-12-04T14:36:44.00Z",
-  "previousVersion": "461.v73163153c6b_a_",
-  "releaseTimestamp": "2026-12-17T08:44:21.00Z",
+  "previousTimestamp": "2026-12-17T08:44:21.00Z",
+  "previousVersion": "465.ve367da_8fa_b_d0",
+  "releaseTimestamp": "2026-12-19T06:57:23.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/file-operations-plugin",
-  "sha1": "6uOESPWjbYdIpv7QQU3VnX+8X0Q=",
-  "sha256": "OP51XUcFbNpHNSJjcF8LiKSrWnBh4BgH/BbvGJ6xeHM=",
-  "size": 79070,
+  "sha1": "3iJVhGVkLUCG6VNRUjqK05+ncJQ=",
+  "sha256": "94X34aczCuciJK0udCh0MMjRf/6kZ1qfK29PIC7Ycwc=",
+  "size": 79145,
   "title": "File Operations",
-  "url": "https://updates.jenkins.io/download/plugins/file-operations/465.ve367da_8fa_b_d0/file-operations.hpi",
-  "version": "465.ve367da_8fa_b_d0",
+  "url": "https://updates.jenkins.io/download/plugins/file-operations/468.v83e9fe233231/file-operations.hpi",
+  "version": "468.v83e9fe233231",
   "wiki": "https://plugins.jenkins.io/file-operations"
 }

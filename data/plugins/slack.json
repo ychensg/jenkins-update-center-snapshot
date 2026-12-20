@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 18, 2026",
+  "buildDate": "Dec 19, 2026",
   "compatibleSinceVersion": "2.32",
   "defaultBranch": "master",
   "dependencies": [
@@ -85,7 +85,7 @@
     }
   ],
   "excerpt": "Integrates Jenkins with Slack, allows publishing build statuses, messages and files to Slack channels.",
-  "gav": "org.jenkins-ci.plugins:slack:861.v0d746f349ed6",
+  "gav": "org.jenkins-ci.plugins:slack:862.v5d6f391091f6",
   "health": 97,
   "issueTrackers": [
     {
@@ -100,16 +100,16 @@
   ],
   "name": "slack",
   "popularity": 31590,
-  "previousTimestamp": "2026-12-10T19:53:16.00Z",
-  "previousVersion": "858.v07590e07ffa_e",
-  "releaseTimestamp": "2026-12-18T09:03:12.00Z",
+  "previousTimestamp": "2026-12-18T09:03:12.00Z",
+  "previousVersion": "861.v0d746f349ed6",
+  "releaseTimestamp": "2026-12-19T22:39:11.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/slack-plugin",
-  "sha1": "kD5tN4sMkOp+sjLtujnuP18TWEY=",
-  "sha256": "ABxh4ineD2k+Xv9yNOveFJ62CtKILBmoiFnhl2ETpz4=",
-  "size": 140523,
+  "sha1": "r9gezwDyg/75H/Tu41O3KFkSdUs=",
+  "sha256": "aR5JBbvs8sRvRp0+hbsbJIKaPBAtQ4/tI6+3fCbAyr8=",
+  "size": 140532,
   "title": "Slack Notification",
-  "url": "https://updates.jenkins.io/download/plugins/slack/861.v0d746f349ed6/slack.hpi",
-  "version": "861.v0d746f349ed6",
+  "url": "https://updates.jenkins.io/download/plugins/slack/862.v5d6f391091f6/slack.hpi",
+  "version": "862.v5d6f391091f6",
   "wiki": "https://plugins.jenkins.io/slack"
 }

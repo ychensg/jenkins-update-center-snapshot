@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jan 19, 2026",
+  "buildDate": "Dec 19, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -20,8 +20,8 @@
     }
   ],
   "excerpt": "Plugin lists file system objects to choose as build parameter",
-  "gav": "aendter.jenkins.plugins:filesystem-list-parameter-plugin:0.0.18",
-  "health": 94,
+  "gav": "aendter.jenkins.plugins:filesystem-list-parameter-plugin:0.0.19",
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/filesystem-list-parameter-plugin/issues/new/choose",
@@ -34,16 +34,16 @@
   ],
   "name": "filesystem-list-parameter-plugin",
   "popularity": 1558,
-  "previousTimestamp": "2025-02-19T20:37:00.00Z",
-  "previousVersion": "0.0.17",
-  "releaseTimestamp": "2026-01-19T20:09:58.00Z",
+  "previousTimestamp": "2026-01-19T20:09:58.00Z",
+  "previousVersion": "0.0.18",
+  "releaseTimestamp": "2026-12-19T12:23:49.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/filesystem-list-parameter-plugin",
-  "sha1": "mJtBJax12jWpKCrB94HR6+WhBRY=",
-  "sha256": "WiTpLkNna6kzJYvPzqvdi/YdIj41sHlE+XkyMDjZVw8=",
-  "size": 32246,
+  "sha1": "p3IqG5acpfw11Ex6cambrxoIxAo=",
+  "sha256": "P5a59+3o2GVYCV0VDhEu2v5Yh9nAWju7qoHePSZ4tMs=",
+  "size": 33068,
   "title": "Filesystem List Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/filesystem-list-parameter-plugin/0.0.18/filesystem-list-parameter-plugin.hpi",
-  "version": "0.0.18",
+  "url": "https://updates.jenkins.io/download/plugins/filesystem-list-parameter-plugin/0.0.19/filesystem-list-parameter-plugin.hpi",
+  "version": "0.0.19",
   "wiki": "https://plugins.jenkins.io/filesystem-list-parameter-plugin"
 }

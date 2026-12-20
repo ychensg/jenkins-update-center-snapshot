@@ -1,6 +1,6 @@
 {
-  "buildDate": "Dec 16, 2026",
-  "compatibleSinceVersion": "2.9",
+  "buildDate": "Dec 19, 2026",
+  "compatibleSinceVersion": "2.14",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -46,12 +46,12 @@
     {
       "name": "config-file-provider",
       "optional": false,
-      "version": "1015.v4567853b_8df9"
+      "version": "1016.v45ec4d9795b_c"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1521.v1e4763284417"
+      "version": "1525.va_cb_e1fa_4cc2a_"
     },
     {
       "name": "ssh-credentials",
@@ -80,7 +80,7 @@
     }
   ],
   "excerpt": "Allows Jenkins to build using Cloud Servers via JClouds.",
-  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.47",
+  "gav": "org.jenkins-ci.plugins:jclouds-jenkins:2.48",
   "health": 100,
   "issueTrackers": [
     {
@@ -96,16 +96,16 @@
   ],
   "name": "jclouds-jenkins",
   "popularity": 398,
-  "previousTimestamp": "2026-12-11T13:06:53.00Z",
-  "previousVersion": "2.46",
-  "releaseTimestamp": "2026-12-16T11:00:39.00Z",
+  "previousTimestamp": "2026-12-16T11:00:39.00Z",
+  "previousVersion": "2.47",
+  "releaseTimestamp": "2026-12-19T18:20:26.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/jclouds-plugin",
-  "sha1": "3TRWh70XwkGlXmie6+QWunC+41I=",
-  "sha256": "eIf0Nojl1Ljv9Ol8WQw7/9Pt/EBGdOzSA7Yd4c/eZN8=",
-  "size": 10683163,
+  "sha1": "JvTDzZf+bBelw2w+a3ULPmMvWTQ=",
+  "sha256": "MVtfSURMOQQR4Jc6ZfhVTB2FCKoAod1UnmoV2HzRK6E=",
+  "size": 10700243,
   "title": "JClouds",
-  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.47/jclouds-jenkins.hpi",
-  "version": "2.47",
+  "url": "https://updates.jenkins.io/download/plugins/jclouds-jenkins/2.48/jclouds-jenkins.hpi",
+  "version": "2.48",
   "wiki": "https://plugins.jenkins.io/jclouds-jenkins"
 }
