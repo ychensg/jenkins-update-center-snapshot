@@ -36,7 +36,7 @@
   ],
   "excerpt": "Identifies which change between the last successful build and a failed build most likely caused the regression. Combines deterministic evidence collected directly from Jenkins (SCM changes since the last success, a redacted failure log excerpt, build metadata) with an optional, clearly-separated AI assessment from an OpenAI-compatible provider you configure.",
   "gav": "io.jenkins.plugins:build-change-investigator:37.v10b_7e57e545a_",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/build-change-investigator-plugin/issues/new/choose",

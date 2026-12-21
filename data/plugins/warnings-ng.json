@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 13, 2026",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -133,11 +133,6 @@
       "version": "2.569.v5ddb_c9b_a_7264"
     },
     {
-      "name": "jackson2-api",
-      "optional": false,
-      "version": "2.22.4-449.v4ee9f4ec4123"
-    },
-    {
       "name": "jsoup",
       "optional": false,
       "version": "1.24.1-112.va_e71e68b_60f9"
@@ -170,7 +165,7 @@
     }
   ],
   "excerpt": "Collects compiler warnings or issues reported by static analysis tools and visualizes the results. It has built-in support for many compilers (cpp, clang, java, ...) and tools (spotbugs, pmd, checkstyle, eslint, phpstan, ...), see the list of <a href=\"https://github.com/jenkinsci/warnings-ng-plugin/blob/main/SUPPORTED-FORMATS.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">supported report formats</a>.",
-  "gav": "io.jenkins.plugins:warnings-ng:13.10513.v07e1b_1608694",
+  "gav": "io.jenkins.plugins:warnings-ng:13.10525.v3c72707390c8",
   "health": 96,
   "issueTrackers": [
     {
@@ -182,16 +177,16 @@
   "labels": [],
   "name": "warnings-ng",
   "popularity": 18389,
-  "previousTimestamp": "2026-12-12T19:11:46.00Z",
-  "previousVersion": "13.10509.v9c4b_7cb_7cf88",
-  "releaseTimestamp": "2026-12-13T23:06:24.00Z",
+  "previousTimestamp": "2026-12-13T23:06:24.00Z",
+  "previousVersion": "13.10513.v07e1b_1608694",
+  "releaseTimestamp": "2026-12-20T22:57:01.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/warnings-ng-plugin",
-  "sha1": "BDteGoZjckCJ6/Dm0OaUMhI8q2w=",
-  "sha256": "LXw8dWCilaN9WTwETl3R0FIk63kolxp6p+L82/XXpUU=",
-  "size": 10996713,
+  "sha1": "WpokZljFFcbPvD4THlOyjf8YwMQ=",
+  "sha256": "A7sauAkWNT/JEVw81jNTWEmc8IYbkBU7DwhG/dm6Rvs=",
+  "size": 10996312,
   "title": "Warnings",
-  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10513.v07e1b_1608694/warnings-ng.hpi",
-  "version": "13.10513.v07e1b_1608694",
+  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10525.v3c72707390c8/warnings-ng.hpi",
+  "version": "13.10525.v3c72707390c8",
   "wiki": "https://plugins.jenkins.io/warnings-ng"
 }

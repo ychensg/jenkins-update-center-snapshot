@@ -1,36 +1,32 @@
 {
-  "buildDate": "Feb 19, 2025",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.17.0-84.vb_b_938040b_078"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "commons-text-api",
       "optional": false,
-      "version": "1.12.0-129.v99a_50df237f7"
+      "version": "1.15.0-218.va_61573470393"
     },
     {
       "name": "script-security",
       "optional": false,
-      "version": "1369.v9b_98a_4e95b_2d"
+      "version": "1436.1438.v3dc5ef7d16f2"
     }
   ],
   "developers": [
     {
-      "developerId": "vimil",
-      "name": "vimil"
-    },
-    {
-      "developerId": "chas",
-      "name": "Charles"
+      "developerId": "panicking",
+      "name": "Michael Nazzareno"
     }
   ],
   "excerpt": "Adds extended functionality to Choice parameter",
-  "gav": "org.jenkins-ci.plugins:extended-choice-parameter:388.ve7b_d0b_920e10",
-  "health": 46,
+  "gav": "org.jenkins-ci.plugins:extended-choice-parameter:404.v5f70da_ef68c6",
+  "health": 47,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/extended-choice-parameter-plugin/issues/new/choose",
@@ -43,16 +39,16 @@
   ],
   "name": "extended-choice-parameter",
   "popularity": 25711,
-  "previousTimestamp": "2024-04-26T01:55:23.00Z",
-  "previousVersion": "382.v5697b_32134e8",
-  "releaseTimestamp": "2025-02-19T18:04:01.00Z",
-  "requiredCore": "2.479.1",
+  "previousTimestamp": "2026-12-20T16:06:31.00Z",
+  "previousVersion": "403.vf394ed77ca_5b_",
+  "releaseTimestamp": "2026-12-20T16:12:33.00Z",
+  "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/extended-choice-parameter-plugin",
-  "sha1": "HWqgN21xy1jxKPcpLnUdgebEKhw=",
-  "sha256": "KaAsq+uQwcbXlztg28ZBzysQoxmgVyWRZcioLIZP5Cg=",
-  "size": 1582663,
+  "sha1": "2bNj9uEfXeBKdLt6OhRCI1wU8NM=",
+  "sha256": "+CLYHp8b92z210sSos0NmBsqRPPoTPQlDsZmEBFDNeI=",
+  "size": 1585389,
   "title": "Extended Choice Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/extended-choice-parameter/388.ve7b_d0b_920e10/extended-choice-parameter.hpi",
-  "version": "388.ve7b_d0b_920e10",
+  "url": "https://updates.jenkins.io/download/plugins/extended-choice-parameter/404.v5f70da_ef68c6/extended-choice-parameter.hpi",
+  "version": "404.v5f70da_ef68c6",
   "wiki": "https://plugins.jenkins.io/extended-choice-parameter"
 }

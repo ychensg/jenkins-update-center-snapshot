@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 04, 2026",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "This plug-in can independently execute a <a href=\"https://www.owasp.org/index.php/OWASP_Dependency_Check\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dependency-Check</a> analysis and visualize results. Dependency-Check is a utility that identifies project dependencies and checks if there are any known, publicly disclosed, vulnerabilities.",
-  "gav": "org.jenkins-ci.plugins:dependency-check-jenkins-plugin:5.6.5",
+  "gav": "org.jenkins-ci.plugins:dependency-check-jenkins-plugin:5.7.0",
   "health": 100,
   "issueTrackers": [
     {
@@ -66,16 +66,16 @@
   ],
   "name": "dependency-check-jenkins-plugin",
   "popularity": 8475,
-  "previousTimestamp": "2026-08-08T16:30:22.00Z",
-  "previousVersion": "5.6.4",
-  "releaseTimestamp": "2026-09-04T15:59:25.00Z",
+  "previousTimestamp": "2026-09-04T15:59:25.00Z",
+  "previousVersion": "5.6.5",
+  "releaseTimestamp": "2026-12-20T10:04:27.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/dependency-check-plugin",
-  "sha1": "ck5DYE0q55lw1jL1XrNOsnuOZE4=",
-  "sha256": "ZyyB/U/8Vk6gbVUEbuzta9OdUUQVwwFtqR36vCF6IvU=",
-  "size": 611502,
+  "sha1": "ZP+qQCN0B7n0YgPEeQaM0db1V+I=",
+  "sha256": "Ygw3kHuL2og89oRIqOjf13FaXtrrn6W7fywQ8vu2fJk=",
+  "size": 612238,
   "title": "OWASP Dependency-Check",
-  "url": "https://updates.jenkins.io/download/plugins/dependency-check-jenkins-plugin/5.6.5/dependency-check-jenkins-plugin.hpi",
-  "version": "5.6.5",
+  "url": "https://updates.jenkins.io/download/plugins/dependency-check-jenkins-plugin/5.7.0/dependency-check-jenkins-plugin.hpi",
+  "version": "5.7.0",
   "wiki": "https://plugins.jenkins.io/dependency-check-jenkins-plugin"
 }

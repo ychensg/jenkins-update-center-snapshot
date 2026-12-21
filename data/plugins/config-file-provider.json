@@ -72,7 +72,7 @@
   ],
   "excerpt": "Ability to provide configuration files (e.g. settings.xml for maven, XML, groovy, custom files,...) loaded through the UI which will be copied to the job workspace.",
   "gav": "org.jenkins-ci.plugins:config-file-provider:1016.v45ec4d9795b_c",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/config-file-provider-plugin/issues/new/choose",

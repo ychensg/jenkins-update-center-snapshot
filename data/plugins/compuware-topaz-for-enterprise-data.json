@@ -26,7 +26,7 @@
   ],
   "excerpt": "This plugin adds support for Compuware&#39;s Topaz for Enterprise Data.",
   "gav": "com.compuware.jenkins:compuware-topaz-for-enterprise-data:1.1.1",
-  "health": 88,
+  "health": 87,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/compuware-topaz-for-enterprise-data-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 12, 2026",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "coverage-model-api",
       "optional": false,
-      "version": "0.88.0-17.v8a_fa_c27e804c"
+      "version": "0.88.0-19.v8438b_41b_a_6b_8"
     },
     {
       "name": "data-tables-api",
@@ -35,7 +35,7 @@
     {
       "name": "echarts-api",
       "optional": false,
-      "version": "6.1.0-1321.v86c4c5114494"
+      "version": "6.1.0-1392.v4a_7d145e6d11"
     },
     {
       "name": "font-awesome-api",
@@ -115,7 +115,7 @@
     }
   ],
   "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
-  "gav": "io.jenkins.plugins:coverage:4.3664.v9284a_2f2f93a_",
+  "gav": "io.jenkins.plugins:coverage:4.3681.vb_8a_55d0376a_d",
   "health": 96,
   "issueTrackers": [
     {
@@ -127,16 +127,16 @@
   "labels": [],
   "name": "coverage",
   "popularity": 16940,
-  "previousTimestamp": "2026-12-11T19:25:52.00Z",
-  "previousVersion": "4.3660.v0cdb_924a_e6ea_",
-  "releaseTimestamp": "2026-12-12T09:46:34.00Z",
+  "previousTimestamp": "2026-12-12T09:46:34.00Z",
+  "previousVersion": "4.3664.v9284a_2f2f93a_",
+  "releaseTimestamp": "2026-12-20T22:17:34.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-plugin",
-  "sha1": "6fRNko71R6yKpjpZRox38r3E1p4=",
-  "sha256": "9aLBAClBloNPlBHe1qMgEkaWN9Dt82t5aFae633eZQY=",
-  "size": 452363,
+  "sha1": "2s9ovhPjt8Wgkyppd2X26GVtsZ0=",
+  "sha256": "CUZ70YDNez3yUZZCP+6f+riFXSKCMTna51dtaOW8UZ0=",
+  "size": 433474,
   "title": "Coverage",
-  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3664.v9284a_2f2f93a_/coverage.hpi",
-  "version": "4.3664.v9284a_2f2f93a_",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3681.vb_8a_55d0376a_d/coverage.hpi",
+  "version": "4.3681.vb_8a_55d0376a_d",
   "wiki": "https://plugins.jenkins.io/coverage"
 }

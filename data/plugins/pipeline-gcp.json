@@ -26,7 +26,7 @@
   ],
   "excerpt": "This plugin adds Jenkins pipeline steps to interact with the GCP API.",
   "gav": "io.jenkins.plugins:pipeline-gcp:22.vcc10eff7c13f",
-  "health": 96,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/pipeline-gcp-plugin/issues/new/choose",

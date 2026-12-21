@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 10, 2026",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -48,7 +48,7 @@
     }
   ],
   "excerpt": "Jenkins plugin that brings the JSch library as a plugin dependency, and provides an SSHAuthenticatorFactory for using JSch with the ssh-credentials plugin.",
-  "gav": "org.jenkins-ci.plugins:jsch:2.28.3-111.v10294d67b_f72",
+  "gav": "org.jenkins-ci.plugins:jsch:2.28.9-115.v900409b_63eb_8",
   "health": 97,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "jsch",
   "popularity": 147348,
-  "previousTimestamp": "2025-02-25T17:29:09.00Z",
-  "previousVersion": "0.2.16-95.v3eecb_55fa_b_78",
-  "releaseTimestamp": "2026-12-10T21:45:26.00Z",
+  "previousTimestamp": "2026-12-10T21:45:26.00Z",
+  "previousVersion": "2.28.3-111.v10294d67b_f72",
+  "releaseTimestamp": "2026-12-20T14:47:57.00Z",
   "requiredCore": "2.479.1",
   "scm": "https://github.com/jenkinsci/jsch-plugin",
-  "sha1": "iJsuwP9mAJEuYHMBOvrBSyTlONY=",
-  "sha256": "AhkEZ6meXdIF8bUdWgWRcRaxCcmmmuNsqIcwCwslnDo=",
-  "size": 563097,
+  "sha1": "9f9/trMUUWG66ytt60m29Hhy3rA=",
+  "sha256": "9KQuYDq/qKHA/apsAUlvRSyw51noLwPZP3AKGZbPblY=",
+  "size": 655679,
   "title": "JSch dependency",
-  "url": "https://updates.jenkins.io/download/plugins/jsch/2.28.3-111.v10294d67b_f72/jsch.hpi",
-  "version": "2.28.3-111.v10294d67b_f72",
+  "url": "https://updates.jenkins.io/download/plugins/jsch/2.28.9-115.v900409b_63eb_8/jsch.hpi",
+  "version": "2.28.9-115.v900409b_63eb_8",
   "wiki": "https://plugins.jenkins.io/jsch"
 }

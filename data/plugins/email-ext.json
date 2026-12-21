@@ -92,7 +92,7 @@
   ],
   "excerpt": "This plugin is a replacement for Jenkins&#39;s email publisher. It allows to configure every aspect of email notifications: when an email is sent, who should receive it and what the email says",
   "gav": "org.jenkins-ci.plugins:email-ext:2096.vb_ed60b_4f19a_5",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/email-ext-plugin/issues/new/choose",

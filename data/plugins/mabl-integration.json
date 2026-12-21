@@ -22,7 +22,7 @@
   ],
   "excerpt": "mabl remote test launcher",
   "gav": "com.mabl.integration.jenkins:mabl-integration:0.0.51",
-  "health": 91,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/mabl-integration-plugin/issues/new/choose",

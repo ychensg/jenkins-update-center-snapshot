@@ -1,11 +1,11 @@
 {
-  "buildDate": "Nov 01, 2026",
+  "buildDate": "Dec 20, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.20.0-109.ve43756e2d2b_4"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "commons-text-api",
@@ -15,7 +15,7 @@
     {
       "name": "data-tables-api",
       "optional": false,
-      "version": "2.3.8-1570.v1cb_1cd2a_0fb_c"
+      "version": "2.3.8-1647.vb_492e141cc87"
     },
     {
       "name": "font-awesome-api",
@@ -30,17 +30,17 @@
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1341.v039f146993d9"
+      "version": "7.1403.vd380b_c42e90c"
     },
     {
       "name": "branch-api",
       "optional": false,
-      "version": "2.1280.v0d4e5b_b_460ef"
+      "version": "2.1303.v9f3b_95dc329d"
     },
     {
       "name": "git",
       "optional": false,
-      "version": "5.10.1"
+      "version": "5.11.0"
     }
   ],
   "developers": [
@@ -50,7 +50,7 @@
     }
   ],
   "excerpt": "Mines and analyzes data from a Git repository.",
-  "gav": "io.jenkins.plugins:git-forensics:4.2557.v2c7f200dfc72",
+  "gav": "io.jenkins.plugins:git-forensics:4.2626.v22e895f2c95f",
   "health": 96,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "git-forensics",
   "popularity": 2277,
-  "previousTimestamp": "2026-10-27T10:27:33.00Z",
-  "previousVersion": "4.2554.v178e1e0c0a_62",
-  "releaseTimestamp": "2026-11-01T17:14:58.00Z",
+  "previousTimestamp": "2026-11-01T17:14:58.00Z",
+  "previousVersion": "4.2557.v2c7f200dfc72",
+  "releaseTimestamp": "2026-12-20T20:48:26.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/git-forensics-plugin",
-  "sha1": "d2/pmE/qyTzMiIpSlPBLFUW2o/w=",
-  "sha256": "ZXIkCoREXCzaOJmCSaNBVJYvzQOciGSCBzJ3ABO9hmI=",
-  "size": 76430,
+  "sha1": "QPw3MXdKPaAOsze4uLZCAUd2vEg=",
+  "sha256": "OZRujccoLHU0yN/v5cnjsOt4F5ELMK0pdAEL+Fljokw=",
+  "size": 76549,
   "title": "Git Forensics",
-  "url": "https://updates.jenkins.io/download/plugins/git-forensics/4.2557.v2c7f200dfc72/git-forensics.hpi",
-  "version": "4.2557.v2c7f200dfc72",
+  "url": "https://updates.jenkins.io/download/plugins/git-forensics/4.2626.v22e895f2c95f/git-forensics.hpi",
+  "version": "4.2626.v22e895f2c95f",
   "wiki": "https://plugins.jenkins.io/git-forensics"
 }

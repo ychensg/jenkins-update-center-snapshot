@@ -21,7 +21,7 @@
   ],
   "excerpt": "WAS-Plugin",
   "gav": "io.jenkins.plugins:indusface-was:1.35.vc2d1dc2b_5425",
-  "health": 99,
+  "health": 98,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/indusface-was-plugin/issues/new/choose",
