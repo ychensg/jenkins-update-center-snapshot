@@ -1,11 +1,16 @@
 {
-  "buildDate": "Aug 25, 2026",
+  "buildDate": "Dec 21, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
       "version": "3.18.0-98.v3a_674c06072d"
+    },
+    {
+      "name": "maven-plugin",
+      "optional": true,
+      "version": "3.21"
     },
     {
       "name": "workflow-cps",
@@ -60,7 +65,7 @@
     }
   ],
   "excerpt": "The Jenkins JFrog Plugin allows for easy integration between Jenkins and the JFrog Platform. This integration allows your build jobs to deploy artifacts and resolve dependencies to and from Artifactory, and then have them linked to the build job that created them. It also allows you to scan your artifacts and builds with JFrog Xray and distribute your software package to remote locations using JFrog Distribution. This is all achieved by the plugin by wrapping JFrog CLI. Any JFrog CLI command can be executed from within your Jenkins Pipeline job using the JFrog Plugin.",
-  "gav": "io.jenkins.plugins:jfrog:2.0.0",
+  "gav": "io.jenkins.plugins:jfrog:2.1.0",
   "health": 91,
   "issueTrackers": [
     {
@@ -78,16 +83,16 @@
   ],
   "name": "jfrog",
   "popularity": 3745,
-  "previousTimestamp": "2026-05-20T11:25:58.00Z",
-  "previousVersion": "1.8.0",
-  "releaseTimestamp": "2026-08-25T07:57:57.00Z",
+  "previousTimestamp": "2026-08-25T07:57:57.00Z",
+  "previousVersion": "2.0.0",
+  "releaseTimestamp": "2026-12-21T16:37:03.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/jfrog-plugin",
-  "sha1": "812gp+TYi1GHi+YqBpZ0nC9ngaU=",
-  "sha256": "753HDpBcoi5W6FkLE6iwNTotKsAgSvItGHNm7HU8UjM=",
-  "size": 581391,
+  "sha1": "fr5/GmShZLA89ElNR+0kexOQoJU=",
+  "sha256": "dK3GReGwk8ys2RawaTLgyXALWXzcT8aCzHcPxKZvzEo=",
+  "size": 4473827,
   "title": "JFrog",
-  "url": "https://updates.jenkins.io/download/plugins/jfrog/2.0.0/jfrog.hpi",
-  "version": "2.0.0",
+  "url": "https://updates.jenkins.io/download/plugins/jfrog/2.1.0/jfrog.hpi",
+  "version": "2.1.0",
   "wiki": "https://plugins.jenkins.io/jfrog"
 }

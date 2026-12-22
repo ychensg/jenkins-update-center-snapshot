@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 13, 2026",
+  "buildDate": "Dec 21, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -73,7 +73,7 @@
     }
   ],
   "excerpt": "Build and use Docker containers from pipelines.",
-  "gav": "org.jenkins-ci.plugins:docker-workflow:653.v2f2c08eff0ec",
+  "gav": "org.jenkins-ci.plugins:docker-workflow:711.v9a_769b_0e1007",
   "health": 98,
   "issueTrackers": [
     {
@@ -90,16 +90,16 @@
   ],
   "name": "docker-workflow",
   "popularity": 84018,
-  "previousTimestamp": "2026-07-28T17:50:13.00Z",
-  "previousVersion": "647.vf474049b_b_303",
-  "releaseTimestamp": "2026-08-13T13:54:40.00Z",
+  "previousTimestamp": "2026-08-13T13:54:40.00Z",
+  "previousVersion": "653.v2f2c08eff0ec",
+  "releaseTimestamp": "2026-12-21T11:04:02.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/docker-workflow-plugin",
-  "sha1": "mYCoc14caVfVdpfdZugesW7sTls=",
-  "sha256": "obWUEzqiMcUbO+ZzqZRodmCjnVWAB/bZQf8Pke1Ud0I=",
-  "size": 112696,
+  "sha1": "h5utqgiIE6hyPBOzfoI9E4GToLk=",
+  "sha256": "lx3dcQ9LoWKzZsmXHL6OLvCd7RCQCiy7FcgllmW4lYg=",
+  "size": 129273,
   "title": "Docker Pipeline",
-  "url": "https://updates.jenkins.io/download/plugins/docker-workflow/653.v2f2c08eff0ec/docker-workflow.hpi",
-  "version": "653.v2f2c08eff0ec",
+  "url": "https://updates.jenkins.io/download/plugins/docker-workflow/711.v9a_769b_0e1007/docker-workflow.hpi",
+  "version": "711.v9a_769b_0e1007",
   "wiki": "https://plugins.jenkins.io/docker-workflow"
 }

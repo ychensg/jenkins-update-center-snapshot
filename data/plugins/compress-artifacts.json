@@ -2,7 +2,11 @@
   "buildDate": "Dec 13, 2024",
   "defaultBranch": "master",
   "dependencies": [],
-  "developers": [],
+  "developers": [
+    {
+      "developerId": "uninformedpowerpoints"
+    }
+  ],
   "excerpt": "Keeps build artifacts compressed to save disk space on the controller.",
   "gav": "org.jenkins-ci.plugins:compress-artifacts:112.v52b_808b_85a_e8",
   "health": 74,

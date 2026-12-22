@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 27, 2026",
+  "buildDate": "Dec 21, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "checks-api",
       "optional": false,
-      "version": "438.v9fcc0f0e2013"
+      "version": "441.v54e82638ca_71"
     },
     {
       "name": "commons-lang3-api",
@@ -18,9 +18,9 @@
       "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
-      "name": "font-awesome-api",
+      "name": "ionicons-api",
       "optional": false,
-      "version": "7.3.1-1013.v0835a_879ec6d"
+      "version": "113.ve4e1b_0b_09616"
     },
     {
       "name": "jakarta-mail-api",
@@ -35,7 +35,7 @@
     {
       "name": "workflow-job",
       "optional": true,
-      "version": "1571.1580.v18e46842c125"
+      "version": "1624.ve973eb_34e031"
     },
     {
       "name": "jackson2-api",
@@ -60,7 +60,7 @@
     {
       "name": "script-security",
       "optional": false,
-      "version": "1436.v1082791135e4"
+      "version": "1436.1438.v3dc5ef7d16f2"
     }
   ],
   "developers": [
@@ -74,7 +74,7 @@
     }
   ],
   "excerpt": "Allow users to claim or be assigned failed builds.",
-  "gav": "org.jenkins-ci.plugins:claim:634.v08a_854950898",
+  "gav": "org.jenkins-ci.plugins:claim:648.v4c33db_319874",
   "health": 100,
   "issueTrackers": [
     {
@@ -88,16 +88,16 @@
   ],
   "name": "claim",
   "popularity": 3307,
-  "previousTimestamp": "2026-11-12T14:08:53.00Z",
-  "previousVersion": "632.vb_89766b_5b_ec4",
-  "releaseTimestamp": "2026-11-27T07:59:48.00Z",
-  "requiredCore": "2.555.3",
+  "previousTimestamp": "2026-11-27T07:59:48.00Z",
+  "previousVersion": "634.v08a_854950898",
+  "releaseTimestamp": "2026-12-21T09:56:48.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/claim-plugin",
-  "sha1": "GqB8WiBfOv4JgXDPJt7OuejqK88=",
-  "sha256": "qEzL7RsLNzI75KA3dmfrBBiRFXWH9C5quzzFJAKEC3k=",
-  "size": 107852,
+  "sha1": "wIKpcJQY0SqTyy9MLji7QDPJrlA=",
+  "sha256": "uUcK6DXdpzioNLzBvs9ym1LO7IWvxdx8DFLFptC5txI=",
+  "size": 150753,
   "title": "Claim",
-  "url": "https://updates.jenkins.io/download/plugins/claim/634.v08a_854950898/claim.hpi",
-  "version": "634.v08a_854950898",
+  "url": "https://updates.jenkins.io/download/plugins/claim/648.v4c33db_319874/claim.hpi",
+  "version": "648.v4c33db_319874",
   "wiki": "https://plugins.jenkins.io/claim"
 }

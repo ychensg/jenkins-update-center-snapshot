@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 16, 2026",
+  "buildDate": "Dec 21, 2026",
   "compatibleSinceVersion": "4.525",
   "defaultBranch": "master",
   "dependencies": [
@@ -126,7 +126,7 @@
     }
   ],
   "excerpt": "Allows you to log in using an openid connect server.",
-  "gav": "org.jenkins-ci.plugins:oic-auth:4.737.vb_3d1a_0e7cf0b_",
+  "gav": "org.jenkins-ci.plugins:oic-auth:4.741.ve990de97ea_5b_",
   "health": 97,
   "issueTrackers": [
     {
@@ -140,16 +140,16 @@
   ],
   "name": "oic-auth",
   "popularity": 6556,
-  "previousTimestamp": "2026-10-07T19:24:42.00Z",
-  "previousVersion": "4.731.v4932b_506e767",
-  "releaseTimestamp": "2026-11-16T16:57:22.00Z",
+  "previousTimestamp": "2026-11-16T16:57:22.00Z",
+  "previousVersion": "4.737.vb_3d1a_0e7cf0b_",
+  "releaseTimestamp": "2026-12-21T12:30:29.00Z",
   "requiredCore": "2.539",
   "scm": "https://github.com/jenkinsci/oic-auth-plugin",
-  "sha1": "pZBaYfP71SRGqP55wLqOpDspd+o=",
-  "sha256": "2bjd94Gqb6ov5saBCZusKh+D5xDu2zAW1u+X7/rjr5s=",
-  "size": 6113882,
+  "sha1": "is46ZNYA4WQxTSJZWV3bpbBC9Tc=",
+  "sha256": "yXyyurk74TSRiYtaoY9z9BUpKwVz0VYx5scqKCGClLQ=",
+  "size": 6113906,
   "title": "OpenId Connect Authentication",
-  "url": "https://updates.jenkins.io/download/plugins/oic-auth/4.737.vb_3d1a_0e7cf0b_/oic-auth.hpi",
-  "version": "4.737.vb_3d1a_0e7cf0b_",
+  "url": "https://updates.jenkins.io/download/plugins/oic-auth/4.741.ve990de97ea_5b_/oic-auth.hpi",
+  "version": "4.741.ve990de97ea_5b_",
   "wiki": "https://plugins.jenkins.io/oic-auth"
 }

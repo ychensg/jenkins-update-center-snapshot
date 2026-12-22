@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 14, 2026",
+  "buildDate": "Dec 21, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "excerpt": "Groovy postbuild task.",
-  "gav": "org.jvnet.hudson.plugins:groovy-postbuild:335.vf10eb_c1b_5e14",
+  "gav": "org.jvnet.hudson.plugins:groovy-postbuild:337.vf73757b_8c925",
   "health": 100,
   "issueTrackers": [
     {
@@ -54,16 +54,16 @@
   ],
   "name": "groovy-postbuild",
   "popularity": 15006,
-  "previousTimestamp": "2026-10-01T06:21:10.00Z",
-  "previousVersion": "332.v2d57689332e2",
-  "releaseTimestamp": "2026-10-14T05:54:49.00Z",
+  "previousTimestamp": "2026-10-14T05:54:49.00Z",
+  "previousVersion": "335.vf10eb_c1b_5e14",
+  "releaseTimestamp": "2026-12-21T20:00:52.00Z",
   "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/groovy-postbuild-plugin",
-  "sha1": "tIB2NPZNMYpJD2yh8eBLxwKJ1rQ=",
-  "sha256": "q3Athp8m/0RJL64FU11Fw0PFdMoMCxDSYUBpuKrfrpw=",
-  "size": 36911,
+  "sha1": "dyr2EndF1IfISQ/QLcM2meh/66w=",
+  "sha256": "hhZC6jB6Mb5IQlZUBuhDeHFSiIDEJQ1X6A8eihTVQeo=",
+  "size": 36910,
   "title": "Groovy Postbuild",
-  "url": "https://updates.jenkins.io/download/plugins/groovy-postbuild/335.vf10eb_c1b_5e14/groovy-postbuild.hpi",
-  "version": "335.vf10eb_c1b_5e14",
+  "url": "https://updates.jenkins.io/download/plugins/groovy-postbuild/337.vf73757b_8c925/groovy-postbuild.hpi",
+  "version": "337.vf73757b_8c925",
   "wiki": "https://plugins.jenkins.io/groovy-postbuild"
 }

@@ -10,7 +10,7 @@
   ],
   "excerpt": "This plugin allows administrators to put Jenkins into lenient shutdown mode.",
   "gav": "com.sonymobile.jenkins.plugins.lenientshutdown:lenientshutdown:2.125.v1156982d427d",
-  "health": 96,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/lenient-shutdown-plugin/issues/new/choose",

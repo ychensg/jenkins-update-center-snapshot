@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 18, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -42,7 +42,7 @@
     }
   ],
   "excerpt": "ChuckNorris plugin displays a picture of Chuck Norris (instead of Jenkins the butler) and a random Chuck Norris &#39;The Programmer&#39; fact on each build page.",
-  "gav": "org.jvnet.hudson.plugins:chucknorris:284.vee7814042657",
+  "gav": "org.jvnet.hudson.plugins:chucknorris:285.v4e09d5c51813",
   "health": 100,
   "issueTrackers": [
     {
@@ -56,16 +56,16 @@
   ],
   "name": "chucknorris",
   "popularity": 1564,
-  "previousTimestamp": "2026-12-16T17:01:58.00Z",
-  "previousVersion": "283.v93f8e32f3966",
-  "releaseTimestamp": "2026-12-18T04:35:32.00Z",
+  "previousTimestamp": "2026-12-18T04:35:32.00Z",
+  "previousVersion": "284.vee7814042657",
+  "releaseTimestamp": "2026-12-22T04:24:03.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/chucknorris-plugin",
-  "sha1": "qIBShS+L2vFbjZszWxJJ1LA1di4=",
-  "sha256": "m6Ac6j0Ime3Wnzgk7siJIrJcx9VQw7RJVTDNLtIh44o=",
-  "size": 257032,
+  "sha1": "fDpmqEx+65WqJiCV7TY9vRuBKuQ=",
+  "sha256": "UnTViFuXOeL5TAhPBcmm5ggTzjE3UZeeNeCy5YQmC+o=",
+  "size": 257029,
   "title": "ChuckNorris",
-  "url": "https://updates.jenkins.io/download/plugins/chucknorris/284.vee7814042657/chucknorris.hpi",
-  "version": "284.vee7814042657",
+  "url": "https://updates.jenkins.io/download/plugins/chucknorris/285.v4e09d5c51813/chucknorris.hpi",
+  "version": "285.v4e09d5c51813",
   "wiki": "https://plugins.jenkins.io/chucknorris"
 }

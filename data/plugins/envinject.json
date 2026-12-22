@@ -40,7 +40,7 @@
   ],
   "excerpt": "This plugin makes it possible to set an environment for the builds.",
   "gav": "org.jenkins-ci.plugins:envinject:2.941.v351a_20c0a_3ca_",
-  "health": 95,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/envinject-plugin/issues/new/choose",

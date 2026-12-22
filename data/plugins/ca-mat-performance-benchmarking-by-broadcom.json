@@ -16,7 +16,7 @@
   ],
   "excerpt": "Integrate performance testing in CI/CD pipelines to proactively detect and analyze issues in mainframe applications.",
   "gav": "com.ca.broadcom.plugins:ca-mat-performance-benchmarking-by-broadcom:1.7",
-  "health": 74,
+  "health": 73,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/ca-mat-performance-benchmarking-by-broadcom-plugin/issues/new/choose",

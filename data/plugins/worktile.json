@@ -82,7 +82,7 @@
   ],
   "excerpt": "This plugin integrates Jenkins to <a href=\"https://open.pingcode.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">pingcode</a>",
   "gav": "io.jenkins.plugins:worktile:1.1.17",
-  "health": 71,
+  "health": 76,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/pingcode-plugin/issues/new/choose",

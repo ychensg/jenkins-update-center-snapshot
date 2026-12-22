@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 13, 2026",
+  "buildDate": "Dec 21, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -45,7 +45,7 @@
     }
   ],
   "excerpt": "Provides <a href=\"https://echarts.apache.org/en/index.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ECharts</a> for Jenkins Plugins, a JavaScript visualization tool to create intuitive, interactive, and highly-customizable charts.",
-  "gav": "io.jenkins.plugins:echarts-api:6.1.0-1392.v4a_7d145e6d11",
+  "gav": "io.jenkins.plugins:echarts-api:6.1.0-1396.v0cc8ccf1dfee",
   "health": 96,
   "issueTrackers": [
     {
@@ -59,16 +59,16 @@
   ],
   "name": "echarts-api",
   "popularity": 214946,
-  "previousTimestamp": "2026-09-10T12:57:19.00Z",
-  "previousVersion": "6.1.0-1321.v86c4c5114494",
-  "releaseTimestamp": "2026-12-13T09:59:19.00Z",
+  "previousTimestamp": "2026-12-13T09:59:19.00Z",
+  "previousVersion": "6.1.0-1392.v4a_7d145e6d11",
+  "releaseTimestamp": "2026-12-21T22:32:41.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/echarts-api-plugin",
-  "sha1": "GIBWzGVIWaJ1vXhzRk0BKWWTuHk=",
-  "sha256": "CxVP4aZvBIpbuCIc/bT1RRsF5/NtpxWLLEJlqwIwTqY=",
-  "size": 5792615,
+  "sha1": "d8l5dJ/71wv2rYR9iNkhv89+cMU=",
+  "sha256": "7moYALA8wpPeM9aTUxqxSMsScDCpiJLph4OaQfDtDEo=",
+  "size": 5792592,
   "title": "ECharts API",
-  "url": "https://updates.jenkins.io/download/plugins/echarts-api/6.1.0-1392.v4a_7d145e6d11/echarts-api.hpi",
-  "version": "6.1.0-1392.v4a_7d145e6d11",
+  "url": "https://updates.jenkins.io/download/plugins/echarts-api/6.1.0-1396.v0cc8ccf1dfee/echarts-api.hpi",
+  "version": "6.1.0-1396.v0cc8ccf1dfee",
   "wiki": "https://plugins.jenkins.io/echarts-api"
 }
