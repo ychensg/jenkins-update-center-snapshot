@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 13, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     {
       "name": "coverage-model-api",
       "optional": false,
-      "version": "0.88.0-17.v8a_fa_c27e804c"
+      "version": "0.88.0-19.v8438b_41b_a_6b_8"
     },
     {
       "name": "data-tables-api",
@@ -40,7 +40,22 @@
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1403.vd380b_c42e90c"
+      "version": "7.1450.v332b_9d8a_c2df"
+    },
+    {
+      "name": "prism-api",
+      "optional": false,
+      "version": "1.30.0-873.v3e6ea_a_57b_3f2"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "724.v538c2362b_dfb_"
     },
     {
       "name": "junit",
@@ -64,7 +79,7 @@
     }
   ],
   "excerpt": "Collects the metrics of different sources (coverage, static analysis, source control) and visualizes them.",
-  "gav": "io.jenkins.plugins:metrics-aggregation:2.267.v4349b_02e790c",
+  "gav": "io.jenkins.plugins:metrics-aggregation:2.292.ve09802472582",
   "health": 96,
   "issueTrackers": [
     {
@@ -76,16 +91,16 @@
   "labels": [],
   "name": "metrics-aggregation",
   "popularity": 36,
-  "previousTimestamp": "2026-12-13T14:56:51.00Z",
-  "previousVersion": "2.262.v9e1398333f8e",
-  "releaseTimestamp": "2026-12-13T22:07:40.00Z",
+  "previousTimestamp": "2026-12-22T22:52:51.00Z",
+  "previousVersion": "2.286.v644ce3500245",
+  "releaseTimestamp": "2026-12-22T23:53:16.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
-  "sha1": "MBh59GIXFk8bjnhuUDCTgdTW6i8=",
-  "sha256": "Oi/FP5f+ZeSwuObJTVbXRZn8SKd5C180lB5wLR+A+pk=",
-  "size": 144869,
+  "sha1": "WFG96XKgFtc3tmW7tqAqX50W5Wc=",
+  "sha256": "5Duk9zAIqyxWhUmnkCx5+QPJZRtc0BecpTeSglVa7Fw=",
+  "size": 187085,
   "title": "Metrics Aggregation",
-  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.267.v4349b_02e790c/metrics-aggregation.hpi",
-  "version": "2.267.v4349b_02e790c",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.292.ve09802472582/metrics-aggregation.hpi",
+  "version": "2.292.ve09802472582",
   "wiki": "https://plugins.jenkins.io/metrics-aggregation"
 }

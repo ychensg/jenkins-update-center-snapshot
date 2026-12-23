@@ -1,41 +1,41 @@
 {
-  "buildDate": "Dec 21, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "okhttp-api",
       "optional": false,
-      "version": "4.11.0-189.v976fa_d3379d6"
+      "version": "5.5.0-242.v1482d48d3ea_3"
     },
     {
       "name": "workflow-api",
       "optional": false,
-      "version": "1373.v7b_813f10efa_b_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-support",
       "optional": false,
-      "version": "968.v8f17397e87b_8"
+      "version": "1035.v6a_23b_e298a_5d"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1415.v831096eb_5534"
+      "version": "1525.va_cb_e1fa_4cc2a_"
     },
     {
       "name": "git",
       "optional": false,
-      "version": "5.7.0"
+      "version": "5.11.1"
     },
     {
       "name": "handy-uri-templates-2-api",
       "optional": false,
-      "version": "2.1.8-36.v85e4cb_234a_13"
+      "version": "2.1.8-38.vcea_5d521d5f3"
     },
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.18.3-402.v74c4eb_f122b_2"
+      "version": "2.22.4-449.v4ee9f4ec4123"
     },
     {
       "name": "plain-credentials",
@@ -50,8 +50,8 @@
     }
   ],
   "excerpt": "This plugin integrates Jenkins with <a href=\"https://goharbor.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Harbor</a>",
-  "gav": "io.jenkins.plugins:harbor:105.v3847f7cfb_686",
-  "health": 98,
+  "gav": "io.jenkins.plugins:harbor:143.va_ed6d194f571",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/harbor-plugin/issues/new/choose",
@@ -62,16 +62,16 @@
   "labels": [],
   "name": "harbor",
   "popularity": 398,
-  "previousTimestamp": "2024-11-03T05:01:03.00Z",
-  "previousVersion": "50.v6d91243ee335",
-  "releaseTimestamp": "2026-12-21T22:14:12.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2026-12-22T07:35:36.00Z",
+  "previousVersion": "139.v07ec43c88239",
+  "releaseTimestamp": "2026-12-22T13:35:32.00Z",
+  "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/harbor-plugin",
-  "sha1": "caSpTWhMnXSalJv8+whiqFo2+u8=",
-  "sha256": "lyxAPskdwUb5kMqM85ATTepX+K/yS3tuw/YRV/y1iq8=",
-  "size": 129043,
+  "sha1": "2elaIJbIOAQhnc3L3GOu0O3SMuw=",
+  "sha256": "uSOGaA4Ji0VFtLdq4oAjOOBIajEiM2NlYxNa8rsX8FE=",
+  "size": 158144,
   "title": "Harbor",
-  "url": "https://updates.jenkins.io/download/plugins/harbor/105.v3847f7cfb_686/harbor.hpi",
-  "version": "105.v3847f7cfb_686",
+  "url": "https://updates.jenkins.io/download/plugins/harbor/143.va_ed6d194f571/harbor.hpi",
+  "version": "143.va_ed6d194f571",
   "wiki": "https://plugins.jenkins.io/harbor"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 16, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -83,7 +83,7 @@
     }
   ],
   "excerpt": "Provides a highly visible view of the status of selected Jenkins jobs. It easily accommodates different computer screen sizes and is ideal as an Extreme Feedback Device to be displayed on a screen on your office wall.",
-  "gav": "org.jenkins-ci.plugins:build-monitor-plugin:1176.vfd8241782a_0a_",
+  "gav": "org.jenkins-ci.plugins:build-monitor-plugin:1187.v0727d7c1d2ee",
   "health": 97,
   "issueTrackers": [
     {
@@ -99,16 +99,16 @@
   ],
   "name": "build-monitor-plugin",
   "popularity": 11345,
-  "previousTimestamp": "2026-09-12T10:17:00.00Z",
-  "previousVersion": "1131.va_2d8e68fc912",
-  "releaseTimestamp": "2026-11-16T10:40:16.00Z",
+  "previousTimestamp": "2026-11-16T10:40:16.00Z",
+  "previousVersion": "1176.vfd8241782a_0a_",
+  "releaseTimestamp": "2026-12-22T15:26:07.00Z",
   "requiredCore": "2.516.3",
   "scm": "https://github.com/jenkinsci/build-monitor-plugin",
-  "sha1": "fLwCvWmJczKlf3Etx1uk7afXgFQ=",
-  "sha256": "7mJNp/yTMbwStoURxHbEmX8dwsFYOAyyfUXBoHCwG5I=",
-  "size": 492694,
+  "sha1": "QfCOj03weH7hO6enoJ7m0p/LOoo=",
+  "sha256": "FGIReHnB1zZjraq/cjEZqse6UwRKXO+iHey1FG4as/g=",
+  "size": 499362,
   "title": "Build Monitor View",
-  "url": "https://updates.jenkins.io/download/plugins/build-monitor-plugin/1176.vfd8241782a_0a_/build-monitor-plugin.hpi",
-  "version": "1176.vfd8241782a_0a_",
+  "url": "https://updates.jenkins.io/download/plugins/build-monitor-plugin/1187.v0727d7c1d2ee/build-monitor-plugin.hpi",
+  "version": "1187.v0727d7c1d2ee",
   "wiki": "https://plugins.jenkins.io/build-monitor-plugin"
 }

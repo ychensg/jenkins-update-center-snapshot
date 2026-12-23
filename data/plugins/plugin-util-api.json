@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 14, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -35,7 +35,7 @@
     }
   ],
   "excerpt": "Provides utility classes that can be used to accelerate plugin development.",
-  "gav": "io.jenkins.plugins:plugin-util-api:7.1450.v332b_9d8a_c2df",
+  "gav": "io.jenkins.plugins:plugin-util-api:7.1456.v5eea_17588b_b_4",
   "health": 96,
   "issueTrackers": [
     {
@@ -49,16 +49,16 @@
   ],
   "name": "plugin-util-api",
   "popularity": 216724,
-  "previousTimestamp": "2026-10-14T06:56:34.00Z",
-  "previousVersion": "7.1403.vd380b_c42e90c",
-  "releaseTimestamp": "2026-12-14T23:27:28.00Z",
+  "previousTimestamp": "2026-12-14T23:27:28.00Z",
+  "previousVersion": "7.1450.v332b_9d8a_c2df",
+  "releaseTimestamp": "2026-12-22T22:52:11.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/plugin-util-api-plugin",
-  "sha1": "VROxfxqgDo+g+v1fLrsXmp9NiQY=",
-  "sha256": "E6M9CZ79RA3a9nXpRhfRIfMoL6yElBQj18PL5Kz7OMM=",
-  "size": 496872,
+  "sha1": "bH0s0fs6f7i781XrMpk4py30jJg=",
+  "sha256": "JT3iaoTl3yLtu1dItx/GoCKMy5Rg5g0HBZ6apQTpenA=",
+  "size": 497530,
   "title": "Plugin Utilities API",
-  "url": "https://updates.jenkins.io/download/plugins/plugin-util-api/7.1450.v332b_9d8a_c2df/plugin-util-api.hpi",
-  "version": "7.1450.v332b_9d8a_c2df",
+  "url": "https://updates.jenkins.io/download/plugins/plugin-util-api/7.1456.v5eea_17588b_b_4/plugin-util-api.hpi",
+  "version": "7.1456.v5eea_17588b_b_4",
   "wiki": "https://plugins.jenkins.io/plugin-util-api"
 }

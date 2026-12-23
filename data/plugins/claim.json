@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 21, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -74,7 +74,7 @@
     }
   ],
   "excerpt": "Allow users to claim or be assigned failed builds.",
-  "gav": "org.jenkins-ci.plugins:claim:648.v4c33db_319874",
+  "gav": "org.jenkins-ci.plugins:claim:651.v42eb_ea_2c06ef",
   "health": 100,
   "issueTrackers": [
     {
@@ -88,16 +88,16 @@
   ],
   "name": "claim",
   "popularity": 3307,
-  "previousTimestamp": "2026-11-27T07:59:48.00Z",
-  "previousVersion": "634.v08a_854950898",
-  "releaseTimestamp": "2026-12-21T09:56:48.00Z",
+  "previousTimestamp": "2026-12-21T09:56:48.00Z",
+  "previousVersion": "648.v4c33db_319874",
+  "releaseTimestamp": "2026-12-22T08:41:10.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/claim-plugin",
-  "sha1": "wIKpcJQY0SqTyy9MLji7QDPJrlA=",
-  "sha256": "uUcK6DXdpzioNLzBvs9ym1LO7IWvxdx8DFLFptC5txI=",
-  "size": 150753,
+  "sha1": "KZOkjqytX+VsIHriTwF5fwAuCVQ=",
+  "sha256": "XVbmLRxStmQxbsvfbjp1JKut3slmVL6FNFL8Xs4KSJQ=",
+  "size": 151972,
   "title": "Claim",
-  "url": "https://updates.jenkins.io/download/plugins/claim/648.v4c33db_319874/claim.hpi",
-  "version": "648.v4c33db_319874",
+  "url": "https://updates.jenkins.io/download/plugins/claim/651.v42eb_ea_2c06ef/claim.hpi",
+  "version": "651.v42eb_ea_2c06ef",
   "wiki": "https://plugins.jenkins.io/claim"
 }

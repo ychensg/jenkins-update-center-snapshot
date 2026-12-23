@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 03, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -50,7 +50,7 @@
     }
   ],
   "excerpt": "This plugin allows scanning the source code in new Checkmarx AST engine.",
-  "gav": "com.checkmarx.jenkins:checkmarx-ast-scanner:2.0.13-875.v5a_98a_ec1d5cc",
+  "gav": "com.checkmarx.jenkins:checkmarx-ast-scanner:2.0.13-877.v9d91da_8f61f9",
   "health": 98,
   "issueTrackers": [
     {
@@ -62,16 +62,16 @@
   "labels": [],
   "name": "checkmarx-ast-scanner",
   "popularity": 758,
-  "previousTimestamp": "2026-10-05T11:26:59.00Z",
-  "previousVersion": "2.0.13-871.v96f7e1613d5f",
-  "releaseTimestamp": "2026-11-03T09:35:13.00Z",
+  "previousTimestamp": "2026-11-03T09:35:13.00Z",
+  "previousVersion": "2.0.13-875.v5a_98a_ec1d5cc",
+  "releaseTimestamp": "2026-12-23T06:10:32.00Z",
   "requiredCore": "2.452.4",
   "scm": "https://github.com/jenkinsci/checkmarx-ast-scanner-plugin",
-  "sha1": "y2NSHMVB229dctG3aRoPfRBizx8=",
-  "sha256": "TphgxoikOfHkIJVENC9SGxp3TOpojfALaC2lSqFHM7Y=",
-  "size": 146196604,
+  "sha1": "W1VmxhREf92PFHWaQQjLxRQY3ug=",
+  "sha256": "JohhKFMS0dkW3yD4WY0cpkRm2F7GQhy6DGHAoeRsbMw=",
+  "size": 146390468,
   "title": "Checkmarx AST Scanner",
-  "url": "https://updates.jenkins.io/download/plugins/checkmarx-ast-scanner/2.0.13-875.v5a_98a_ec1d5cc/checkmarx-ast-scanner.hpi",
-  "version": "2.0.13-875.v5a_98a_ec1d5cc",
+  "url": "https://updates.jenkins.io/download/plugins/checkmarx-ast-scanner/2.0.13-877.v9d91da_8f61f9/checkmarx-ast-scanner.hpi",
+  "version": "2.0.13-877.v9d91da_8f61f9",
   "wiki": "https://plugins.jenkins.io/checkmarx-ast-scanner"
 }

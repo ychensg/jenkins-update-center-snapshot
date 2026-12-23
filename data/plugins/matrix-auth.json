@@ -35,9 +35,9 @@
   "health": 100,
   "issueTrackers": [
     {
-      "reportUrl": "https://www.jenkins.io/participate/report-issue/redirect/#18131/matrix-auth",
-      "type": "jira",
-      "viewUrl": "https://issues.jenkins.io/issues/?jql=component=18131"
+      "reportUrl": "https://github.com/jenkinsci/matrix-auth-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/matrix-auth-plugin/issues"
     }
   ],
   "labels": [

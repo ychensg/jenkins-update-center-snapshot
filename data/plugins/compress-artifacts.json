@@ -4,7 +4,8 @@
   "dependencies": [],
   "developers": [
     {
-      "developerId": "uninformedpowerpoints"
+      "developerId": "uninformedpowerpoints",
+      "name": "Phenix"
     }
   ],
   "excerpt": "Keeps build artifacts compressed to save disk space on the controller.",

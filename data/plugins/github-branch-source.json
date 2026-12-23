@@ -102,7 +102,7 @@
   ],
   "excerpt": "Multibranch projects and organization folders from GitHub. Maintained by CloudBees, Inc.",
   "gav": "org.jenkins-ci.plugins:github-branch-source:1989.v8b_98b_d4859b_7",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/github-branch-source-plugin/issues/new/choose",

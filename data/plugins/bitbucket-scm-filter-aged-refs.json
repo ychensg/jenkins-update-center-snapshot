@@ -21,7 +21,7 @@
   ],
   "excerpt": "Adds a filtering trait according to a ref date to an existing Bitbucket Branch Source Plugin configuration.",
   "gav": "org.jenkins-ci.plugins:bitbucket-scm-filter-aged-refs:59.vc6b_39c26988c",
-  "health": 96,
+  "health": 90,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/scm-filter-aged-refs-plugin/issues/new/choose",

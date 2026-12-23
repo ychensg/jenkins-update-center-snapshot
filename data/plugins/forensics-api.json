@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 12, 2026",
+  "buildDate": "Dec 22, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -90,7 +90,7 @@
     }
   ],
   "excerpt": "Defines an API for Jenkins to mine and analyze data from a source code repository.",
-  "gav": "io.jenkins.plugins:forensics-api:4.2006.v7c04e878a_d1f",
+  "gav": "io.jenkins.plugins:forensics-api:4.2013.va_a_5b_6b_e97169",
   "health": 96,
   "issueTrackers": [
     {
@@ -104,16 +104,16 @@
   ],
   "name": "forensics-api",
   "popularity": 29274,
-  "previousTimestamp": "2026-12-11T21:18:26.00Z",
-  "previousVersion": "4.2001.v9e641a_14d1e0",
-  "releaseTimestamp": "2026-12-12T12:54:29.00Z",
+  "previousTimestamp": "2026-12-12T12:54:29.00Z",
+  "previousVersion": "4.2006.v7c04e878a_d1f",
+  "releaseTimestamp": "2026-12-22T22:22:31.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/forensics-api-plugin",
-  "sha1": "pzpWMiaG8kBc/doFGy26j1Xo4a8=",
-  "sha256": "An/Qxu8Af7cWVE1QeGoT4O07Kf908h97rRxIWEGscy4=",
-  "size": 131585,
+  "sha1": "yauRCgj8UxLN8zrbOZIPXfNENrw=",
+  "sha256": "8IezimifxUIRGGxRJUvV1/cHJ3plp9XOrBgFs1s9XAc=",
+  "size": 140573,
   "title": "Forensics API",
-  "url": "https://updates.jenkins.io/download/plugins/forensics-api/4.2006.v7c04e878a_d1f/forensics-api.hpi",
-  "version": "4.2006.v7c04e878a_d1f",
+  "url": "https://updates.jenkins.io/download/plugins/forensics-api/4.2013.va_a_5b_6b_e97169/forensics-api.hpi",
+  "version": "4.2013.va_a_5b_6b_e97169",
   "wiki": "https://plugins.jenkins.io/forensics-api"
 }

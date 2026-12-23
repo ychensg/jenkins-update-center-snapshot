@@ -87,6 +87,30 @@
     {
       "developerId": "welandaz",
       "name": "Iurii Ignatko"
+    },
+    {
+      "developerId": "jprinet",
+      "name": "Jerome Prinet"
+    },
+    {
+      "developerId": "gkojek",
+      "name": "Gasper"
+    },
+    {
+      "developerId": "erichaagdev",
+      "name": "Eric"
+    },
+    {
+      "developerId": "clayburn",
+      "name": "Clay Johnson"
+    },
+    {
+      "developerId": "gfeo",
+      "name": "Gabriel"
+    },
+    {
+      "developerId": "cdsap",
+      "name": "Inaki"
     }
   ],
   "excerpt": "This plugin allows Jenkins to invoke <a href=\"http://www.gradle.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gradle</a> build scripts directly.",

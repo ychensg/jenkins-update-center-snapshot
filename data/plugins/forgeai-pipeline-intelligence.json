@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 07, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -40,7 +40,7 @@
     }
   ],
   "excerpt": "<b>ForgeAI Pipeline Intelligence</b> — AI-powered code reviews, vulnerability analysis, architecture drift detection, test gap analysis, dependency risk scoring, commit intelligence, pipeline optimization, and release readiness scoring. Supports OpenAI, Anthropic Claude, Ollama (local), LM Studio, and any OpenAI-compatible endpoint.",
-  "gav": "io.jenkins.plugins:forgeai-pipeline-intelligence:79.va_99b_19c32158",
+  "gav": "io.jenkins.plugins:forgeai-pipeline-intelligence:81.ved04fa_9a_7b_02",
   "health": 100,
   "issueTrackers": [
     {
@@ -59,16 +59,16 @@
   ],
   "name": "forgeai-pipeline-intelligence",
   "popularity": 0,
-  "previousTimestamp": "2026-11-15T05:09:31.00Z",
-  "previousVersion": "65.v030f1e5633a_2",
-  "releaseTimestamp": "2026-12-07T23:07:15.00Z",
+  "previousTimestamp": "2026-12-07T23:07:15.00Z",
+  "previousVersion": "79.va_99b_19c32158",
+  "releaseTimestamp": "2026-12-23T04:40:48.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/forgeai-pipeline-intelligence-plugin",
-  "sha1": "V0+8Bxepd2eHxFL81w/1m+hlSL0=",
-  "sha256": "MZGlBztlFbunWlQkQXpIhenoWx/HcF+2ncW1dooBfeY=",
-  "size": 120877,
+  "sha1": "dZWHHaJ6Yutlx9UE3+BtUeyskEk=",
+  "sha256": "iSj4dnOYU6xZA51FFyF0V+AOR8QwNsQlK5wYHGK+9lI=",
+  "size": 120824,
   "title": "ForgeAI Pipeline Intelligence",
-  "url": "https://updates.jenkins.io/download/plugins/forgeai-pipeline-intelligence/79.va_99b_19c32158/forgeai-pipeline-intelligence.hpi",
-  "version": "79.va_99b_19c32158",
+  "url": "https://updates.jenkins.io/download/plugins/forgeai-pipeline-intelligence/81.ved04fa_9a_7b_02/forgeai-pipeline-intelligence.hpi",
+  "version": "81.ved04fa_9a_7b_02",
   "wiki": "https://plugins.jenkins.io/forgeai-pipeline-intelligence"
 }
