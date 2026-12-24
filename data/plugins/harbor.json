@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -49,8 +49,8 @@
       "name": "Jian Sun"
     }
   ],
-  "excerpt": "This plugin integrates Jenkins with <a href=\"https://goharbor.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Harbor</a>",
-  "gav": "io.jenkins.plugins:harbor:143.va_ed6d194f571",
+  "excerpt": "${%pluginDescription}",
+  "gav": "io.jenkins.plugins:harbor:160.v8855b_68f3869",
   "health": 100,
   "issueTrackers": [
     {
@@ -62,16 +62,16 @@
   "labels": [],
   "name": "harbor",
   "popularity": 398,
-  "previousTimestamp": "2026-12-22T07:35:36.00Z",
-  "previousVersion": "139.v07ec43c88239",
-  "releaseTimestamp": "2026-12-22T13:35:32.00Z",
+  "previousTimestamp": "2026-12-22T13:35:32.00Z",
+  "previousVersion": "143.va_ed6d194f571",
+  "releaseTimestamp": "2026-12-23T22:40:24.00Z",
   "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/harbor-plugin",
-  "sha1": "2elaIJbIOAQhnc3L3GOu0O3SMuw=",
-  "sha256": "uSOGaA4Ji0VFtLdq4oAjOOBIajEiM2NlYxNa8rsX8FE=",
-  "size": 158144,
+  "sha1": "DjkOq/NnbxF8YDaUiq/G7q1Sva4=",
+  "sha256": "uB2AMxSCfrhItREn6Vxe0LfyYRJhUSmizfd2usi+eiI=",
+  "size": 167033,
   "title": "Harbor",
-  "url": "https://updates.jenkins.io/download/plugins/harbor/143.va_ed6d194f571/harbor.hpi",
-  "version": "143.va_ed6d194f571",
+  "url": "https://updates.jenkins.io/download/plugins/harbor/160.v8855b_68f3869/harbor.hpi",
+  "version": "160.v8855b_68f3869",
   "wiki": "https://plugins.jenkins.io/harbor"
 }

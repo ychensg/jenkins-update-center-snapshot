@@ -21,7 +21,7 @@
   ],
   "excerpt": "Authentication plugin that uses a configurable HTTP header (that should be provided upstream) assumed to be a JWT token. This JWT token can be used as a source for user authentication.",
   "gav": "io.jenkins.plugins:jwt-auth:0.3.0",
-  "health": 90,
+  "health": 89,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/jwt-auth-plugin/issues/new/choose",

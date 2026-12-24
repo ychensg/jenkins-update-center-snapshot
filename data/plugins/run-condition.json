@@ -1,21 +1,17 @@
 {
-  "buildDate": "Dec 31, 2025",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "token-macro",
       "optional": false,
-      "version": "444.v52de7e9c573d"
+      "version": "477.vd4f0dc3cb_cf1"
     }
   ],
   "developers": [
     {
       "developerId": "imod",
       "name": "Dominik Bartholdi"
-    },
-    {
-      "developerId": "timja",
-      "name": "Tim Jacomb"
     },
     {
       "developerId": "markewaite",
@@ -28,11 +24,15 @@
     {
       "developerId": "zack_aayush",
       "name": "Aayush Saini"
+    },
+    {
+      "developerId": "simon_kundrik",
+      "name": "Simon"
     }
   ],
   "excerpt": "Define conditions for the execution of build steps.",
-  "gav": "org.jenkins-ci.plugins:run-condition:276.v97298f3a_cd51",
-  "health": 80,
+  "gav": "org.jenkins-ci.plugins:run-condition:310.vfdc67f893ec3",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/run-condition-plugin/issues/new/choose",
@@ -41,21 +41,20 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "misc"
   ],
   "name": "run-condition",
   "popularity": 49319,
-  "previousTimestamp": "2025-01-22T09:05:08.00Z",
-  "previousVersion": "243.v3c3f94e46a_8b_",
-  "releaseTimestamp": "2025-12-31T19:58:03.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2026-12-23T17:41:17.00Z",
+  "previousVersion": "308.v9176b_24b_81cf",
+  "releaseTimestamp": "2026-12-23T20:03:54.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/run-condition-plugin",
-  "sha1": "pOuTBtXI3poe+S+lZJwcoLVS/xI=",
-  "sha256": "DV0ne7suePUJrBfS35iOHoxmqDmTFu9owmALRkVLiE4=",
-  "size": 158779,
+  "sha1": "Y1bD1UKHoCk68hy2USUenxM9FYw=",
+  "sha256": "3Zvr8ZcHZmtMPSMVjZdzmyP36aocCsCmLufjH22GmI8=",
+  "size": 170826,
   "title": "Run Condition",
-  "url": "https://updates.jenkins.io/download/plugins/run-condition/276.v97298f3a_cd51/run-condition.hpi",
-  "version": "276.v97298f3a_cd51",
+  "url": "https://updates.jenkins.io/download/plugins/run-condition/310.vfdc67f893ec3/run-condition.hpi",
+  "version": "310.vfdc67f893ec3",
   "wiki": "https://plugins.jenkins.io/run-condition"
 }

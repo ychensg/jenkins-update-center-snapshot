@@ -1,14 +1,17 @@
 {
-  "buildDate": "Feb 03, 2025",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "matrix-project",
       "optional": false,
-      "version": "845.vffd7fa_f27555"
+      "version": "849.v0cd64ed7e531"
     }
   ],
   "developers": [
+    {
+      "developerId": "madhvansh"
+    },
     {
       "developerId": "markewaite",
       "name": "Mark Waite"
@@ -19,8 +22,8 @@
     }
   ],
   "excerpt": "This plugin sets the description for each build, based upon a <a href=\"http://java.sun.com/j2se/1.5.0/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">RegEx</a> test of the build log file.",
-  "gav": "org.jenkins-ci.plugins:description-setter:264.v1957f215dcd5",
-  "health": 80,
+  "gav": "org.jenkins-ci.plugins:description-setter:294.v0e6490a_a_9b_3e",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/description-setter-plugin/issues/new/choose",
@@ -29,21 +32,20 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "post-build"
   ],
   "name": "description-setter",
   "popularity": 7968,
-  "previousTimestamp": "2024-11-23T03:01:18.00Z",
-  "previousVersion": "258.vcd25251271a_a_",
-  "releaseTimestamp": "2025-02-03T17:34:22.00Z",
-  "requiredCore": "2.479.1",
+  "previousTimestamp": "2026-12-23T14:42:05.00Z",
+  "previousVersion": "293.ve029b_e47f7b_c",
+  "releaseTimestamp": "2026-12-24T03:07:37.00Z",
+  "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/description-setter-plugin",
-  "sha1": "oiO+MJQ4O0Y92bi1hJSMPYRD4gg=",
-  "sha256": "JYrjwdiMddxL2wk3adKE1Tbru/yi/ZQfMb0UInFzAwc=",
-  "size": 22612,
+  "sha1": "RDChIgviybjVXmMdZLUBCP6K9Ow=",
+  "sha256": "ZZK0zK8m6c19uMG6hTPyH/QC5ak9l6Fu6+tdPr2gy6c=",
+  "size": 23111,
   "title": "Description Setter",
-  "url": "https://updates.jenkins.io/download/plugins/description-setter/264.v1957f215dcd5/description-setter.hpi",
-  "version": "264.v1957f215dcd5",
+  "url": "https://updates.jenkins.io/download/plugins/description-setter/294.v0e6490a_a_9b_3e/description-setter.hpi",
+  "version": "294.v0e6490a_a_9b_3e",
   "wiki": "https://plugins.jenkins.io/description-setter"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 23, 2026",
   "compatibleSinceVersion": "883",
   "defaultBranch": "master",
   "dependencies": [
@@ -12,6 +12,11 @@
       "name": "commons-lang3-api",
       "optional": false,
       "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
     },
     {
       "name": "azure-credentials",
@@ -50,7 +55,7 @@
     }
   ],
   "excerpt": "Azure plugin to provision and deprovision agents",
-  "gav": "org.jenkins-ci.plugins:azure-vm-agents:1140.vd8b_0133937a_3",
+  "gav": "org.jenkins-ci.plugins:azure-vm-agents:1169.v63d3f241229a_",
   "health": 94,
   "issueTrackers": [
     {
@@ -68,16 +73,16 @@
   ],
   "name": "azure-vm-agents",
   "popularity": 1222,
-  "previousTimestamp": "2026-12-22T11:37:24.00Z",
-  "previousVersion": "1139.v923f09b_370dc",
-  "releaseTimestamp": "2026-12-22T11:48:03.00Z",
+  "previousTimestamp": "2026-12-23T22:47:08.00Z",
+  "previousVersion": "1168.vf2a_8c37a_6a_e6",
+  "releaseTimestamp": "2026-12-23T23:23:48.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/azure-vm-agents-plugin",
-  "sha1": "cXrEQvmi+32qxSP6dZJeLnBPdSw=",
-  "sha256": "Mt8W5XEHAigOentVMghFzSzvGMGbOZO77KkJ2gRflDc=",
-  "size": 1930272,
+  "sha1": "XSnie9M4wj25znRUixA35rN9m+w=",
+  "sha256": "eyEGsynPZq+90dnjzC/bOuuReFW4v8LrpJii5rukCV0=",
+  "size": 2047025,
   "title": "Azure VM Agents",
-  "url": "https://updates.jenkins.io/download/plugins/azure-vm-agents/1140.vd8b_0133937a_3/azure-vm-agents.hpi",
-  "version": "1140.vd8b_0133937a_3",
+  "url": "https://updates.jenkins.io/download/plugins/azure-vm-agents/1169.v63d3f241229a_/azure-vm-agents.hpi",
+  "version": "1169.v63d3f241229a_",
   "wiki": "https://plugins.jenkins.io/azure-vm-agents"
 }

@@ -80,12 +80,12 @@
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1450.v332b_9d8a_c2df"
+      "version": "7.1456.v5eea_17588b_b_4"
     },
     {
       "name": "prism-api",
       "optional": false,
-      "version": "1.30.0-873.v3e6ea_a_57b_3f2"
+      "version": "1.30.0-881.v4b_4e37b_95122"
     },
     {
       "name": "pull-request-monitoring",
@@ -165,7 +165,7 @@
     }
   ],
   "excerpt": "Collects compiler warnings or issues reported by static analysis tools and visualizes the results. It has built-in support for many compilers (cpp, clang, java, ...) and tools (spotbugs, pmd, checkstyle, eslint, phpstan, ...), see the list of <a href=\"https://github.com/jenkinsci/warnings-ng-plugin/blob/main/SUPPORTED-FORMATS.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">supported report formats</a>.",
-  "gav": "io.jenkins.plugins:warnings-ng:13.10558.v8fe05a_78c6b_0",
+  "gav": "io.jenkins.plugins:warnings-ng:13.10563.va_dea_931a_7824",
   "health": 96,
   "issueTrackers": [
     {
@@ -177,16 +177,16 @@
   "labels": [],
   "name": "warnings-ng",
   "popularity": 18389,
-  "previousTimestamp": "2026-12-22T15:22:56.00Z",
-  "previousVersion": "13.10544.v9f667843c03f",
-  "releaseTimestamp": "2026-12-23T00:18:06.00Z",
+  "previousTimestamp": "2026-12-23T00:18:06.00Z",
+  "previousVersion": "13.10558.v8fe05a_78c6b_0",
+  "releaseTimestamp": "2026-12-23T15:42:45.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/warnings-ng-plugin",
-  "sha1": "/mSageH+J6uPF8Q/BG7wRuTFBSg=",
-  "sha256": "G45jG4+edcqrbwjx6bmNG+Jxs2nKGwM+owjGm/VQDh4=",
-  "size": 10986583,
+  "sha1": "P49cM8rkbAyb0Iu59AJVdyDrD/M=",
+  "sha256": "vIV4VwGHI78pHNR1NssYcU+28h9FL3qt23YG8fp+yfs=",
+  "size": 10987319,
   "title": "Warnings",
-  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10558.v8fe05a_78c6b_0/warnings-ng.hpi",
-  "version": "13.10558.v8fe05a_78c6b_0",
+  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10563.va_dea_931a_7824/warnings-ng.hpi",
+  "version": "13.10563.va_dea_931a_7824",
   "wiki": "https://plugins.jenkins.io/warnings-ng"
 }

@@ -1,27 +1,27 @@
 {
-  "buildDate": "Nov 08, 2026",
+  "buildDate": "Dec 23, 2026",
   "compatibleSinceVersion": "2.26",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "ionicons-api",
       "optional": false,
-      "version": "94.vcc3065403257"
+      "version": "113.ve4e1b_0b_09616"
     },
     {
       "name": "workflow-api",
       "optional": false,
-      "version": "1413.v2ff1a_5e720fa_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "724.v538c2362b_dfb_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "workflow-support",
       "optional": false,
-      "version": "1015.v785e5a_b_b_8b_22"
+      "version": "1035.v6a_23b_e298a_5d"
     }
   ],
   "developers": [
@@ -71,7 +71,7 @@
     }
   ],
   "excerpt": "Defines a new job type for pipelines and provides their generic user interface.",
-  "gav": "org.jenkins-ci.plugins.workflow:workflow-job:1624.ve973eb_34e031",
+  "gav": "org.jenkins-ci.plugins.workflow:workflow-job:1626.v2e72c026901f",
   "health": 100,
   "issueTrackers": [
     {
@@ -86,16 +86,16 @@
   ],
   "name": "workflow-job",
   "popularity": 225256,
-  "previousTimestamp": "2026-10-26T15:37:56.00Z",
-  "previousVersion": "1622.vc41c189cb_e5f",
-  "releaseTimestamp": "2026-11-08T22:11:39.00Z",
-  "requiredCore": "2.568.1",
+  "previousTimestamp": "2026-11-08T22:11:39.00Z",
+  "previousVersion": "1624.ve973eb_34e031",
+  "releaseTimestamp": "2026-12-23T11:20:25.00Z",
+  "requiredCore": "2.596",
   "scm": "https://github.com/jenkinsci/workflow-job-plugin",
-  "sha1": "XhwgPT/8oQC6Iwxw0W57/b8ypvE=",
-  "sha256": "f7274giNgPsf14BzMheeh5ocToX/CKfnuUW6nURw+7A=",
-  "size": 138581,
+  "sha1": "AwPUcB+sw5DqjdrQlo022FVkGoE=",
+  "sha256": "fhTwXMTs5OlsIo/SWDiU/1GQX+0gUKe9oLNf48F++do=",
+  "size": 138663,
   "title": "Pipeline: Job",
-  "url": "https://updates.jenkins.io/download/plugins/workflow-job/1624.ve973eb_34e031/workflow-job.hpi",
-  "version": "1624.ve973eb_34e031",
+  "url": "https://updates.jenkins.io/download/plugins/workflow-job/1626.v2e72c026901f/workflow-job.hpi",
+  "version": "1626.v2e72c026901f",
   "wiki": "https://plugins.jenkins.io/workflow-job"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -20,32 +20,32 @@
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.18.0-98.v3a_674c06072d"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "commons-text-api",
       "optional": false,
-      "version": "1.13.1-176.v74d88f22034b_"
+      "version": "1.15.0-218.va_61573470393"
     },
     {
       "name": "ionicons-api",
       "optional": false,
-      "version": "88.va_4187cb_eddf1"
+      "version": "113.ve4e1b_0b_09616"
     },
     {
       "name": "workflow-api",
       "optional": true,
-      "version": "1373.v7b_813f10efa_b_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-job",
       "optional": true,
-      "version": "1540.v295eccc9778f"
+      "version": "1624.ve973eb_34e031"
     },
     {
       "name": "workflow-step-api",
       "optional": true,
-      "version": "704.ve4f0967e98fa_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "apache-httpcomponents-client-4-api",
@@ -55,57 +55,57 @@
     {
       "name": "cloudbees-folder",
       "optional": true,
-      "version": "6.1026.ve06dfa_cf31c3"
+      "version": "6.1107.v31f8955765c8"
     },
     {
       "name": "credentials",
       "optional": true,
-      "version": "1415.v831096eb_5534"
+      "version": "1525.va_cb_e1fa_4cc2a_"
     },
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.18.3-402.v74c4eb_f122b_2"
+      "version": "2.22.4-449.v4ee9f4ec4123"
     },
     {
       "name": "matrix-auth",
       "optional": true,
-      "version": "3.2.6"
+      "version": "3.3"
     },
     {
       "name": "matrix-project",
       "optional": false,
-      "version": "849.v0cd64ed7e531"
+      "version": "954.v656d2cf610c4"
     },
     {
       "name": "metrics",
       "optional": false,
-      "version": "4.2.32-476.v5042e1c1edd7"
+      "version": "4.2.37-494.v06f9a_939d33a_"
     },
     {
       "name": "scm-api",
       "optional": true,
-      "version": "704.v3ce5c542825a_"
+      "version": "732.v830c71a_cfed3"
     },
     {
       "name": "script-security",
       "optional": true,
-      "version": "1373.vb_b_4a_a_c26fa_00"
+      "version": "1436.1438.v3dc5ef7d16f2"
     },
     {
       "name": "slack",
       "optional": true,
-      "version": "761.v2a_8770f0d169"
+      "version": "858.v07590e07ffa_e"
     },
     {
       "name": "structs",
       "optional": true,
-      "version": "350.v3b_30f09f2363"
+      "version": "362.va_b_695ef4fdf9"
     },
     {
       "name": "token-macro",
       "optional": true,
-      "version": "444.v52de7e9c573d"
+      "version": "477.vd4f0dc3cb_cf1"
     }
   ],
   "developers": [
@@ -119,7 +119,7 @@
     }
   ],
   "excerpt": "Jenkins Build Failure Analyzer. This plugin scans build logs and other files in the workspace for recognised patterns of known causes to build failures, and displays them on the build page for quicker recognition of why the build failed.",
-  "gav": "com.sonyericsson.jenkins.plugins.bfa:build-failure-analyzer:3.908.vb_edfd8e723a_4",
+  "gav": "com.sonyericsson.jenkins.plugins.bfa:build-failure-analyzer:3.920.vfd77e1ec5269",
   "health": 97,
   "issueTrackers": [
     {
@@ -134,16 +134,16 @@
   ],
   "name": "build-failure-analyzer",
   "popularity": 5325,
-  "previousTimestamp": "2026-08-09T00:00:42.00Z",
-  "previousVersion": "3.889.vda_d3b_30435fc",
-  "releaseTimestamp": "2026-12-22T10:35:48.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2026-12-22T10:35:48.00Z",
+  "previousVersion": "3.908.vb_edfd8e723a_4",
+  "releaseTimestamp": "2026-12-23T12:58:12.00Z",
+  "requiredCore": "2.596",
   "scm": "https://github.com/jenkinsci/build-failure-analyzer-plugin",
-  "sha1": "avX8OCIyY+Fe07AmxGvarUzVps0=",
-  "sha256": "gOQQ+txGXLZxFkP6BqTJ+cW9xvcCHHL75sQqYpfBukI=",
-  "size": 2806851,
+  "sha1": "2vWEL68XEqW2GOe8D1N2+EPT4dE=",
+  "sha256": "vTyG7h4HyuAefI9Y6eZzAv7IUC37BHV6bYP3dqxpv2w=",
+  "size": 2815140,
   "title": "Build Failure Analyzer",
-  "url": "https://updates.jenkins.io/download/plugins/build-failure-analyzer/3.908.vb_edfd8e723a_4/build-failure-analyzer.hpi",
-  "version": "3.908.vb_edfd8e723a_4",
+  "url": "https://updates.jenkins.io/download/plugins/build-failure-analyzer/3.920.vfd77e1ec5269/build-failure-analyzer.hpi",
+  "version": "3.920.vfd77e1ec5269",
   "wiki": "https://plugins.jenkins.io/build-failure-analyzer"
 }

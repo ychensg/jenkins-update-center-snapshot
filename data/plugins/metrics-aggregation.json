@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -45,7 +45,7 @@
     {
       "name": "prism-api",
       "optional": false,
-      "version": "1.30.0-873.v3e6ea_a_57b_3f2"
+      "version": "1.30.0-881.v4b_4e37b_95122"
     },
     {
       "name": "workflow-api",
@@ -79,7 +79,7 @@
     }
   ],
   "excerpt": "Collects the metrics of different sources (coverage, static analysis, source control) and visualizes them.",
-  "gav": "io.jenkins.plugins:metrics-aggregation:2.292.ve09802472582",
+  "gav": "io.jenkins.plugins:metrics-aggregation:2.296.v2a_494df8a_172",
   "health": 96,
   "issueTrackers": [
     {
@@ -91,16 +91,16 @@
   "labels": [],
   "name": "metrics-aggregation",
   "popularity": 36,
-  "previousTimestamp": "2026-12-22T22:52:51.00Z",
-  "previousVersion": "2.286.v644ce3500245",
-  "releaseTimestamp": "2026-12-22T23:53:16.00Z",
+  "previousTimestamp": "2026-12-22T23:53:16.00Z",
+  "previousVersion": "2.292.ve09802472582",
+  "releaseTimestamp": "2026-12-23T14:47:56.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
-  "sha1": "WFG96XKgFtc3tmW7tqAqX50W5Wc=",
-  "sha256": "5Duk9zAIqyxWhUmnkCx5+QPJZRtc0BecpTeSglVa7Fw=",
-  "size": 187085,
+  "sha1": "dF2qLAn3GdA4CIbnWATW8sPA3MI=",
+  "sha256": "5u+Pcj7JFN2lrgTnJfmChKFb37xmAebH3HrVyhT1KB4=",
+  "size": 189165,
   "title": "Metrics Aggregation",
-  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.292.ve09802472582/metrics-aggregation.hpi",
-  "version": "2.292.ve09802472582",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.296.v2a_494df8a_172/metrics-aggregation.hpi",
+  "version": "2.296.v2a_494df8a_172",
   "wiki": "https://plugins.jenkins.io/metrics-aggregation"
 }

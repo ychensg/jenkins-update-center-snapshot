@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jul 30, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -32,7 +32,7 @@
     }
   ],
   "excerpt": "Pipeline Maven Plugin API",
-  "gav": "org.jenkins-ci.plugins:pipeline-maven-api:1760.v9a_a_e6dcb_0444",
+  "gav": "org.jenkins-ci.plugins:pipeline-maven-api:1835.v2433f03c9e20",
   "health": 97,
   "labels": [
     "maven",
@@ -40,16 +40,16 @@
   ],
   "name": "pipeline-maven-api",
   "popularity": 17643,
-  "previousTimestamp": "2026-06-05T13:56:11.00Z",
-  "previousVersion": "1735.v63b_5b_1b_d25d9",
-  "releaseTimestamp": "2026-07-30T22:20:21.00Z",
+  "previousTimestamp": "2026-07-30T22:20:21.00Z",
+  "previousVersion": "1760.v9a_a_e6dcb_0444",
+  "releaseTimestamp": "2026-12-23T19:03:33.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/pipeline-maven-plugin",
-  "sha1": "D4/akbc3IIjq6Ob3xT1cBsURLJI=",
-  "sha256": "x7gKrElFcH9Dvd+FcA3w5WxXeRTFK/D+D/XIw3EP+Bg=",
-  "size": 30339,
+  "sha1": "bykFyouiQZ3Swm6Sd8f2sJW9Y3Y=",
+  "sha256": "P5TncL+6lUUzrT0fttKXN31OnC52Pf0Ynm+CDT5fQys=",
+  "size": 30307,
   "title": "Pipeline Maven Plugin API",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-maven-api/1760.v9a_a_e6dcb_0444/pipeline-maven-api.hpi",
-  "version": "1760.v9a_a_e6dcb_0444",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-maven-api/1835.v2433f03c9e20/pipeline-maven-api.hpi",
+  "version": "1835.v2433f03c9e20",
   "wiki": "https://plugins.jenkins.io/pipeline-maven-api"
 }

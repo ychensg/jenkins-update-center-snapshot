@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 29, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -48,7 +48,7 @@
     }
   ],
   "excerpt": "This plugin connects Jenkins with Ansible Tower",
-  "gav": "org.jenkins-ci.plugins:ansible-tower:285.v0b_41384edc40",
+  "gav": "org.jenkins-ci.plugins:ansible-tower:289.v5061d7168b_56",
   "health": 100,
   "issueTrackers": [
     {
@@ -60,16 +60,16 @@
   "labels": [],
   "name": "ansible-tower",
   "popularity": 2356,
-  "previousTimestamp": "2026-09-18T01:36:12.00Z",
-  "previousVersion": "245.v03f8918b_0a_d2",
-  "releaseTimestamp": "2026-11-29T14:44:37.00Z",
+  "previousTimestamp": "2026-11-29T14:44:37.00Z",
+  "previousVersion": "285.v0b_41384edc40",
+  "releaseTimestamp": "2026-12-23T09:36:39.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/ansible-tower-plugin",
-  "sha1": "aRyIVRg5yGlTbtHvXHdEnRSmaHk=",
-  "sha256": "GGFSiqv9gCLi4ASVW7DjxJ7KvV5GV7TLyp6CBBcWAMM=",
-  "size": 142000,
+  "sha1": "C31O3PaWtFPQTIY0Nivzv6OlfRU=",
+  "sha256": "2Si1Knh0euoTws9/XSHskrmHZGTxkAzN+CZpY4loJi8=",
+  "size": 142374,
   "title": "Ansible Tower",
-  "url": "https://updates.jenkins.io/download/plugins/ansible-tower/285.v0b_41384edc40/ansible-tower.hpi",
-  "version": "285.v0b_41384edc40",
+  "url": "https://updates.jenkins.io/download/plugins/ansible-tower/289.v5061d7168b_56/ansible-tower.hpi",
+  "version": "289.v5061d7168b_56",
   "wiki": "https://plugins.jenkins.io/ansible-tower"
 }

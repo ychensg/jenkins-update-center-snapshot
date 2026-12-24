@@ -1,7 +1,12 @@
 {
-  "buildDate": "Oct 10, 2026",
+  "buildDate": "Dec 23, 2026",
   "defaultBranch": "master",
   "dependencies": [
+    {
+      "name": "apache-httpcomponents-client-5-api",
+      "optional": false,
+      "version": "5.6-183.ve5a_8a_b_e71e59"
+    },
     {
       "name": "configuration-as-code",
       "optional": true,
@@ -70,7 +75,7 @@
     }
   ],
   "excerpt": "Swarm Agents Cloud plugin provisions Jenkins agents on a Docker Swarm cluster. Features: WebSocket-based agent connectionsReal-time cluster monitoringConfiguration as Code (JCasC) supportResource constraints (CPU, memory limits)Volume and bind mountsPlacement constraintsPer-template instance limits",
-  "gav": "io.jenkins.plugins:swarm-agents-cloud:1.0.90",
+  "gav": "io.jenkins.plugins:swarm-agents-cloud:1.0.92",
   "health": 100,
   "issueTrackers": [
     {
@@ -82,16 +87,16 @@
   "labels": [],
   "name": "swarm-agents-cloud",
   "popularity": 20,
-  "previousTimestamp": "2026-08-27T18:42:12.00Z",
-  "previousVersion": "1.0.89",
-  "releaseTimestamp": "2026-10-10T12:35:16.00Z",
+  "previousTimestamp": "2026-10-10T12:35:16.00Z",
+  "previousVersion": "1.0.90",
+  "releaseTimestamp": "2026-12-23T15:43:05.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/swarm-agents-cloud-plugin",
-  "sha1": "0ROUJTwWpC4bXQ0hQQxMUtc2C9E=",
-  "sha256": "Rc3gPWFoKmdCj9RanD4K/XL39CslcLMuqZ5Jo2YrIiM=",
-  "size": 177946,
+  "sha1": "7A+56Rm2Y2/gmBBgqY9fFRjgX7Y=",
+  "sha256": "66GYx4p06EKoyeWTJQPGX/XgCZzcb1+sGAmiDmA5wts=",
+  "size": 191800,
   "title": "Swarm Agents Cloud",
-  "url": "https://updates.jenkins.io/download/plugins/swarm-agents-cloud/1.0.90/swarm-agents-cloud.hpi",
-  "version": "1.0.90",
+  "url": "https://updates.jenkins.io/download/plugins/swarm-agents-cloud/1.0.92/swarm-agents-cloud.hpi",
+  "version": "1.0.92",
   "wiki": "https://plugins.jenkins.io/swarm-agents-cloud"
 }

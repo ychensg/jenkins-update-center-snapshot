@@ -49,6 +49,10 @@
     },
     {
       "developerId": "mPokornyETM"
+    },
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas Chippagiri"
     }
   ],
   "excerpt": "Adds a build step to copy artifacts from another project.",

@@ -1,41 +1,46 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "rebuild",
       "optional": true,
-      "version": "338.va_0a_b_50e29397"
+      "version": "344.v805899551b_13"
     },
     {
       "name": "caffeine-api",
       "optional": false,
-      "version": "3.2.0-166.v72a_6d74b_870f"
+      "version": "3.3.1-214.v18eb_56b_34920"
+    },
+    {
+      "name": "commons-lang3-api",
+      "optional": false,
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "gson-api",
       "optional": false,
-      "version": "2.13.1-139.v4569c2ef303f"
+      "version": "2.15.0-212.v085f60a_8093b_"
     },
     {
       "name": "ionicons-api",
       "optional": false,
-      "version": "88.va_4187cb_eddf1"
+      "version": "94.vcc3065403257"
     },
     {
       "name": "configuration-as-code",
       "optional": true,
-      "version": "1963.v24e046127a_3f"
+      "version": "2153.v419360f1db_66"
     },
     {
       "name": "workflow-api",
       "optional": true,
-      "version": "1373.v7b_813f10efa_b_"
+      "version": "1429.v7a_1b_efb_a_f7c5"
     },
     {
       "name": "workflow-step-api",
       "optional": true,
-      "version": "704.ve4f0967e98fa_"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "apache-httpcomponents-client-4-api",
@@ -45,22 +50,22 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1415.v831096eb_5534"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "git-client",
       "optional": true,
-      "version": "6.1.3"
+      "version": "6.7.1"
     },
     {
       "name": "git",
       "optional": true,
-      "version": "5.7.0"
+      "version": "5.11.0"
     },
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.18.3-402.v74c4eb_f122b_2"
+      "version": "2.22.4-449.v4ee9f4ec4123"
     },
     {
       "name": "jsch",
@@ -75,17 +80,17 @@
     {
       "name": "scm-api",
       "optional": false,
-      "version": "704.v3ce5c542825a_"
+      "version": "732.v830c71a_cfed3"
     },
     {
       "name": "ssh-credentials",
       "optional": false,
-      "version": "359.v2191c4cf635f"
+      "version": "372.va_250881b_08cd"
     },
     {
       "name": "support-core",
       "optional": true,
-      "version": "1739.v0d10c0a_57cb_e"
+      "version": "1876.va_195a_b_645f3f"
     }
   ],
   "developers": [
@@ -99,7 +104,7 @@
     }
   ],
   "excerpt": "This plugin integrates with <a href=\"http://code.google.com/p/gerrit/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> code review.",
-  "gav": "com.sonyericsson.hudson.plugins.gerrit:gerrit-trigger:3.2015.vcffb_20a_282fe",
+  "gav": "com.sonyericsson.hudson.plugins.gerrit:gerrit-trigger:3.2027.vfd5617e38292",
   "health": 94,
   "issueTrackers": [
     {
@@ -113,16 +118,16 @@
   ],
   "name": "gerrit-trigger",
   "popularity": 5716,
-  "previousTimestamp": "2026-12-15T12:01:09.00Z",
-  "previousVersion": "3.2014.v08db_4ed6b_a_3b_",
-  "releaseTimestamp": "2026-12-22T10:28:44.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2026-12-22T10:28:44.00Z",
+  "previousVersion": "3.2015.vcffb_20a_282fe",
+  "releaseTimestamp": "2026-12-24T00:18:58.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/gerrit-trigger-plugin",
-  "sha1": "HS7lvEHLegHmb/1e0eNTOdgXhbs=",
-  "sha256": "r3hhW4cLtg6rPov4v5p/yFwx3HvJQELpTIFA+Ix9e00=",
-  "size": 1959578,
+  "sha1": "lfTDsi0H8KIgaz56E1pWwa9ThkI=",
+  "sha256": "4W2PO0Z7SFn/apwMcm91CgHLDY9s/gluvAMjjbcoFEg=",
+  "size": 684280,
   "title": "Gerrit Trigger",
-  "url": "https://updates.jenkins.io/download/plugins/gerrit-trigger/3.2015.vcffb_20a_282fe/gerrit-trigger.hpi",
-  "version": "3.2015.vcffb_20a_282fe",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-trigger/3.2027.vfd5617e38292/gerrit-trigger.hpi",
+  "version": "3.2027.vfd5617e38292",
   "wiki": "https://plugins.jenkins.io/gerrit-trigger"
 }

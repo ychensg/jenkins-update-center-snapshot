@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 12, 2026",
+  "buildDate": "Dec 23, 2026",
   "compatibleSinceVersion": "1.28",
   "defaultBranch": "master",
   "dependencies": [
@@ -21,7 +21,7 @@
     {
       "name": "json-api",
       "optional": false,
-      "version": "20260814-226.v20f9685d642c"
+      "version": "20261213-235.v45ea_a_9ef118b_"
     },
     {
       "name": "nimbus-jose-jwt-api",
@@ -63,7 +63,7 @@
     }
   ],
   "excerpt": "This plugin allows configuration of Jenkins based on human-readable declarative configuration files.",
-  "gav": "io.jenkins:configuration-as-code:2160.v83dd55ee0c65",
+  "gav": "io.jenkins:configuration-as-code:2165.vcf993974c8eb_",
   "health": 100,
   "issueTrackers": [
     {
@@ -77,16 +77,16 @@
   ],
   "name": "configuration-as-code",
   "popularity": 36592,
-  "previousTimestamp": "2026-12-11T22:02:56.00Z",
-  "previousVersion": "2159.v4a_925a_cdd76d",
-  "releaseTimestamp": "2026-12-12T12:52:31.00Z",
+  "previousTimestamp": "2026-12-12T12:52:31.00Z",
+  "previousVersion": "2160.v83dd55ee0c65",
+  "releaseTimestamp": "2026-12-23T10:41:56.00Z",
   "requiredCore": "2.580.1",
   "scm": "https://github.com/jenkinsci/configuration-as-code-plugin",
-  "sha1": "i+Va3jWWQZSdkaioYnCHxAlsCUg=",
-  "sha256": "uj8frUXCtRTTWbrCJ/VNjOzeodfH+kFYzA+2njNGOZw=",
-  "size": 1309207,
+  "sha1": "OIH+Q2eFDZ2NzoQvN8nh+CQSUT0=",
+  "sha256": "Ixd6k6IZlcvymy5+M6M2WaUF4mWx4YyteUzynU/C6gg=",
+  "size": 1309244,
   "title": "Configuration as Code",
-  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2160.v83dd55ee0c65/configuration-as-code.hpi",
-  "version": "2160.v83dd55ee0c65",
+  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2165.vcf993974c8eb_/configuration-as-code.hpi",
+  "version": "2165.vcf993974c8eb_",
   "wiki": "https://plugins.jenkins.io/configuration-as-code"
 }

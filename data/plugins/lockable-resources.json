@@ -72,6 +72,10 @@
     {
       "developerId": "g3n35i5",
       "name": "Jan-Frederik Schmidt"
+    },
+    {
+      "developerId": "lakshyabagani",
+      "name": "Lakshya"
     }
   ],
   "excerpt": "This plugin allows to define external resources (such as printers, phones, computers) that can be locked by builds. If a build requires an external resource which is already locked, it will wait for the resource to be free.",
