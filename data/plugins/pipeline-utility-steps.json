@@ -1,5 +1,5 @@
 {
-  "buildDate": "May 10, 2026",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -55,7 +55,7 @@
     }
   ],
   "excerpt": "Utility steps for pipeline jobs.",
-  "gav": "org.jenkins-ci.plugins:pipeline-utility-steps:3.810.va_7672d206740",
+  "gav": "org.jenkins-ci.plugins:pipeline-utility-steps:3.816.va_79220a_c9111",
   "health": 96,
   "issueTrackers": [
     {
@@ -71,16 +71,16 @@
   ],
   "name": "pipeline-utility-steps",
   "popularity": 57942,
-  "previousTimestamp": "2025-09-24T14:10:11.00Z",
-  "previousVersion": "2.20.0",
-  "releaseTimestamp": "2026-05-10T19:05:56.00Z",
+  "previousTimestamp": "2026-05-10T19:05:56.00Z",
+  "previousVersion": "3.810.va_7672d206740",
+  "releaseTimestamp": "2026-12-24T14:57:34.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/pipeline-utility-steps-plugin",
-  "sha1": "6B0gRV6iJfLnQOPwjMUAEvCybzg=",
-  "sha256": "4YizJy3W37AlDHlhsBag44UnoKIjb14l/IxQZSWCCYw=",
-  "size": 1346560,
+  "sha1": "JIfLkbLeUpX3qJInLgafbc1IAY4=",
+  "sha256": "AlKDAV41gl3VPAkHBeeGm5N8gW5vRpAQfD4549iqBno=",
+  "size": 1346579,
   "title": "Pipeline Utility Steps",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-utility-steps/3.810.va_7672d206740/pipeline-utility-steps.hpi",
-  "version": "3.810.va_7672d206740",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-utility-steps/3.816.va_79220a_c9111/pipeline-utility-steps.hpi",
+  "version": "3.816.va_79220a_c9111",
   "wiki": "https://plugins.jenkins.io/pipeline-utility-steps"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 10, 2026",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -45,7 +45,7 @@
     }
   ],
   "excerpt": "Provision Jenkins agents as Proxmox VE virtual machines.",
-  "gav": "io.jenkins.plugins:proxmox-cloud:126.v1ef8f85648ef",
+  "gav": "io.jenkins.plugins:proxmox-cloud:142.v4dd917e5fc15",
   "health": 100,
   "issueTrackers": [
     {
@@ -61,16 +61,16 @@
   ],
   "name": "proxmox-cloud",
   "popularity": 0,
-  "previousTimestamp": "2026-08-30T05:47:47.00Z",
-  "previousVersion": "107.v4edf8d6720a_f",
-  "releaseTimestamp": "2026-12-10T21:22:34.00Z",
+  "previousTimestamp": "2026-12-10T21:22:34.00Z",
+  "previousVersion": "126.v1ef8f85648ef",
+  "releaseTimestamp": "2026-12-24T12:51:10.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/proxmox-cloud-plugin",
-  "sha1": "YUnsosZ5+OYINQKmi/OFVl+F1io=",
-  "sha256": "V4hRYq9ByvDPUQtJyIOhijwDD6QwPIwlAg/0+j8dMwU=",
-  "size": 206823,
+  "sha1": "8a8GHh5acgY0lul7pP78WT5eExU=",
+  "sha256": "D9C6gUn3J6p8qU5MIDf5D9QLkYHd/hmm6Uq1Wk5+F3Q=",
+  "size": 221650,
   "title": "Proxmox Cloud",
-  "url": "https://updates.jenkins.io/download/plugins/proxmox-cloud/126.v1ef8f85648ef/proxmox-cloud.hpi",
-  "version": "126.v1ef8f85648ef",
+  "url": "https://updates.jenkins.io/download/plugins/proxmox-cloud/142.v4dd917e5fc15/proxmox-cloud.hpi",
+  "version": "142.v4dd917e5fc15",
   "wiki": "https://plugins.jenkins.io/proxmox-cloud"
 }

@@ -6,10 +6,6 @@
     {
       "developerId": "oleg_nenashev",
       "name": "Oleg Nenashev"
-    },
-    {
-      "developerId": "notmyfault",
-      "name": "Alexander Brandes"
     }
   ],
   "excerpt": "Stores shared logic for Environment Injection management in Jenkins. It is being used in plugins like <a href=\"https://plugins.jenkins.io/envinject\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EnvInject Plugin</a>.",

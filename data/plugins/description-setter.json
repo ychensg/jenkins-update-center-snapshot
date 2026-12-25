@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 24, 2026",
+  "buildDate": "Dec 25, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -10,11 +10,8 @@
   ],
   "developers": [
     {
-      "developerId": "madhvansh"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
+      "developerId": "madhvansh",
+      "name": "Madhvansh"
     },
     {
       "developerId": "michael1010",
@@ -22,7 +19,7 @@
     }
   ],
   "excerpt": "This plugin sets the description for each build, based upon a <a href=\"http://java.sun.com/j2se/1.5.0/docs/api/java/util/regex/Pattern.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">RegEx</a> test of the build log file.",
-  "gav": "org.jenkins-ci.plugins:description-setter:294.v0e6490a_a_9b_3e",
+  "gav": "org.jenkins-ci.plugins:description-setter:295.v2078e8b_b_9fde",
   "health": 100,
   "issueTrackers": [
     {
@@ -36,16 +33,16 @@
   ],
   "name": "description-setter",
   "popularity": 7968,
-  "previousTimestamp": "2026-12-23T14:42:05.00Z",
-  "previousVersion": "293.ve029b_e47f7b_c",
-  "releaseTimestamp": "2026-12-24T03:07:37.00Z",
+  "previousTimestamp": "2026-12-24T03:07:37.00Z",
+  "previousVersion": "294.v0e6490a_a_9b_3e",
+  "releaseTimestamp": "2026-12-25T03:10:34.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/description-setter-plugin",
-  "sha1": "RDChIgviybjVXmMdZLUBCP6K9Ow=",
-  "sha256": "ZZK0zK8m6c19uMG6hTPyH/QC5ak9l6Fu6+tdPr2gy6c=",
-  "size": 23111,
+  "sha1": "5X/U05/efbDB5XisIVQMQP6Ve5w=",
+  "sha256": "S8W2RlBYnNMsdreCq+HRaZfs0WK2mhryh7rXs+y8cJU=",
+  "size": 24161,
   "title": "Description Setter",
-  "url": "https://updates.jenkins.io/download/plugins/description-setter/294.v0e6490a_a_9b_3e/description-setter.hpi",
-  "version": "294.v0e6490a_a_9b_3e",
+  "url": "https://updates.jenkins.io/download/plugins/description-setter/295.v2078e8b_b_9fde/description-setter.hpi",
+  "version": "295.v2078e8b_b_9fde",
   "wiki": "https://plugins.jenkins.io/description-setter"
 }

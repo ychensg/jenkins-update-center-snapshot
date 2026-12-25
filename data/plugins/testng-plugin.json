@@ -1,16 +1,16 @@
 {
-  "buildDate": "Jan 16, 2026",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.19.0-104.v12125f33a_255"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
     },
     {
       "name": "junit",
       "optional": false,
-      "version": "1355.v45e2ea_65863c"
+      "version": "1458.v38661c0638e2"
     }
   ],
   "developers": [
@@ -28,7 +28,7 @@
     }
   ],
   "excerpt": "This plugin integrates <a href=\"http://testng.org/doc/documentation-main.html#logging-xml-reports\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestNG test reports</a> to Jenkins.",
-  "gav": "org.jenkins-ci.plugins:testng-plugin:981.v1dc64d227855",
+  "gav": "org.jenkins-ci.plugins:testng-plugin:991.v2f4974dc2727",
   "health": 80,
   "issueTrackers": [
     {
@@ -46,16 +46,16 @@
   ],
   "name": "testng-plugin",
   "popularity": 5909,
-  "previousTimestamp": "2026-01-01T18:04:57.00Z",
-  "previousVersion": "980.v6d04f0a_e3741",
-  "releaseTimestamp": "2026-01-16T19:59:09.00Z",
-  "requiredCore": "2.492.3",
+  "previousTimestamp": "2026-01-16T19:59:09.00Z",
+  "previousVersion": "981.v1dc64d227855",
+  "releaseTimestamp": "2026-12-24T17:07:20.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/testng-plugin-plugin",
-  "sha1": "u7Xr9mCuIEKhZk1lTR1a4vnprTE=",
-  "sha256": "1smJTS6eSDXUPxTZ8AwVqNe9mjW4b82lF9z2tVt4wEM=",
-  "size": 129606,
+  "sha1": "CNW7Nv5eSVjINYvM+KQds1sQFj0=",
+  "sha256": "dl+qpmboh6XiAA1mI2nlGP6Q7WmuaAkAZZ3QU1IEz9g=",
+  "size": 129848,
   "title": "TestNG Results",
-  "url": "https://updates.jenkins.io/download/plugins/testng-plugin/981.v1dc64d227855/testng-plugin.hpi",
-  "version": "981.v1dc64d227855",
+  "url": "https://updates.jenkins.io/download/plugins/testng-plugin/991.v2f4974dc2727/testng-plugin.hpi",
+  "version": "991.v2f4974dc2727",
   "wiki": "https://plugins.jenkins.io/testng-plugin"
 }

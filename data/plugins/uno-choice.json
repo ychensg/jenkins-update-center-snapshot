@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 12, 2026",
+  "buildDate": "Dec 24, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -41,8 +41,8 @@
     }
   ],
   "excerpt": "This plug-in provides additional parameter types for jobs, that allow you to cascade changes and render images or other HTML elements instead of the traditional parameter.",
-  "gav": "org.biouno:uno-choice:2.8.11",
-  "health": 97,
+  "gav": "org.biouno:uno-choice:2.8.12",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/active-choices-plugin/issues/new/choose",
@@ -56,16 +56,16 @@
   ],
   "name": "uno-choice",
   "popularity": 40847,
-  "previousTimestamp": "2026-08-25T19:33:55.00Z",
-  "previousVersion": "2.8.10",
-  "releaseTimestamp": "2026-10-12T19:41:33.00Z",
+  "previousTimestamp": "2026-10-12T19:41:33.00Z",
+  "previousVersion": "2.8.11",
+  "releaseTimestamp": "2026-12-24T15:37:13.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/active-choices-plugin",
-  "sha1": "vXCYvsiowGJpEEWic2UwYwyMqhU=",
-  "sha256": "PSo4e8NWb6HDSbMhbWl6Q5x4RIsKOQ7ayHZDFM2IQfI=",
-  "size": 100204,
+  "sha1": "wt4ZykqrBkSgT1Fj05aUicX3vuM=",
+  "sha256": "+o0vgQjO780aafxKmBPBeH/3nWfRz6ovghnezDQ2p00=",
+  "size": 104066,
   "title": "Active Choices",
-  "url": "https://updates.jenkins.io/download/plugins/uno-choice/2.8.11/uno-choice.hpi",
-  "version": "2.8.11",
+  "url": "https://updates.jenkins.io/download/plugins/uno-choice/2.8.12/uno-choice.hpi",
+  "version": "2.8.12",
   "wiki": "https://plugins.jenkins.io/uno-choice"
 }

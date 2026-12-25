@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 23, 2026",
+  "buildDate": "Dec 24, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -46,7 +46,7 @@
     }
   ],
   "excerpt": "This plugin adds the embeddable build status badge to Jenkins so that you can easily hyperlink/show your build status from elsewhere.",
-  "gav": "org.jenkins-ci.plugins:embeddable-build-status:671.v129e4d294b_91",
+  "gav": "org.jenkins-ci.plugins:embeddable-build-status:672.vd90b_f6575832",
   "health": 100,
   "issueTrackers": [
     {
@@ -60,16 +60,16 @@
   ],
   "name": "embeddable-build-status",
   "popularity": 11862,
-  "previousTimestamp": "2026-08-25T03:23:53.00Z",
-  "previousVersion": "666.vcb_0de9eb_43d8",
-  "releaseTimestamp": "2026-12-23T20:18:34.00Z",
+  "previousTimestamp": "2026-12-23T20:18:34.00Z",
+  "previousVersion": "671.v129e4d294b_91",
+  "releaseTimestamp": "2026-12-24T14:13:27.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/embeddable-build-status-plugin",
-  "sha1": "ERNnMPBeWZIiFES2Z/DOW/OIN+A=",
-  "sha256": "B6+M3yVCY+xBWPs4QB1aRAj559MrUv+Q4OxZJtTqsKk=",
-  "size": 89953,
+  "sha1": "E36j6XJFQBQ5TvpX3beJI6Yk0EQ=",
+  "sha256": "RlG3L5Thj5qLlifIt3VO1zN4ZhOfvSjn++p6LI5T02U=",
+  "size": 89991,
   "title": "Embeddable Build Status",
-  "url": "https://updates.jenkins.io/download/plugins/embeddable-build-status/671.v129e4d294b_91/embeddable-build-status.hpi",
-  "version": "671.v129e4d294b_91",
+  "url": "https://updates.jenkins.io/download/plugins/embeddable-build-status/672.vd90b_f6575832/embeddable-build-status.hpi",
+  "version": "672.vd90b_f6575832",
   "wiki": "https://plugins.jenkins.io/embeddable-build-status"
 }
