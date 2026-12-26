@@ -20,7 +20,7 @@
   ],
   "excerpt": "Log Flow Visualizer plugin for viewing log marks created by the user.",
   "gav": "io.jenkins.plugins:log-flow-visualizer:1.1",
-  "health": 97,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/log-flow-visualizer-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 24, 2026",
+  "buildDate": "Dec 25, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -31,7 +31,7 @@
     }
   ],
   "excerpt": "${%Description}",
-  "gav": "org.jenkins-ci.plugins:summary_report:161.v773617474776",
+  "gav": "org.jenkins-ci.plugins:summary_report:163.v53275820800b_",
   "health": 75,
   "issueTrackers": [
     {
@@ -45,16 +45,16 @@
   ],
   "name": "summary_report",
   "popularity": 1248,
-  "previousTimestamp": "2026-12-23T10:40:51.00Z",
-  "previousVersion": "159.v3d654fc62143",
-  "releaseTimestamp": "2026-12-24T02:45:54.00Z",
+  "previousTimestamp": "2026-12-24T02:45:54.00Z",
+  "previousVersion": "161.v773617474776",
+  "releaseTimestamp": "2026-12-25T19:13:45.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/summary_report-plugin",
-  "sha1": "NNSMochNt2d4EBxaKgkkWM2t04Q=",
-  "sha256": "QSRzrfbZV6Z4Xn/s3vk2nTwHeMx50XEwZpeUTwQe+oo=",
-  "size": 77645,
+  "sha1": "ZhjhhX7hHAgcKjrmoIuZ/AVL9o0=",
+  "sha256": "hzex0Tcyzbm80mHMM5tGxH8jQcl5LclI+hkZAZUF+Kg=",
+  "size": 79286,
   "title": "Summary Display",
-  "url": "https://updates.jenkins.io/download/plugins/summary_report/161.v773617474776/summary_report.hpi",
-  "version": "161.v773617474776",
+  "url": "https://updates.jenkins.io/download/plugins/summary_report/163.v53275820800b_/summary_report.hpi",
+  "version": "163.v53275820800b_",
   "wiki": "https://plugins.jenkins.io/summary_report"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 25, 2026",
+  "buildDate": "Dec 26, 2026",
   "compatibleSinceVersion": "1.81",
   "defaultBranch": "master",
   "dependencies": [
@@ -69,7 +69,7 @@
     }
   ],
   "excerpt": "This plugin allows Jobs and Views to be defined via DSLs",
-  "gav": "org.jenkins-ci.plugins:job-dsl:3769.v773522c3e505",
+  "gav": "org.jenkins-ci.plugins:job-dsl:3774.va_c9d25762431",
   "health": 80,
   "issueTrackers": [
     {
@@ -84,16 +84,16 @@
   ],
   "name": "job-dsl",
   "popularity": 33665,
-  "previousTimestamp": "2026-12-25T00:59:40.00Z",
-  "previousVersion": "3768.vd62296a_0e79e",
-  "releaseTimestamp": "2026-12-25T03:49:26.00Z",
+  "previousTimestamp": "2026-12-25T22:02:37.00Z",
+  "previousVersion": "3772.v5f87da_c3620a_",
+  "releaseTimestamp": "2026-12-26T02:58:45.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/job-dsl-plugin",
-  "sha1": "c/H666SzrZezNPRvVKK/3XzH+Yk=",
-  "sha256": "0Uz1TYb6BtYxc/+Y2M59k95GG3roJGV9uqyGo4Fp8jE=",
-  "size": 3137498,
+  "sha1": "XDJflbIP3Kpf6TT0N8FPxDSUzC0=",
+  "sha256": "E5W4emZg3ep5z1InquvbnTifMD7ioOk0Bdic6HhEwkU=",
+  "size": 3144439,
   "title": "Job DSL",
-  "url": "https://updates.jenkins.io/download/plugins/job-dsl/3769.v773522c3e505/job-dsl.hpi",
-  "version": "3769.v773522c3e505",
+  "url": "https://updates.jenkins.io/download/plugins/job-dsl/3774.va_c9d25762431/job-dsl.hpi",
+  "version": "3774.va_c9d25762431",
   "wiki": "https://plugins.jenkins.io/job-dsl"
 }

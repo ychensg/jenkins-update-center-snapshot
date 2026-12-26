@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 21, 2026",
+  "buildDate": "Dec 25, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "excerpt": "This plugin makes it possible to build a Visual Studio project (.proj) and solution files (.sln).",
-  "gav": "org.jenkins-ci.plugins:msbuild:1.47",
+  "gav": "org.jenkins-ci.plugins:msbuild:1.48",
   "health": 100,
   "issueTrackers": [
     {
@@ -54,16 +54,16 @@
   ],
   "name": "msbuild",
   "popularity": 15163,
-  "previousTimestamp": "2026-10-23T14:14:49.00Z",
-  "previousVersion": "1.46",
-  "releaseTimestamp": "2026-11-21T07:28:15.00Z",
+  "previousTimestamp": "2026-11-21T07:28:15.00Z",
+  "previousVersion": "1.47",
+  "releaseTimestamp": "2026-12-25T13:17:05.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/msbuild-plugin",
-  "sha1": "JmgV/r4P6HG84XhzC2sU/N80GOo=",
-  "sha256": "QOiIWqUgAOv30Oz67RQtQjxHzTyYrmQw9QsstH+bi4w=",
-  "size": 55218,
+  "sha1": "/O2O6D+6TwOAhgPv89Klawfyx/o=",
+  "sha256": "3mB5ILNWrzkOQ/LTrmYiMgtbLTB/2eODGXiCWCLb3ug=",
+  "size": 65868,
   "title": "MSBuild",
-  "url": "https://updates.jenkins.io/download/plugins/msbuild/1.47/msbuild.hpi",
-  "version": "1.47",
+  "url": "https://updates.jenkins.io/download/plugins/msbuild/1.48/msbuild.hpi",
+  "version": "1.48",
   "wiki": "https://plugins.jenkins.io/msbuild"
 }

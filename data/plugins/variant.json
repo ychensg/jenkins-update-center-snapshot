@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jan 27, 2025",
+  "buildDate": "Dec 25, 2026",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -25,8 +25,8 @@
     }
   ],
   "excerpt": "This user-invisible library plugin allows other multi-modal plugins to behave differently depending on where they run.",
-  "gav": "org.jenkins-ci.plugins:variant:70.va_d9f17f859e0",
-  "health": 93,
+  "gav": "org.jenkins-ci.plugins:variant:88.ve669a_7ecb_e39",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/variant-plugin/issues/new/choose",
@@ -37,16 +37,16 @@
   "labels": [],
   "name": "variant",
   "popularity": 212017,
-  "previousTimestamp": "2023-09-04T09:21:52.00Z",
-  "previousVersion": "60.v7290fc0eb_b_cd",
-  "releaseTimestamp": "2025-01-27T16:38:06.00Z",
-  "requiredCore": "2.479.1",
+  "previousTimestamp": "2025-01-27T16:38:06.00Z",
+  "previousVersion": "70.va_d9f17f859e0",
+  "releaseTimestamp": "2026-12-25T21:39:05.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/variant-plugin",
-  "sha1": "Bi4fV/WlPFYFgzr0gbAjIkL0OJ0=",
-  "sha256": "EuIU6mlEaaRGG1WIHstAdK5d+wR5fbwNrTkPb0vHWq8=",
-  "size": 9870,
+  "sha1": "AqzvbG5mdf3KZK5ybnhv4OZ1k4U=",
+  "sha256": "XUK9XuGYiYYFXG0hUVJchiOw3NiIms3ZUrPDRD23P28=",
+  "size": 10083,
   "title": "Variant",
-  "url": "https://updates.jenkins.io/download/plugins/variant/70.va_d9f17f859e0/variant.hpi",
-  "version": "70.va_d9f17f859e0",
+  "url": "https://updates.jenkins.io/download/plugins/variant/88.ve669a_7ecb_e39/variant.hpi",
+  "version": "88.ve669a_7ecb_e39",
   "wiki": "https://plugins.jenkins.io/variant"
 }

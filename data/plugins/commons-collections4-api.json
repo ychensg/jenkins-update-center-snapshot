@@ -82,7 +82,7 @@
   ],
   "excerpt": "Jenkins Api Plugin that Bundles Apache Commons Collections v4.x. <br /> Usage will slim downstream plugin and not require dependency jar being provided by core Jenkins. <br /> Provides org.apache.commons:commons-collections4:4.5.0.",
   "gav": "io.jenkins.plugins:commons-collections4-api:4.5.0-8.va_d5448ef9011",
-  "health": 97,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/commons-collections4-api-plugin/issues/new/choose",

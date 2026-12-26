@@ -1,41 +1,41 @@
 {
-  "buildDate": "Sep 28, 2026",
+  "buildDate": "Dec 25, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "apache-httpcomponents-client-5-api",
       "optional": false,
-      "version": "5.5-170.v023de017ccd7"
+      "version": "5.6.5-210.vb_95c2c3fa_6c7"
     },
     {
       "name": "workflow-step-api",
       "optional": false,
-      "version": "710.v3e456cc85233"
+      "version": "730.vdc9cb_b_1ea_43a_"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1447.v4cb_b_539b_5321"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "display-url-api",
       "optional": false,
-      "version": "2.217.va_6b_de84cc74b_"
+      "version": "2.226.vff1391f4a_9c4"
     },
     {
       "name": "jackson2-api",
       "optional": false,
-      "version": "2.18.3-402.v74c4eb_f122b_2"
+      "version": "2.22.4-449.v4ee9f4ec4123"
     },
     {
       "name": "junit",
       "optional": false,
-      "version": "1355.v45e2ea_65863c"
+      "version": "1458.v38661c0638e2"
     },
     {
       "name": "structs",
       "optional": false,
-      "version": "353.v261ea_40a_80fb_"
+      "version": "362.va_b_695ef4fdf9"
     }
   ],
   "developers": [
@@ -49,7 +49,7 @@
     }
   ],
   "excerpt": "This plugin allows to post build notifications to a Zoom channel.",
-  "gav": "io.jenkins.plugins:zoom:110.v46a_a_d58a_47d7",
+  "gav": "io.jenkins.plugins:zoom:115.ve9b_a_79b_7e763",
   "health": 80,
   "issueTrackers": [
     {
@@ -63,16 +63,16 @@
   ],
   "name": "zoom",
   "popularity": 134,
-  "previousTimestamp": "2026-05-11T19:05:55.00Z",
-  "previousVersion": "102.vecea_a_c63b_296",
-  "releaseTimestamp": "2026-09-28T04:13:52.00Z",
-  "requiredCore": "2.492.3",
+  "previousTimestamp": "2026-09-28T04:13:52.00Z",
+  "previousVersion": "110.v46a_a_d58a_47d7",
+  "releaseTimestamp": "2026-12-25T20:49:04.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/zoom-plugin",
-  "sha1": "fwx1bKW9XPDJPlx9BewjXrERwMc=",
-  "sha256": "3ByFdsQrykM9CYYQc2HAGZhBQheqzBRIBbqQFqKObKw=",
-  "size": 39979,
+  "sha1": "NAoRJfMw9VNGjYumCw2P2ZGR4A0=",
+  "sha256": "JpWBiNylSivBGFdhOy2hRrqo7UrTeOBV22RPAYshCHw=",
+  "size": 39990,
   "title": "Zoom",
-  "url": "https://updates.jenkins.io/download/plugins/zoom/110.v46a_a_d58a_47d7/zoom.hpi",
-  "version": "110.v46a_a_d58a_47d7",
+  "url": "https://updates.jenkins.io/download/plugins/zoom/115.ve9b_a_79b_7e763/zoom.hpi",
+  "version": "115.ve9b_a_79b_7e763",
   "wiki": "https://plugins.jenkins.io/zoom"
 }
