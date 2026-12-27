@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 23, 2026",
+  "buildDate": "Dec 26, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "echarts-api",
       "optional": false,
-      "version": "6.1.0-1392.v4a_7d145e6d11"
+      "version": "6.1.0-1400.va_e72464c2d40"
     },
     {
       "name": "ionicons-api",
@@ -79,7 +79,7 @@
     }
   ],
   "excerpt": "Collects the metrics of different sources (coverage, static analysis, source control) and visualizes them.",
-  "gav": "io.jenkins.plugins:metrics-aggregation:2.296.v2a_494df8a_172",
+  "gav": "io.jenkins.plugins:metrics-aggregation:2.301.v32da_c76a_4e5a_",
   "health": 96,
   "issueTrackers": [
     {
@@ -91,16 +91,16 @@
   "labels": [],
   "name": "metrics-aggregation",
   "popularity": 36,
-  "previousTimestamp": "2026-12-22T23:53:16.00Z",
-  "previousVersion": "2.292.ve09802472582",
-  "releaseTimestamp": "2026-12-23T14:47:56.00Z",
+  "previousTimestamp": "2026-12-26T09:53:22.00Z",
+  "previousVersion": "2.299.v55fd3c1e0b_e7",
+  "releaseTimestamp": "2026-12-26T20:26:32.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
-  "sha1": "dF2qLAn3GdA4CIbnWATW8sPA3MI=",
-  "sha256": "5u+Pcj7JFN2lrgTnJfmChKFb37xmAebH3HrVyhT1KB4=",
-  "size": 189165,
+  "sha1": "SlCx7q3+qjM0UBjgUJUC6jLVZwg=",
+  "sha256": "z5icT0b7Lr10n0/jQUG4rM4fJJNS4KOONnySSMp91WA=",
+  "size": 189813,
   "title": "Metrics Aggregation",
-  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.296.v2a_494df8a_172/metrics-aggregation.hpi",
-  "version": "2.296.v2a_494df8a_172",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.301.v32da_c76a_4e5a_/metrics-aggregation.hpi",
+  "version": "2.301.v32da_c76a_4e5a_",
   "wiki": "https://plugins.jenkins.io/metrics-aggregation"
 }

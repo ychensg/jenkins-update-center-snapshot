@@ -42,10 +42,6 @@
     {
       "developerId": "zoom_us",
       "name": "zoom us"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin allows to post build notifications to a Zoom channel.",

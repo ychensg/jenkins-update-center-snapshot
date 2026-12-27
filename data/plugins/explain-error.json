@@ -1,11 +1,11 @@
 {
-  "buildDate": "Dec 21, 2026",
+  "buildDate": "Dec 26, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "aws-java-sdk2-core",
       "optional": true,
-      "version": "2.42.33-70.vd69c0763fa_60"
+      "version": "2.56.0-80.v7a_7cdf2f4dc8"
     },
     {
       "name": "commons-lang3-api",
@@ -36,6 +36,11 @@
       "name": "workflow-step-api",
       "optional": false,
       "version": "724.v538c2362b_dfb_"
+    },
+    {
+      "name": "azure-credentials",
+      "optional": true,
+      "version": "421.vb_ffd07e951a_2"
     },
     {
       "name": "cloudbees-folder",
@@ -75,7 +80,7 @@
     }
   ],
   "excerpt": "AI-powered Jenkins plugin that explains pipeline and job failures with human-readable insights.",
-  "gav": "io.jenkins.plugins:explain-error:250.v7317791fe05a_",
+  "gav": "io.jenkins.plugins:explain-error:255.v0585f58b_72ed",
   "health": 100,
   "issueTrackers": [
     {
@@ -89,16 +94,16 @@
   ],
   "name": "explain-error",
   "popularity": 189,
-  "previousTimestamp": "2026-11-27T21:39:58.00Z",
-  "previousVersion": "246.v55e69e0c641d",
-  "releaseTimestamp": "2026-12-21T03:31:29.00Z",
+  "previousTimestamp": "2026-12-21T03:31:29.00Z",
+  "previousVersion": "250.v7317791fe05a_",
+  "releaseTimestamp": "2026-12-26T08:14:14.00Z",
   "requiredCore": "2.528.3",
   "scm": "https://github.com/jenkinsci/explain-error-plugin",
-  "sha1": "bysxF4lMJOLa2u04TW+sSk971s4=",
-  "sha256": "ETwAwmEo7bwJm3FyFsGHmmeOzJcoD2pM70Opld/dbRs=",
-  "size": 8258739,
+  "sha1": "MxXHm856J9KjK3DMISszkXwXkpI=",
+  "sha256": "E/YwDwVj4/2fTfK0QEYlFptTwJFFWOX9lQ07kCI5Fyg=",
+  "size": 8885095,
   "title": "Explain Error",
-  "url": "https://updates.jenkins.io/download/plugins/explain-error/250.v7317791fe05a_/explain-error.hpi",
-  "version": "250.v7317791fe05a_",
+  "url": "https://updates.jenkins.io/download/plugins/explain-error/255.v0585f58b_72ed/explain-error.hpi",
+  "version": "255.v0585f58b_72ed",
   "wiki": "https://plugins.jenkins.io/explain-error"
 }

@@ -1,7 +1,12 @@
 {
-  "buildDate": "Dec 25, 2026",
+  "buildDate": "Dec 27, 2026",
   "defaultBranch": "master",
   "dependencies": [
+    {
+      "name": "data-tables-api",
+      "optional": false,
+      "version": "2.3.8-1647.vb_492e141cc87"
+    },
     {
       "name": "ionicons-api",
       "optional": false,
@@ -36,7 +41,7 @@
     }
   ],
   "excerpt": "A plugin to facilitate maintenance when using numerous/complex labels.",
-  "gav": "org.jenkins-ci.plugins:label-linked-jobs:143.v2fcf2da_b_6b_58",
+  "gav": "org.jenkins-ci.plugins:label-linked-jobs:145.vc49f45594204",
   "health": 100,
   "issueTrackers": [
     {
@@ -51,16 +56,16 @@
   ],
   "name": "label-linked-jobs",
   "popularity": 1085,
-  "previousTimestamp": "2026-12-24T23:32:48.00Z",
-  "previousVersion": "142.v02570b_648cc5",
-  "releaseTimestamp": "2026-12-25T04:27:14.00Z",
+  "previousTimestamp": "2026-12-25T04:27:14.00Z",
+  "previousVersion": "143.v2fcf2da_b_6b_58",
+  "releaseTimestamp": "2026-12-27T01:35:25.00Z",
   "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/label-linked-jobs-plugin",
-  "sha1": "2F/8pEBJGdfFwyH0wkp930K7k+s=",
-  "sha256": "lqeKXLl/+fDKCRpNr2w6Y68J3unUwYnI2pdsBwUskgQ=",
-  "size": 55714,
+  "sha1": "RX34YuqZM2Cg7NXppzsluqqDtfQ=",
+  "sha256": "oykyBoyv4x0hgZuL0jERzo4Miz0q7FePyXk76rfvays=",
+  "size": 57524,
   "title": "Label Linked Jobs",
-  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/143.v2fcf2da_b_6b_58/label-linked-jobs.hpi",
-  "version": "143.v2fcf2da_b_6b_58",
+  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/145.vc49f45594204/label-linked-jobs.hpi",
+  "version": "145.vc49f45594204",
   "wiki": "https://plugins.jenkins.io/label-linked-jobs"
 }

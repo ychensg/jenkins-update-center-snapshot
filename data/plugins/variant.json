@@ -4,24 +4,12 @@
   "dependencies": [],
   "developers": [
     {
-      "developerId": "kohsuke",
-      "name": "Kohsuke Kawaguchi"
-    },
-    {
       "developerId": "andresrc",
       "name": "Andres Rodriguez"
     },
     {
-      "developerId": "batmat",
-      "name": "Baptiste Mathus"
-    },
-    {
       "developerId": "jetersen",
       "name": "Joseph Petersen"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This user-invisible library plugin allows other multi-modal plugins to behave differently depending on where they run.",

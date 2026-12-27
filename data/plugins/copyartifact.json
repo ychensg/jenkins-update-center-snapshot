@@ -57,7 +57,7 @@
   ],
   "excerpt": "Adds a build step to copy artifacts from another project.",
   "gav": "org.jenkins-ci.plugins:copyartifact:805.v9d1393350780",
-  "health": 80,
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/copyartifact-plugin/issues/new/choose",

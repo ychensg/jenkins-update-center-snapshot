@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 26, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,7 @@
     }
   ],
   "excerpt": "Display GitLab Repository Icon on dashboard",
-  "gav": "org.jenkins-ci.plugins:gitlab-logo:271.v6a_8da_4298960",
+  "gav": "org.jenkins-ci.plugins:gitlab-logo:278.v5b_02f936ecb_a_",
   "health": 96,
   "issueTrackers": [
     {
@@ -27,16 +27,16 @@
   "labels": [],
   "name": "gitlab-logo",
   "popularity": 4052,
-  "previousTimestamp": "2026-08-03T14:01:25.00Z",
-  "previousVersion": "262.v8b_c3a_8896fcf",
-  "releaseTimestamp": "2026-12-01T14:18:17.00Z",
+  "previousTimestamp": "2026-12-01T14:18:17.00Z",
+  "previousVersion": "271.v6a_8da_4298960",
+  "releaseTimestamp": "2026-12-26T08:55:34.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/gitlab-logo-plugin",
-  "sha1": "V7GIm9k6RFtfbKGg0XsTB2ALOCg=",
-  "sha256": "8tFZ+DlwUZ8/H37d1gZ5M3jUN3ZWyEzJ4/4DfS35fvI=",
-  "size": 15279,
+  "sha1": "17avujw2pE00aS1q68wwdiCKHCM=",
+  "sha256": "ZfT3+f87LO+6c3dvVsWk8imPcC7acpOZPRPI5EUHmpo=",
+  "size": 19484,
   "title": "GitLab Logo",
-  "url": "https://updates.jenkins.io/download/plugins/gitlab-logo/271.v6a_8da_4298960/gitlab-logo.hpi",
-  "version": "271.v6a_8da_4298960",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-logo/278.v5b_02f936ecb_a_/gitlab-logo.hpi",
+  "version": "278.v5b_02f936ecb_a_",
   "wiki": "https://plugins.jenkins.io/gitlab-logo"
 }
