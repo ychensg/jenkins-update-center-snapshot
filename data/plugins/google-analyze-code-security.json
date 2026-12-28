@@ -25,7 +25,7 @@
   ],
   "excerpt": "This plugin provides functionality to scan code for vulnerability during the build step of the project.",
   "gav": "io.jenkins.plugins:google-analyze-code-security:47.v1c5fa_28b_0e8d",
-  "health": 95,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/google-analyze-code-security-plugin/issues/new/choose",

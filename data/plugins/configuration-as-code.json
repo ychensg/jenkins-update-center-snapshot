@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 23, 2026",
+  "buildDate": "Dec 27, 2026",
   "compatibleSinceVersion": "1.28",
   "defaultBranch": "master",
   "dependencies": [
@@ -63,7 +63,7 @@
     }
   ],
   "excerpt": "This plugin allows configuration of Jenkins based on human-readable declarative configuration files.",
-  "gav": "io.jenkins:configuration-as-code:2165.vcf993974c8eb_",
+  "gav": "io.jenkins:configuration-as-code:2166.v72b_0b_61a_8482",
   "health": 100,
   "issueTrackers": [
     {
@@ -77,16 +77,16 @@
   ],
   "name": "configuration-as-code",
   "popularity": 36592,
-  "previousTimestamp": "2026-12-12T12:52:31.00Z",
-  "previousVersion": "2160.v83dd55ee0c65",
-  "releaseTimestamp": "2026-12-23T10:41:56.00Z",
+  "previousTimestamp": "2026-12-23T10:41:56.00Z",
+  "previousVersion": "2165.vcf993974c8eb_",
+  "releaseTimestamp": "2026-12-27T09:28:55.00Z",
   "requiredCore": "2.580.1",
   "scm": "https://github.com/jenkinsci/configuration-as-code-plugin",
-  "sha1": "OIH+Q2eFDZ2NzoQvN8nh+CQSUT0=",
-  "sha256": "Ixd6k6IZlcvymy5+M6M2WaUF4mWx4YyteUzynU/C6gg=",
-  "size": 1309244,
+  "sha1": "v6HyfbywqcIEoVDGYOE87vS09pA=",
+  "sha256": "XgCM6L4RO1aHiE7mnF+7dla3NJuZ/BYGEtXQIIf7I7s=",
+  "size": 1309455,
   "title": "Configuration as Code",
-  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2165.vcf993974c8eb_/configuration-as-code.hpi",
-  "version": "2165.vcf993974c8eb_",
+  "url": "https://updates.jenkins.io/download/plugins/configuration-as-code/2166.v72b_0b_61a_8482/configuration-as-code.hpi",
+  "version": "2166.v72b_0b_61a_8482",
   "wiki": "https://plugins.jenkins.io/configuration-as-code"
 }

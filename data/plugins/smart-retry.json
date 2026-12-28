@@ -21,7 +21,7 @@
   ],
   "excerpt": "Smart Retry provides a conservative, explainable Pipeline-first retry step for transient Jenkins infrastructure failures.",
   "gav": "io.jenkins.plugins:smart-retry:34.v304558b_7f896",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/smart-retry-plugin/issues/new/choose",

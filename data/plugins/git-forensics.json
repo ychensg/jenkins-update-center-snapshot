@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 26, 2026",
+  "buildDate": "Dec 27, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -50,7 +50,7 @@
     }
   ],
   "excerpt": "Mines and analyzes data from a Git repository.",
-  "gav": "io.jenkins.plugins:git-forensics:4.2631.v2c03b_39b_2d8f",
+  "gav": "io.jenkins.plugins:git-forensics:4.2649.v972d8457d4a_e",
   "health": 96,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "git-forensics",
   "popularity": 2277,
-  "previousTimestamp": "2026-12-20T20:48:26.00Z",
-  "previousVersion": "4.2626.v22e895f2c95f",
-  "releaseTimestamp": "2026-12-26T21:56:17.00Z",
+  "previousTimestamp": "2026-12-27T16:33:18.00Z",
+  "previousVersion": "4.2640.vf89660808c49",
+  "releaseTimestamp": "2026-12-27T23:58:48.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/git-forensics-plugin",
-  "sha1": "oT6PiVZtkOvRPPpXrdsY/nc8Srg=",
-  "sha256": "BvKghe3TdCuJv/ZBySeNhZiHEqN+N9MAinOogX4aLUM=",
-  "size": 75947,
+  "sha1": "MypUsF9VQ+f1zCpfEQmOWR+CJfg=",
+  "sha256": "ZFaZy5MNv9fKW7FzwvP7C+bcc3dR77Hu7tHlqU4RXk0=",
+  "size": 78635,
   "title": "Git Forensics",
-  "url": "https://updates.jenkins.io/download/plugins/git-forensics/4.2631.v2c03b_39b_2d8f/git-forensics.hpi",
-  "version": "4.2631.v2c03b_39b_2d8f",
+  "url": "https://updates.jenkins.io/download/plugins/git-forensics/4.2649.v972d8457d4a_e/git-forensics.hpi",
+  "version": "4.2649.v972d8457d4a_e",
   "wiki": "https://plugins.jenkins.io/git-forensics"
 }

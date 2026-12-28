@@ -22,7 +22,7 @@
   ],
   "excerpt": "This plugin allows to centrally manage shell scripts and reference these as build steps in your builds.",
   "gav": "org.jenkinsci.plugins:managed-scripts:1.6.157.v9a_ca_a_6796cf4",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/managed-scripts-plugin/issues/new/choose",

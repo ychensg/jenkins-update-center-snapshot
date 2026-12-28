@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 07, 2026",
+  "buildDate": "Dec 27, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -34,7 +34,7 @@
     }
   ],
   "excerpt": "This plugin adds a configurable post-build step that publishes arbitrary rich text at the Project and Build pages.",
-  "gav": "org.jenkins-ci.plugins:rich-text-publisher-plugin:1.8",
+  "gav": "org.jenkins-ci.plugins:rich-text-publisher-plugin:1.9",
   "health": 60,
   "issueTrackers": [
     {
@@ -48,16 +48,16 @@
   ],
   "name": "rich-text-publisher-plugin",
   "popularity": 1897,
-  "previousTimestamp": "2026-11-07T18:52:15.00Z",
-  "previousVersion": "1.7",
-  "releaseTimestamp": "2026-11-07T20:11:05.00Z",
+  "previousTimestamp": "2026-11-07T20:11:05.00Z",
+  "previousVersion": "1.8",
+  "releaseTimestamp": "2026-12-27T13:47:10.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/rich-text-publisher-plugin",
-  "sha1": "BABi8R8kw4zRXKqR9HZYpv4vERM=",
-  "sha256": "115mP9bBg7XkY3i9GuoWosD+aH8q1h37tA1oTSFhoSM=",
-  "size": 4600086,
+  "sha1": "2t+DM7og0GKWLbaqPhW9H9n62GQ=",
+  "sha256": "3uDakAv0XHOMSrTqdCF/7KGQ1x0vKIOYjOqIGOeCNtE=",
+  "size": 4597565,
   "title": "Rich Text Publisher",
-  "url": "https://updates.jenkins.io/download/plugins/rich-text-publisher-plugin/1.8/rich-text-publisher-plugin.hpi",
-  "version": "1.8",
+  "url": "https://updates.jenkins.io/download/plugins/rich-text-publisher-plugin/1.9/rich-text-publisher-plugin.hpi",
+  "version": "1.9",
   "wiki": "https://plugins.jenkins.io/rich-text-publisher-plugin"
 }

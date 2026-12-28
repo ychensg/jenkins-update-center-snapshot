@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 10, 2026",
+  "buildDate": "Dec 27, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -26,7 +26,7 @@
     {
       "name": "azure-credentials",
       "optional": false,
-      "version": "426.v5627e6a_4c7a_7"
+      "version": "446.vdb_103a_6e593c"
     },
     {
       "name": "cloudbees-folder",
@@ -56,7 +56,7 @@
     }
   ],
   "excerpt": "Azure Key Vault integration, provides a build wrapper, declarative pipeline step, credential provider and configuration-as-code integration.",
-  "gav": "org.jenkins-ci.plugins:azure-keyvault:387.v60c4ce7a_54e8",
+  "gav": "org.jenkins-ci.plugins:azure-keyvault:388.va_3ff9f07d417",
   "health": 96,
   "issueTrackers": [
     {
@@ -70,16 +70,16 @@
   ],
   "name": "azure-keyvault",
   "popularity": 1423,
-  "previousTimestamp": "2026-10-27T23:10:04.00Z",
-  "previousVersion": "381.vdfc9241e640e",
-  "releaseTimestamp": "2026-12-10T12:11:23.00Z",
+  "previousTimestamp": "2026-12-10T12:11:23.00Z",
+  "previousVersion": "387.v60c4ce7a_54e8",
+  "releaseTimestamp": "2026-12-27T22:33:48.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/azure-keyvault-plugin",
-  "sha1": "vJAZ+HjfrCQ6KD9MurCUTXBJbgw=",
-  "sha256": "0Xc+r1Qv4DdQ7oPlTCwYZm/Tzx6M2dfFm3uAwnEOxro=",
-  "size": 104703,
+  "sha1": "1ods5znc9LvLHo0cdV/iF+a/4XE=",
+  "sha256": "uAPCDj0F1aVKcDGSUFif7840GqSeosz7am2pn2iB58c=",
+  "size": 104692,
   "title": "Azure Key Vault",
-  "url": "https://updates.jenkins.io/download/plugins/azure-keyvault/387.v60c4ce7a_54e8/azure-keyvault.hpi",
-  "version": "387.v60c4ce7a_54e8",
+  "url": "https://updates.jenkins.io/download/plugins/azure-keyvault/388.va_3ff9f07d417/azure-keyvault.hpi",
+  "version": "388.va_3ff9f07d417",
   "wiki": "https://plugins.jenkins.io/azure-keyvault"
 }

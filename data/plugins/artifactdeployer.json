@@ -41,7 +41,7 @@
     }
   ],
   "excerpt": "Deploy build artifacts from the workspace to a file location outside of JENKINS_HOME, such as a shared network drive.",
-  "gav": "org.jenkins-ci.plugins:artifactdeployer:340.v324eb_ca_6602b_",
+  "gav": "org.jenkins-ci.plugins:artifactdeployer:343.v27698183538e",
   "health": 100,
   "issueTrackers": [
     {
@@ -55,16 +55,16 @@
   ],
   "name": "artifactdeployer",
   "popularity": 2623,
-  "previousTimestamp": "2026-12-24T21:47:33.00Z",
-  "previousVersion": "336.v7d8cb_301cca_8",
-  "releaseTimestamp": "2026-12-27T01:41:39.00Z",
+  "previousTimestamp": "2026-12-27T14:37:43.00Z",
+  "previousVersion": "342.vca_a_016283a_40",
+  "releaseTimestamp": "2026-12-27T14:54:52.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/artifactdeployer-plugin",
-  "sha1": "Y8OcEgeCB+s6dvgDgOyL9/1QZGc=",
-  "sha256": "+rIKpKpbGpXHUmbj9I1GT+DCQ3eqRoYS4KvgiXCyJEM=",
-  "size": 61202,
+  "sha1": "ZYyoKcrvzGMbO2zuFaa2o0eNMro=",
+  "sha256": "uUBcst/ShjWSVFp8roLioh6VxdSglZ9tPwTBTT7riNE=",
+  "size": 64543,
   "title": "Artifact Deployer",
-  "url": "https://updates.jenkins.io/download/plugins/artifactdeployer/340.v324eb_ca_6602b_/artifactdeployer.hpi",
-  "version": "340.v324eb_ca_6602b_",
+  "url": "https://updates.jenkins.io/download/plugins/artifactdeployer/343.v27698183538e/artifactdeployer.hpi",
+  "version": "343.v27698183538e",
   "wiki": "https://plugins.jenkins.io/artifactdeployer"
 }

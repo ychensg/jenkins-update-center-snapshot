@@ -57,7 +57,7 @@
   ],
   "excerpt": "This plugin provides builders to build xcode projects, invoke agvtool and package .ipa files",
   "gav": "org.jenkins-ci.plugins:xcode-plugin:2.0.17-597.v3a_f8a_b_2a_ecc2",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/xcode-plugin/issues/new/choose",

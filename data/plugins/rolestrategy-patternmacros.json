@@ -16,7 +16,7 @@
   ],
   "excerpt": "Provides various macro types to let users dynamically associate permission templates to users by claims.",
   "gav": "io.jenkins.plugins:rolestrategy-patternmacros:5.v7545b_6439631",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/rolestrategy-patternmacros-plugin/issues/new/choose",

@@ -14,7 +14,7 @@
   ],
   "excerpt": "This plugin is a shared library. It provides the PostgreSQL jar so that other plugins can consume PostgreSQL without duplication and without classpath collisions.",
   "gav": "io.jenkins.plugins:postgresql-api:42.7.11-94.v50c5c1c8f3b_d",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/postgresql-api-plugin/issues/new/choose",

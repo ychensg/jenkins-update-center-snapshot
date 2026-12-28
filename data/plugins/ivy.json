@@ -40,8 +40,7 @@
   ],
   "developers": [
     {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
+      "developerId": "dani674"
     }
   ],
   "excerpt": "This plugin allows Jenkins to automatically configure project dependencies using the <a href=\"http://ant.apache.org/ivy/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ivy</a> dependency management system.",
@@ -55,7 +54,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "trigger"
   ],
   "name": "ivy",

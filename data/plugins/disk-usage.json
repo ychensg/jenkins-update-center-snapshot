@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 30, 2026",
+  "buildDate": "Dec 28, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "mailer",
       "optional": false,
-      "version": "525.v2458b_d8a_1a_71"
+      "version": "534.v1b_36f5864073"
     }
   ],
   "developers": [
@@ -20,7 +20,7 @@
     }
   ],
   "excerpt": "This plugin counts disk usage.",
-  "gav": "org.jenkins-ci.plugins:disk-usage:581.vc0d1ca_994d05",
+  "gav": "org.jenkins-ci.plugins:disk-usage:585.vda_a_1ce3df5d8",
   "health": 100,
   "issueTrackers": [
     {
@@ -34,16 +34,16 @@
   ],
   "name": "disk-usage",
   "popularity": 7215,
-  "previousTimestamp": "2026-02-13T00:19:57.00Z",
-  "previousVersion": "573.v5269a_8d16a_db_",
-  "releaseTimestamp": "2026-10-30T00:32:10.00Z",
-  "requiredCore": "2.504.3",
+  "previousTimestamp": "2026-10-30T00:32:10.00Z",
+  "previousVersion": "581.vc0d1ca_994d05",
+  "releaseTimestamp": "2026-12-28T01:16:02.00Z",
+  "requiredCore": "2.541.3",
   "scm": "https://github.com/jenkinsci/disk-usage-plugin",
-  "sha1": "X7peqkCDuZay0wkctsFUN9OubSE=",
-  "sha256": "DDJyTInC1HRbrXuNZyn8/wRmNe/SrDB+hN0v9g9QxKc=",
-  "size": 104718,
+  "sha1": "OvpxApkvXv5nbsn40auhiCKm9CQ=",
+  "sha256": "78Nb7gb0v1QL59hxk0iM/4O3n0W/Wi+A4J+/JnBbidE=",
+  "size": 108187,
   "title": "disk-usage",
-  "url": "https://updates.jenkins.io/download/plugins/disk-usage/581.vc0d1ca_994d05/disk-usage.hpi",
-  "version": "581.vc0d1ca_994d05",
+  "url": "https://updates.jenkins.io/download/plugins/disk-usage/585.vda_a_1ce3df5d8/disk-usage.hpi",
+  "version": "585.vda_a_1ce3df5d8",
   "wiki": "https://plugins.jenkins.io/disk-usage"
 }
