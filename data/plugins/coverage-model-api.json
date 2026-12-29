@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 27, 2026",
+  "buildDate": "Dec 28, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -30,7 +30,7 @@
     }
   ],
   "excerpt": "A library wrapped into a Jenkins plugin to read coverage, mutation, test, and software metrics reports into a Java object model. It is used by Jenkins&#39; coverage plugin to visualize the results of individual builds.",
-  "gav": "io.jenkins.plugins:coverage-model-api:0.91.0-23.v1534b_c6c3fa_b_",
+  "gav": "io.jenkins.plugins:coverage-model-api:0.92.0-26.v0592022f878c",
   "health": 96,
   "issueTrackers": [
     {
@@ -42,16 +42,16 @@
   "labels": [],
   "name": "coverage-model-api",
   "popularity": 0,
-  "previousTimestamp": "2026-12-20T20:52:19.00Z",
-  "previousVersion": "0.88.0-19.v8438b_41b_a_6b_8",
-  "releaseTimestamp": "2026-12-27T10:00:09.00Z",
+  "previousTimestamp": "2026-12-27T10:00:09.00Z",
+  "previousVersion": "0.91.0-23.v1534b_c6c3fa_b_",
+  "releaseTimestamp": "2026-12-28T11:57:56.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-model-api-plugin",
-  "sha1": "MkhHuN4atzFguwRReCgl/jQBUaE=",
-  "sha256": "iKGxV8uOfDu33u4VhzpoUHbBOsmTkUuGAn1ifHFzNaM=",
-  "size": 210003,
+  "sha1": "nY2XYqaFepCYbBJVa0W4VNHWQi8=",
+  "sha256": "1LcTLXFab9zZ5fvmjNuHOeKd2hOr+w+ht+ZkzU9Skh0=",
+  "size": 213441,
   "title": "Coverage Model API",
-  "url": "https://updates.jenkins.io/download/plugins/coverage-model-api/0.91.0-23.v1534b_c6c3fa_b_/coverage-model-api.hpi",
-  "version": "0.91.0-23.v1534b_c6c3fa_b_",
+  "url": "https://updates.jenkins.io/download/plugins/coverage-model-api/0.92.0-26.v0592022f878c/coverage-model-api.hpi",
+  "version": "0.92.0-26.v0592022f878c",
   "wiki": "https://plugins.jenkins.io/coverage-model-api"
 }

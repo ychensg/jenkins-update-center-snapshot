@@ -16,7 +16,7 @@
   ],
   "excerpt": "This plugin adds another Timer trigger that supports advanced cron syntax, like <b>L</b>, <b>W</b> and <b>#</b>. So can schedule something to run only on the last day of a month, or only on the 2nd Tuesday of a month.",
   "gav": "io.jenkins.plugins:extended-timer-trigger:62.v93d8b_9ef4288",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/extended-timer-trigger-plugin/issues/new/choose",

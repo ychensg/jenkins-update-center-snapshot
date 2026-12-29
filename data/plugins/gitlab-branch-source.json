@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 01, 2026",
+  "buildDate": "Dec 28, 2026",
   "compatibleSinceVersion": "685",
   "defaultBranch": "master",
   "dependencies": [
@@ -14,9 +14,19 @@
       "version": "6.2.0-111.vf174d6b_8c12e"
     },
     {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "oss-symbols-api",
+      "optional": false,
+      "version": "442.v99039087229b_"
+    },
+    {
       "name": "workflow-job",
       "optional": false,
-      "version": "1559.va_a_533730b_ea_d"
+      "version": "1571.vb_423c255d6d9"
     },
     {
       "name": "branch-api",
@@ -80,8 +90,8 @@
     }
   ],
   "excerpt": "Provides branch source and folder organization functionality for GitLab Repositories in Jenkins",
-  "gav": "io.jenkins.plugins:gitlab-branch-source:751.v1c8069c57e13",
-  "health": 96,
+  "gav": "io.jenkins.plugins:gitlab-branch-source:762.v04d4f33b_b_e69",
+  "health": 98,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/gitlab-branch-source-plugin/issues/new/choose",
@@ -92,16 +102,16 @@
   "labels": [],
   "name": "gitlab-branch-source",
   "popularity": 10772,
-  "previousTimestamp": "2026-11-07T10:54:33.00Z",
-  "previousVersion": "750.v73c84b_04428f",
-  "releaseTimestamp": "2026-12-01T10:57:41.00Z",
+  "previousTimestamp": "2026-12-28T17:08:52.00Z",
+  "previousVersion": "760.vf93fce1021f4",
+  "releaseTimestamp": "2026-12-28T19:22:12.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/gitlab-branch-source-plugin",
-  "sha1": "voYGI5etqWMb0DJl3XCsEY1ZpdU=",
-  "sha256": "fYcdKTl49QVH6ebJbirq2dRF9WBTF2ce6VvxLewI0pg=",
-  "size": 287465,
+  "sha1": "8Nkll+twrbc/lFp84XK7tDDYTbo=",
+  "sha256": "ALz+icGhQTL1AfU+bhrq9LEblQjn5rTzV2Vf+aM8/oU=",
+  "size": 296098,
   "title": "GitLab Branch Source",
-  "url": "https://updates.jenkins.io/download/plugins/gitlab-branch-source/751.v1c8069c57e13/gitlab-branch-source.hpi",
-  "version": "751.v1c8069c57e13",
+  "url": "https://updates.jenkins.io/download/plugins/gitlab-branch-source/762.v04d4f33b_b_e69/gitlab-branch-source.hpi",
+  "version": "762.v04d4f33b_b_e69",
   "wiki": "https://plugins.jenkins.io/gitlab-branch-source"
 }

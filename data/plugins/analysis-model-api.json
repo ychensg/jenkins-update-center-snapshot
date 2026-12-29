@@ -1,11 +1,11 @@
 {
-  "buildDate": "Dec 11, 2026",
+  "buildDate": "Dec 28, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
       "name": "apache-httpcomponents-client-5-api",
       "optional": false,
-      "version": "5.6.5-209.vd1010d57ee17"
+      "version": "5.6.5-210.vb_95c2c3fa_6c7"
     },
     {
       "name": "asm-api",
@@ -60,7 +60,7 @@
     }
   ],
   "excerpt": "A library wrapped into a Jenkins plugin to read static analysis reports into a Java object model. It is used by Jenkins&#39; warnings plugin to visualize the warnings of individual builds.",
-  "gav": "io.jenkins.plugins:analysis-model-api:14.22.0-1066.vb_4c7092d0579",
+  "gav": "io.jenkins.plugins:analysis-model-api:14.23.0-1073.v0491a_fee6f27",
   "health": 96,
   "issueTrackers": [
     {
@@ -74,16 +74,16 @@
   ],
   "name": "analysis-model-api",
   "popularity": 19408,
-  "previousTimestamp": "2026-11-09T14:23:51.00Z",
-  "previousVersion": "14.21.0-1046.vb_feb_1256ee9f",
-  "releaseTimestamp": "2026-12-11T17:08:41.00Z",
+  "previousTimestamp": "2026-12-11T17:08:41.00Z",
+  "previousVersion": "14.22.0-1066.vb_4c7092d0579",
+  "releaseTimestamp": "2026-12-28T11:56:58.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/analysis-model-api-plugin",
-  "sha1": "7G9D5spsod6cFA1eGKOeaWUeW6k=",
-  "sha256": "oS4Mpg4iqpHOQVlviZNWweCJxln2hVpFh+HUoycFBmY=",
-  "size": 18345350,
+  "sha1": "cNWYWVpC6rmVY5MzyPK5ZSaz6qg=",
+  "sha256": "ZjXtM3PyoxMfWlfyQ6gq7luW2O/cMFJMNIoAZ8ReW8Q=",
+  "size": 18350976,
   "title": "Analysis Model API",
-  "url": "https://updates.jenkins.io/download/plugins/analysis-model-api/14.22.0-1066.vb_4c7092d0579/analysis-model-api.hpi",
-  "version": "14.22.0-1066.vb_4c7092d0579",
+  "url": "https://updates.jenkins.io/download/plugins/analysis-model-api/14.23.0-1073.v0491a_fee6f27/analysis-model-api.hpi",
+  "version": "14.23.0-1073.v0491a_fee6f27",
   "wiki": "https://plugins.jenkins.io/analysis-model-api"
 }

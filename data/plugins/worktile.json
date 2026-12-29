@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 22, 2026",
+  "buildDate": "Dec 28, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -8,9 +8,19 @@
       "version": "2.37"
     },
     {
+      "name": "workflow-cps",
+      "optional": false,
+      "version": "2.74"
+    },
+    {
       "name": "workflow-job",
       "optional": false,
       "version": "2.36"
+    },
+    {
+      "name": "workflow-multibranch",
+      "optional": false,
+      "version": "2.21"
     },
     {
       "name": "workflow-step-api",
@@ -25,7 +35,7 @@
     {
       "name": "branch-api",
       "optional": false,
-      "version": "2.0.0"
+      "version": "2.5.4"
     },
     {
       "name": "credentials",
@@ -43,6 +53,16 @@
       "version": "4.0.0"
     },
     {
+      "name": "pipeline-graph-analysis",
+      "optional": false,
+      "version": "1.10"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": true,
+      "version": "2.11"
+    },
+    {
       "name": "plain-credentials",
       "optional": false,
       "version": "1.3"
@@ -56,6 +76,11 @@
       "name": "structs",
       "optional": false,
       "version": "1.20"
+    },
+    {
+      "name": "pipeline-model-definition",
+      "optional": false,
+      "version": "1.3.9"
     }
   ],
   "developers": [
@@ -81,7 +106,7 @@
     }
   ],
   "excerpt": "This plugin integrates Jenkins to <a href=\"https://open.pingcode.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">pingcode</a>",
-  "gav": "io.jenkins.plugins:worktile:1.1.283.vf38091334d5d",
+  "gav": "io.jenkins.plugins:worktile:1.1.293.v8938db_a_322c7",
   "health": 96,
   "issueTrackers": [
     {
@@ -93,16 +118,16 @@
   "labels": [],
   "name": "worktile",
   "popularity": 63,
-  "previousTimestamp": "2022-05-17T11:03:41.00Z",
-  "previousVersion": "1.1.17",
-  "releaseTimestamp": "2026-12-22T08:49:37.00Z",
+  "previousTimestamp": "2026-12-22T08:49:37.00Z",
+  "previousVersion": "1.1.283.vf38091334d5d",
+  "releaseTimestamp": "2026-12-28T13:01:06.00Z",
   "requiredCore": "2.176.4",
   "scm": "https://github.com/jenkinsci/pingcode-plugin",
-  "sha1": "cs0xZrtbVeSKu+Zhl+PQuO3WbqE=",
-  "sha256": "ecNp+eKUtCT7REJn+xWrETdl7Kx+kTnJv8+G+Sogmvo=",
-  "size": 3671847,
+  "sha1": "bPwDMwTEVVV2MzxntbdoZEEWe9w=",
+  "sha256": "rsb9a/Tc8iSBa/snn7VjUQlCjdtlP0deEa3zxUhhQXA=",
+  "size": 3702154,
   "title": "PingCode",
-  "url": "https://updates.jenkins.io/download/plugins/worktile/1.1.283.vf38091334d5d/worktile.hpi",
-  "version": "1.1.283.vf38091334d5d",
+  "url": "https://updates.jenkins.io/download/plugins/worktile/1.1.293.v8938db_a_322c7/worktile.hpi",
+  "version": "1.1.293.v8938db_a_322c7",
   "wiki": "https://plugins.jenkins.io/worktile"
 }

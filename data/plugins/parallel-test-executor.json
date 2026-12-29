@@ -53,7 +53,7 @@
   ],
   "excerpt": "Adds a system for automatically running tests in multiple parallel branches of approximately equal duration.",
   "gav": "org.jenkins-ci.plugins:parallel-test-executor:611.va_92b_d1852e52",
-  "health": 97,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/parallel-test-executor-plugin/issues/new/choose",

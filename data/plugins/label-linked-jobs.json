@@ -41,7 +41,7 @@
     }
   ],
   "excerpt": "A plugin to facilitate maintenance when using numerous/complex labels.",
-  "gav": "org.jenkins-ci.plugins:label-linked-jobs:156.v91890a_2c13d2",
+  "gav": "org.jenkins-ci.plugins:label-linked-jobs:167.veeeefa_e60a_0f",
   "health": 100,
   "issueTrackers": [
     {
@@ -56,16 +56,16 @@
   ],
   "name": "label-linked-jobs",
   "popularity": 1085,
-  "previousTimestamp": "2026-12-27T17:16:56.00Z",
-  "previousVersion": "146.v6b_3edc11b_8f0",
-  "releaseTimestamp": "2026-12-28T01:21:32.00Z",
+  "previousTimestamp": "2026-12-28T17:43:58.00Z",
+  "previousVersion": "164.v9940fa_b_739fc",
+  "releaseTimestamp": "2026-12-28T20:20:45.00Z",
   "requiredCore": "2.580.3",
   "scm": "https://github.com/jenkinsci/label-linked-jobs-plugin",
-  "sha1": "BR7I7+WJxndT1Y9m12naFmE9fgc=",
-  "sha256": "wNx9excm3ROlUXM35TBGQjGzmWfuTIljx7wQ/VroegQ=",
-  "size": 58876,
+  "sha1": "ONfJbdRlZLH1pee2Rt3xJzvq+SU=",
+  "sha256": "+M4V9AuJMVgvVQhnej8k6y8d3iwPnlsd8UvJ9b/9g0A=",
+  "size": 61646,
   "title": "Label Linked Jobs",
-  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/156.v91890a_2c13d2/label-linked-jobs.hpi",
-  "version": "156.v91890a_2c13d2",
+  "url": "https://updates.jenkins.io/download/plugins/label-linked-jobs/167.veeeefa_e60a_0f/label-linked-jobs.hpi",
+  "version": "167.veeeefa_e60a_0f",
   "wiki": "https://plugins.jenkins.io/label-linked-jobs"
 }

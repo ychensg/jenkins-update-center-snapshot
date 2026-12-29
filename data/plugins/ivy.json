@@ -40,12 +40,13 @@
   ],
   "developers": [
     {
-      "developerId": "dani674"
+      "developerId": "dani674",
+      "name": "Daniel"
     }
   ],
   "excerpt": "This plugin allows Jenkins to automatically configure project dependencies using the <a href=\"http://ant.apache.org/ivy/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ivy</a> dependency management system.",
   "gav": "org.jenkins-ci.plugins:ivy:609.v66779e68503d",
-  "health": 80,
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/ivy-plugin/issues/new/choose",

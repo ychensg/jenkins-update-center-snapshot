@@ -1,5 +1,5 @@
 {
-  "buildDate": "Jul 03, 2025",
+  "buildDate": "Dec 28, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -15,7 +15,12 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "2.1.13"
+      "version": "1381.v2c3a_12074da_b_"
+    },
+    {
+      "name": "git",
+      "optional": false,
+      "version": "5.5.2"
     }
   ],
   "developers": [
@@ -33,7 +38,7 @@
     }
   ],
   "excerpt": "The plugin integrates OpenText Enterprise Performance Engineering with Git.",
-  "gav": "org.jenkins-ci.plugins:micro-focus-performance-center-integration:1.1.9",
+  "gav": "org.jenkins-ci.plugins:micro-focus-performance-center-integration:1.2.0",
   "health": 91,
   "issueTrackers": [
     {
@@ -45,16 +50,16 @@
   "labels": [],
   "name": "micro-focus-performance-center-integration",
   "popularity": 138,
-  "previousTimestamp": "2025-01-27T11:44:24.00Z",
-  "previousVersion": "1.1.8",
-  "releaseTimestamp": "2025-07-03T12:44:13.00Z",
+  "previousTimestamp": "2025-07-03T12:44:13.00Z",
+  "previousVersion": "1.1.9",
+  "releaseTimestamp": "2026-12-28T09:07:59.00Z",
   "requiredCore": "2.462.3",
   "scm": "https://github.com/jenkinsci/micro-focus-performance-center-integration-plugin",
-  "sha1": "Pk5BIcaqGpbhgSZklHcVyo1uWRw=",
-  "sha256": "8r/i/LVRQbk5WZLm/0catehRYrSLFc6rlWNvnekFi2k=",
-  "size": 12309403,
+  "sha1": "hRpPbqukvdHiwU6NxLkA93Kx8RA=",
+  "sha256": "CmH6KYprBjUzhGjByWlciY0rUN7poSrwFrd6MwTM3G0=",
+  "size": 8705311,
   "title": "OpenText Enterprise Performance Engineering integration With Git",
-  "url": "https://updates.jenkins.io/download/plugins/micro-focus-performance-center-integration/1.1.9/micro-focus-performance-center-integration.hpi",
-  "version": "1.1.9",
+  "url": "https://updates.jenkins.io/download/plugins/micro-focus-performance-center-integration/1.2.0/micro-focus-performance-center-integration.hpi",
+  "version": "1.2.0",
   "wiki": "https://plugins.jenkins.io/micro-focus-performance-center-integration"
 }

@@ -31,7 +31,7 @@
   ],
   "excerpt": "Trunk Jenkins Plugin",
   "gav": "io.jenkins.plugins:trunk-io:1.5.0",
-  "health": 88,
+  "health": 87,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/trunk-io-plugin/issues/new/choose",
