@@ -6,10 +6,6 @@
     {
       "developerId": "basil",
       "name": "Basil Crow"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "Dispose resources asynchronously. Utility plugin for resources that require more retries or take a long time to delete",

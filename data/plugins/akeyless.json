@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 14, 2026",
+  "buildDate": "Dec 29, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -65,7 +65,7 @@
     }
   ],
   "excerpt": "Fetch secrets and certificates from <a href=\"https://www.akeyless.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Akeyless</a>. Supports classic job binding (<code>withAkeyless</code> / Build Wrapper) and optional Credentials Provider sync for native <code>credentials(&#39;id&#39;)</code> usage.",
-  "gav": "io.jenkins.plugins:akeyless:80.v11d20d714ec4",
+  "gav": "io.jenkins.plugins:akeyless:84.v025381a_b_c63c",
   "health": 100,
   "issueTrackers": [
     {
@@ -77,16 +77,16 @@
   "labels": [],
   "name": "akeyless",
   "popularity": 14,
-  "previousTimestamp": "2026-10-04T11:54:07.00Z",
-  "previousVersion": "78.v75f529a_30b_de",
-  "releaseTimestamp": "2026-12-14T09:56:15.00Z",
+  "previousTimestamp": "2026-12-14T09:56:15.00Z",
+  "previousVersion": "80.v11d20d714ec4",
+  "releaseTimestamp": "2026-12-29T08:59:06.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/akeyless-plugin",
-  "sha1": "AXyOq4mAKfMZpp5L7Kgo2oSiS5I=",
-  "sha256": "WozoAkhjPFv7e1TV5ih8SYpbtafziTSREl/veklkpGk=",
-  "size": 9553128,
+  "sha1": "Q55VH7T5+QfbyWgKcHZNnMBFpuE=",
+  "sha256": "Uz1ORkk9PL1zTgLk/y0PW5QWywJB8wPZ6q0u5IX3Aw8=",
+  "size": 9558690,
   "title": "Akeyless",
-  "url": "https://updates.jenkins.io/download/plugins/akeyless/80.v11d20d714ec4/akeyless.hpi",
-  "version": "80.v11d20d714ec4",
+  "url": "https://updates.jenkins.io/download/plugins/akeyless/84.v025381a_b_c63c/akeyless.hpi",
+  "version": "84.v025381a_b_c63c",
   "wiki": "https://plugins.jenkins.io/akeyless"
 }

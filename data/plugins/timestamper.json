@@ -27,15 +27,11 @@
     {
       "developerId": "basil",
       "name": "Basil Crow"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "Adds timestamps to the Console Output",
   "gav": "org.jenkins-ci.plugins:timestamper:1042.v7996c05c9c96",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/timestamper-plugin/issues/new/choose",
@@ -44,6 +40,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "buildwrapper"
   ],
   "name": "timestamper",

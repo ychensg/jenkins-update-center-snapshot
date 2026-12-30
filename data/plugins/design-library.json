@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 28, 2026",
+  "buildDate": "Dec 29, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -44,7 +44,7 @@
     }
   ],
   "excerpt": "Demonstration of UI controls available in Jenkins and guidance on how to use them.",
-  "gav": "io.jenkins.plugins:design-library:523.v0fc800c008a_3",
+  "gav": "io.jenkins.plugins:design-library:527.vf035523fec32",
   "health": 96,
   "issueTrackers": [
     {
@@ -58,16 +58,16 @@
   ],
   "name": "design-library",
   "popularity": 84,
-  "previousTimestamp": "2026-12-28T15:38:04.00Z",
-  "previousVersion": "517.v9b_08e868f509",
-  "releaseTimestamp": "2026-12-28T15:49:21.00Z",
+  "previousTimestamp": "2026-12-28T15:49:21.00Z",
+  "previousVersion": "523.v0fc800c008a_3",
+  "releaseTimestamp": "2026-12-29T08:36:50.00Z",
   "requiredCore": "2.595",
   "scm": "https://github.com/jenkinsci/design-library-plugin",
-  "sha1": "LXvYnuKEtjZNJDz7ou2DGpkI7vc=",
-  "sha256": "JXa/jgcLRyB4U8SCxZuX0rkviI9bfGK1S4DcBXH31ig=",
-  "size": 247022,
+  "sha1": "6XOJxiHzWFIOMPb19uZE/bO0SJg=",
+  "sha256": "6Jags1PLPjVkg+46bFIjjdamTf7dRotd1WBHNPGz8QA=",
+  "size": 247003,
   "title": "Design Library",
-  "url": "https://updates.jenkins.io/download/plugins/design-library/523.v0fc800c008a_3/design-library.hpi",
-  "version": "523.v0fc800c008a_3",
+  "url": "https://updates.jenkins.io/download/plugins/design-library/527.vf035523fec32/design-library.hpi",
+  "version": "527.vf035523fec32",
   "wiki": "https://plugins.jenkins.io/design-library"
 }

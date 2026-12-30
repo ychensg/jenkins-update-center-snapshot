@@ -33,10 +33,6 @@
     {
       "developerId": "pskumar448",
       "name": "Suresh Kumar"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin to upload the artifact to Nexus Repository.",

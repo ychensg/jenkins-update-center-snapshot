@@ -1,0 +1,33 @@
+{
+  "buildDate": "Dec 30, 2026",
+  "defaultBranch": "main",
+  "dependencies": [],
+  "developers": [
+    {
+      "developerId": "kabilan_srk"
+    }
+  ],
+  "excerpt": "Plays a sound, and optionally shows a desktop notification, in the browser of the person who started a build when it finishes.",
+  "gav": "io.jenkins.plugins:build-sound:24.v41253082075e",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/build-sound-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/build-sound-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "build-sound",
+  "popularity": 0,
+  "releaseTimestamp": "2026-12-30T02:57:10.00Z",
+  "requiredCore": "2.568.3",
+  "scm": "https://github.com/jenkinsci/build-sound-plugin",
+  "sha1": "GgHRFr0ecU28uivjaszj4bvn0dc=",
+  "sha256": "DlX3gcx0RA5zrF1pV0hKNsu3vHcdAqNjssbR+j0Zyqg=",
+  "size": 199609,
+  "title": "Build Sound",
+  "url": "https://updates.jenkins.io/download/plugins/build-sound/24.v41253082075e/build-sound.hpi",
+  "version": "24.v41253082075e",
+  "wiki": "https://plugins.jenkins.io/build-sound"
+}

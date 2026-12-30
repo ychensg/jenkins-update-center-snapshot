@@ -6,10 +6,6 @@
     {
       "developerId": "basil",
       "name": "Basil Crow"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin is used to search for strings in workspace files. The outcome of this search can be used to downgrade the build status.",

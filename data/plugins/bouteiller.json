@@ -1,0 +1,54 @@
+{
+  "buildDate": "Dec 29, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "workflow-api",
+      "optional": true,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-job",
+      "optional": true,
+      "version": "1624.ve973eb_34e031"
+    },
+    {
+      "name": "dependency-track",
+      "optional": true,
+      "version": "3.0.0"
+    },
+    {
+      "name": "pipeline-input-step",
+      "optional": true,
+      "version": "569.v0f8e151653c2"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "granbebe"
+    }
+  ],
+  "excerpt": "Push notifications for Bouteiller, the Jenkins client for iPhone and iPad, and a stable API for the stages and inputs of Pipeline builds.",
+  "gav": "io.jenkins.plugins:bouteiller:14.v86ff98602db_d",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/bouteiller-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/bouteiller-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "bouteiller",
+  "popularity": 0,
+  "releaseTimestamp": "2026-12-29T20:30:02.00Z",
+  "requiredCore": "2.580.3",
+  "scm": "https://github.com/jenkinsci/bouteiller-plugin",
+  "sha1": "W6Ba/bIhcFXmBX3ky1yp/THi4uc=",
+  "sha256": "Cz2P3jfyrYXBMj+hTMZ0lJflNPzTgAQ8dh+mHnOuTpo=",
+  "size": 130741,
+  "title": "Bouteiller",
+  "url": "https://updates.jenkins.io/download/plugins/bouteiller/14.v86ff98602db_d/bouteiller.hpi",
+  "version": "14.v86ff98602db_d",
+  "wiki": "https://plugins.jenkins.io/bouteiller"
+}

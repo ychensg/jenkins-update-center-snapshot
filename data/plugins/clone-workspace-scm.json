@@ -8,12 +8,7 @@
       "version": "845.vffd7fa_f27555"
     }
   ],
-  "developers": [
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    }
-  ],
+  "developers": [],
   "excerpt": "This plugin makes it possible to archive the workspace from builds of one project and reuse them as the SCM source for another project.",
   "gav": "org.jenkins-ci.plugins:clone-workspace-scm:121.vf1f73b_d671ef",
   "health": 80,

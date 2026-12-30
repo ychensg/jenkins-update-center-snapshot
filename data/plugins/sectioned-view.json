@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 28, 2026",
+  "buildDate": "Dec 29, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -22,8 +22,8 @@
     }
   ],
   "excerpt": "Adds a new view that can be organised into different sections.",
-  "gav": "org.jenkins-ci.plugins:sectioned-view:1.33",
-  "health": 94,
+  "gav": "org.jenkins-ci.plugins:sectioned-view:1.34",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/sectioned-view-plugin/issues/new/choose",
@@ -36,16 +36,16 @@
   ],
   "name": "sectioned-view",
   "popularity": 2934,
-  "previousTimestamp": "2026-04-08T12:30:23.00Z",
-  "previousVersion": "1.32",
-  "releaseTimestamp": "2026-08-28T19:16:28.00Z",
+  "previousTimestamp": "2026-08-28T19:16:28.00Z",
+  "previousVersion": "1.33",
+  "releaseTimestamp": "2026-12-29T13:36:19.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/sectioned-view-plugin",
-  "sha1": "cHg8JKdyhGU2EkA4ff19TukuG6U=",
-  "sha256": "cjvg+j9Cv8YcGoP3OWewJIQi2WqxslJQBW8Gdqt9E78=",
-  "size": 78098,
+  "sha1": "aB80/dIYSp/5H+9jpvGWssp8zuQ=",
+  "sha256": "KshlggunmMROnFhWLorLTF4eb5Q80JJbDH/57DT2L6A=",
+  "size": 82907,
   "title": "Sectioned View",
-  "url": "https://updates.jenkins.io/download/plugins/sectioned-view/1.33/sectioned-view.hpi",
-  "version": "1.33",
+  "url": "https://updates.jenkins.io/download/plugins/sectioned-view/1.34/sectioned-view.hpi",
+  "version": "1.34",
   "wiki": "https://plugins.jenkins.io/sectioned-view"
 }

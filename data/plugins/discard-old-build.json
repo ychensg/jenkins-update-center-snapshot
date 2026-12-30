@@ -2,12 +2,7 @@
   "buildDate": "Feb 03, 2025",
   "defaultBranch": "master",
   "dependencies": [],
-  "developers": [
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    }
-  ],
+  "developers": [],
   "excerpt": "Discard older builds based on additional critera like build log size / build status / build age / build intervals / build counts / and build log regular expression.",
   "gav": "jp.shiftinc.jenkins.plugins:discard-old-build:1.08",
   "health": 80,

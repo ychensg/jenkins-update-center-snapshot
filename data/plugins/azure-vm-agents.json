@@ -56,7 +56,7 @@
   ],
   "excerpt": "Azure plugin to provision and deprovision agents",
   "gav": "org.jenkins-ci.plugins:azure-vm-agents:1170.v822ee14e9a_1e",
-  "health": 94,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/azure-vm-agents-plugin/issues/new/choose",

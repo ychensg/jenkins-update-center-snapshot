@@ -82,10 +82,6 @@
     {
       "developerId": "krisstern",
       "name": "Kris Stern"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "Provisions Jenkins agents on demand as <a href=\"https://www.docker.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docker</a> containers. Runs builds in isolated, disposable environments.",

@@ -6,15 +6,11 @@
     {
       "developerId": "oleg_nenashev",
       "name": "Oleg Nenashev"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin allows system administrator to programmatically verify the label assignment correctness on agents",
   "gav": "org.jenkins-ci.plugins:label-verifier:116.vb_845759df630",
-  "health": 93,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/label-verifier-plugin/issues/new/choose",
@@ -23,6 +19,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "agent",
     "slaves"
   ],

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 28, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -75,7 +75,7 @@
     {
       "name": "metrics-aggregation",
       "optional": true,
-      "version": "2.247.vb_cc7a_3174fb_e"
+      "version": "2.301.v32da_c76a_4e5a_"
     },
     {
       "name": "plugin-util-api",
@@ -165,7 +165,7 @@
     }
   ],
   "excerpt": "Collects compiler warnings or issues reported by static analysis tools and visualizes the results. It has built-in support for many compilers (cpp, clang, java, ...) and tools (spotbugs, pmd, checkstyle, eslint, phpstan, ...), see the list of <a href=\"https://github.com/jenkinsci/warnings-ng-plugin/blob/main/SUPPORTED-FORMATS.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">supported report formats</a>.",
-  "gav": "io.jenkins.plugins:warnings-ng:13.10604.vb_4e9a_90a_defe",
+  "gav": "io.jenkins.plugins:warnings-ng:13.10629.va_5e1cb_326922",
   "health": 96,
   "issueTrackers": [
     {
@@ -177,16 +177,16 @@
   "labels": [],
   "name": "warnings-ng",
   "popularity": 18389,
-  "previousTimestamp": "2026-12-27T14:19:52.00Z",
-  "previousVersion": "13.10580.vd557e17a_0493",
-  "releaseTimestamp": "2026-12-28T22:33:03.00Z",
+  "previousTimestamp": "2026-12-28T22:33:03.00Z",
+  "previousVersion": "13.10604.vb_4e9a_90a_defe",
+  "releaseTimestamp": "2026-12-30T00:07:19.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/warnings-ng-plugin",
-  "sha1": "H6BKOVXqCEJ6TXbb3JM2Z1TQUxE=",
-  "sha256": "XGR7Ad0S+iiHqQ1QB/u87sHGqzCXmJZVoHWXdWiI0hE=",
-  "size": 10989978,
+  "sha1": "YPDUcF+OUHhB1GygDOGa/mOp2VI=",
+  "sha256": "hxAuJ8ZpmKT3bgNZPTVPKknFZZtx639DrxsW9QHjfWQ=",
+  "size": 10990753,
   "title": "Warnings",
-  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10604.vb_4e9a_90a_defe/warnings-ng.hpi",
-  "version": "13.10604.vb_4e9a_90a_defe",
+  "url": "https://updates.jenkins.io/download/plugins/warnings-ng/13.10629.va_5e1cb_326922/warnings-ng.hpi",
+  "version": "13.10629.va_5e1cb_326922",
   "wiki": "https://plugins.jenkins.io/warnings-ng"
 }

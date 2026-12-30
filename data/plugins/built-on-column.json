@@ -15,17 +15,13 @@
   ],
   "developers": [
     {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    },
-    {
       "developerId": "redersoft",
       "name": "Caleb"
     }
   ],
   "excerpt": "Shows the actual node that a job was built on (supports Freestyle and Pipeline jobs).",
   "gav": "org.jenkins-ci.plugins:built-on-column:122.vf10eb_02ea_660",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/built-on-column-plugin/issues/new/choose",
@@ -34,6 +30,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "listview-column",
     "ui"
   ],

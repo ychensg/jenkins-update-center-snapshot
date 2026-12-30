@@ -30,17 +30,13 @@
   ],
   "developers": [
     {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    },
-    {
       "developerId": "sekator778",
       "name": "Oleksandr"
     }
   ],
   "excerpt": "Groovy postbuild task.",
   "gav": "org.jvnet.hudson.plugins:groovy-postbuild:337.vf73757b_8c925",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/groovy-postbuild-plugin/issues/new/choose",
@@ -49,6 +45,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "groovy-related",
     "post-build"
   ],

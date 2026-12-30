@@ -42,15 +42,11 @@
     {
       "developerId": "bb3rn4rd",
       "name": "Bernard Baltrusaitis"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin provides addition configuration to prevent multi branch projects from triggering new builds based on a list of ignored email addresses.",
   "gav": "au.com.versent.jenkins.plugins:ignore-committer-strategy:63.v7e87d06b_a_30c",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/ignore-committer-strategy-plugin/issues/new/choose",
@@ -58,7 +54,9 @@
       "viewUrl": "https://github.com/jenkinsci/ignore-committer-strategy-plugin/issues"
     }
   ],
-  "labels": [],
+  "labels": [
+    "adopt-this-plugin"
+  ],
   "name": "ignore-committer-strategy",
   "popularity": 895,
   "previousTimestamp": "2026-02-19T21:30:36.00Z",

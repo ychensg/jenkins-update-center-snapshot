@@ -1,7 +1,18 @@
 {
-  "buildDate": "Dec 24, 2026",
+  "buildDate": "Dec 29, 2026",
   "defaultBranch": "master",
-  "dependencies": [],
+  "dependencies": [
+    {
+      "name": "branch-api",
+      "optional": true,
+      "version": "2.1303.v9f3b_95dc329d"
+    },
+    {
+      "name": "variant",
+      "optional": false,
+      "version": "70.va_d9f17f859e0"
+    }
+  ],
   "developers": [
     {
       "developerId": "kiy0taka",
@@ -19,7 +30,7 @@
     }
   ],
   "excerpt": "Mr. Jenkins reacts to your build results: happy when a build succeeds, worried when it is unstable, angry when it fails and disappointed when it is aborted.",
-  "gav": "org.jenkins-ci.plugins:emotional-jenkins-plugin:58.va_de74ed96837",
+  "gav": "org.jenkins-ci.plugins:emotional-jenkins-plugin:59.v1931a_c374582",
   "health": 100,
   "issueTrackers": [
     {
@@ -33,16 +44,16 @@
   ],
   "name": "emotional-jenkins-plugin",
   "popularity": 486,
-  "previousTimestamp": "2026-12-23T13:05:11.00Z",
-  "previousVersion": "55.vd8476d287251",
-  "releaseTimestamp": "2026-12-24T02:56:50.00Z",
+  "previousTimestamp": "2026-12-24T02:56:50.00Z",
+  "previousVersion": "58.va_de74ed96837",
+  "releaseTimestamp": "2026-12-29T17:52:34.00Z",
   "requiredCore": "2.580.2",
   "scm": "https://github.com/jenkinsci/emotional-jenkins-plugin",
-  "sha1": "LdmmvD8XLAycsMtfZu4swOL334U=",
-  "sha256": "5k6Zd0BqxQt5TvsVp2znQLmJ3Mp5ZZZY/df6JZ+ogNc=",
-  "size": 231774,
+  "sha1": "PD7BtO8I6+WPkpYWCVy4peGOVaw=",
+  "sha256": "aj9cIqnNbvx2U/df8lopJNI18wg7PRFR3p2q9+NOEdU=",
+  "size": 236269,
   "title": "emotional-jenkins-plugin",
-  "url": "https://updates.jenkins.io/download/plugins/emotional-jenkins-plugin/58.va_de74ed96837/emotional-jenkins-plugin.hpi",
-  "version": "58.va_de74ed96837",
+  "url": "https://updates.jenkins.io/download/plugins/emotional-jenkins-plugin/59.v1931a_c374582/emotional-jenkins-plugin.hpi",
+  "version": "59.v1931a_c374582",
   "wiki": "https://plugins.jenkins.io/emotional-jenkins-plugin"
 }

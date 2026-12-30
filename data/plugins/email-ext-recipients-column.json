@@ -8,12 +8,7 @@
       "version": "1876.v28d8d38315b_d"
     }
   ],
-  "developers": [
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    }
-  ],
+  "developers": [],
   "excerpt": "This plugin is a sample to explain how to write a Jenkins plugin.",
   "gav": "org.jenkins-ci.plugins:email-ext-recipients-column:72.v546836954562",
   "health": 80,

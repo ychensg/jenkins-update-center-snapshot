@@ -6,15 +6,11 @@
     {
       "developerId": "batmat",
       "name": "Baptiste Mathus"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "This plugin adds two node monitors, Java virtual machine (JVM) version and remoting version. The new node monitors add two additional columns to the &#34;Manage Nodes&#34; (/computer) page. The new node monitors allow administrators to take agents offline when agents and the controller have different versions of remoting or JVM.",
   "gav": "org.jenkins-ci.plugins:versioncolumn:425.v523d71e209ff",
-  "health": 100,
+  "health": 80,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/versioncolumn-plugin/issues/new/choose",
@@ -23,6 +19,7 @@
     }
   ],
   "labels": [
+    "adopt-this-plugin",
     "listview-column",
     "monitoring"
   ],

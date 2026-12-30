@@ -2,12 +2,7 @@
   "buildDate": "Feb 03, 2025",
   "defaultBranch": "master",
   "dependencies": [],
-  "developers": [
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    }
-  ],
+  "developers": [],
   "excerpt": "This plugin allows build steps to be performed before the SCM step performs an action.",
   "gav": "org.jenkins-ci.plugins:preSCMbuildstep:115.vf9808414429d",
   "health": 80,

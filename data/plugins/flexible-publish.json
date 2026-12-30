@@ -14,12 +14,7 @@
       "version": "243.v3c3f94e46a_8b_"
     }
   ],
-  "developers": [
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    }
-  ],
+  "developers": [],
   "excerpt": "Use a publisher more than once. Select the execution order of the publishers. Use run conditions to decide whether a publisher should be run.",
   "gav": "org.jenkins-ci.plugins:flexible-publish:0.17",
   "health": 71,

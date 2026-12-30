@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 28, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "main",
   "dependencies": [],
   "developers": [
@@ -13,7 +13,7 @@
     }
   ],
   "excerpt": "Resources AI Chatbot plugin for Jenkins. See <a href=\"https://github.com/jenkinsci/resources-ai-chatbot-plugin#readme\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"> documentation </a>.",
-  "gav": "io.jenkins.plugins:resources-ai-chatbot:1111.vd31239dc5eb_7",
+  "gav": "io.jenkins.plugins:resources-ai-chatbot:1123.v8654c726e50b_",
   "health": 100,
   "issueTrackers": [
     {
@@ -25,16 +25,16 @@
   "labels": [],
   "name": "resources-ai-chatbot",
   "popularity": 30,
-  "previousTimestamp": "2026-12-27T08:41:02.00Z",
-  "previousVersion": "1107.ve5cf547b_28c0",
-  "releaseTimestamp": "2026-12-28T19:14:35.00Z",
+  "previousTimestamp": "2026-12-29T13:36:06.00Z",
+  "previousVersion": "1117.v497b_0ce5ef86",
+  "releaseTimestamp": "2026-12-30T02:27:16.00Z",
   "requiredCore": "2.504.3",
   "scm": "https://github.com/jenkinsci/resources-ai-chatbot-plugin",
-  "sha1": "qbRlWe1BJTZviqW1X/26Q2Tg4SE=",
-  "sha256": "XMMxV1TyLW672zJ58ISiZSr45ldjwDE5rSWeNCbYIto=",
-  "size": 403813,
+  "sha1": "Ai8+Izk1g7KQ6GbA83kOIwOnwBo=",
+  "sha256": "IHwCWce6JLdDBf5kVzKB76rnhK9eiPehBzI2O0oOCNA=",
+  "size": 646405,
   "title": "Resources AI Chatbot",
-  "url": "https://updates.jenkins.io/download/plugins/resources-ai-chatbot/1111.vd31239dc5eb_7/resources-ai-chatbot.hpi",
-  "version": "1111.vd31239dc5eb_7",
+  "url": "https://updates.jenkins.io/download/plugins/resources-ai-chatbot/1123.v8654c726e50b_/resources-ai-chatbot.hpi",
+  "version": "1123.v8654c726e50b_",
   "wiki": "https://plugins.jenkins.io/resources-ai-chatbot"
 }

@@ -22,10 +22,6 @@
     {
       "developerId": "imod",
       "name": "Dominik Bartholdi"
-    },
-    {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
     }
   ],
   "excerpt": "The node and label parameter plugin allows the node for a job to be selected dynamically.",

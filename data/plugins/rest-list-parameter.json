@@ -1,5 +1,5 @@
 {
-  "buildDate": "Sep 23, 2026",
+  "buildDate": "Dec 29, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -69,7 +69,7 @@
     }
   ],
   "excerpt": "A simple Jenkins parameter plugin that offers a list of values based on a REST call response.",
-  "gav": "io.jenkins.plugins:rest-list-parameter:384.v00b_8d196d840",
+  "gav": "io.jenkins.plugins:rest-list-parameter:389.vfe2912fc42b_3",
   "health": 100,
   "issueTrackers": [
     {
@@ -83,16 +83,16 @@
   ],
   "name": "rest-list-parameter",
   "popularity": 374,
-  "previousTimestamp": "2026-09-22T19:51:15.00Z",
-  "previousVersion": "382.v70ea_93a_81a_7e",
-  "releaseTimestamp": "2026-09-23T18:43:27.00Z",
+  "previousTimestamp": "2026-09-23T18:43:27.00Z",
+  "previousVersion": "384.v00b_8d196d840",
+  "releaseTimestamp": "2026-12-29T16:10:44.00Z",
   "requiredCore": "2.479.1",
   "scm": "https://github.com/jenkinsci/rest-list-parameter-plugin",
-  "sha1": "UJwmUkb5wfUiQBBfQj8in//DDck=",
-  "sha256": "Uczn96rk1ectnNTqk8Fi/plEBzNn9r2ZIjn92KjkaKA=",
-  "size": 123869,
+  "sha1": "E6wT1fxEBBadGaWjQVvU59V6zuA=",
+  "sha256": "Ag10/aEyI/5HqQGT4GhohhjwhMQOW6uKfhCnY270JLw=",
+  "size": 125264,
   "title": "REST List Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/rest-list-parameter/384.v00b_8d196d840/rest-list-parameter.hpi",
-  "version": "384.v00b_8d196d840",
+  "url": "https://updates.jenkins.io/download/plugins/rest-list-parameter/389.vfe2912fc42b_3/rest-list-parameter.hpi",
+  "version": "389.vfe2912fc42b_3",
   "wiki": "https://plugins.jenkins.io/rest-list-parameter"
 }
