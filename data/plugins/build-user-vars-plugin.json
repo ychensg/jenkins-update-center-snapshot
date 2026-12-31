@@ -53,7 +53,7 @@
   ],
   "excerpt": "This plugin is used to set user build variables: jenkins user name and id.",
   "gav": "org.jenkins-ci.plugins:build-user-vars-plugin:214.va_eed2ed849ca_",
-  "health": 97,
+  "health": 95,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/build-user-vars-plugin/issues/new/choose",

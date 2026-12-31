@@ -2,10 +2,15 @@
   "buildDate": "Oct 20, 2011",
   "defaultBranch": "master",
   "dependencies": [],
-  "developers": [],
+  "developers": [
+    {
+      "developerId": "bcoveny",
+      "name": "Bruce Coveny"
+    }
+  ],
   "excerpt": "This plugin adds an &#34;IBM WebSphere Application Server 6.x/7.x&#34; builder which allows running wsadmin commands (or scripts) from a job.",
   "gav": "org.jenkins-ci.plugins:was-builder:1.6.1",
-  "health": 61,
+  "health": 75,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/was-builder-plugin/issues/new/choose",
@@ -14,8 +19,7 @@
     }
   ],
   "labels": [
-    "builder",
-    "adopt-this-plugin"
+    "builder"
   ],
   "name": "was-builder",
   "popularity": 184,

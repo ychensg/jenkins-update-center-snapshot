@@ -21,7 +21,7 @@
   ],
   "excerpt": "Select agent server before Jenkins build.",
   "gav": "io.jenkins.plugins:agent-server-parameter:1.27.v9b_b_b_a_421189b_",
-  "health": 96,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/agent-server-parameter-plugin/issues/new/choose",

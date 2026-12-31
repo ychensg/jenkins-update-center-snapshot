@@ -1,17 +1,22 @@
 {
-  "buildDate": "Nov 28, 2026",
+  "buildDate": "Dec 30, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "commons-lang3-api",
       "optional": false,
-      "version": "3.18.0-98.v3a_674c06072d"
+      "version": "3.21.0-122.v6a_ea_4fd34049"
+    },
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
     },
     {
       "name": "credentials",
       "optional": false,
-      "version": "1415.v831096eb_5534"
+      "version": "1521.v1e4763284417"
     },
     {
       "name": "jsch",
@@ -21,17 +26,17 @@
     {
       "name": "matrix-project",
       "optional": false,
-      "version": "849.v0cd64ed7e531"
+      "version": "917.v22eda_817646e"
     },
     {
       "name": "scm-api",
       "optional": false,
-      "version": "704.v3ce5c542825a_"
+      "version": "732.v830c71a_cfed3"
     },
     {
       "name": "ssh-credentials",
       "optional": false,
-      "version": "359.v2191c4cf635f"
+      "version": "372.va_250881b_08cd"
     }
   ],
   "developers": [
@@ -65,7 +70,7 @@
     }
   ],
   "excerpt": "This plugin integrates <a href=\"http://www.selenic.com/mercurial/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Mercurial SCM</a> with Jenkins. It includes repository browsing support for <code>hg serve</code>/<code>hgweb</code>, as well as hosted services like Google Code. Features include guaranteed clean builds, named branch support, module lists, Mercurial tool installation, and automatic caching.",
-  "gav": "org.jenkins-ci.plugins:mercurial:1337.vea_68390dca_5b_",
+  "gav": "org.jenkins-ci.plugins:mercurial:1338.v4a_6b_28db_1783",
   "health": 80,
   "issueTrackers": [
     {
@@ -80,16 +85,16 @@
   ],
   "name": "mercurial",
   "popularity": 34567,
-  "previousTimestamp": "2025-08-10T10:06:21.00Z",
-  "previousVersion": "1323.ve69d2a_db_8a_b_d",
-  "releaseTimestamp": "2026-11-28T17:21:32.00Z",
-  "requiredCore": "2.479.3",
+  "previousTimestamp": "2026-11-28T17:21:32.00Z",
+  "previousVersion": "1337.vea_68390dca_5b_",
+  "releaseTimestamp": "2026-12-30T12:59:30.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/mercurial-plugin",
-  "sha1": "P+a/wLjkXC8RxtjFVv1fY0Fc50I=",
-  "sha256": "QRTscg9AbkvtWE4AlsI9D1wlBzppfesaBIBp4sx/tIc=",
-  "size": 228360,
+  "sha1": "QfOW9L6ILkC5BB4D1pee1nfpNXw=",
+  "sha256": "VKed5UwrLPS/7bkNoOwsjcfYrlGhq42coXVQHy0rH/g=",
+  "size": 233274,
   "title": "Mercurial",
-  "url": "https://updates.jenkins.io/download/plugins/mercurial/1337.vea_68390dca_5b_/mercurial.hpi",
-  "version": "1337.vea_68390dca_5b_",
+  "url": "https://updates.jenkins.io/download/plugins/mercurial/1338.v4a_6b_28db_1783/mercurial.hpi",
+  "version": "1338.v4a_6b_28db_1783",
   "wiki": "https://plugins.jenkins.io/mercurial"
 }

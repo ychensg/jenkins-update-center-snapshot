@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 26, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,17 +25,17 @@
     {
       "name": "coverage-model-api",
       "optional": false,
-      "version": "0.88.0-19.v8438b_41b_a_6b_8"
+      "version": "0.93.0-34.vf16eb_3510681"
     },
     {
       "name": "data-tables-api",
       "optional": false,
-      "version": "2.3.8-1673.vf661a_d2c895c"
+      "version": "2.3.8-1684.v7368a_707ffd9"
     },
     {
       "name": "echarts-api",
       "optional": false,
-      "version": "6.1.0-1400.va_e72464c2d40"
+      "version": "6.1.0-1479.v62028b_9b_753a_"
     },
     {
       "name": "font-awesome-api",
@@ -65,7 +65,7 @@
     {
       "name": "metrics-aggregation",
       "optional": true,
-      "version": "2.247.vb_cc7a_3174fb_e"
+      "version": "2.301.v32da_c76a_4e5a_"
     },
     {
       "name": "plugin-util-api",
@@ -115,7 +115,7 @@
     }
   ],
   "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
-  "gav": "io.jenkins.plugins:coverage:4.3708.vd0e5350ca_4b_8",
+  "gav": "io.jenkins.plugins:coverage:4.3735.va_c1b_f05b_ec4c",
   "health": 96,
   "issueTrackers": [
     {
@@ -127,16 +127,16 @@
   "labels": [],
   "name": "coverage",
   "popularity": 16940,
-  "previousTimestamp": "2026-12-26T10:13:07.00Z",
-  "previousVersion": "4.3706.vfa_1ceb_376618",
-  "releaseTimestamp": "2026-12-26T20:40:20.00Z",
+  "previousTimestamp": "2026-12-26T20:40:20.00Z",
+  "previousVersion": "4.3708.vd0e5350ca_4b_8",
+  "releaseTimestamp": "2026-12-30T23:32:28.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-plugin",
-  "sha1": "iFa0XAE3YON0HgriMZFd+b5kFqE=",
-  "sha256": "Zax9WoG5fepX3KhjrDewYrWUO/dQxHuc14SH9GzB0vQ=",
-  "size": 438904,
+  "sha1": "b3hgebZ5CI/t0wgrRzh2TtTWVtY=",
+  "sha256": "Z+BXrR9lE8jwzyHGw+1LuRap92pKWicQFMc2qFFoEpg=",
+  "size": 441159,
   "title": "Coverage",
-  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3708.vd0e5350ca_4b_8/coverage.hpi",
-  "version": "4.3708.vd0e5350ca_4b_8",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3735.va_c1b_f05b_ec4c/coverage.hpi",
+  "version": "4.3735.va_c1b_f05b_ec4c",
   "wiki": "https://plugins.jenkins.io/coverage"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Aug 07, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -36,7 +36,7 @@
     }
   ],
   "excerpt": "Starts an Android emulator with given properties before a build, then shuts it down after.",
-  "gav": "org.jenkins-ci.plugins:android-emulator:725.vb_b_5b_6685196f",
+  "gav": "org.jenkins-ci.plugins:android-emulator:731.vdce118d9d1a_a_",
   "health": 80,
   "issueTrackers": [
     {
@@ -52,16 +52,16 @@
   ],
   "name": "android-emulator",
   "popularity": 1356,
-  "previousTimestamp": "2025-01-02T14:20:24.00Z",
-  "previousVersion": "664.ve25e686a_c00b_",
-  "releaseTimestamp": "2026-08-07T21:04:05.00Z",
+  "previousTimestamp": "2026-08-07T21:04:05.00Z",
+  "previousVersion": "725.vb_b_5b_6685196f",
+  "releaseTimestamp": "2026-12-30T17:58:39.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/android-emulator-plugin",
-  "sha1": "0cFiU7mGh64SqBlhTd682N+34jQ=",
-  "sha256": "Nf0uUAozfQA5Yt6mkSUARvvCA+I3XGkg9citOCgomLg=",
-  "size": 510975,
+  "sha1": "LHsAznZzEs7BirfweUByHfkd8Ag=",
+  "sha256": "CH3DdLrqO5EWkl0fZTIWoZXDopOZhD2svwJEVfbcxWQ=",
+  "size": 510961,
   "title": "Android Emulator",
-  "url": "https://updates.jenkins.io/download/plugins/android-emulator/725.vb_b_5b_6685196f/android-emulator.hpi",
-  "version": "725.vb_b_5b_6685196f",
+  "url": "https://updates.jenkins.io/download/plugins/android-emulator/731.vdce118d9d1a_a_/android-emulator.hpi",
+  "version": "731.vdce118d9d1a_a_",
   "wiki": "https://plugins.jenkins.io/android-emulator"
 }

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 23, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "display-url-api",
       "optional": false,
-      "version": "2.217.va_6b_de84cc74b_"
+      "version": "2.226.vff1391f4a_9c4"
     },
     {
       "name": "git",
@@ -79,7 +79,7 @@
     }
   ],
   "excerpt": "Provides &#34;Pipeline Graph&#34; visualization of a pipeline job run.",
-  "gav": "io.jenkins.plugins:pipeline-graph-view:1176.v7f04b_3a_11877",
+  "gav": "io.jenkins.plugins:pipeline-graph-view:1192.va_9b_a_cc970eff",
   "health": 97,
   "issueTrackers": [
     {
@@ -94,16 +94,16 @@
   ],
   "name": "pipeline-graph-view",
   "popularity": 94594,
-  "previousTimestamp": "2026-12-23T11:28:36.00Z",
-  "previousVersion": "1175.v22319c8e1f98",
-  "releaseTimestamp": "2026-12-23T22:32:55.00Z",
+  "previousTimestamp": "2026-12-30T12:17:58.00Z",
+  "previousVersion": "1191.vd6a_0c5730016",
+  "releaseTimestamp": "2026-12-30T22:52:36.00Z",
   "requiredCore": "2.589",
   "scm": "https://github.com/jenkinsci/pipeline-graph-view-plugin",
-  "sha1": "DnHK1pQnxaRgJEcOwEakpzM5QHM=",
-  "sha256": "DDG+sS2oOeObXaqfSc0ePbGhuW8URJNTLm5h4fgl0RY=",
-  "size": 1115379,
+  "sha1": "EuIhET0in79FXlxxtk++9OCJR8U=",
+  "sha256": "Ux3ChUbi/NK7up/8FfgIjuzSgEb3bnGa2PPAgXHdEQo=",
+  "size": 1149122,
   "title": "Pipeline Graph View",
-  "url": "https://updates.jenkins.io/download/plugins/pipeline-graph-view/1176.v7f04b_3a_11877/pipeline-graph-view.hpi",
-  "version": "1176.v7f04b_3a_11877",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-graph-view/1192.va_9b_a_cc970eff/pipeline-graph-view.hpi",
+  "version": "1192.va_9b_a_cc970eff",
   "wiki": "https://plugins.jenkins.io/pipeline-graph-view"
 }

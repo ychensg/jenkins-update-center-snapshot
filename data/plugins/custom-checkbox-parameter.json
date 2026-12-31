@@ -36,7 +36,7 @@
   ],
   "excerpt": "Custom Checkbox Parameter Plug-In",
   "gav": "io.jenkins.plugins:custom-checkbox-parameter:1.76.v08d845691023",
-  "health": 96,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/custom-checkbox-parameter-plugin/issues/new/choose",

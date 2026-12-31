@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 24, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -104,7 +104,7 @@
     }
   ],
   "excerpt": "This plugin integrates with <a href=\"http://code.google.com/p/gerrit/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gerrit</a> code review.",
-  "gav": "com.sonyericsson.hudson.plugins.gerrit:gerrit-trigger:3.2027.vfd5617e38292",
+  "gav": "com.sonyericsson.hudson.plugins.gerrit:gerrit-trigger:3.2037.v2d27c1cb_1d29",
   "health": 94,
   "issueTrackers": [
     {
@@ -118,16 +118,16 @@
   ],
   "name": "gerrit-trigger",
   "popularity": 5716,
-  "previousTimestamp": "2026-12-22T10:28:44.00Z",
-  "previousVersion": "3.2015.vcffb_20a_282fe",
-  "releaseTimestamp": "2026-12-24T00:18:58.00Z",
+  "previousTimestamp": "2026-12-24T00:18:58.00Z",
+  "previousVersion": "3.2027.vfd5617e38292",
+  "releaseTimestamp": "2026-12-30T22:52:40.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/gerrit-trigger-plugin",
-  "sha1": "lfTDsi0H8KIgaz56E1pWwa9ThkI=",
-  "sha256": "4W2PO0Z7SFn/apwMcm91CgHLDY9s/gluvAMjjbcoFEg=",
-  "size": 684280,
+  "sha1": "eyhda0dPr9+e0b7IaUradklT2Oc=",
+  "sha256": "ERPCmeBbSZl5LQfugFjc8OGUN5mdIaxh/GeJ/9mwBQQ=",
+  "size": 697242,
   "title": "Gerrit Trigger",
-  "url": "https://updates.jenkins.io/download/plugins/gerrit-trigger/3.2027.vfd5617e38292/gerrit-trigger.hpi",
-  "version": "3.2027.vfd5617e38292",
+  "url": "https://updates.jenkins.io/download/plugins/gerrit-trigger/3.2037.v2d27c1cb_1d29/gerrit-trigger.hpi",
+  "version": "3.2037.v2d27c1cb_1d29",
   "wiki": "https://plugins.jenkins.io/gerrit-trigger"
 }

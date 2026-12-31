@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 26, 2026",
+  "buildDate": "Dec 30, 2026",
   "compatibleSinceVersion": "2.0",
   "defaultBranch": "master",
   "dependencies": [
@@ -16,7 +16,7 @@
     {
       "name": "credentials",
       "optional": false,
-      "version": "1525.va_cb_e1fa_4cc2a_"
+      "version": "1527.v7e6fddefd489"
     },
     {
       "name": "mailer",
@@ -79,7 +79,7 @@
     }
   ],
   "excerpt": "This plugin allows to define external resources (such as printers, phones, computers) that can be locked by builds. If a build requires an external resource which is already locked, it will wait for the resource to be free.",
-  "gav": "org.6wind.jenkins:lockable-resources:1648.v4da_f59b_9b_996",
+  "gav": "org.6wind.jenkins:lockable-resources:1652.v57dea_b_a_a_94a_1",
   "health": 100,
   "issueTrackers": [
     {
@@ -95,16 +95,16 @@
   ],
   "name": "lockable-resources",
   "popularity": 73217,
-  "previousTimestamp": "2026-12-26T12:46:55.00Z",
-  "previousVersion": "1647.v843d25b_71820",
-  "releaseTimestamp": "2026-12-26T13:16:08.00Z",
+  "previousTimestamp": "2026-12-26T13:16:08.00Z",
+  "previousVersion": "1648.v4da_f59b_9b_996",
+  "releaseTimestamp": "2026-12-30T23:05:41.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/lockable-resources-plugin",
-  "sha1": "6HPxdwwLzX/DCId5vt0MGWhIZYo=",
-  "sha256": "MfDMvPxfQ6BfqI5s+WqcOcpIoXxNFZ3b0UIcPjRTWUE=",
-  "size": 443170,
+  "sha1": "tVZLbWmaTr6lJw5IprwJWqLgE8E=",
+  "sha256": "VZr8zsskdlhOqPiaUTFVGHuNi9BgH4QneZ4GBVB+n6o=",
+  "size": 444989,
   "title": "Lockable Resources",
-  "url": "https://updates.jenkins.io/download/plugins/lockable-resources/1648.v4da_f59b_9b_996/lockable-resources.hpi",
-  "version": "1648.v4da_f59b_9b_996",
+  "url": "https://updates.jenkins.io/download/plugins/lockable-resources/1652.v57dea_b_a_a_94a_1/lockable-resources.hpi",
+  "version": "1652.v57dea_b_a_a_94a_1",
   "wiki": "https://plugins.jenkins.io/lockable-resources"
 }

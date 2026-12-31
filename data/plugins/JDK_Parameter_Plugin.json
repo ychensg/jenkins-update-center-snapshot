@@ -2,7 +2,12 @@
   "buildDate": "Feb 21, 2026",
   "defaultBranch": "master",
   "dependencies": [],
-  "developers": [],
+  "developers": [
+    {
+      "developerId": "sunburst",
+      "name": "sss"
+    }
+  ],
   "excerpt": "Lets you specify a set of JDKs that can be selected as a build parameter.",
   "gav": "org.jenkins-ci.plugins:JDK_Parameter_Plugin:1.4",
   "health": 78,

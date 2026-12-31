@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 17, 2026",
+  "buildDate": "Dec 30, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -45,7 +45,7 @@
     }
   ],
   "excerpt": "A Jenkins plugin to keep artifacts and Pipeline stashes in JFrog Artifactory",
-  "gav": "io.jenkins.plugins:artifactory-artifact-manager:345.vf700de3ded9d",
+  "gav": "io.jenkins.plugins:artifactory-artifact-manager:352.vceee030b_6930",
   "health": 100,
   "issueTrackers": [
     {
@@ -57,16 +57,16 @@
   "labels": [],
   "name": "artifactory-artifact-manager",
   "popularity": 360,
-  "previousTimestamp": "2026-08-10T14:24:49.00Z",
-  "previousVersion": "333.v2d4063b_35b_8d",
-  "releaseTimestamp": "2026-12-17T14:18:29.00Z",
+  "previousTimestamp": "2026-12-17T14:18:29.00Z",
+  "previousVersion": "345.vf700de3ded9d",
+  "releaseTimestamp": "2026-12-30T15:16:27.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin",
-  "sha1": "AgtnJhknaMA8KMASRRMsjNjeJwY=",
-  "sha256": "pB4mjT0oD0Gg3Ysl5bTjGGdJAyNUayS909nc7hzerYM=",
-  "size": 56079,
+  "sha1": "7S/scad826GWKHGECTXLxZ8fSUo=",
+  "sha256": "WsVwlSEGscp7hm7GeyFdikLzEklRSMX6jSf44v17FoQ=",
+  "size": 56088,
   "title": "Artifact Manager Artifactory",
-  "url": "https://updates.jenkins.io/download/plugins/artifactory-artifact-manager/345.vf700de3ded9d/artifactory-artifact-manager.hpi",
-  "version": "345.vf700de3ded9d",
+  "url": "https://updates.jenkins.io/download/plugins/artifactory-artifact-manager/352.vceee030b_6930/artifactory-artifact-manager.hpi",
+  "version": "352.vceee030b_6930",
   "wiki": "https://plugins.jenkins.io/artifactory-artifact-manager"
 }

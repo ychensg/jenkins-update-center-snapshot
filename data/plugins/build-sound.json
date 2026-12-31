@@ -4,7 +4,8 @@
   "dependencies": [],
   "developers": [
     {
-      "developerId": "kabilan_srk"
+      "developerId": "kabilan_srk",
+      "name": "Kabilan"
     }
   ],
   "excerpt": "Plays a sound, and optionally shows a desktop notification, in the browser of the person who started a build when it finishes.",

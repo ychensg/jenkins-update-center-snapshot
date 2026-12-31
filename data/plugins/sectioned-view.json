@@ -32,7 +32,8 @@
     }
   ],
   "labels": [
-    "ui"
+    "ui",
+    "view"
   ],
   "name": "sectioned-view",
   "popularity": 2934,

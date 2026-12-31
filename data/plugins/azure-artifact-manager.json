@@ -30,7 +30,7 @@
   ],
   "excerpt": "Jenkins Azure Artifact Manager plugin enables keeping artifacts and Pipeline stashes in Azure Blob storage.",
   "gav": "org.jenkins-ci.plugins:azure-artifact-manager:256.v6fd858b_dd8f9",
-  "health": 94,
+  "health": 96,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/azure-artifact-manager-plugin/issues/new/choose",

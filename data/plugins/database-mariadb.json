@@ -21,7 +21,7 @@
   ],
   "excerpt": "Adds MariaDB connectivity to the database plugin",
   "gav": "io.jenkins.plugins:database-mariadb:182.v8f1d21b_7c825",
-  "health": 95,
+  "health": 94,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/database-mariadb-plugin/issues/new/choose",

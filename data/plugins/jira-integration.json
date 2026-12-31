@@ -1,5 +1,5 @@
 {
-  "buildDate": "Nov 16, 2026",
+  "buildDate": "Dec 31, 2026",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -50,7 +50,7 @@
     }
   ],
   "excerpt": "The plugin provides a secure and reliable bi-directional way to collect build and deployment information from your Jenkins server in your Jira Server, Data Center or Cloud site.",
-  "gav": "io.jenkins.plugins:jira-integration:5.11.0-101.v8849ed659238",
+  "gav": "io.jenkins.plugins:jira-integration:5.11.0-103.va_ef8cb_973117",
   "health": 100,
   "issueTrackers": [
     {
@@ -64,16 +64,16 @@
   ],
   "name": "jira-integration",
   "popularity": 473,
-  "previousTimestamp": "2026-11-03T15:20:29.00Z",
-  "previousVersion": "5.10.0-100.v711f5d839b_c8",
-  "releaseTimestamp": "2026-11-16T16:47:08.00Z",
+  "previousTimestamp": "2026-11-16T16:47:08.00Z",
+  "previousVersion": "5.11.0-101.v8849ed659238",
+  "releaseTimestamp": "2026-12-31T00:36:46.00Z",
   "requiredCore": "2.492.3",
   "scm": "https://github.com/jenkinsci/jira-integration-plugin",
-  "sha1": "Z53no0j2IZhp4lcLM4psOe7GdxM=",
-  "sha256": "bQOP6+mceiJTnK30C1LiGbia8z4S9/BwlBp+IOUw2EQ=",
-  "size": 1803835,
+  "sha1": "YuJ0CUVwY1NiqE0cGVv1IbRtVFM=",
+  "sha256": "VJdSX78OUHYc0VJZ909euE0XnNjuTw994T58pMKDnmw=",
+  "size": 1805864,
   "title": "Jira Integration",
-  "url": "https://updates.jenkins.io/download/plugins/jira-integration/5.11.0-101.v8849ed659238/jira-integration.hpi",
-  "version": "5.11.0-101.v8849ed659238",
+  "url": "https://updates.jenkins.io/download/plugins/jira-integration/5.11.0-103.va_ef8cb_973117/jira-integration.hpi",
+  "version": "5.11.0-103.va_ef8cb_973117",
   "wiki": "https://plugins.jenkins.io/jira-integration"
 }

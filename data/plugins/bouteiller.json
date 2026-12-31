@@ -25,7 +25,8 @@
   ],
   "developers": [
     {
-      "developerId": "granbebe"
+      "developerId": "granbebe",
+      "name": "Nicolas"
     }
   ],
   "excerpt": "Push notifications for Bouteiller, the Jenkins client for iPhone and iPad, and a stable API for the stages and inputs of Pipeline builds.",
@@ -38,7 +39,11 @@
       "viewUrl": "https://github.com/jenkinsci/bouteiller-plugin/issues"
     }
   ],
-  "labels": [],
+  "labels": [
+    "external",
+    "notification",
+    "notifier"
+  ],
   "name": "bouteiller",
   "popularity": 0,
   "releaseTimestamp": "2026-12-29T20:30:02.00Z",

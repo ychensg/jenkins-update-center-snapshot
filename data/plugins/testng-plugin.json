@@ -19,12 +19,11 @@
       "name": "Nalin Makar"
     },
     {
-      "developerId": "markewaite",
-      "name": "Mark Waite"
-    },
-    {
       "developerId": "darinpope",
       "name": "Darin Pope"
+    },
+    {
+      "developerId": "bvpranay"
     }
   ],
   "excerpt": "This plugin integrates <a href=\"http://testng.org/doc/documentation-main.html#logging-xml-reports\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TestNG test reports</a> to Jenkins.",

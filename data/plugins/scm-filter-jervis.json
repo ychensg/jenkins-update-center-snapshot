@@ -41,7 +41,7 @@
   ],
   "excerpt": "A multibranch SCM filter which searches for Jervis YAML in a GitHub repository for filtering branches, tags, and pull requests.",
   "gav": "io.jenkins.plugins:scm-filter-jervis:2.4-87.vb_7e779eb_8059",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/scm-filter-jervis-plugin/issues/new/choose",

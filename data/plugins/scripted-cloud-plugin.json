@@ -8,10 +8,15 @@
       "version": "1.19"
     }
   ],
-  "developers": [],
+  "developers": [
+    {
+      "developerId": "basil",
+      "name": "Basil Crow"
+    }
+  ],
   "excerpt": "Allows managing of virtual machines through custom shell scripts.",
   "gav": "org.jenkins-ci.plugins:scripted-cloud-plugin:0.12",
-  "health": 56,
+  "health": 74,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/scripted-cloud-plugin/issues/new/choose",
@@ -20,8 +25,7 @@
     }
   ],
   "labels": [
-    "slaves",
-    "adopt-this-plugin"
+    "slaves"
   ],
   "name": "scripted-cloud-plugin",
   "popularity": 73,
