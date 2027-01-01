@@ -46,11 +46,27 @@
     {
       "developerId": "markewaite",
       "name": "Mark Waite"
+    },
+    {
+      "developerId": "72god",
+      "name": "Yue"
+    },
+    {
+      "developerId": "poddingue",
+      "name": "Bruno Verachten"
+    },
+    {
+      "developerId": "jm_meessen",
+      "name": "Jean-Marc Meessen"
+    },
+    {
+      "developerId": "cvas22",
+      "name": "Srinivas Chippagiri"
     }
   ],
   "excerpt": "A buildstep wrapping any number of other buildsteps, controlling their execution based on a defined condition (e.g. BuildParameter).",
   "gav": "org.jenkins-ci.plugins:conditional-buildstep:1.5.0",
-  "health": 80,
+  "health": 93,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/conditional-buildstep-plugin/issues/new/choose",
@@ -59,7 +75,6 @@
     }
   ],
   "labels": [
-    "adopt-this-plugin",
     "builder"
   ],
   "name": "conditional-buildstep",

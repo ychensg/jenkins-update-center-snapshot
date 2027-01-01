@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 29, 2026",
+  "buildDate": "Dec 31, 2026",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -23,7 +23,7 @@
     }
   ],
   "excerpt": "This plugin allows tracking performance KPIs, based on results read from popular testing tools ( <a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache JMeter</a>, <a href=\"https://junit.org/junit5/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JUnit</a>, <a href=\"http://gettaurus.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Taurus</a>).",
-  "gav": "org.jenkins-ci.plugins:performance:1037.vb_6a_db_a_2806a_0",
+  "gav": "org.jenkins-ci.plugins:performance:1038.vb_852a_b_e905f9",
   "health": 96,
   "issueTrackers": [
     {
@@ -39,16 +39,16 @@
   ],
   "name": "performance",
   "popularity": 9542,
-  "previousTimestamp": "2026-12-28T09:41:40.00Z",
-  "previousVersion": "1036.v7b_71de9fca_f3",
-  "releaseTimestamp": "2026-12-29T09:13:24.00Z",
+  "previousTimestamp": "2026-12-29T09:13:24.00Z",
+  "previousVersion": "1037.vb_6a_db_a_2806a_0",
+  "releaseTimestamp": "2026-12-31T11:38:46.00Z",
   "requiredCore": "2.516.1",
   "scm": "https://github.com/jenkinsci/performance-plugin",
-  "sha1": "W09hsdnvu3rrcGK2+8Id3sE8YI0=",
-  "sha256": "CSAFOQaRdi4tFVi4YrZSxSDO7f99rCA9sPdcVbL84zU=",
-  "size": 3408542,
+  "sha1": "gVqmgm4DhoPG31rMMLJ6jqg1QY4=",
+  "sha256": "2w/8+j6rGbylr42w6QQ92FjALQgd/HfiQ2BVbfwc9JI=",
+  "size": 3408549,
   "title": "Performance",
-  "url": "https://updates.jenkins.io/download/plugins/performance/1037.vb_6a_db_a_2806a_0/performance.hpi",
-  "version": "1037.vb_6a_db_a_2806a_0",
+  "url": "https://updates.jenkins.io/download/plugins/performance/1038.vb_852a_b_e905f9/performance.hpi",
+  "version": "1038.vb_852a_b_e905f9",
   "wiki": "https://plugins.jenkins.io/performance"
 }

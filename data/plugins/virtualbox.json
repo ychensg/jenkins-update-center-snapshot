@@ -10,7 +10,7 @@
   ],
   "excerpt": "This plugin integrates Jenkins with <a href=\"http://www.virtualbox.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">VirtualBox</a> virtual machine.",
   "gav": "org.jenkins-ci.plugins:virtualbox:0.7",
-  "health": 55,
+  "health": 30,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/virtualbox-plugin/issues/new/choose",

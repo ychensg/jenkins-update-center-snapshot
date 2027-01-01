@@ -1492,6 +1492,7 @@
   "pipeline-as-yaml": "pipeline-as-yaml.json",
   "pipeline-aws": "pipeline-aws.json",
   "pipeline-bamboo": "pipeline-bamboo.json",
+  "pipeline-build-retry": "pipeline-build-retry.json",
   "pipeline-build-step": "pipeline-build-step.json",
   "pipeline-cloudwatch-logs": "pipeline-cloudwatch-logs.json",
   "pipeline-config-history": "pipeline-config-history.json",

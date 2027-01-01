@@ -1,0 +1,74 @@
+{
+  "buildDate": "Dec 31, 2026",
+  "defaultBranch": "main",
+  "dependencies": [
+    {
+      "name": "ionicons-api",
+      "optional": false,
+      "version": "94.vcc3065403257"
+    },
+    {
+      "name": "opentelemetry-api",
+      "optional": true,
+      "version": "1.54.1.102.v276c93ee966d"
+    },
+    {
+      "name": "kubernetes",
+      "optional": true,
+      "version": "4560.vc25b_83890c34"
+    },
+    {
+      "name": "workflow-api",
+      "optional": false,
+      "version": "1429.v7a_1b_efb_a_f7c5"
+    },
+    {
+      "name": "workflow-job",
+      "optional": false,
+      "version": "1571.1580.v18e46842c125"
+    },
+    {
+      "name": "workflow-step-api",
+      "optional": false,
+      "version": "730.vdc9cb_b_1ea_43a_"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1521.v1e4763284417"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    }
+  ],
+  "developers": [
+    {
+      "developerId": "igorac"
+    }
+  ],
+  "excerpt": "Retry build after failure, for Pipeline jobs: queues a new build after a delay, up to a limit, deciding from the build result, abort causes, agent loss and an optional log pattern.",
+  "gav": "io.jenkins.plugins:pipeline-build-retry:13.v0b_75ca_93a_858",
+  "health": 100,
+  "issueTrackers": [
+    {
+      "reportUrl": "https://github.com/jenkinsci/pipeline-build-retry-plugin/issues/new/choose",
+      "type": "github",
+      "viewUrl": "https://github.com/jenkinsci/pipeline-build-retry-plugin/issues"
+    }
+  ],
+  "labels": [],
+  "name": "pipeline-build-retry",
+  "popularity": 0,
+  "releaseTimestamp": "2026-12-31T18:48:37.00Z",
+  "requiredCore": "2.555.3",
+  "scm": "https://github.com/jenkinsci/pipeline-build-retry-plugin",
+  "sha1": "OMMBHAcNEYLMNcQ9cMwCwSgcp+w=",
+  "sha256": "qHCHcp/se5U1Utuv+kJuU6LjYk1FSFsFRNN+SC2mZSk=",
+  "size": 203639,
+  "title": "Pipeline Build Retry",
+  "url": "https://updates.jenkins.io/download/plugins/pipeline-build-retry/13.v0b_75ca_93a_858/pipeline-build-retry.hpi",
+  "version": "13.v0b_75ca_93a_858",
+  "wiki": "https://plugins.jenkins.io/pipeline-build-retry"
+}

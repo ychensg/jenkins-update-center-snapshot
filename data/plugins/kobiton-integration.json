@@ -20,7 +20,7 @@
   ],
   "excerpt": "This plugin allows you integrate with Kobiton platform",
   "gav": "io.jenkins.plugins:kobiton-integration:41.v8c170177e47d",
-  "health": 86,
+  "health": 85,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/kobiton-integration-plugin/issues/new/choose",

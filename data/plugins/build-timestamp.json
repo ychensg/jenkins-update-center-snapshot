@@ -16,7 +16,8 @@
       "name": "Andres"
     },
     {
-      "developerId": "bvpranay"
+      "developerId": "bvpranay",
+      "name": "Venkata Pranay"
     }
   ],
   "excerpt": "This plugin adds BUILD_TIMESTAMP to Jenkins variables and system properties.",

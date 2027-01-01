@@ -1,5 +1,5 @@
 {
-  "buildDate": "Feb 21, 2026",
+  "buildDate": "Dec 31, 2026",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -9,7 +9,7 @@
     }
   ],
   "excerpt": "Lets you specify a set of JDKs that can be selected as a build parameter.",
-  "gav": "org.jenkins-ci.plugins:JDK_Parameter_Plugin:1.4",
+  "gav": "org.jenkins-ci.plugins:JDK_Parameter_Plugin:1.5",
   "health": 78,
   "issueTrackers": [
     {
@@ -24,16 +24,16 @@
   ],
   "name": "JDK_Parameter_Plugin",
   "popularity": 4144,
-  "previousTimestamp": "2025-02-04T01:42:05.00Z",
-  "previousVersion": "1.3",
-  "releaseTimestamp": "2026-02-21T19:18:34.00Z",
+  "previousTimestamp": "2026-02-21T19:18:34.00Z",
+  "previousVersion": "1.4",
+  "releaseTimestamp": "2026-12-31T07:32:06.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/JDK_Parameter_Plugin-plugin",
-  "sha1": "PO4+duVNqtW9DVBfcZBASApRzuc=",
-  "sha256": "Ib99mqBTWfLfmtBGZ1jGxd5nHRU5oImdU1j+zG+bm3o=",
-  "size": 17900,
+  "sha1": "Yqxam1vPceCM8fUkm+yg+QI/iFs=",
+  "sha256": "58AxXgSdCc8gqeDeHVGOI58vWoytNuMNkLtxV60yxtQ=",
+  "size": 22657,
   "title": "JDK Parameter",
-  "url": "https://updates.jenkins.io/download/plugins/JDK_Parameter_Plugin/1.4/JDK_Parameter_Plugin.hpi",
-  "version": "1.4",
+  "url": "https://updates.jenkins.io/download/plugins/JDK_Parameter_Plugin/1.5/JDK_Parameter_Plugin.hpi",
+  "version": "1.5",
   "wiki": "https://plugins.jenkins.io/JDK_Parameter_Plugin"
 }

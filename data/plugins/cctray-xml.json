@@ -1,5 +1,5 @@
 {
-  "buildDate": "Oct 01, 2026",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "master",
   "dependencies": [],
   "developers": [
@@ -9,7 +9,7 @@
     }
   ],
   "excerpt": "This plugin provides the cc.xml functionality removed from Jenkins core in 2.173.",
-  "gav": "org.jenkins-ci.plugins:cctray-xml:177.ve9b_b_65817974",
+  "gav": "org.jenkins-ci.plugins:cctray-xml:181.va_2b_909b_b_863e",
   "health": 100,
   "issueTrackers": [
     {
@@ -21,16 +21,16 @@
   "labels": [],
   "name": "cctray-xml",
   "popularity": 352,
-  "previousTimestamp": "2026-07-01T00:56:58.00Z",
-  "previousVersion": "172.va_e83e46d9df8",
-  "releaseTimestamp": "2026-10-01T00:44:05.00Z",
+  "previousTimestamp": "2026-10-01T00:44:05.00Z",
+  "previousVersion": "177.ve9b_b_65817974",
+  "releaseTimestamp": "2027-01-01T00:20:56.00Z",
   "requiredCore": "2.479",
   "scm": "https://github.com/jenkinsci/cctray-xml-plugin",
-  "sha1": "dnRU7yez9WaLidovKWh2UYVzI1I=",
-  "sha256": "MhgSprPz8MYgvYC4kWQciPUgmhWT66RC5cdK0gAN33g=",
-  "size": 1288444,
+  "sha1": "x0GeJkyKTXA6tL6EJUxJBfonZMU=",
+  "sha256": "a3pEqx34WoQMnqTEmIPyAS5w7mWOgc44PS+jL8S6L0M=",
+  "size": 1288463,
   "title": "CCtray XML (cc.xml)",
-  "url": "https://updates.jenkins.io/download/plugins/cctray-xml/177.ve9b_b_65817974/cctray-xml.hpi",
-  "version": "177.ve9b_b_65817974",
+  "url": "https://updates.jenkins.io/download/plugins/cctray-xml/181.va_2b_909b_b_863e/cctray-xml.hpi",
+  "version": "181.va_2b_909b_b_863e",
   "wiki": "https://plugins.jenkins.io/cctray-xml"
 }
