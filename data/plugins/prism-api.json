@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 29, 2026",
+  "buildDate": "Jan 01, 2027",
   "compatibleSinceVersion": "1.29.0-9",
   "defaultBranch": "main",
   "dependencies": [
@@ -46,7 +46,7 @@
     }
   ],
   "excerpt": "Provides <a href=\"https://prismjs.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Prism</a> for Jenkins Plugins. Prism is a lightweight, extensible syntax highlighter, built with modern web standards in mind. It’s used in millions of websites, including some of those you visit daily.",
-  "gav": "io.jenkins.plugins:prism-api:1.30.0-891.vf3c5ddb_d48f5",
+  "gav": "io.jenkins.plugins:prism-api:1.30.0-895.v7e4f4da_fc50b_",
   "health": 96,
   "issueTrackers": [
     {
@@ -58,16 +58,16 @@
   "labels": [],
   "name": "prism-api",
   "popularity": 116627,
-  "previousTimestamp": "2026-12-23T10:21:48.00Z",
-  "previousVersion": "1.30.0-881.v4b_4e37b_95122",
-  "releaseTimestamp": "2026-12-29T23:45:18.00Z",
+  "previousTimestamp": "2026-12-29T23:45:18.00Z",
+  "previousVersion": "1.30.0-891.vf3c5ddb_d48f5",
+  "releaseTimestamp": "2027-01-01T23:26:58.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/prism-api-plugin",
-  "sha1": "1LLXUlxLgRPbmpdX0ETSU8obcQ4=",
-  "sha256": "1sTdbbnn/dDQSNtTJZFH1GUAtiZ0YdvW0tgDsCFOICw=",
-  "size": 934459,
+  "sha1": "3gJTXJwxbYnwiWRp3js1eTZq7rs=",
+  "sha256": "B2y2T5sMouHtk1qnejobzLAYLW0wxvv6qDvT8IPg8nA=",
+  "size": 934463,
   "title": "Prism API",
-  "url": "https://updates.jenkins.io/download/plugins/prism-api/1.30.0-891.vf3c5ddb_d48f5/prism-api.hpi",
-  "version": "1.30.0-891.vf3c5ddb_d48f5",
+  "url": "https://updates.jenkins.io/download/plugins/prism-api/1.30.0-895.v7e4f4da_fc50b_/prism-api.hpi",
+  "version": "1.30.0-895.v7e4f4da_fc50b_",
   "wiki": "https://plugins.jenkins.io/prism-api"
 }

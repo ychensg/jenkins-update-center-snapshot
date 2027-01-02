@@ -10,7 +10,7 @@
   ],
   "excerpt": "This plugin upload is to archive build artifacts to Qiniu.",
   "gav": "io.jenkins.plugins:qiniu:1.2.0",
-  "health": 89,
+  "health": 88,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/qiniu-plugin/issues/new/choose",

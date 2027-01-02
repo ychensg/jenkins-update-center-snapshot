@@ -28,11 +28,11 @@
       "name": "Nikolas Falco"
     },
     {
-      "developerId": "poddingue",
-      "name": "Bruno Verachten"
+      "developerId": "mPokornyETM"
     },
     {
-      "developerId": "mPokornyETM"
+      "developerId": "edengilbertus",
+      "name": "Eden Gilbert"
     }
   ],
   "excerpt": "Starts an Android emulator with given properties before a build, then shuts it down after.",

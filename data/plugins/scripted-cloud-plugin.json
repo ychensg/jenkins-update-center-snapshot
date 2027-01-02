@@ -1,11 +1,37 @@
 {
-  "buildDate": "Oct 12, 2012",
+  "buildDate": "Jan 02, 2027",
+  "compatibleSinceVersion": "0.13",
   "defaultBranch": "master",
   "dependencies": [
     {
-      "name": "ivy",
-      "optional": true,
-      "version": "1.19"
+      "name": "cloud-stats",
+      "optional": false,
+      "version": "423.v63f017a_f582c"
+    },
+    {
+      "name": "credentials-binding",
+      "optional": false,
+      "version": "728.v902a_273b_8947"
+    },
+    {
+      "name": "credentials",
+      "optional": false,
+      "version": "1529.v0a_e9c32e06fe"
+    },
+    {
+      "name": "durable-task",
+      "optional": false,
+      "version": "693.v48cb_3a_dd448a_"
+    },
+    {
+      "name": "plain-credentials",
+      "optional": false,
+      "version": "199.v9f8e1f741799"
+    },
+    {
+      "name": "ssh-credentials",
+      "optional": false,
+      "version": "372.va_250881b_08cd"
     }
   ],
   "developers": [
@@ -14,9 +40,9 @@
       "name": "Basil Crow"
     }
   ],
-  "excerpt": "Allows managing of virtual machines through custom shell scripts.",
-  "gav": "org.jenkins-ci.plugins:scripted-cloud-plugin:0.12",
-  "health": 74,
+  "excerpt": "Provisions agents on demand by running administrator-defined commands that create and destroy agent instances.",
+  "gav": "org.jenkins-ci.plugins:scripted-cloud-plugin:41.v1d5c051f47e0",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/scripted-cloud-plugin/issues/new/choose",
@@ -29,16 +55,16 @@
   ],
   "name": "scripted-cloud-plugin",
   "popularity": 73,
-  "previousTimestamp": "2012-10-05T16:02:03.00Z",
-  "previousVersion": "0.11",
-  "releaseTimestamp": "2012-10-12T12:16:56.00Z",
-  "requiredCore": "1.464",
+  "previousTimestamp": "2012-10-12T12:16:56.00Z",
+  "previousVersion": "0.12",
+  "releaseTimestamp": "2027-01-02T03:25:07.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/scripted-cloud-plugin",
-  "sha1": "sy4QBfyjx6SJda+uayHVfK0gt0M=",
-  "sha256": "APxjXxqNHJbGczXqkVi+JLh+Gejh4VIzo088u4jiEuM=",
-  "size": 1164576,
-  "title": "scripted Cloud",
-  "url": "https://updates.jenkins.io/download/plugins/scripted-cloud-plugin/0.12/scripted-cloud-plugin.hpi",
-  "version": "0.12",
+  "sha1": "dsaE74qP5hK6bC95zfp7CHq4YcU=",
+  "sha256": "Y5Nl04fTycvOBjEd/+2WzXIiXbFp7whSM0W6/v4TDf0=",
+  "size": 83925,
+  "title": "Scripted Cloud",
+  "url": "https://updates.jenkins.io/download/plugins/scripted-cloud-plugin/41.v1d5c051f47e0/scripted-cloud-plugin.hpi",
+  "version": "41.v1d5c051f47e0",
   "wiki": "https://plugins.jenkins.io/scripted-cloud-plugin"
 }

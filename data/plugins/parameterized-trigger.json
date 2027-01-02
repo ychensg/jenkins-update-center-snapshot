@@ -58,7 +58,8 @@
       "name": "Jon"
     },
     {
-      "developerId": "quotenbanane"
+      "developerId": "quotenbanane",
+      "name": "Andreas"
     }
   ],
   "excerpt": "This plugin lets you trigger new builds when your build has completed, with various ways of specifying parameters for the new build.",

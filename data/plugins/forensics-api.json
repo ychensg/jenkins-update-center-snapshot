@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 27, 2026",
+  "buildDate": "Jan 02, 2027",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "echarts-api",
       "optional": false,
-      "version": "6.1.0-1321.v86c4c5114494"
+      "version": "6.1.0-1400.va_e72464c2d40"
     },
     {
       "name": "font-awesome-api",
@@ -45,12 +45,12 @@
     {
       "name": "metrics-aggregation",
       "optional": true,
-      "version": "2.247.vb_cc7a_3174fb_e"
+      "version": "2.301.v32da_c76a_4e5a_"
     },
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1403.vd380b_c42e90c"
+      "version": "7.1450.v332b_9d8a_c2df"
     },
     {
       "name": "workflow-api",
@@ -90,7 +90,7 @@
     }
   ],
   "excerpt": "Defines an API for Jenkins to mine and analyze data from a source code repository.",
-  "gav": "io.jenkins.plugins:forensics-api:4.2022.v6f0e417fe193",
+  "gav": "io.jenkins.plugins:forensics-api:4.2037.ve70b_ed03df3c",
   "health": 96,
   "issueTrackers": [
     {
@@ -104,16 +104,16 @@
   ],
   "name": "forensics-api",
   "popularity": 29274,
-  "previousTimestamp": "2026-12-27T12:29:08.00Z",
-  "previousVersion": "4.2020.v33cb_7549dc46",
-  "releaseTimestamp": "2026-12-27T13:19:35.00Z",
+  "previousTimestamp": "2026-12-27T13:19:35.00Z",
+  "previousVersion": "4.2022.v6f0e417fe193",
+  "releaseTimestamp": "2027-01-02T00:15:25.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/forensics-api-plugin",
-  "sha1": "gUGDmF527wtNelpAysapOrEA1O0=",
-  "sha256": "bkq0APQl9awkd9dvafxNgQmfGB5vOKKR1uDIoqDUQVE=",
-  "size": 140725,
+  "sha1": "rn6erhoVTQioa2pPEyIPhPezsQU=",
+  "sha256": "NjUTKxCCF1374LNYmwjqWb7DuRBp1HMnVW4Qo18zHxU=",
+  "size": 140505,
   "title": "Forensics API",
-  "url": "https://updates.jenkins.io/download/plugins/forensics-api/4.2022.v6f0e417fe193/forensics-api.hpi",
-  "version": "4.2022.v6f0e417fe193",
+  "url": "https://updates.jenkins.io/download/plugins/forensics-api/4.2037.ve70b_ed03df3c/forensics-api.hpi",
+  "version": "4.2037.ve70b_ed03df3c",
   "wiki": "https://plugins.jenkins.io/forensics-api"
 }

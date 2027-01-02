@@ -1,16 +1,16 @@
 {
-  "buildDate": "Aug 06, 2023",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "maven-plugin",
       "optional": true,
-      "version": "3.23"
+      "version": "3.28"
     },
     {
       "name": "matrix-project",
       "optional": false,
-      "version": "802.v8013b_40c7edc"
+      "version": "917.v22eda_817646e"
     }
   ],
   "developers": [
@@ -19,8 +19,8 @@
     }
   ],
   "excerpt": "This plugin allows you to publish documents that are created in the build step.",
-  "gav": "org.jenkinsci.plugins:doclinks:0.7",
-  "health": 88,
+  "gav": "org.jenkinsci.plugins:doclinks:98.v8cb_e1a_eca_959",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/doclinks-plugin/issues/new/choose",
@@ -34,16 +34,16 @@
   ],
   "name": "doclinks",
   "popularity": 606,
-  "previousTimestamp": "2016-03-05T01:23:18.00Z",
-  "previousVersion": "0.6.1",
-  "releaseTimestamp": "2023-08-06T18:28:23.00Z",
-  "requiredCore": "2.410",
+  "previousTimestamp": "2023-08-06T18:28:23.00Z",
+  "previousVersion": "0.7",
+  "releaseTimestamp": "2027-01-01T18:37:00.00Z",
+  "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/doclinks-plugin",
-  "sha1": "cVaAWNWGYGgXmDg1+XCRx7KwVRo=",
-  "sha256": "U5QXH9D2RE/hP3KPqJC777bhyaNeTsJkziZH4UsG+FY=",
-  "size": 56699,
+  "sha1": "708VUuEXfTCR+vYlJpfILnBujF0=",
+  "sha256": "d11LPM/rO1kOQXw/5fqkeFWrLvU70R1n9jkkLslI65E=",
+  "size": 57993,
   "title": "DocLinks",
-  "url": "https://updates.jenkins.io/download/plugins/doclinks/0.7/doclinks.hpi",
-  "version": "0.7",
+  "url": "https://updates.jenkins.io/download/plugins/doclinks/98.v8cb_e1a_eca_959/doclinks.hpi",
+  "version": "98.v8cb_e1a_eca_959",
   "wiki": "https://plugins.jenkins.io/doclinks"
 }

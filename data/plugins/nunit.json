@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 04, 2026",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -33,7 +33,7 @@
     }
   ],
   "excerpt": "This plugin transforms <a href=\"http://www.nunit.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">NUnit</a> test reports so they can be recorded by Jenkins&#39; JUnit features.",
-  "gav": "org.jenkins-ci.plugins:nunit:663.v245706e72266",
+  "gav": "org.jenkins-ci.plugins:nunit:673.v0b_86f9e5a_ed6",
   "health": 100,
   "issueTrackers": [
     {
@@ -47,16 +47,16 @@
   ],
   "name": "nunit",
   "popularity": 3814,
-  "previousTimestamp": "2026-04-28T03:51:24.00Z",
-  "previousVersion": "648.vdc8c6431f464",
-  "releaseTimestamp": "2026-12-04T14:32:53.00Z",
+  "previousTimestamp": "2026-12-04T14:32:53.00Z",
+  "previousVersion": "663.v245706e72266",
+  "releaseTimestamp": "2027-01-01T13:49:20.00Z",
   "requiredCore": "2.568.3",
   "scm": "https://github.com/jenkinsci/nunit-plugin",
-  "sha1": "Gp747FJZnANs2ojec/22FCqJfTk=",
-  "sha256": "rl4Di2C0J+2UxNkOSxVGCi/jf7IZm5jk6ONsyLv1/C0=",
-  "size": 26461,
+  "sha1": "2jFWtOLyadrYMa7HrhAz410jHJQ=",
+  "sha256": "/XOMR803/GJwAV8KTcCWlonPtrsqZ18K7D96Z8903l4=",
+  "size": 24955,
   "title": "NUnit",
-  "url": "https://updates.jenkins.io/download/plugins/nunit/663.v245706e72266/nunit.hpi",
-  "version": "663.v245706e72266",
+  "url": "https://updates.jenkins.io/download/plugins/nunit/673.v0b_86f9e5a_ed6/nunit.hpi",
+  "version": "673.v0b_86f9e5a_ed6",
   "wiki": "https://plugins.jenkins.io/nunit"
 }

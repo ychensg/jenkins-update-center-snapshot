@@ -44,7 +44,7 @@
   ],
   "excerpt": "Adds ability to choose branches, tags or revisions from git repositories configured in project.",
   "gav": "org.jenkins-ci.tools:git-parameter:462.463.v496a_59f698e5",
-  "health": 100,
+  "health": 97,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/git-parameter-plugin/issues/new/choose",

@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 30, 2026",
+  "buildDate": "Jan 02, 2027",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -79,7 +79,7 @@
     }
   ],
   "excerpt": "Collects the metrics of different sources (coverage, static analysis, source control) and visualizes them.",
-  "gav": "io.jenkins.plugins:metrics-aggregation:2.314.v10b_437708b_98",
+  "gav": "io.jenkins.plugins:metrics-aggregation:2.323.vb_9509104c1ff",
   "health": 96,
   "issueTrackers": [
     {
@@ -91,16 +91,16 @@
   "labels": [],
   "name": "metrics-aggregation",
   "popularity": 36,
-  "previousTimestamp": "2026-12-26T20:26:32.00Z",
-  "previousVersion": "2.301.v32da_c76a_4e5a_",
-  "releaseTimestamp": "2026-12-30T23:36:14.00Z",
+  "previousTimestamp": "2027-01-01T17:26:47.00Z",
+  "previousVersion": "2.321.vcfa_b_481cd00f",
+  "releaseTimestamp": "2027-01-02T00:26:16.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/metrics-aggregation-plugin",
-  "sha1": "/CocQItSkuCJXUyf/9gsj8x4VxU=",
-  "sha256": "7rYJMInpixP9E4LyNafQnUxLe7XrcXYnI2TY/Pogypc=",
-  "size": 197257,
+  "sha1": "VE24uBON4w22iPjUi+9ECypItsE=",
+  "sha256": "s7VGbKueeFfe1NHwO4Q815uBujxQjxV87wLIYwYEpy4=",
+  "size": 202205,
   "title": "Metrics Aggregation",
-  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.314.v10b_437708b_98/metrics-aggregation.hpi",
-  "version": "2.314.v10b_437708b_98",
+  "url": "https://updates.jenkins.io/download/plugins/metrics-aggregation/2.323.vb_9509104c1ff/metrics-aggregation.hpi",
+  "version": "2.323.vb_9509104c1ff",
   "wiki": "https://plugins.jenkins.io/metrics-aggregation"
 }

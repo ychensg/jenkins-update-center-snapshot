@@ -1,11 +1,16 @@
 {
-  "buildDate": "Dec 31, 2026",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "master",
   "dependencies": [
     {
       "name": "gson-api",
       "optional": false,
-      "version": "2.13.2-173.va_a_092315913c"
+      "version": "2.15.0-212.v085f60a_8093b_"
+    },
+    {
+      "name": "metrics-aggregation",
+      "optional": false,
+      "version": "2.267.v4349b_02e790c"
     }
   ],
   "developers": [
@@ -23,7 +28,7 @@
     }
   ],
   "excerpt": "This plugin allows tracking performance KPIs, based on results read from popular testing tools ( <a href=\"https://jmeter.apache.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Apache JMeter</a>, <a href=\"https://junit.org/junit5/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JUnit</a>, <a href=\"http://gettaurus.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Taurus</a>).",
-  "gav": "org.jenkins-ci.plugins:performance:1038.vb_852a_b_e905f9",
+  "gav": "org.jenkins-ci.plugins:performance:1044.vf1fc7b_0fd1c4",
   "health": 96,
   "issueTrackers": [
     {
@@ -39,16 +44,16 @@
   ],
   "name": "performance",
   "popularity": 9542,
-  "previousTimestamp": "2026-12-29T09:13:24.00Z",
-  "previousVersion": "1037.vb_6a_db_a_2806a_0",
-  "releaseTimestamp": "2026-12-31T11:38:46.00Z",
-  "requiredCore": "2.516.1",
+  "previousTimestamp": "2027-01-01T16:40:09.00Z",
+  "previousVersion": "1040.v922ce0d2303f",
+  "releaseTimestamp": "2027-01-01T17:15:16.00Z",
+  "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/performance-plugin",
-  "sha1": "gVqmgm4DhoPG31rMMLJ6jqg1QY4=",
-  "sha256": "2w/8+j6rGbylr42w6QQ92FjALQgd/HfiQ2BVbfwc9JI=",
-  "size": 3408549,
+  "sha1": "RVbFofyBMYjQBwLdCSUV+EU1qsQ=",
+  "sha256": "yL/lYGO7iKLT9c3cUk8tr8JSz78unX97MYBlN1eAxqE=",
+  "size": 3417035,
   "title": "Performance",
-  "url": "https://updates.jenkins.io/download/plugins/performance/1038.vb_852a_b_e905f9/performance.hpi",
-  "version": "1038.vb_852a_b_e905f9",
+  "url": "https://updates.jenkins.io/download/plugins/performance/1044.vf1fc7b_0fd1c4/performance.hpi",
+  "version": "1044.vf1fc7b_0fd1c4",
   "wiki": "https://plugins.jenkins.io/performance"
 }

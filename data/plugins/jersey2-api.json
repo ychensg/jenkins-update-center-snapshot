@@ -1,5 +1,5 @@
 {
-  "buildDate": "Apr 01, 2026",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "master",
   "dependencies": [
     {
@@ -30,8 +30,8 @@
     }
   ],
   "excerpt": "This plugin provides the <a href=\"https://jcp.org/en/jsr/detail?id&#61;370\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">JAX-RS 2.1</a> and <a href=\"https://eclipse-ee4j.github.io/jersey/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jersey 2</a> APIs for other plugins.",
-  "gav": "io.jenkins.plugins:jersey2-api:2.48-180.ve47b_264f849b_",
-  "health": 97,
+  "gav": "io.jenkins.plugins:jersey2-api:2.48-190.v0f52f2659580",
+  "health": 100,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/jersey2-api-plugin/issues/new/choose",
@@ -44,16 +44,16 @@
   ],
   "name": "jersey2-api",
   "popularity": 58528,
-  "previousTimestamp": "2025-06-15T14:12:47.00Z",
-  "previousVersion": "2.47-165.ve7809a_3e87e0",
-  "releaseTimestamp": "2026-04-01T16:46:43.00Z",
+  "previousTimestamp": "2026-04-01T16:46:43.00Z",
+  "previousVersion": "2.48-180.ve47b_264f849b_",
+  "releaseTimestamp": "2027-01-01T13:08:26.00Z",
   "requiredCore": "2.479.3",
   "scm": "https://github.com/jenkinsci/jersey2-api-plugin",
-  "sha1": "LlKTAlhXM+coaimucu0OFhfUiSY=",
-  "sha256": "N+PFhdYLxlIkodSF/lNiAgYvSGVuq7AZ+aLnQXdwR68=",
-  "size": 5151923,
+  "sha1": "zNPVeAK8eJQ9s3CDJYzNw5xA80c=",
+  "sha256": "jJ7qErzOIVauW+llBQKJeiRuv1F1A5Cwd0nF3NhDpbc=",
+  "size": 5179187,
   "title": "Jersey 2 API",
-  "url": "https://updates.jenkins.io/download/plugins/jersey2-api/2.48-180.ve47b_264f849b_/jersey2-api.hpi",
-  "version": "2.48-180.ve47b_264f849b_",
+  "url": "https://updates.jenkins.io/download/plugins/jersey2-api/2.48-190.v0f52f2659580/jersey2-api.hpi",
+  "version": "2.48-190.v0f52f2659580",
   "wiki": "https://plugins.jenkins.io/jersey2-api"
 }

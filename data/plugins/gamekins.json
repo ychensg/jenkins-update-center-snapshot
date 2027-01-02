@@ -81,7 +81,7 @@
   ],
   "excerpt": "This plugin integrates Gamification into Jenkins",
   "gav": "org.gamekins:gamekins:0.6",
-  "health": 89,
+  "health": 88,
   "issueTrackers": [
     {
       "reportUrl": "https://github.com/jenkinsci/gamekins-plugin/issues/new/choose",

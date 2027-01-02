@@ -1,5 +1,5 @@
 {
-  "buildDate": "Dec 30, 2026",
+  "buildDate": "Jan 01, 2027",
   "defaultBranch": "main",
   "dependencies": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "coverage-model-api",
       "optional": false,
-      "version": "0.93.0-34.vf16eb_3510681"
+      "version": "0.94.0-38.v3572e805ea_5c"
     },
     {
       "name": "data-tables-api",
@@ -70,7 +70,7 @@
     {
       "name": "plugin-util-api",
       "optional": false,
-      "version": "7.1450.v332b_9d8a_c2df"
+      "version": "7.1472.v8a_c550f659dc"
     },
     {
       "name": "prism-api",
@@ -115,7 +115,7 @@
     }
   ],
   "excerpt": "Collects code coverage results of different tools (JaCoCo, Cobertura, etc.) and visualizes the results.",
-  "gav": "io.jenkins.plugins:coverage:4.3735.va_c1b_f05b_ec4c",
+  "gav": "io.jenkins.plugins:coverage:4.3738.ve34a_d7fa_58b_1",
   "health": 96,
   "issueTrackers": [
     {
@@ -127,16 +127,16 @@
   "labels": [],
   "name": "coverage",
   "popularity": 16940,
-  "previousTimestamp": "2026-12-26T20:40:20.00Z",
-  "previousVersion": "4.3708.vd0e5350ca_4b_8",
-  "releaseTimestamp": "2026-12-30T23:32:28.00Z",
+  "previousTimestamp": "2026-12-30T23:32:28.00Z",
+  "previousVersion": "4.3735.va_c1b_f05b_ec4c",
+  "releaseTimestamp": "2027-01-01T22:54:36.00Z",
   "requiredCore": "2.555.3",
   "scm": "https://github.com/jenkinsci/coverage-plugin",
-  "sha1": "b3hgebZ5CI/t0wgrRzh2TtTWVtY=",
-  "sha256": "Z+BXrR9lE8jwzyHGw+1LuRap92pKWicQFMc2qFFoEpg=",
-  "size": 441159,
+  "sha1": "i8HqZgA263ZeSVUHf+GjEMegTeQ=",
+  "sha256": "KnUmpckkK3YfleCXTq7v5mwdcZPZ3HYVJZQQk1Mm4+o=",
+  "size": 443501,
   "title": "Coverage",
-  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3735.va_c1b_f05b_ec4c/coverage.hpi",
-  "version": "4.3735.va_c1b_f05b_ec4c",
+  "url": "https://updates.jenkins.io/download/plugins/coverage/4.3738.ve34a_d7fa_58b_1/coverage.hpi",
+  "version": "4.3738.ve34a_d7fa_58b_1",
   "wiki": "https://plugins.jenkins.io/coverage"
 }

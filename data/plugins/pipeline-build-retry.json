@@ -45,7 +45,8 @@
   ],
   "developers": [
     {
-      "developerId": "igorac"
+      "developerId": "igorac",
+      "name": "Igor Levin"
     }
   ],
   "excerpt": "Retry build after failure, for Pipeline jobs: queues a new build after a delay, up to a limit, deciding from the build result, abort causes, agent loss and an optional log pattern.",
